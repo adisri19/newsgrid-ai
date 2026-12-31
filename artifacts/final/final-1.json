@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "####BLUE#",
+    "####A####",
+    "##KIKI###",
+    "####E####",
+    "##WORLD##",
+    "###C##E##",
+    "STEEL#N##",
+    "###A##I##",
+    "CHINA#A##"
+  ],
+  "words": [
+    {
+      "answer": "BLUE",
+      "clue": "A good amount of ___ Angel Sparkling Silver 2 lives \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems \u2013 and is this Dexys\u2019 last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "BAKER",
+      "clue": "\u2026 left spirits sagging and Sonny ___, clothes filthy from repeated tumbles, \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Bedingham\u2019s brilliant 182 leaves England facing record run chase to beat South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "KIKI",
+      "clue": "\u2026 I\u2019ve lost my direction\u2019: why ___\u2019s Delivery Service is my feelgood \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Whenever I feel like I\u2019ve lost my direction\u2019: why Kiki\u2019s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      },
+      "row": 3,
+      "col": 3,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "WORLD",
+      "clue": "In the US, the 2026 ___ Cup already feels like little \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+        "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+        "published_date": "2026-12-28"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "OCEAN",
+      "clue": "Frank ___\u2019s first song in six years \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean\u2019s first song in six years stunningly evokes Christmas heartache \u2013 and new year\u2019s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      },
+      "row": 5,
+      "col": 4,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "DENIA",
+      "clue": "\u2026 as his smile, sinks Santi ___ into a big embrace. Through \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Spain\u2019s Luis de la Fuente: \u2018I don\u2019t believe in luck \u2013 that\u2019s a word the mediocre use\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+        "published_date": "2026-12-28"
+      },
+      "row": 5,
+      "col": 7,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "STEEL",
+      "clue": "___ industry calls on UK government \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Steel industry calls on UK government for \u00a32.5bn promised investment",
+        "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+        "published_date": "2026-12-28"
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "CHINA",
+      "clue": "\u2026 advanced Nvidia AI chips to ___.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      },
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "1D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "5D",
+          "guess": "DENIA"
+        },
+        {
+          "word": "3A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "6A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "3A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "1A",
+          "guess": "BLUE"
+        },
+        {
+          "word": "4D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "6A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "5D",
+          "guess": "DRIFT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KIKI"
+        },
+        {
+          "word": "3A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "6A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "7A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "mode": "final",
+  "dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-31"
+  ],
+  "code": "534f2de737eff7895b50aa0c670c5ce0a7a45a5c7576b38a8e90434d74804c3c",
+  "parent": "952f80eed703c94c162edebccbbeb8968764b74dc3d7601d0e672edece9269da",
+  "submission_date": "2027-01-01",
+  "rounds": [
+    {
+      "day": "2026-12-28",
+      "actual": {
+        "scores": [
+          6,
+          5,
+          5
+        ],
+        "loss": 0,
+        "in_band": 3
+      },
+      "baseline": {
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "loss": 3,
+        "in_band": 0
+      },
+      "before": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      },
+      "votes": {},
+      "after": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      },
+      "corpus": "8936c38952d8d508eb9fee54095783415ef86bb798394e35b29dca76fbc3aef2",
+      "puzzle": "57eed62867a90b3f8c5f1b457dab99d226fb467239bd40ed0a4eab0b4361dbf0",
+      "control": "594c1300ca30b92343b02cfe5050347d357b41edc05cc7f5c5e65fcaa2c68ba3"
+    },
+    {
+      "day": "2026-12-29",
+      "actual": {
+        "scores": [
+          6,
+          5,
+          5
+        ],
+        "loss": 0,
+        "in_band": 3
+      },
+      "baseline": {
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "loss": 3,
+        "in_band": 0
+      },
+      "before": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      },
+      "votes": {},
+      "after": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      },
+      "corpus": "097ae037791b257b9eee965fe5768a182e472bbc29c7664b905fc665205be44c",
+      "puzzle": "4d20f3e72730be34531e914ecaf249f10b81f7e946b21b6fc4d02ee288d61ba7",
+      "control": "6315c8ba453081d4bd6664422c0885ff4e1436eb0272a7e3d7a56a152118d67e"
+    },
+    {
+      "day": "2026-12-31",
+      "actual": {
+        "scores": [
+          6,
+          5,
+          5
+        ],
+        "loss": 0,
+        "in_band": 3
+      },
+      "baseline": {
+        "scores": [
+          4,
+          4,
+          4
+        ],
+        "loss": 3,
+        "in_band": 0
+      },
+      "before": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      },
+      "votes": {},
+      "after": {
+        "sports": 1,
+        "entertainment": 2,
+        "current_affairs": 1
+      },
+      "corpus": "7ffe3e79a215fd1a618dfb3f7f8202766c65a97e49543413727107cbe332540b",
+      "puzzle": "ea20b6f80d816bb6db97b5729cefbd9d7bc6677893b94e51daffc56c12914cd8",
+      "control": "f861d357b625b7edee232efe4972885baf3e05b86d2f38df6ad0adbc3ad52693"
+    }
+  ]
+}

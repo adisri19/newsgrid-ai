@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#J##G#G##",
+    "FARKE#L##",
+    "#N##M#A##",
+    "#E##I#S#P",
+    "##MINGS#E",
+    "##O#I###G",
+    "##N#####A",
+    "##ENGLISH",
+    "##Y######"
+  ],
+  "words": [
+    {
+      "answer": "JANE",
+      "clue": "\u2026 has been a nightmare,\u201d says ___. The 50-year-old project manager had \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018There are just no buyers out there\u2019: the homeowners trapped by the stagnant UK housing market",
+        "url": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+        "published_date": "2026-12-31"
+      },
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "GEMINI",
+      "clue": "\u2026 worried the company\u2019s AI assistant, ___, wasn\u2019t growing fast enough. But \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "published_date": "2026-12-31"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "GLASS",
+      "clue": "\u2026 the particular ecstasy of Philip ___\u2019s music\u2019",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I\u2019ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass\u2019s music\u2019",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      },
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "FARKE",
+      "clue": "\u2026 remained unattached, but then Daniel ___ threw him a lifeline.",
+      "topic": "sports",
+      "source": {
+        "title": "Dominic Calvert-Lewin finds his \u2018flow state\u2019 to continue Leeds renaissance",
+        "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+        "published_date": "2026-12-31"
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "PEGAH",
+      "clue": "UK-based Iranian actor turned film-maker ___ Ahangarani has directed a poignant, \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review \u2013 powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      },
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "MINGS",
+      "clue": "\u2026 Villa launch appeal against Tyrone ___\u2019 red card in Liverpool game",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings\u2019 red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "MONEY",
+      "clue": "\u2026 films are generally quite self-serving. ___. Fame. To be the one \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Our deep soul need for intimacy gets buried by AI rubble\u2019: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "ENGLISH",
+      "clue": "\u2026 arrival that made it clear ___ football\u2019s top-flight had well and \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Five great Premier League free transfers, from Gullit to Okocha",
+        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+        "published_date": "2026-12-31"
+      },
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ENGLISH"
+        },
+        {
+          "word": "6A",
+          "guess": "MINGS"
+        },
+        {
+          "word": "4A",
+          "guess": "FARKE"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "1D",
+          "guess": "SAYS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "PEGAH"
+        },
+        {
+          "word": "6D",
+          "guess": "MONEY"
+        },
+        {
+          "word": "6A",
+          "guess": "MINGS"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "1D",
+          "guess": "ENDS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "1D",
+          "guess": "JANE"
+        },
+        {
+          "word": "6A",
+          "guess": "MINGS"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

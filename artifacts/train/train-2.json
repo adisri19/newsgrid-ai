@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-15",
+  "grid": [
+    "###VOICE#",
+    "###I###L#",
+    "#T#L###F#",
+    "#E#L##D##",
+    "#SEARLE##",
+    "#T##O#P##",
+    "####B#P##",
+    "####Y####",
+    "#BURNHAM#"
+  ],
+  "words": [
+    {
+      "answer": "VOICE",
+      "clue": "\u2026 and the consumer group Consumer ___, over the terms of the \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "\u2018Total embarrassment\u2019: FCA ditches \u00a39.1bn car finance compensation scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+        "published_date": "2026-12-15"
+      },
+      "row": 1,
+      "col": 4,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "VILLA",
+      "clue": "\u2026 to feeling \u201cfrustrated\u201d by Aston ___\u2019s restrictions in the transfer market.",
+      "topic": "sports",
+      "source": {
+        "title": "Prince William claims Premier League financial rules are \u2018not fit for purpose\u2019",
+        "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
+        "published_date": "2026-12-15"
+      },
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "ELF",
+      "clue": "\u2026 make an action-movie version of ___. This year\u2019s The Man with \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bah humbug! Why are there no great Christmas films any more?",
+        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
+        "published_date": "2026-12-15"
+      },
+      "row": 1,
+      "col": 8,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "TEST",
+      "clue": "\u2026 than four years without playing ___ cricket before the summer of \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Jofra Archer can take his England career to next level if used properly in South Africa | Mark Ramprakash",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket",
+        "published_date": "2026-12-15"
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "DEPP",
+      "clue": "Johnny ___ to take part in Netflix \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: \u2018Nothing was off limits\u2019",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      },
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "SEARLE",
+      "clue": "Hunt stuns Clayton and ___ edges out Sykes on day \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "ROBYN",
+      "clue": "\u2026 of 2026: No 4 \u2013 ___: Sexistential",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 4 \u2013 Robyn: Sexistential",
+        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
+        "published_date": "2026-12-15"
+      },
+      "row": 5,
+      "col": 5,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "BURNHAM",
+      "clue": "\u2026 the UK on Tuesday, giving ___ a ceremonial gavel.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+        "published_date": "2026-12-15"
+      },
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "VILLA"
+        },
+        {
+          "word": "3D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5A",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "4D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "6D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "2D",
+          "guess": "THE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ELF"
+        },
+        {
+          "word": "5A",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "4D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "6D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VOICE"
+        },
+        {
+          "word": "5A",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "7A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "6D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "##S#WILDE",
+    "##U#O####",
+    "##P#RATHI",
+    "##E#L###N",
+    "##RYDER#D",
+    "######O#E",
+    "######O#X",
+    "##SWEET##",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "SUPER",
+      "clue": "\u2026 lucrative deals in the Pakistan ___ League, there was plenty of \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+        "published_date": "2026-12-16"
+      },
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "WILDE",
+      "clue": "\u2026 feel, at times, appropriately suffocating, ___\u2019s direction and her genuine appreciation \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 3 \u2013 The Invite",
+        "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+        "published_date": "2026-12-16"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "WORLD",
+      "clue": "\u2026 Welcome to the Cumbia Keyboardist ___ Cup, the craziest contest in \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
+        "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
+        "published_date": "2026-12-16"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "RATHI",
+      "clue": "\u2026 backing to chief executive Nikhil ___, who is facing pressure to \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FCA chair backs chief executive after shock cancellation of \u00a39.1bn compensation scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
+        "published_date": "2026-12-16"
+      },
+      "row": 3,
+      "col": 5,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "INDEX",
+      "clue": "\u2026 Home \u200cBuilders/Wells Fargo Housing Market ___ released on Wednesday showed builder \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
+        "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+        "published_date": "2026-12-16"
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "RYDER",
+      "clue": "\u2026 McIlroy to help design 2031 ___ Cup course at Camiral",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Create real drama\u2019: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+        "published_date": "2026-12-16"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "ROOT",
+      "clue": "\u2026 he\u2019s missed the nuances,\u201d Joe ___ said. \u201cYou can tell how \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Peak South Africa pose daunting test for Fleming\u2019s red-ball coaching bow with England",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+        "published_date": "2026-12-16"
+      },
+      "row": 5,
+      "col": 7,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "SWEET",
+      "clue": "\u2026 a cover of their song ___ Disposition was used on footage \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+        "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+        "published_date": "2026-12-16"
+      },
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1D",
+          "guess": "SUPER"
+        },
+        {
+          "word": "2D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "5A",
+          "guess": "RYDER"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WILDE"
+        },
+        {
+          "word": "2D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "SWEET"
+        },
+        {
+          "word": "5A",
+          "guess": "RYDER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "INDEX"
+        },
+        {
+          "word": "2D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "3A",
+          "guess": "RATHI"
+        },
+        {
+          "word": "5A",
+          "guess": "RYDER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

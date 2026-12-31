@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-18",
+  "grid": [
+    "########D",
+    "A####A##I",
+    "M##VINTED",
+    "E####N###",
+    "R#BAKER##",
+    "I##L#####",
+    "CLUB#####",
+    "A##U#####",
+    "##SMART##"
+  ],
+  "words": [
+    {
+      "answer": "DID",
+      "clue": "\u2026 side ever implode like this? ___ Clive Lloyd\u2019s bowlers ever miss \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "A chocolate box of wickets: is this really the world\u2019s No 1 Test team? | Daniel Gallan",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
+        "published_date": "2026-12-18"
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "AMERICA",
+      "clue": "\u2026 of Chris Evans (playing ex-Captain ___ Steve Rogers) and Robert Downey \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fans react to new Avengers and Dune films on Dunesday: \u2018I made a Letterboxd account to give it the lowest score\u2019",
+        "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+        "published_date": "2026-12-18"
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "ANNE",
+      "clue": "Genevi\u00e8ve Bujold, star of ___ of the Thousand Days and \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genevi\u00e8ve Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      },
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "VINTED",
+      "clue": "___ investigates fraudulent ad that directed \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vinted investigates fraudulent ad that directed app users to scam website",
+        "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
+        "published_date": "2026-12-18"
+      },
+      "row": 3,
+      "col": 4,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "BAKER",
+      "clue": "\u2026 \u2018well and truly outplayed\u2019 by ___ and England",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "ALBUM",
+      "clue": "Tinashe on making the ___ of the year: \u2018Pop is \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tinashe on making the album of the year: \u2018Pop is about sticky, fun songs, not this dumbed-down thing\u2019",
+        "url": "https://www.theguardian.com/music/2026/dec/18/tinashe-popstar-guardian-no1-album-of-the-year-interview",
+        "published_date": "2026-12-18"
+      },
+      "row": 5,
+      "col": 4,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "CLUB",
+      "clue": "\u2026 to the much-loved Hillyfielders Football ___. Hillyfielders have 24 girls\u2019 and \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
+        "published_date": "2026-12-18"
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "SMART",
+      "clue": "\u2026 the Guangdong logistics group Super ___ Service. It packs products in \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
+        "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+        "published_date": "2026-12-18"
+      },
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DID"
+        },
+        {
+          "word": "3D",
+          "guess": "ANNE"
+        },
+        {
+          "word": "7A",
+          "guess": "CLUB"
+        },
+        {
+          "word": "6D",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "5A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "4A",
+          "guess": "VINTED"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "3D",
+          "guess": "ANNE"
+        },
+        {
+          "word": "6D",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "5A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "4A",
+          "guess": "VINTED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ANNE"
+        },
+        {
+          "word": "8A",
+          "guess": "SMART"
+        },
+        {
+          "word": "6D",
+          "guess": "ALBUM"
+        },
+        {
+          "word": "5A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "4A",
+          "guess": "VINTED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

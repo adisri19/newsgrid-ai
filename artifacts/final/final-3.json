@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "B###PEGAH",
+    "ROAD##L##",
+    "E##A#HALF",
+    "N##V##S#U",
+    "T#MINGS#L",
+    "###D####L",
+    "#########",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "BRENT",
+      "clue": "The price of ___ crude, the international oil benchmark, \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "published_date": "2026-12-31"
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "PEGAH",
+      "clue": "UK-based Iranian actor turned film-maker ___ Ahangarani has directed a poignant, \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review \u2013 powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "GLASS",
+      "clue": "\u2026 the particular ecstasy of Philip ___\u2019s music\u2019",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I\u2019ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass\u2019s music\u2019",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      },
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "ROAD",
+      "clue": "\u2026 as Everton head to Elland ___ to face one of the \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Dominic Calvert-Lewin finds his \u2018flow state\u2019 to continue Leeds renaissance",
+        "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+        "published_date": "2026-12-31"
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "DAVID",
+      "clue": "\u2026 lost sales from cyber-attacks while ___ Jones pauses gift cards",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+        "published_date": "2026-12-31"
+      },
+      "row": 2,
+      "col": 4,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "HALF",
+      "clue": "Remember the movie ___ Baked when Scarface grabbed the \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "published_date": "2026-12-31"
+      },
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "FULL",
+      "clue": "\u2026 feud between Stanley Kubrick and ___ Metal Jacket writer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "7D"
+    },
+    {
+      "answer": "MINGS",
+      "clue": "\u2026 Villa launch appeal against Tyrone ___\u2019 red card in Liverpool game",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings\u2019 red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ROAD"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "8A",
+          "guess": "MINGS"
+        },
+        {
+          "word": "6A",
+          "guess": "HALF"
+        },
+        {
+          "word": "7D",
+          "guess": "FULL"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "PEGAH"
+        },
+        {
+          "word": "5D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "8A",
+          "guess": "MINGS"
+        },
+        {
+          "word": "7D",
+          "guess": "FULL"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "8A",
+          "guess": "MINGS"
+        },
+        {
+          "word": "1D",
+          "guess": "BRENT"
+        },
+        {
+          "word": "7D",
+          "guess": "FULL"
+        },
+        {
+          "word": "3D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

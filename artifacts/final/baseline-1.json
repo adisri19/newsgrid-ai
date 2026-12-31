@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "####W####",
+    "###VAT###",
+    "####T####",
+    "####E####",
+    "##WORLD##",
+    "###C##R##",
+    "BAKER#U##",
+    "###A##R##",
+    "CHINA#YET"
+  ],
+  "words": [
+    {
+      "answer": "WATER",
+      "clue": "\u2026 Are Gutting a Body of ___ stand apart. Their 2025 breakthrough \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems \u2013 and is this Dexys\u2019 last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "VAT",
+      "clue": "\u2026 medicines, after the government removed ___ charges following lobbying from the \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      },
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "WORLD",
+      "clue": "In the US, the 2026 ___ Cup already feels like little \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+        "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+        "published_date": "2026-12-28"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "OCEAN",
+      "clue": "Frank ___\u2019s first song in six years \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean\u2019s first song in six years stunningly evokes Christmas heartache \u2013 and new year\u2019s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      },
+      "row": 5,
+      "col": 4,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "DRURY",
+      "clue": "\u2026 Brom and Valencia assistant Martin ___, the head coach at Huddersfield. \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corber\u00e1n over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      },
+      "row": 5,
+      "col": 7,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "BAKER",
+      "clue": "\u2026 left spirits sagging and Sonny ___, clothes filthy from repeated tumbles, \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Bedingham\u2019s brilliant 182 leaves England facing record run chase to beat South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "CHINA",
+      "clue": "\u2026 advanced Nvidia AI chips to ___.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      },
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "YET",
+      "clue": "___ in different stages of my \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Whenever I feel like I\u2019ve lost my direction\u2019: why Kiki\u2019s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      },
+      "row": 9,
+      "col": 7,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DRURY"
+        },
+        {
+          "word": "6A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "3A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WATER"
+        },
+        {
+          "word": "3A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "8A",
+          "guess": "YET"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VAT"
+        },
+        {
+          "word": "3A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

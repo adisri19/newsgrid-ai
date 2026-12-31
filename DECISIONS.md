@@ -1,0 +1,11 @@
+# What the creator learned
+
+**Decision.** Treat difficulty as the amount of news a reader must have read. Every player can read a headline. A detail buried in a film review gives the entertainment reader an advantage. The creator can move one clue per round between these two levels while keeping the topic mix stable.
+
+**Why this design.** Local phrase matching makes every guess inspectable. An LLM could write more natural clues and make more human guesses, but would introduce provider dependencies and variation between runs. I chose bounded grid search because every crossing and word boundary can be checked. A fixed headline quota alone would give no evidence of learning.
+
+**What changed.** The initial puzzle drew one sports and one entertainment answer from headlines. Each reader solved four. Observed misses led the creator to promote a second entertainment slot. The entertainment reader still solved four in round two, so a current affairs slot moved to headlines. All three readers then reached the target and the policy stopped changing. The controller used attempted clues only.
+
+**Evidence.** On five training dates, 11 of 15 scores reached five or six. Total distance from the target fell to 4 across those plays, compared with 15 for a fixed initial policy on the same dates. On December 28, 29 and 31, the frozen creator produced six sports solves, five entertainment solves and five current affairs solves each day. All nine were in range, compared with zero for the initial policy. The control uses the same articles and search procedure. Different quotas can change the entire grid.
+
+**Limits.** The repeated scores have a simple explanation. Four headline clues were available to everyone. The remaining body clues split two, one and one across the three topics. The player can look up exact context perfectly in many cases. A person can forget a detail, recognize a name without reading the article, or infer a word from a partial crossing. The experiment demonstrates calibration for this particular reader model. It provides little evidence about enjoyment or human difficulty. Some fragments need more context, and separate URLs may cover the same event. A stronger follow-up would use independent human solvers and paraphrased clues on fresh dates.

@@ -98,19 +98,42 @@ def _wp_get(params: dict) -> dict:
     return {}
 
 
+def _strip_templates(text: str) -> str:
+    """Remove balanced {{...}} templates (including multiline infoboxes)."""
+    out = []
+    depth = 0
+    i = 0
+    n = len(text)
+    while i < n:
+        if i + 1 < n and text[i : i + 2] == "{{":
+            depth += 1
+            i += 2
+        elif i + 1 < n and text[i : i + 2] == "}}" and depth > 0:
+            depth -= 1
+            i += 2
+        else:
+            if depth == 0:
+                out.append(text[i])
+            i += 1
+    return "".join(out)
+
+
 def _clean_wikitext(text: str) -> str:
     text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
     text = re.sub(r"<ref[^>]*>.*?</ref>", "", text, flags=re.DOTALL)
     text = re.sub(r"<ref[^/]*/>", "", text)
+    text = _strip_templates(text)
+    # Strip wikitable cell attributes like style="text-align:left" | or colspan=4 |
+    text = re.sub(r'\b(?:style|class|scope|colspan|rowspan|align|width)\s*=\s*(?:"[^"]*"|\S+)\s*\|?', "", text, flags=re.IGNORECASE)
+    # Strip external links [https://... label] -> label, [https://...] -> ""
+    text = re.sub(r"\[https?://\S+\s+([^\]]+)\]", r"\1", text)
+    text = re.sub(r"\[https?://\S+\]", "", text)
     # Replace [[Target|Label]] -> Label, [[Target]] -> Target
     text = re.sub(r"\[\[[^|\]]+\|([^\]]+)\]\]", r"\1", text)
     text = re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)
-    # Strip simple templates {{...}}
-    for _ in range(3):
-        text = re.sub(r"\{\{[^{}]*\}\}", "", text)
     text = re.sub(r"'{2,}", "", text)
     text = html.unescape(text)
-    text = re.sub(r"\s+", " ", text).strip(" *–—:-")
+    text = re.sub(r"\s+", " ", text).strip(" *–—:-|")
     return text.strip()
 
 
@@ -271,39 +294,56 @@ def _parse_topic_page_day(page: str, day_obj: date, topic: str, subtopic: str) -
     return entries
 
 
-def _fetch_extracts(titles: list[str]) -> dict[str, dict]:
-    """Batch-fetch plain-text Wikipedia article extracts (up to 15 titles per request)."""
-    results = {}
-    unique = list(dict.fromkeys(titles))
-    for i in range(0, len(unique), 15):
-        batch = unique[i : i + 15]
-        res = _wp_get(
-            {
-                "action": "query",
-                "prop": "extracts|info",
-                "explaintext": 1,
-                "exintro": 1,
-                "exlimit": "max",
-                "inprop": "url",
-                "redirects": 1,
-                "titles": "|".join(batch),
-                "format": "json",
-            }
-        )
-        query = res.get("query", {})
-        norm_map = {n["from"]: n["to"] for n in query.get("normalized", [])}
-        redir_map = {r["from"]: r["to"] for r in query.get("redirects", [])}
-        pages_by_title = {}
-        for p in query.get("pages", {}).values():
-            if "missing" in p:
-                continue
-            pages_by_title[p["title"]] = p
-        for orig in batch:
-            t = norm_map.get(orig, orig)
-            t = redir_map.get(t, t)
-            if t in pages_by_title:
-                results[orig] = pages_by_title[t]
-    return results
+def _fetch_revision_as_of(title: str, day: str) -> dict | None:
+    """Fetch a Wikipedia article's revision as of the end of `day` (YYYY-MM-DDT23:59:59Z)."""
+    safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", title)[:120]
+    cache_path = NEWS_CACHE_DIR / "revs" / day / f"{safe}.json"
+    if cache_path.exists():
+        data = json.loads(cache_path.read_text(encoding="utf-8"))
+        return data if data.get("revid") else None
+
+    res = _wp_get(
+        {
+            "action": "query",
+            "titles": title,
+            "prop": "revisions|info",
+            "rvprop": "ids|timestamp|content",
+            "rvslots": "main",
+            "rvstart": f"{day}T23:59:59Z",
+            "rvdir": "older",
+            "rvlimit": 1,
+            "inprop": "url",
+            "redirects": 1,
+            "format": "json",
+        }
+    )
+    pages = res.get("query", {}).get("pages", {})
+    page = next(iter(pages.values()), {})
+    revs = page.get("revisions") or []
+    if "missing" in page or not revs:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps({"revid": None}), encoding="utf-8")
+        return None
+    rev = revs[0]
+    raw_wt = rev.get("slots", {}).get("main", {}).get("*", "")
+    lead = raw_wt.split("\n==", 1)[0]
+    cleaned_paras = []
+    for block in lead.split("\n\n"):
+        c = _clean_wikitext(block)
+        if len(c) >= 60 and not c.startswith(("{|", "|", "!", "File:", "Image:")):
+            cleaned_paras.append(c)
+    info = {
+        "title": page.get("title", title),
+        "url": page.get("fullurl") or (WIKI_ROOT + urllib.parse.quote(page.get("title", title).replace(" ", "_"))),
+        "revid": rev["revid"],
+        "timestamp": rev["timestamp"],
+        "paragraphs": cleaned_paras[:5],
+    }
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = cache_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
+    os.replace(tmp, cache_path)
+    return info
 
 
 class WikipediaNewsSource(NewsSource):
@@ -315,56 +355,47 @@ class WikipediaNewsSource(NewsSource):
         for page, topic, subtopic in _topic_pages_for_day(day_obj):
             raw_entries.extend(_parse_topic_page_day(page, day_obj, topic, subtopic))
 
-        # Deduplicate by event_text and pick primary linked article for each entry.
+        # Deduplicate by event_text and balance across topics (non-disaster first).
         seen_events = set()
-        candidates = []
+        by_topic: dict[str, list[dict]] = {t: [] for t in TOPICS}
         for entry in raw_entries:
             key = entry["event_text"][:100].lower()
             if key in seen_events:
                 continue
             seen_events.add(key)
-            candidates.append(entry)
-
-        titles_to_fetch = [lnk for e in candidates for lnk in e["links"][:2]]
-        extracts = _fetch_extracts(titles_to_fetch)
+            by_topic[entry["topic"]].append(entry)
+        candidates = []
+        for t in TOPICS:
+            t_list = sorted(by_topic[t], key=lambda e: e.get("is_disaster", False))
+            candidates.extend(t_list[:14])
 
         docs = []
         used_urls = set()
         for entry in candidates:
             page_info = None
-            url = None
             for lnk in entry["links"][:2]:
-                cand_info = extracts.get(lnk)
-                if not cand_info:
+                cand_info = _fetch_revision_as_of(lnk, day)
+                if not cand_info or not cand_info["paragraphs"]:
                     continue
-                cand_url = cand_info.get("fullurl") or (
-                    WIKI_ROOT + urllib.parse.quote(cand_info["title"].replace(" ", "_"))
-                )
-                if cand_url not in used_urls:
+                if cand_info["url"] not in used_urls:
                     page_info = cand_info
-                    url = cand_url
                     break
-            if not page_info or not url:
+            if not page_info:
                 continue
-            extract_text = page_info.get("extract", "")
-            paras = [
-                p.strip()
-                for p in extract_text.split("\n")
-                if len(p.strip()) >= 60 and not p.strip().startswith("==")
-            ]
-            if not paras:
-                continue
+            url = page_info["url"]
             used_urls.add(url)
             docs.append(
                 {
                     "title": entry["event_text"],
                     "url": url,
                     "published_date": day,
+                    "revision_id": page_info["revid"],
+                    "revision_timestamp": page_info["timestamp"],
                     "topic": entry["topic"],
                     "subtopic": entry["subtopic"],
                     "is_disaster": entry["is_disaster"],
                     "article_title": page_info["title"],
-                    "body": [entry["event_text"]] + paras[:5],
+                    "body": [entry["event_text"]] + page_info["paragraphs"],
                 }
             )
 

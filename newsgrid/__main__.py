@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 import check_puzzle
 
-from .config import DATES, LIMIT, SUBMISSION_DATE
+from .config import COMMITTED_LLM_CACHE_DIR, DATES, LIMIT, SUBMISSION_DATE
 from .creator import INITIAL_POLICY, candidates, distance, plan
 from .evaluate import run_evaluation
 from .game import play, public
@@ -283,6 +283,7 @@ def main() -> None:
                 verify(json.loads(file.read_text(encoding="utf-8")))
                 print("PASS", file)
         elif args.mode == "evaluate":
+            os.environ.setdefault("NEWSGRID_RECORD_DIR", str(COMMITTED_LLM_CACHE_DIR))
             ckpt = json.loads(args.checkpoint.read_text(encoding="utf-8"))
             final_policy = ckpt["rounds"][-1]["after"]
             res = run_evaluation(args.dates, final_policy, args.out, repeats=args.repeats)
@@ -304,6 +305,7 @@ def main() -> None:
             write(args.out / "trace.json", trace)
             print("Generated", args.out / "puzzle.json", "trace:", {k: v for k, v in trace.items() if k != "sample_rejected"})
         else:
+            os.environ.setdefault("NEWSGRID_RECORD_DIR", str(COMMITTED_LLM_CACHE_DIR))
             run(args)
     except (ValueError, KeyError, OSError, TypeError, RuntimeError) as exc:
         parser.error(str(exc))

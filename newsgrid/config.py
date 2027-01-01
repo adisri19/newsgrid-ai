@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CACHE_DIR = ROOT_DIR / ".cache"
 LLM_CACHE_DIR = CACHE_DIR / "llm"
+COMMITTED_LLM_CACHE_DIR = ROOT_DIR / "artifacts" / "llm_cache"
 NEWS_CACHE_DIR = CACHE_DIR / "news"
 
 DATES = {

@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from newsgrid.__main__ import verify
 from newsgrid.config import LIMIT, TOPICS
-from newsgrid.creator import INITIAL_POLICY, _clue_has_leak, distance
+from newsgrid.creator import INITIAL_POLICY, _clue_has_leak, _verify_candidate, distance
 from newsgrid.game import packet, play, public
 from newsgrid.grid import placements
 from newsgrid.learn import MAX_LESSONS, learn
@@ -40,9 +40,64 @@ class Tests(unittest.TestCase):
     def test_player_config_hash_asserted(self):
         assert_player_unchanged()
         self.assertEqual(current_config_hash(), PLAYER_CONFIG_HASH)
-        with patch("newsgrid.player.PLAYER_TEMPERATURE", 0.9):
-            with self.assertRaises(RuntimeError):
-                assert_player_unchanged()
+        self.assertEqual(len(PLAYER_CONFIG_HASH), 64)
+        for attr, val in (
+            ("PLAYER_TEMPERATURE", 0.9),
+            ("PLAYER_MODEL", "other-model"),
+            ("PLAYER_SYSTEM_PROMPT", "changed"),
+        ):
+            with patch(f"newsgrid.player.{attr}", val):
+                with self.assertRaises(RuntimeError):
+                    assert_player_unchanged()
+
+    def test_verify_candidate_full_sentence_and_answer_inside(self):
+        docs_by_url = {
+            "https://en.wikipedia.org/wiki/Test": {
+                "title": "Headline mentions Alpha today",
+                "url": "https://en.wikipedia.org/wiki/Test",
+                "published_date": "2026-12-04",
+                "topic": "sports",
+                "body": ["Beta won the trophy in Mumbai. Gamma scored twice."],
+            }
+        }
+        # Exact full sentence with answer inside -> valid
+        ok = _verify_candidate(
+            {
+                "answer": "MUMBAI",
+                "topic": "sports",
+                "source_url": "https://en.wikipedia.org/wiki/Test",
+                "supporting_sentence": "Beta won the trophy in Mumbai.",
+                "level": "inside",
+            },
+            docs_by_url,
+        )
+        self.assertIsNotNone(ok)
+        # Answer in article but NOT in supporting_sentence -> rejected
+        self.assertIsNone(
+            _verify_candidate(
+                {
+                    "answer": "GAMMA",
+                    "topic": "sports",
+                    "source_url": "https://en.wikipedia.org/wiki/Test",
+                    "supporting_sentence": "Beta won the trophy in Mumbai.",
+                    "level": "inside",
+                },
+                docs_by_url,
+            )
+        )
+        # Sentence not matching full text -> rejected
+        self.assertIsNone(
+            _verify_candidate(
+                {
+                    "answer": "MUMBAI",
+                    "topic": "sports",
+                    "source_url": "https://en.wikipedia.org/wiki/Test",
+                    "supporting_sentence": "Beta won the trophy in Mumbai yesterday.",
+                    "level": "inside",
+                },
+                docs_by_url,
+            )
+        )
 
     def test_stops_and_empty_miss(self):
         for person, limit in LIMIT.items():

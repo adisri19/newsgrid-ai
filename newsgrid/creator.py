@@ -90,12 +90,9 @@ def _verify_candidate(cand: dict, docs_by_url: dict[str, dict]) -> dict | None:
     norm_full = _norm_ws(full_text)
     norm_sent = _norm_ws(sentence)
     if norm_sent not in norm_full:
-        # Allow a 30-char core slice match in case of minor trailing punctuation differences.
-        if len(norm_sent) < 30 or norm_sent[:30] not in norm_full:
-            return None
+        return None
     if not re.search(rf"\b{raw_ans.lower()}\b", norm_sent):
-        if not re.search(rf"\b{raw_ans.lower()}\b", norm_full):
-            return None
+        return None
     level = cand.get("level", "inside")
     if level not in ("open", "inside"):
         level = "inside"
@@ -135,9 +132,10 @@ def propose_candidates(docs: list[dict], repeat: int = 0) -> list[dict]:
             )
         prompt = (
             f"From the {topic} articles below, propose 22 distinct crossword answer candidates "
-            f"(at least 9 'open' where the answer appears in or is directly named by the HEADLINE, "
+            f"about THAT DAY'S news event (at least 9 'open' where the answer appears in or is directly named by the HEADLINE, "
             f"and at least 9 'inside' from the article BODY).\n"
             f"Rules:\n"
+            f"- Every candidate and supporting_sentence MUST be about that day's news event (not unrelated historical trivia).\n"
             f"- Spread candidates across DIFFERENT source URLs (at most 3 candidates per URL).\n"
             f"- answer: single uppercase A-Z word, 3 to 9 letters, no spaces or hyphens.\n"
             f"- topic: must be '{topic}'.\n"
@@ -250,6 +248,19 @@ def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) ->
     for item in approved:
         # Prefer non-disaster entries first in grid search.
         pool[item["topic"], item["level"] == "open"].append(item)
+
+    # If a topic has fewer than 6 open clues, promote inside clues whose answer is in the headline.
+    for t in TOPICS:
+        if len(pool[t, True]) < 6:
+            keep_inside = []
+            for item in pool[t, False]:
+                if len(pool[t, True]) < 6 and re.search(rf"\b{item['answer'].lower()}\b", item["source"]["title"].lower()):
+                    promoted = dict(item, level="open")
+                    pool[t, True].append(promoted)
+                else:
+                    keep_inside.append(item)
+            pool[t, False] = keep_inside
+
     for k in pool:
         pool[k].sort(key=lambda x: (x.get("is_disaster", False), -x.get("judge", {}).get("fun", 3)))
 

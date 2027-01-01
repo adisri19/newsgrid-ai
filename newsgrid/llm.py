@@ -8,7 +8,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from .config import LLM_CACHE_DIR, LLM_MAX_RETRIES, LLM_RPM_LIMIT, ROOT_DIR
+from .config import COMMITTED_LLM_CACHE_DIR, LLM_CACHE_DIR, LLM_MAX_RETRIES, LLM_RPM_LIMIT, ROOT_DIR
 
 API_ROOT = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -77,10 +77,20 @@ def generate_json(
     """Call Gemini with structured JSON output and cache by request hash."""
     key = cache_key(model, prompt, schema, temperature, repeat, system)
     cache_path = Path(cache_dir) / f"{key}.json"
-    if cache_path.exists():
-        data = json.loads(cache_path.read_text(encoding="utf-8"))
-        _STATS["cache_hits"] += 1
-        return data["response"]
+    committed_path = COMMITTED_LLM_CACHE_DIR / f"{key}.json"
+    record_dir = os.environ.get("NEWSGRID_RECORD_DIR")
+
+    for candidate_path in (cache_path, committed_path):
+        if candidate_path.exists():
+            raw_text = candidate_path.read_text(encoding="utf-8")
+            data = json.loads(raw_text)
+            _STATS["cache_hits"] += 1
+            if record_dir:
+                rec_path = Path(record_dir) / f"{key}.json"
+                if not rec_path.exists():
+                    rec_path.parent.mkdir(parents=True, exist_ok=True)
+                    rec_path.write_text(raw_text, encoding="utf-8")
+            return data["response"]
 
     if offline or os.environ.get("NEWSGRID_OFFLINE") == "1":
         raise RuntimeError(f"Offline mode enabled and cache miss for {key[:12]}")
@@ -117,23 +127,27 @@ def generate_json(
             _STATS["calls"] += 1
             _STATS["prompt_tokens"] += usage.get("promptTokenCount", 0)
             _STATS["output_tokens"] += usage.get("candidatesTokenCount", 0)
+            payload_text = json.dumps(
+                {
+                    "key": key,
+                    "model": model,
+                    "repeat": repeat,
+                    "response": parsed,
+                    "usage": usage,
+                },
+                indent=2,
+                ensure_ascii=False,
+            )
             cache_path.parent.mkdir(parents=True, exist_ok=True)
             tmp = cache_path.with_suffix(".tmp")
-            tmp.write_text(
-                json.dumps(
-                    {
-                        "key": key,
-                        "model": model,
-                        "repeat": repeat,
-                        "response": parsed,
-                        "usage": usage,
-                    },
-                    indent=2,
-                    ensure_ascii=False,
-                ),
-                encoding="utf-8",
-            )
+            tmp.write_text(payload_text, encoding="utf-8")
             os.replace(tmp, cache_path)
+            if record_dir:
+                rec_path = Path(record_dir) / f"{key}.json"
+                rec_path.parent.mkdir(parents=True, exist_ok=True)
+                rec_tmp = rec_path.with_suffix(".tmp")
+                rec_tmp.write_text(payload_text, encoding="utf-8")
+                os.replace(rec_tmp, rec_path)
             return parsed
         except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError) as exc:
             last_err = exc

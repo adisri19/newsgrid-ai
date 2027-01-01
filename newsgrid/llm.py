@@ -149,7 +149,7 @@ def generate_json(
                 rec_tmp.write_text(payload_text, encoding="utf-8")
                 os.replace(rec_tmp, rec_path)
             return parsed
-        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, KeyError, json.JSONDecodeError) as exc:
+        except (urllib.error.HTTPError, urllib.error.URLError, OSError, KeyError, json.JSONDecodeError) as exc:
             last_err = exc
             if isinstance(exc, urllib.error.HTTPError) and exc.code not in (429, 500, 502, 503, 504):
                 detail = exc.read().decode("utf-8", "replace")[:300]

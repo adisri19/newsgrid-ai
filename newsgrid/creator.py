@@ -17,6 +17,17 @@ INITIAL_POLICY = {
 INITIAL = INITIAL_POLICY["open_slots"]
 TOTAL = INITIAL_POLICY["topics"]
 
+DULL_ANSWERS = {
+    "JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST",
+    "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER",
+    "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY",
+    "PLAYERS", "AGREEMENT", "CONTRACTS", "CONTRACT", "EXECUTIVE", "INCUMBENT",
+    "OFFICE", "GROUND", "PEOPLE", "SYSTEM", "REPORT", "MEMBER", "MEMBERS",
+    "LEADER", "SEASON", "SERIES", "PERSON", "COMPANY", "GROUP", "WORLD",
+    "STATE", "COUNTRY", "NATION", "PUBLIC", "LOCAL", "GLOBAL", "OFFICIAL",
+    "NINETEEN", "TWENTY", "THIRTY", "FIRST", "SECOND", "THIRD",
+}
+
 CANDIDATE_SCHEMA = {
     "type": "object",
     "properties": {
@@ -75,7 +86,7 @@ def _select_docs_for_topic(docs: list[dict], topic: str) -> list[dict]:
 
 def _verify_candidate(cand: dict, docs_by_url: dict[str, dict]) -> dict | None:
     raw_ans = str(cand.get("answer", "")).strip().upper()
-    if not re.fullmatch(r"[A-Z]{3,9}", raw_ans):
+    if not re.fullmatch(r"[A-Z]{3,9}", raw_ans) or raw_ans in DULL_ANSWERS:
         return None
     url = str(cand.get("source_url", "")).strip()
     doc = docs_by_url.get(url)
@@ -137,7 +148,8 @@ def propose_candidates(docs: list[dict], repeat: int = 0) -> list[dict]:
             f"Rules:\n"
             f"- Every candidate and supporting_sentence MUST be about that day's news event (not unrelated historical trivia).\n"
             f"- Spread candidates across DIFFERENT source URLs (at most 3 candidates per URL).\n"
-            f"- answer: single uppercase A-Z word, 3 to 9 letters, no spaces or hyphens.\n"
+            f"- answer: single uppercase A-Z word, 3 to 9 letters (prefer 3 to 6 letters — easier to cross in a 9x9 grid), no spaces or hyphens.\n"
+            f"- Avoid dull/generic words (months, weekdays, PLAYERS, AGREEMENT, CONTRACTS, OFFICE, SEASON, etc.); pick specific names, teams, places, titles, or vivid nouns.\n"
             f"- topic: must be '{topic}'.\n"
             f"- source_url: exact URL from the article.\n"
             f"- supporting_sentence: exact verbatim sentence/clause copied from that article's HEADLINE or BODY containing the answer.\n"

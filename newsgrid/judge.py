@@ -36,10 +36,10 @@ JUDGE_SCHEMA = {
 
 JUDGE_SYSTEM = (
     "You are a strict crossword editor judging clues. "
-    "Approve a clue ONLY if: (1) it points to a single clear answer of the given length, "
-    "(2) it is factually supported by the provided sentence/article, "
-    "(3) it is fair for its level ('open' should be solvable from headlines; 'inside' may use article details) "
-    "and never contains or trivially gives away the answer, and (4) it is engaging/fun (score 1-5, reject <= 2)."
+    "Approve a clue ONLY if: (1) it points to a single clear answer of the given length (reject vague, generic, or multi-answer clues), "
+    "(2) it is factually supported by the provided sentence/article and grounded in that day's event, "
+    "(3) it is fair for its level ('open' should be solvable from headlines; 'inside' must require article body details, not general trivia) "
+    "and never contains or trivially gives away the answer, and (4) it is genuinely engaging/fun (score 1-5; REJECT dull, dry, or textbook-like clues with fun <= 2)."
 )
 
 

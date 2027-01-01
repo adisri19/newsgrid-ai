@@ -1,106 +1,392 @@
-"""Public Guardian archive reader. Cache is private to the local run."""
+"""Openly licensed Wikipedia news source behind a swappable NewsSource interface."""
 
 import html
 import json
+import os
 import re
-import subprocess
-import sys
 import time
-from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
-ROOT = "https://www.theguardian.com"
-SECTIONS = {
-    "sports": ["sport", "football"],
-    "entertainment": ["film", "music"],
-    "current_affairs": ["business", "technology"],
+from .config import NEWS_CACHE_DIR, NEWS_DELAY_SECONDS, SUBTOPICS, TOPICS
+
+WIKI_API = "https://en.wikipedia.org/w/api.php"
+WIKI_ROOT = "https://en.wikipedia.org/wiki/"
+USER_AGENT = "NewsGridAI/2.0 (https://github.com/newsgrid-ai; educational-crossword)"
+
+_LAST_REQ_TS = 0.0
+
+# Map Portal:Current_events section headings to (topic, subtopic, is_disaster).
+PORTAL_SECTIONS = {
+    "sports": ("sports", "sport", False),
+    "arts and culture": ("entertainment", "film", False),
+    "business and economy": ("current_affairs", "business", False),
+    "science and technology": ("current_affairs", "technology", False),
+    "politics and elections": ("current_affairs", "politics", False),
+    "international relations": ("current_affairs", "politics", False),
+    "law and crime": ("current_affairs", "politics", False),
+    "health and environment": ("current_affairs", "politics", False),
+    "armed conflicts and attacks": ("current_affairs", "politics", True),
+    "armed attacks and conflicts": ("current_affairs", "politics", True),
+    "disasters and accidents": ("current_affairs", "politics", True),
 }
 
-
-def fetch(url):
-    for delay in (0, 1):
-        time.sleep(delay)
-        result = subprocess.run(
-            ["curl", "-fsSL", "--max-time", "18", url], check=False, capture_output=True
-        )
-        if not result.returncode:
-            return result.stdout.decode("utf8", "replace")
-    print("Unavailable", url, result.stderr.decode().strip(), file=sys.stderr)
-    return ""
-
-
-def article(pair):
-    url, topic = pair
-    page = fetch(url)
-    try:
-        canonical = re.search(r'<link rel="canonical" href="([^"]+)"', page)[1]
-        stamp = re.search(r'"datePublished":"([^"]+)"', page)[1]
-        title = html.unescape(
-            re.search(r'property="og:title" content="([^"]+)"', page)[1]
-        )
-        body = page.split("article-body-viewer-selector", 1)[1].split("</article>")[0]
-    except (IndexError, TypeError):
-        return
-    paragraphs = [
-        html.unescape(re.sub("<[^>]+>", "", p)).strip()
-        for p in re.findall(r"<p\b[^>]*>(.*?)</p>", body, re.DOTALL)
+def _topic_pages_for_day(day_obj: date) -> list[tuple[str, str, str]]:
+    y = day_obj.year
+    season = f"{y}–{str(y + 1)[-2:]}" if day_obj.month >= 7 else f"{y - 1}–{str(y)[-2:]}"
+    half = "July–December" if day_obj.month >= 7 else "January–June"
+    return [
+        (f"{y}_in_sports", "sports", "sport"),
+        (f"{y}_in_association_football", "sports", "football"),
+        (f"{season}_Premier_League", "sports", "football"),
+        (f"{season}_La_Liga", "sports", "football"),
+        (f"{season}_UEFA_Champions_League", "sports", "football"),
+        (f"{season}_Indian_Super_League", "sports", "football"),
+        (f"International_cricket_in_{season}", "sports", "cricket"),
+        (f"{season}_Big_Bash_League_season", "sports", "cricket"),
+        (f"{season}_NBA_season", "sports", "sport"),
+        (f"{season}_NHL_season", "sports", "sport"),
+        (f"{y}_NFL_season", "sports", "sport"),
+        (f"{y}_in_film", "entertainment", "film"),
+        (f"List_of_American_films_of_{y}", "entertainment", "film"),
+        (f"List_of_Hindi_films_of_{y}", "entertainment", "film"),
+        (f"List_of_{y}_albums_({half})", "entertainment", "music"),
+        (f"{y}_in_American_music", "entertainment", "music"),
+        (f"{y}_in_British_music", "entertainment", "music"),
+        (f"{y}_in_South_Korean_music", "entertainment", "music"),
+        (f"{y}_in_American_television", "entertainment", "celebrity"),
+        (f"{y}_in_video_games", "entertainment", "celebrity"),
+        (f"{y}_in_India", "current_affairs", "politics"),
+        (f"{y}_in_the_United_States", "current_affairs", "politics"),
+        (f"{y}_in_science", "current_affairs", "technology"),
+        (f"{y}_in_spaceflight", "current_affairs", "technology"),
     ]
-    paragraphs = [
-        p
-        for p in paragraphs
-        if p and not p.startswith(("Sign up", "Explore more", "Share"))
-    ]
-    if canonical != url or len(" ".join(paragraphs)) < 450 or len(paragraphs) < 3:
-        return
-    day = datetime.fromisoformat(stamp).astimezone(ZoneInfo("Europe/London")).date()
-    return {
-        "title": title,
-        "url": url,
-        "published_date": str(day),
-        "timestamp": stamp,
-        "topic": topic,
-        "body": paragraphs,
+
+
+class NewsSource:
+    """Swappable interface for fetching verified, dated news documents."""
+
+    def fetch_day(self, day: str) -> list[dict]:
+        raise NotImplementedError
+
+
+def _wp_get(params: dict) -> dict:
+    global _LAST_REQ_TS
+    url = WIKI_API + "?" + urllib.parse.urlencode(params)
+    for attempt in range(4):
+        elapsed = time.monotonic() - _LAST_REQ_TS
+        if elapsed < NEWS_DELAY_SECONDS:
+            time.sleep(NEWS_DELAY_SECONDS - elapsed)
+        _LAST_REQ_TS = time.monotonic()
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(1.5 * (2**attempt))
+                continue
+            raise
+        except urllib.error.URLError:
+            if attempt < 3:
+                time.sleep(1.5 * (2**attempt))
+                continue
+            raise
+    return {}
+
+
+def _clean_wikitext(text: str) -> str:
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
+    text = re.sub(r"<ref[^>]*>.*?</ref>", "", text, flags=re.DOTALL)
+    text = re.sub(r"<ref[^/]*/>", "", text)
+    # Replace [[Target|Label]] -> Label, [[Target]] -> Target
+    text = re.sub(r"\[\[[^|\]]+\|([^\]]+)\]\]", r"\1", text)
+    text = re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)
+    # Strip simple templates {{...}}
+    for _ in range(3):
+        text = re.sub(r"\{\{[^{}]*\}\}", "", text)
+    text = re.sub(r"'{2,}", "", text)
+    text = html.unescape(text)
+    text = re.sub(r"\s+", " ", text).strip(" *–—:-")
+    return text.strip()
+
+
+def _extract_links(wikitext_line: str, day_obj: date) -> list[str]:
+    month_name = day_obj.strftime("%B")
+    skip_prefixes = ("File:", "Image:", "Category:", "Template:", "Portal:", "Wikipedia:")
+    skip_exact = {
+        f"{month_name} {day_obj.day}",
+        f"{day_obj.day} {month_name}",
+        str(day_obj.year),
+        month_name,
     }
+    links = []
+    for raw in re.findall(r"\[\[([^|\]]+)(?:\|[^\]]+)?\]\]", wikitext_line):
+        title = raw.split("#", 1)[0].strip()
+        if not title or title.startswith(skip_prefixes) or title in skip_exact:
+            continue
+        if re.fullmatch(r"\d{4}", title) or re.fullmatch(r"[A-Za-z]+ \d{1,2}", title):
+            continue
+        if title not in links:
+            links.append(title)
+    return links
 
 
-def load(day):
-    path = Path(".cache") / (day + ".json")
-    if path.exists():
-        return json.loads(path.read_text())
-    slug = date.fromisoformat(day).strftime("%Y/%b/%d").lower()
-    with ThreadPoolExecutor(5) as pool:
-        pairs = []
-        for topic, sections in SECTIONS.items():
-            urls = [f"{ROOT}/{s}/{slug}/all" for s in sections]
-            groups = []
-            for section, page in zip(sections, pool.map(fetch, urls)):
-                links = re.findall(f'href="({ROOT}/{section}/{slug}/[a-z0-9-]+)"', page)
-                groups.append(
-                    list(
-                        dict.fromkeys(
-                            u
-                            for u in links
-                            if not re.search(
-                                "obituary|letters-|dead-at|dies-|quiz-|picture[s]?-", u
-                            )
-                        )
+def _infer_subtopic(text: str, default_topic: str, default_subtopic: str, locked_topic: bool = False) -> tuple[str, str]:
+    low = text.lower()
+    checks = [
+        ("sports", "cricket", r"\b(cricket|test match|odi|t20|ipl|wicket|bcci|icc)\b"),
+        ("sports", "football", r"\b(football|soccer|premier league|fifa|uefa|champions league|la liga|bundesliga)\b"),
+        ("sports", "sport", r"\b(olympic|tennis|formula one|golf|nba|nfl|boxing|athletics|marathon|baseball|mlb)\b"),
+        ("entertainment", "film", r"\b(film|movie|cinema|box office|oscar|director|actor|actress)\b"),
+        ("entertainment", "music", r"\b(album|song|grammy|billboard|concert|singer|band|tour|rapper|musician)\b"),
+        ("entertainment", "celebrity", r"\b(celebrity|red carpet|reality tv|influencer)\b"),
+        ("current_affairs", "technology", r"\b(artificial intelligence|software|semiconductor|spacecraft|rocket|robot|cyber|tech|aviation)\b"),
+        ("current_affairs", "business", r"\b(market|stock|bank|inflation|gdp|merger|acquisition|tariff|company|billion|economy)\b"),
+    ]
+    for t, st, pat in checks:
+        if re.search(pat, low):
+            if locked_topic and t != default_topic:
+                continue
+            return t, st
+    return default_topic, default_subtopic
+
+
+def _fetch_wikitext_cached(page: str) -> str:
+    safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", page)
+    cache_path = NEWS_CACHE_DIR / "pages" / f"{safe}.json"
+    if cache_path.exists():
+        return json.loads(cache_path.read_text(encoding="utf-8")).get("wikitext", "")
+    res = _wp_get({"action": "parse", "page": page, "prop": "wikitext", "format": "json"})
+    wt = res.get("parse", {}).get("wikitext", {}).get("*", "")
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = cache_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps({"page": page, "wikitext": wt}), encoding="utf-8")
+    os.replace(tmp, cache_path)
+    return wt
+
+
+def _parse_portal_day(day_obj: date) -> list[dict]:
+    mon = day_obj.strftime("%B")
+    page = f"Portal:Current_events/{day_obj.year}_{mon}_{day_obj.day}"
+    wt = _fetch_wikitext_cached(page)
+    if not wt:
+        return []
+    entries = []
+    current_heading = ""
+    for line in wt.splitlines():
+        m = re.match(r"^'''([^']+)'''", line.strip())
+        if m:
+            current_heading = m.group(1).strip().lower()
+            continue
+        if not line.lstrip().startswith("*"):
+            continue
+        links = _extract_links(line, day_obj)
+        clean = _clean_wikitext(line)
+        if len(clean) < 35 or not links:
+            continue
+        topic, subtopic, is_dis = PORTAL_SECTIONS.get(
+            current_heading, ("current_affairs", "politics", False)
+        )
+        topic, subtopic = _infer_subtopic(clean, topic, subtopic, locked_topic=True)
+        entries.append(
+            {
+                "event_text": clean,
+                "links": links,
+                "topic": topic,
+                "subtopic": subtopic,
+                "is_disaster": is_dis,
+            }
+        )
+    return entries
+
+
+def _parse_topic_page_day(page: str, day_obj: date, topic: str, subtopic: str) -> list[dict]:
+    wt = _fetch_wikitext_cached(page)
+    if not wt:
+        return []
+    mon = day_obj.strftime("%B")
+    abbr = day_obj.strftime("%b")
+    d = day_obj.day
+    date_pat = re.compile(
+        rf"(?:\b(?:{mon}|{abbr})\s+{d}\b|\b{d}\s+(?:{mon}|{abbr})\b)(?!\d)", re.IGNORECASE
+    )
+    heading_pat = re.compile(rf"^=+\s*(?:\[\[)?(?:{mon}\s+{d}|{d}\s+{mon})(?:\]\])?\s*=+$", re.IGNORECASE)
+    entries = []
+    in_day_heading = False
+    for line in wt.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("="):
+            in_day_heading = bool(heading_pat.match(stripped))
+            continue
+        if stripped.startswith("*"):
+            norm = re.sub(r"<br\s*/?>", " ", stripped, flags=re.IGNORECASE)
+            if in_day_heading or date_pat.search(norm[:120]):
+                links = _extract_links(stripped, day_obj)
+                clean = _clean_wikitext(norm)
+                if len(clean) >= 25 and links:
+                    inf_topic, inf_sub = _infer_subtopic(clean, topic, subtopic, locked_topic=True)
+                    entries.append(
+                        {
+                            "event_text": f"{mon} {d}, {day_obj.year}: {clean}" if mon not in clean else clean,
+                            "links": links,
+                            "topic": inf_topic,
+                            "subtopic": inf_sub,
+                            "is_disaster": False,
+                        }
                     )
+
+    # Also parse wikitable rows (handling rowspan on date cells and <br> in dates).
+    for table in re.findall(r"\{\|.*?\|\}", wt, flags=re.DOTALL):
+        rowspan_left = 0
+        for row in re.split(r"\n\|-", table):
+            norm_row = re.sub(r"<br\s*/?>", " ", row, flags=re.IGNORECASE)
+            first_part = norm_row[:220]
+            has_date = bool(date_pat.search(first_part))
+            if has_date:
+                m_rs = re.search(r'rowspan\s*=\s*"?(\d+)"?', first_part, re.IGNORECASE)
+                rowspan_left = int(m_rs.group(1)) if m_rs else 1
+            elif rowspan_left > 0:
+                pass
+            else:
+                continue
+            rowspan_left = max(0, rowspan_left - 1)
+            links = _extract_links(row, day_obj)
+            clean = _clean_wikitext(norm_row.replace("\n|", " — ").replace("||", " — "))
+            if len(clean) < 25 or not links:
+                continue
+            inf_topic, inf_sub = _infer_subtopic(clean, topic, subtopic, locked_topic=True)
+            entries.append(
+                {
+                    "event_text": f"{mon} {d}, {day_obj.year}: {clean}" if mon not in clean else clean,
+                    "links": links,
+                    "topic": inf_topic,
+                    "subtopic": inf_sub,
+                    "is_disaster": False,
+                }
+            )
+    return entries
+
+
+def _fetch_extracts(titles: list[str]) -> dict[str, dict]:
+    """Batch-fetch plain-text Wikipedia article extracts (up to 15 titles per request)."""
+    results = {}
+    unique = list(dict.fromkeys(titles))
+    for i in range(0, len(unique), 15):
+        batch = unique[i : i + 15]
+        res = _wp_get(
+            {
+                "action": "query",
+                "prop": "extracts|info",
+                "explaintext": 1,
+                "exintro": 1,
+                "exlimit": "max",
+                "inprop": "url",
+                "redirects": 1,
+                "titles": "|".join(batch),
+                "format": "json",
+            }
+        )
+        query = res.get("query", {})
+        norm_map = {n["from"]: n["to"] for n in query.get("normalized", [])}
+        redir_map = {r["from"]: r["to"] for r in query.get("redirects", [])}
+        pages_by_title = {}
+        for p in query.get("pages", {}).values():
+            if "missing" in p:
+                continue
+            pages_by_title[p["title"]] = p
+        for orig in batch:
+            t = norm_map.get(orig, orig)
+            t = redir_map.get(t, t)
+            if t in pages_by_title:
+                results[orig] = pages_by_title[t]
+    return results
+
+
+class WikipediaNewsSource(NewsSource):
+    """Fetches dated news from Wikipedia Portal:Current_events and 2026/2027 topic pages."""
+
+    def fetch_day(self, day: str) -> list[dict]:
+        day_obj = date.fromisoformat(day)
+        raw_entries = _parse_portal_day(day_obj)
+        for page, topic, subtopic in _topic_pages_for_day(day_obj):
+            raw_entries.extend(_parse_topic_page_day(page, day_obj, topic, subtopic))
+
+        # Deduplicate by event_text and pick primary linked article for each entry.
+        seen_events = set()
+        candidates = []
+        for entry in raw_entries:
+            key = entry["event_text"][:100].lower()
+            if key in seen_events:
+                continue
+            seen_events.add(key)
+            candidates.append(entry)
+
+        titles_to_fetch = [lnk for e in candidates for lnk in e["links"][:2]]
+        extracts = _fetch_extracts(titles_to_fetch)
+
+        docs = []
+        used_urls = set()
+        for entry in candidates:
+            page_info = None
+            url = None
+            for lnk in entry["links"][:2]:
+                cand_info = extracts.get(lnk)
+                if not cand_info:
+                    continue
+                cand_url = cand_info.get("fullurl") or (
+                    WIKI_ROOT + urllib.parse.quote(cand_info["title"].replace(" ", "_"))
                 )
-            choices = [g[i] for i in range(9) for g in groups if i < len(g)]
-            pairs.extend((u, topic) for u in choices[:9])
-        docs = [d for d in pool.map(article, pairs) if d and d["published_date"] == day]
-    counts = [sum(d["topic"] == t for d in docs) for t in SECTIONS]
-    print(day, counts, flush=True)
-    if min(counts) < 1 or len(docs) < 10:
-        raise ValueError(f"Insufficient verified coverage on {day}: {counts}")
-    path.parent.mkdir(exist_ok=True)
-    path.with_suffix(".tmp").write_text(json.dumps(docs))
-    path.with_suffix(".tmp").replace(path)
+                if cand_url not in used_urls:
+                    page_info = cand_info
+                    url = cand_url
+                    break
+            if not page_info or not url:
+                continue
+            extract_text = page_info.get("extract", "")
+            paras = [
+                p.strip()
+                for p in extract_text.split("\n")
+                if len(p.strip()) >= 60 and not p.strip().startswith("==")
+            ]
+            if not paras:
+                continue
+            used_urls.add(url)
+            docs.append(
+                {
+                    "title": entry["event_text"],
+                    "url": url,
+                    "published_date": day,
+                    "topic": entry["topic"],
+                    "subtopic": entry["subtopic"],
+                    "is_disaster": entry["is_disaster"],
+                    "article_title": page_info["title"],
+                    "body": [entry["event_text"]] + paras[:5],
+                }
+            )
+
+        counts = {t: sum(1 for d in docs if d["topic"] == t) for t in TOPICS}
+        if min(counts.values()) < 3 or len(docs) < 12:
+            raise ValueError(f"Insufficient verified coverage on {day}: {counts} (total={len(docs)})")
+        return docs
+
+
+def get_news_source() -> NewsSource:
+    return WikipediaNewsSource()
+
+
+def load(day: str, source: NewsSource | None = None) -> list[dict]:
+    """Load cached dated news for `day` or fetch via `source`."""
+    path = NEWS_CACHE_DIR / f"{day}.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    src = source or get_news_source()
+    docs = src.fetch_day(day)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(docs, indent=2, ensure_ascii=False), encoding="utf-8")
+    os.replace(tmp, path)
     return docs
-
-
-if __name__ == "__main__":
-    for day in sys.argv[1:]:
-        load(day)

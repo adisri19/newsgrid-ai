@@ -113,7 +113,7 @@ git clone https://github.com/adisri19/newsgrid-ai.git
 cd newsgrid-ai
 python3 -m unittest -v
 python3 replay.py
-python3 check_puzzle.py artifacts/train/train-*.json
+python3 check_puzzle.py artifacts/train/train-*.json artifacts/final/final-*.json
 ```
 
 Real output observed from a fresh clone (`Python 3.14.6`, zero `.env` or `.cache` present):
@@ -127,11 +127,13 @@ test_player_config_hash_asserted (test_newsgrid.Tests.test_player_config_hash_as
 test_projection_and_isolation (test_newsgrid.Tests.test_projection_and_isolation) ... ok
 test_reject_oman_yoon_grammy_sentences (test_newsgrid.Tests.test_reject_oman_yoon_grammy_sentences) ... ok
 test_reset_and_retry_only_after_letter_change (test_newsgrid.Tests.test_reset_and_retry_only_after_letter_change) ... ok
+test_select_docs_disaster_fallback_reaches_three (test_newsgrid.Tests.test_select_docs_disaster_fallback_reaches_three) ... ok
 test_stops_and_empty_miss (test_newsgrid.Tests.test_stops_and_empty_miss) ... ok
+test_supplemental_url_spread_only_below_three_urls (test_newsgrid.Tests.test_supplemental_url_spread_only_below_three_urls) ... ok
 test_verify_candidate_full_sentence_and_answer_inside (test_newsgrid.Tests.test_verify_candidate_full_sentence_and_answer_inside) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.003s
+Ran 12 tests in 0.003s
 
 OK
 train
@@ -151,7 +153,21 @@ Actual total loss 10, in band 8/15.
 
 Baseline total loss 7, in band 10/15.
 
-final: pending (scheduled after 2027-01-02 completes at 05:30 IST Sunday)
+final
+# Calibration results
+
+Scores follow sports, entertainment, current affairs. Loss sums distances to 5–6. Open counts open-level slots in that same order.
+
+|Date|Scores|Loss|Initial policy scores|Initial loss|Open before|Open after|Lessons|
+|---|---|---|---|---|---|---|---|
+|2026-12-26|[6, 7, 6]|1|[6, 7, 4]|2|1/1/0|1/1/0|4|
+|2026-12-27|[7, 8, 7]|4|[6, 6, 7]|1|1/1/0|1/1/0|4|
+|2027-01-02|[8, 8, 6]|4|[6, 6, 7]|1|1/1/0|1/1/0|4|
+
+Actual total loss 9, in band 3/9.
+
+Baseline total loss 4, in band 5/9.
+
 eval
 # Held-out Evaluation
 
@@ -167,6 +183,9 @@ PASS artifacts/train/train-2.json
 PASS artifacts/train/train-3.json
 PASS artifacts/train/train-4.json
 PASS artifacts/train/train-5.json
+PASS artifacts/final/final-1.json
+PASS artifacts/final/final-2.json
+PASS artifacts/final/final-3.json
 ```
 
 *(Also run `python3 scripts/build_readme_tables.py` to regenerate Markdown tables and cached token/cost metrics.)*

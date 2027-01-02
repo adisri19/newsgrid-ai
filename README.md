@@ -402,7 +402,7 @@ newsgrid-ai/
 │   └── details.md           # Full 52-source inventory, split audit, eval & final tables, v2 notes
 ├── scripts/
 │   └── build_readme_tables.py # Deterministic table, cost & puzzle taste generator
-├── submission/              # Submission bundle: final-1..3.json, results.md, state.json, REPORT.pdf
+├── submission/              # Submission bundle: final-1..3.json, improvement_log.md, REPORT.pdf
 ├── check_puzzle.py          # Standalone puzzle & play verifier (unchanged)
 ├── replay.py                # Strictly offline audit script (NEWSGRID_OFFLINE=1)
 ├── test_newsgrid.py         # 12 unit tests covering isolation, leaks, dates, cache, learning, URL spread

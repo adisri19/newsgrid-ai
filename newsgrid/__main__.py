@@ -125,7 +125,48 @@ def report(rows: list[dict]) -> str:
             f"\n{key.capitalize()} total loss {sum(r[key]['loss'] for r in rows)}, "
             f"in band {sum(r[key]['in_band'] for r in rows)}/{3 * len(rows)}."
         )
-    return "\n".join(lines) + "\n"
+
+    if any(r.get("diff") or r["before"].get("lessons") != r["after"].get("lessons") for r in rows):
+        lines.extend(["", "## Lesson changes per round", ""])
+        for i, r in enumerate(rows, 1):
+            d = r.get("diff", {})
+            before_by_id = {l["id"]: l for l in r["before"].get("lessons", []) if "id" in l}
+            after_by_id = {l["id"]: l for l in r["after"].get("lessons", []) if "id" in l}
+            added_by_id = {l["id"]: l for l in d.get("lessons_added", []) if "id" in l}
+            for lid, l in after_by_id.items():
+                if lid not in before_by_id and lid not in added_by_id:
+                    added_by_id[lid] = l
+            removed_ids = list(dict.fromkeys(d.get("lessons_removed", [])))
+            for lid in before_by_id:
+                if lid not in after_by_id and lid not in removed_ids:
+                    removed_ids.append(lid)
+            edited_ids = [
+                lid for lid in after_by_id
+                if lid in before_by_id and (
+                    after_by_id[lid].get("text") != before_by_id[lid].get("text")
+                    or after_by_id[lid].get("evidence") != before_by_id[lid].get("evidence")
+                )
+            ]
+
+            lines.append(f"### Round {i} ({r['day']})")
+            if not added_by_id and not edited_ids and not removed_ids:
+                reason = d.get("lesson_reason", "no lesson changes")
+                lines.append(f"- None ({reason})")
+            else:
+                for lid, l in added_by_id.items():
+                    lines.append(f"- Added `{lid}`: {l['text']} (Evidence: {l['evidence']})")
+                for lid in edited_ids:
+                    lines.append(
+                        f"- Edited `{lid}`: `{before_by_id[lid]['text']}` -> `{after_by_id[lid]['text']}`"
+                    )
+                for lid in removed_ids:
+                    old_txt = before_by_id.get(lid, {}).get("text", "(text not recorded)")
+                    lines.append(f"- Removed `{lid}`: {old_txt}")
+                if d.get("lesson_reason"):
+                    lines.append(f"- Reason: {d['lesson_reason']}")
+            lines.append("")
+
+    return "\n".join(lines).rstrip() + "\n"
 
 
 def validate_history(rows: list[dict], config: dict, out: Path, start_policy: dict = INITIAL_POLICY) -> dict:

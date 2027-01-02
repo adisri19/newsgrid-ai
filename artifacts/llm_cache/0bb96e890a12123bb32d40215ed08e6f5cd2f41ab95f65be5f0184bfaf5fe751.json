@@ -1,0 +1,22 @@
+{
+  "key": "0bb96e890a12123bb32d40215ed08e6f5cd2f41ab95f65be5f0184bfaf5fe751",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ANTONIO",
+    "reason": "Antonio Calabro is a well-known Italian football manager who has been linked to various managerial vacancies in Italy, including Lecce."
+  },
+  "usage": {
+    "promptTokenCount": 923,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 979,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 923
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

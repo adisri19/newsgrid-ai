@@ -1,0 +1,22 @@
+{
+  "key": "f005ce3dc5c805b8e4dbc33810ffe167138448b2f07e0e696322a664301a7f76",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ADRIANO",
+    "reason": "The clue refers to Calabro, who was linked to the Lecce managerial vacancy. Adriano Calabro is a known Italian football manager, and the pattern A...... fits the name."
+  },
+  "usage": {
+    "promptTokenCount": 1184,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1250,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1184
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

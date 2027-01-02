@@ -1,0 +1,22 @@
+{
+  "key": "90e3fc06a751c5c4e8b36c3d65814b5b18c361219eae28fb4c74a8478bdae164",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "NANTO",
+    "reason": "The director of the anime 'Please Excuse My Younger Brothers' is Hitoshi Nanto."
+  },
+  "usage": {
+    "promptTokenCount": 662,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 710,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 662
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

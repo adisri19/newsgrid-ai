@@ -1,0 +1,22 @@
+{
+  "key": "c3a29104089cd9536990839f2af71eda20a2745e019615f6bfd52cc101c7cb47",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "EDMONTON",
+    "reason": "The reading material explicitly states that Edmonton Oilers forward Connor McDavid reached his 1,300th NHL career point."
+  },
+  "usage": {
+    "promptTokenCount": 910,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 965,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 910
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

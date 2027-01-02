@@ -1,0 +1,22 @@
+{
+  "key": "121c984ed09e7badbf91e0c009c89e75cd526292247b9b9cc3b9a558e9750e7d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "BRESCIA",
+    "reason": "The reading material states that a three-car collision occurred on Autostrada A4 near Brescia, Italy, and the pattern for 3D is 7 letters ending in A."
+  },
+  "usage": {
+    "promptTokenCount": 1089,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1156,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1089
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "key": "47526021edd4ab0da5674312a947a897aa78a4b74d1e6048ebae83910e206bde",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "DAMBULLA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "RANGIRI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "MULPANI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "TMS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "KAZUKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "PIERROT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "POLYGON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "TOMOE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "MAKINO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "JUMONDOU",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "NOBUAKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "GUJARAT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "CNN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "MAGICAL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "TANK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "UNCLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1775,
+    "candidatesTokenCount": 1637,
+    "totalTokenCount": 3412,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

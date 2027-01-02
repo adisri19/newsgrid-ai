@@ -1,0 +1,309 @@
+{
+  "key": "a25bb5b2b57aa930e4c28d52c34d2ff36c17e87d161e4c7f5f4c182544bb6da7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "EUROPEAN",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "level": "open",
+        "clue": "What continent just wrapped up a major women's handball tournament across four different host nations?"
+      },
+      {
+        "answer": "HANDBALL",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "level": "open",
+        "clue": "Sport that concluded its championship tournament across four nations on December 20, 2026."
+      },
+      {
+        "answer": "DOMINICA",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "open",
+        "clue": "Island nation that celebrated a 46-run victory in a women's cricket match at Windsor Park."
+      },
+      {
+        "answer": "LUCAS",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "open",
+        "clue": "First name of the skier who conquered the Alta Badia slopes on December 20."
+      },
+      {
+        "answer": "PERTH",
+        "source_url": "https://en.wikipedia.org/wiki/Perth_Stadium",
+        "level": "open",
+        "clue": "City where the Scorchers defeated the Hurricanes in a cricket match at their home stadium."
+      },
+      {
+        "answer": "LECCE",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "open",
+        "clue": "Italian football club that parted ways with manager Eusebio Di Francesco by mutual consent."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Nepalese town that hosted a competitive international cricket match resulting in a 21-run finish."
+      },
+      {
+        "answer": "IPSWICH",
+        "source_url": "https://en.wikipedia.org/wiki/Sone_Aluko",
+        "level": "open",
+        "clue": "Town whose football club parted ways with manager Gary O'Neil on December 20."
+      },
+      {
+        "answer": "TEAM",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "level": "inside",
+        "clue": "The All-Star group announced on December 20 following the handball tournament."
+      },
+      {
+        "answer": "WINDSOR",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "inside",
+        "clue": "Park in Dominica that hosted the women's cricket match on December 20."
+      },
+      {
+        "answer": "ALTA",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "First part of the Badia ski resort name where Braathen won on December 20."
+      },
+      {
+        "answer": "BADIA",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "Second part of the Alta ski resort name where Braathen won on December 20."
+      },
+      {
+        "answer": "HOBART",
+        "source_url": "https://en.wikipedia.org/wiki/Perth_Stadium",
+        "level": "inside",
+        "clue": "Hurricanes cricket team that lost to the Scorchers on December 20."
+      },
+      {
+        "answer": "ANTONIO",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "inside",
+        "clue": "Calabro, who is linked to the Lecce managerial change on December 26."
+      },
+      {
+        "answer": "ODI",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Format of the cricket match held at Kirtipur on December 20, numbered 5098."
+      },
+      {
+        "answer": "SONE",
+        "source_url": "https://en.wikipedia.org/wiki/Sone_Aluko",
+        "level": "inside",
+        "clue": "Aluko, who became caretaker manager for Ipswich Town on December 20."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "open",
+        "clue": "Country that joined Iraq in banning the sale of Grand Theft Auto VI."
+      },
+      {
+        "answer": "AOASHI",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "open",
+        "clue": "Soccer anime series that finished its second season on December 20."
+      },
+      {
+        "answer": "RANMA",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "level": "open",
+        "clue": "Anime series featuring a character with a fraction in the title that finished production."
+      },
+      {
+        "answer": "SURAT",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "open",
+        "clue": "Indian city where a warehouse fire claimed nine lives."
+      },
+      {
+        "answer": "NINE",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "open",
+        "clue": "Number of people killed in the tragic warehouse fire in Surat."
+      },
+      {
+        "answer": "DARK",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Dating_a_Dark_Summoner",
+        "level": "open",
+        "clue": "Adjective in the title of the anime that concluded its season on December 20."
+      },
+      {
+        "answer": "THREE",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "level": "open",
+        "clue": "Number of people killed in a highway collision on Italy's Autostrada A4."
+      },
+      {
+        "answer": "TIMID",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "open",
+        "clue": "Adjective describing the noble girl in the anime series that finished its season."
+      },
+      {
+        "answer": "IRAQ",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "inside",
+        "clue": "Neighboring country that also banned Grand Theft Auto VI, as mentioned in the Iran report."
+      },
+      {
+        "answer": "MAPPA",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "level": "inside",
+        "clue": "Animation studio that produced the third season of Ranma 1/2."
+      },
+      {
+        "answer": "LIDEN",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "Films, the studio behind the Uncle's Obsession with Cute Things anime."
+      },
+      {
+        "answer": "INDIA",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "inside",
+        "clue": "Country where the Surat warehouse fire occurred."
+      },
+      {
+        "answer": "ITALY",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "level": "inside",
+        "clue": "Country where the highway collision occurred in Lombardy."
+      },
+      {
+        "answer": "SEIYA",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Dating_a_Dark_Summoner",
+        "level": "inside",
+        "clue": "Miyajima, the person associated with the I'm Dating a Dark Summoner anime."
+      },
+      {
+        "answer": "BRESCIA",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "level": "inside",
+        "clue": "City near where the Autostrada A4 car collision took place."
+      },
+      {
+        "answer": "UDA",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "level": "inside",
+        "clue": "Kōnosuke, the director of the Ranma 1/2 season."
+      },
+      {
+        "answer": "JORDAN",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "open",
+        "clue": "Nation that executed nine convicted terrorism offenders on December 20."
+      },
+      {
+        "answer": "SURAT",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "open",
+        "clue": "Gujarat city where a furniture factory fire killed nine workers."
+      },
+      {
+        "answer": "BANKS",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "level": "open",
+        "clue": "Financial institutions in Bangladesh suspending services due to cyberattack fears."
+      },
+      {
+        "answer": "SENATE",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "level": "open",
+        "clue": "US legislative body that failed to pass the defense policy bill."
+      },
+      {
+        "answer": "SAGA",
+        "source_url": "https://en.wikipedia.org/wiki/Saga_Prefecture",
+        "level": "open",
+        "clue": "Japanese prefecture that held a gubernatorial election on December 20."
+      },
+      {
+        "answer": "HOME",
+        "source_url": "https://en.wikipedia.org/wiki/Department_of_Home_Affairs_(Australia)",
+        "level": "open",
+        "clue": "First word of the Australian department that suffered a cyberattack."
+      },
+      {
+        "answer": "AFFAIRS",
+        "source_url": "https://en.wikipedia.org/wiki/Department_of_Home_Affairs_(Australia)",
+        "level": "open",
+        "clue": "Last word of the Australian department that suffered a cyberattack."
+      },
+      {
+        "answer": "FIRE",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "open",
+        "clue": "Disaster that killed nine workers at a furniture factory in Surat."
+      },
+      {
+        "answer": "GUJARAT",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "inside",
+        "clue": "Indian state where the furniture factory fire occurred."
+      },
+      {
+        "answer": "AMMAN",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "inside",
+        "clue": "Capital city where a security officer was killed at the Sri Lankan embassy."
+      },
+      {
+        "answer": "SRI",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "inside",
+        "clue": "First part of the embassy name in Amman involved in a stabbing incident."
+      },
+      {
+        "answer": "KARAK",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "inside",
+        "clue": "Al-, the location of a 2016 attack mentioned in the Jordan execution report."
+      },
+      {
+        "answer": "UNIT",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "inside",
+        "clue": "Manufacturing facility type where the fire broke out in Surat."
+      },
+      {
+        "answer": "CIRT",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "level": "inside",
+        "clue": "Bangladeshi government agency that reported AI agents were used in cyberattacks."
+      },
+      {
+        "answer": "CENTRE",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "level": "inside",
+        "clue": "National Data facility that was targeted by AI agents."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "level": "inside",
+        "clue": "Country whose 2026 war operations were at the center of a US defense bill dispute."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4037,
+    "candidatesTokenCount": 3412,
+    "totalTokenCount": 7449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4037
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

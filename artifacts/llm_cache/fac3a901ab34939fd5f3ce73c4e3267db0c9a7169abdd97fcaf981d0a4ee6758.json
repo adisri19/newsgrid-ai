@@ -1,0 +1,203 @@
+{
+  "key": "fac3a901ab34939fd5f3ce73c4e3267db0c9a7169abdd97fcaf981d0a4ee6758",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "ANTONIO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "CONTRERAS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "CNX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard abbreviation for cancellation."
+      },
+      {
+        "answer": "SNOWFALL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good open clue."
+      },
+      {
+        "answer": "CHRONICLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "NANBA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "SMDE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "KAZUHIRO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "POLICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "AYALON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "GADI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "MARSEILLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "LEAKS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "AMID",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit dull as a definition, but technically correct."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1702,
+    "candidatesTokenCount": 1445,
+    "totalTokenCount": 3147,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1702
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

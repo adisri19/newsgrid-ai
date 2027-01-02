@@ -1,0 +1,22 @@
+{
+  "key": "1edd08cc01b63e3df724c29f64cbc4bfb33997eea6bc052c4b02f47de4cac444",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MODI",
+    "reason": "The reading material explicitly states that the India cricket match was held at the Narendra Modi Stadium in Ahmedabad."
+  },
+  "usage": {
+    "promptTokenCount": 871,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 920,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 871
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

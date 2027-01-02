@@ -1,0 +1,22 @@
+{
+  "key": "afd9e64eee8a4ac75e7a19cef793c43fb2cc99579a5b56248c4c945e40fbc942",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "EUROPEAN",
+    "reason": "The reading material explicitly mentions the European Women's Handball Championship concluded across four nations, and the pattern fits the 8-letter word."
+  },
+  "usage": {
+    "promptTokenCount": 1088,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1146,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1088
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

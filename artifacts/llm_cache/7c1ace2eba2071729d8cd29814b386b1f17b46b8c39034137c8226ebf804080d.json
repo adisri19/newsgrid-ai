@@ -1,0 +1,22 @@
+{
+  "key": "7c1ace2eba2071729d8cd29814b386b1f17b46b8c39034137c8226ebf804080d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "UDA",
+    "reason": "Kōnosuke Uda is the director of the Ranma 1/2 anime series, fitting the 3-letter pattern ..A."
+  },
+  "usage": {
+    "promptTokenCount": 958,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1016,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 958
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

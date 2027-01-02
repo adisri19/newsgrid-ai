@@ -7,7 +7,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "code": "d71854e00963d0510a2d873e4e12eeb91258c598be4fbf985c4db3e7057c30ab",
+  "code": "e974965431434c72032a02ea0c3efe950501380c1e820883d109697f38297eab",
   "parent": null,
   "submission_date": null,
   "rounds": [
@@ -16,20 +16,20 @@
       "actual": {
         "scores": [
           6,
-          6,
-          4
+          8,
+          7
         ],
-        "loss": 1,
-        "in_band": 2
+        "loss": 3,
+        "in_band": 1
       },
       "baseline": {
         "scores": [
           6,
-          6,
-          4
+          8,
+          7
         ],
-        "loss": 1,
-        "in_band": 2
+        "loss": 3,
+        "in_band": 1
       },
       "before": {
         "version": 0,
@@ -43,6 +43,7 @@
           "entertainment": 1,
           "current_affairs": 0
         },
+        "inside_difficulty": 1,
         "lessons": []
       },
       "after": {
@@ -53,15 +54,17 @@
           "current_affairs": 2
         },
         "open_slots": {
-          "sports": 2,
+          "sports": 0,
           "entertainment": 1,
           "current_affairs": 0
         },
+        "inside_difficulty": 1,
         "lessons": [
           {
             "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "text": "Use more specific cultural or industry-standard identifiers for entertainment clues to increase difficulty.",
+            "direction": "harder",
+            "evidence": "Multiple personas struggled with specific entertainment studio and director names, leading to high solve rates that exceeded the target range.",
             "added_round": "train-1"
           }
         ]
@@ -85,35 +88,39 @@
           "current_affairs": 0
         },
         "open_slots_after": {
-          "sports": 2,
+          "sports": 0,
           "entertainment": 1,
           "current_affairs": 0
         },
+        "inside_difficulty_before": 1,
+        "inside_difficulty_after": 1,
         "votes": {
-          "sports": 2,
-          "entertainment": 2
+          "sports": 3,
+          "entertainment": 1
         },
-        "number_reason": "Adjusted open_slots[sports] by +1 (votes={'sports': 2, 'entertainment': 2}).",
+        "number_reason": "Persona above 6 (excess=3, deficit=0): reduced open_slots[sports] by -1.",
         "lessons_added": [
           {
             "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "text": "Use more specific cultural or industry-standard identifiers for entertainment clues to increase difficulty.",
+            "direction": "harder",
+            "evidence": "Multiple personas struggled with specific entertainment studio and director names, leading to high solve rates that exceeded the target range.",
             "added_round": "train-1"
           }
         ],
         "lessons_removed": [],
-        "lesson_reason": "The current_affairs_fan underperformed (4 solves) due to difficulty with niche entertainment and sports clues, while others struggled with specific proper noun identification.",
+        "rejected_lessons": [],
+        "lesson_reason": "The average solve rate across personas was 7, which is above the target range of 5-6. A harder lesson focusing on entertainment clues is appropriate given the high performance.",
         "measurements": {
           "puzzle_id": "train-1",
           "news_date": "2026-12-19",
           "scores": [
             6,
-            6,
-            4
+            8,
+            7
           ],
-          "total_loss": 1,
-          "in_band": 2,
+          "total_loss": 3,
+          "in_band": 1,
           "per_persona": {
             "sports_fan": {
               "words_solved": 6,
@@ -124,27 +131,27 @@
               "attempt_order": [
                 {
                   "turn": 1,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 2,
-                  "word": "6D",
+                  "word": "1A",
                   "topic": "sports",
                   "level": "inside",
                   "correct": true,
-                  "guess": "CNX"
+                  "guess": "EDMONTON"
+                },
+                {
+                  "turn": 2,
+                  "word": "7A",
+                  "topic": "sports",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "MODI"
                 },
                 {
                   "turn": 3,
-                  "word": "7A",
+                  "word": "5A",
                   "topic": "sports",
                   "level": "open",
-                  "correct": false,
-                  "guess": ""
+                  "correct": true,
+                  "guess": "CAPE"
                 },
                 {
                   "turn": 4,
@@ -156,143 +163,83 @@
                 },
                 {
                   "turn": 5,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
+                  "word": "4A",
+                  "topic": "current_affairs",
+                  "level": "inside",
                   "correct": false,
                   "guess": ""
                 },
                 {
                   "turn": 6,
-                  "word": "8A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "WODI"
-                },
-                {
-                  "turn": 7,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 8,
-                  "word": "4A",
+                  "word": "4D",
                   "topic": "current_affairs",
                   "level": "inside",
                   "correct": true,
                   "guess": "LEAKS"
                 },
                 {
-                  "turn": 9,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 10,
-                  "word": "1D",
+                  "turn": 7,
+                  "word": "4A",
                   "topic": "current_affairs",
                   "level": "inside",
                   "correct": true,
-                  "guess": "POLICE"
+                  "guess": "LYON"
                 },
                 {
-                  "turn": 11,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "CONNOR"
-                },
-                {
-                  "turn": 12,
-                  "word": "2A",
+                  "turn": 8,
+                  "word": "6A",
                   "topic": "entertainment",
                   "level": "inside",
                   "correct": false,
-                  "guess": "JOC"
+                  "guess": "AONE"
                 },
                 {
-                  "turn": 13,
-                  "word": "5D",
+                  "turn": 9,
+                  "word": "2D",
                   "topic": "entertainment",
                   "level": "inside",
                   "correct": false,
-                  "guess": "SUNS"
+                  "guess": "NANTO"
                 }
               ],
               "failed_clues": [
                 {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
+                  "word": "4A",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "clue": "French city experiencing cost-of-living riots.",
                   "wrong_guess": ""
                 },
                 {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "2A",
+                  "word": "6A",
                   "topic": "entertainment",
                   "level": "inside",
-                  "clue": "White studio that produced the Magical Explorer anime.",
-                  "wrong_guess": "JOC"
+                  "clue": "Studio that produced Romelia War Chronicle.",
+                  "wrong_guess": "AONE"
                 },
                 {
-                  "word": "5D",
+                  "word": "2D",
                   "topic": "entertainment",
                   "level": "inside",
-                  "clue": "The animation studio responsible for the 12-episode run of Vertex Force.",
-                  "wrong_guess": "SUNS"
+                  "clue": "Hitoshi, the director behind the recently concluded Please Excuse My Younger Brothers anime.",
+                  "wrong_guess": "NANTO"
                 }
               ]
             },
             "entertainment_fan": {
-              "words_solved": 6,
-              "in_band": true,
-              "distance": 0,
+              "words_solved": 8,
+              "in_band": false,
+              "distance": 2,
               "gave_up": false,
               "give_up_turn": null,
               "attempt_order": [
                 {
                   "turn": 1,
-                  "word": "2A",
-                  "topic": "entertainment",
-                  "level": "inside",
+                  "word": "5A",
+                  "topic": "sports",
+                  "level": "open",
                   "correct": true,
-                  "guess": "FOX"
+                  "guess": "CAPE"
                 },
                 {
                   "turn": 2,
@@ -306,175 +253,55 @@
                   "turn": 3,
                   "word": "7A",
                   "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "MODI"
                 },
                 {
                   "turn": 4,
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "TBD"
-                },
-                {
-                  "turn": 5,
-                  "word": "5D",
+                  "word": "2D",
                   "topic": "entertainment",
                   "level": "inside",
                   "correct": true,
-                  "guess": "SMDE"
+                  "guess": "NANBA"
+                },
+                {
+                  "turn": 5,
+                  "word": "6A",
+                  "topic": "entertainment",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "ATRA"
                 },
                 {
                   "turn": 6,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
+                  "word": "4A",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "LYON"
                 },
                 {
                   "turn": 7,
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "TBD"
-                },
-                {
-                  "turn": 8,
-                  "word": "4A",
+                  "word": "4D",
                   "topic": "current_affairs",
                   "level": "inside",
                   "correct": true,
                   "guess": "LEAKS"
                 },
                 {
-                  "turn": 9,
-                  "word": "7A",
+                  "turn": 8,
+                  "word": "1A",
                   "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 10,
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "TBD"
-                },
-                {
-                  "turn": 11,
-                  "word": "1D",
-                  "topic": "current_affairs",
                   "level": "inside",
                   "correct": true,
-                  "guess": "POLICE"
-                },
-                {
-                  "turn": 12,
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "TBD"
-                },
-                {
-                  "turn": 13,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "CONNOR"
-                },
-                {
-                  "turn": 14,
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 15,
-                  "word": "8A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
+                  "guess": "EDMONTON"
                 }
               ],
-              "failed_clues": [
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Abbreviated status for the event now pushed to February.",
-                  "wrong_guess": "TBD"
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Abbreviated status for the event now pushed to February.",
-                  "wrong_guess": "TBD"
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Abbreviated status for the event now pushed to February.",
-                  "wrong_guess": "TBD"
-                },
-                {
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Abbreviated status for the event now pushed to February.",
-                  "wrong_guess": "TBD"
-                },
-                {
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Abbreviated status for the event now pushed to February.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "8A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Format of the 1579 international match won by South Africa in Newlands.",
-                  "wrong_guess": ""
-                }
-              ]
+              "failed_clues": []
             },
             "current_affairs_fan": {
-              "words_solved": 4,
+              "words_solved": 7,
               "in_band": false,
               "distance": 1,
               "gave_up": false,
@@ -490,27 +317,27 @@
                 },
                 {
                   "turn": 2,
-                  "word": "7A",
+                  "word": "5A",
                   "topic": "sports",
                   "level": "open",
-                  "correct": false,
-                  "guess": ""
+                  "correct": true,
+                  "guess": "CAPE"
                 },
                 {
                   "turn": 3,
-                  "word": "1D",
-                  "topic": "current_affairs",
+                  "word": "7A",
+                  "topic": "sports",
                   "level": "inside",
                   "correct": true,
-                  "guess": "POLICE"
+                  "guess": "MODI"
                 },
                 {
                   "turn": 4,
-                  "word": "7A",
+                  "word": "1A",
                   "topic": "sports",
-                  "level": "open",
+                  "level": "inside",
                   "correct": true,
-                  "guess": "CONNOR"
+                  "guess": "EDMONTON"
                 },
                 {
                   "turn": 5,
@@ -518,76 +345,40 @@
                   "topic": "current_affairs",
                   "level": "inside",
                   "correct": true,
-                  "guess": "LEAKS"
+                  "guess": "LYON"
                 },
                 {
                   "turn": 6,
-                  "word": "6D",
-                  "topic": "sports",
+                  "word": "2D",
+                  "topic": "entertainment",
                   "level": "inside",
-                  "correct": false,
-                  "guess": ""
+                  "correct": true,
+                  "guess": "NANBA"
                 },
                 {
                   "turn": 7,
-                  "word": "2A",
-                  "topic": "entertainment",
+                  "word": "4D",
+                  "topic": "current_affairs",
                   "level": "inside",
-                  "correct": false,
-                  "guess": ""
+                  "correct": true,
+                  "guess": "LEAKS"
                 },
                 {
                   "turn": 8,
-                  "word": "8A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 9,
-                  "word": "5D",
+                  "word": "6A",
                   "topic": "entertainment",
                   "level": "inside",
                   "correct": false,
-                  "guess": "STUD"
+                  "guess": "AQUA"
                 }
               ],
               "failed_clues": [
                 {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "6D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Abbreviated status for the event now pushed to February.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "2A",
+                  "word": "6A",
                   "topic": "entertainment",
                   "level": "inside",
-                  "clue": "White studio that produced the Magical Explorer anime.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "8A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Format of the 1579 international match won by South Africa in Newlands.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "5D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "The animation studio responsible for the 12-episode run of Vertex Force.",
-                  "wrong_guess": "STUD"
+                  "clue": "Studio that produced Romelia War Chronicle.",
+                  "wrong_guess": "AQUA"
                 }
               ]
             }
@@ -596,63 +387,180 @@
       },
       "trace": {
         "verified_candidates": 62,
-        "drafted": 48,
-        "approved": 61,
-        "rejected": 1,
+        "drafted": 38,
+        "approved": 43,
+        "rejected": 9,
         "sample_rejected": [
           {
             "candidate": {
-              "answer": "ANTONIO",
+              "answer": "TOWN",
               "topic": "sports",
-              "level": "inside",
-              "supporting_sentence": "Elche — José Antonio Contreras — 19 December 2026 — 19th — Eduardo Coudet — 19 December 2026",
+              "level": "open",
+              "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
               "is_disaster": false,
-              "avg_daily_views": 38.9,
+              "avg_daily_views": 1853.4,
               "source": {
-                "title": "Elche appoints Eduardo Coudet as new manager",
-                "url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+                "title": "South Africa secures dominant cricket victory in Cape Town",
+                "url": "https://en.wikipedia.org/wiki/Cape_Town",
                 "published_date": "2026-12-19"
               },
-              "clue": "José, the Elche official who shares a name with the new manager's predecessor."
+              "clue": "Urban setting for South Africa's decisive cricket victory this December."
             },
             "judgment": {
-              "answer": "ANTONIO",
+              "answer": "TOWN",
               "about_news_date": true,
               "event_dependent": true,
-              "recognizable": false,
+              "recognizable": true,
               "single_answer": false,
               "factual_support": true,
               "fair": true,
-              "fun": 1,
+              "matches_difficulty": true,
+              "fun": 2,
               "approved": true,
-              "reason": "The clue is technically accurate but relies on very obscure knowledge of a specific club official."
+              "reason": "A bit generic but acceptable."
+            }
+          },
+          {
+            "candidate": {
+              "answer": "POINT",
+              "topic": "sports",
+              "level": "open",
+              "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+              "is_disaster": false,
+              "avg_daily_views": 1626.3,
+              "source": {
+                "title": "Connor McDavid reaches milestone 1,300th NHL career point",
+                "url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+                "published_date": "2026-12-19"
+              },
+              "clue": "Statistical unit McDavid reached 1,300 of in his NHL career."
+            },
+            "judgment": {
+              "answer": "POINT",
+              "about_news_date": true,
+              "event_dependent": true,
+              "recognizable": true,
+              "single_answer": false,
+              "factual_support": true,
+              "fair": true,
+              "matches_difficulty": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "A bit generic but acceptable."
+            }
+          },
+          {
+            "candidate": {
+              "answer": "STADIUM",
+              "topic": "sports",
+              "level": "inside",
+              "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+              "is_disaster": false,
+              "avg_daily_views": 932.3,
+              "source": {
+                "title": "India claims decisive cricket victory in Ahmedabad",
+                "url": "https://en.wikipedia.org/wiki/Ahmedabad",
+                "published_date": "2026-12-19"
+              },
+              "clue": "Venue type in Ahmedabad where India won by nine wickets."
+            },
+            "judgment": {
+              "answer": "STADIUM",
+              "about_news_date": true,
+              "event_dependent": true,
+              "recognizable": true,
+              "single_answer": false,
+              "factual_support": true,
+              "fair": true,
+              "matches_difficulty": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "A bit generic but acceptable."
+            }
+          },
+          {
+            "candidate": {
+              "answer": "MAGIC",
+              "topic": "entertainment",
+              "level": "open",
+              "supporting_sentence": "December 19 — Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! — 12 — SynergySP — Takahiro Tamano — Kashita Maryoku wa \"Ribo-barai\" de Kyōsei Chōshū",
+              "is_disaster": false,
+              "avg_daily_views": 1119.8,
+              "source": {
+                "title": "Magic Repo Man anime series airs final episode",
+                "url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+                "published_date": "2026-12-19"
+              },
+              "clue": "Repo Man anime that aired its final episode."
+            },
+            "judgment": {
+              "answer": "MAGIC",
+              "about_news_date": true,
+              "event_dependent": true,
+              "recognizable": true,
+              "single_answer": false,
+              "factual_support": true,
+              "fair": true,
+              "matches_difficulty": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "A bit generic but acceptable."
+            }
+          },
+          {
+            "candidate": {
+              "answer": "SAINT",
+              "topic": "entertainment",
+              "level": "open",
+              "supporting_sentence": "December 19 — A Tale of the Secret Saint — 13 — Felix Film — Tomoe Makino — Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu",
+              "is_disaster": false,
+              "avg_daily_views": 462.4,
+              "source": {
+                "title": "A Tale of the Secret Saint concludes season",
+                "url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+                "published_date": "2026-12-19"
+              },
+              "clue": "Secret series that concluded its season."
+            },
+            "judgment": {
+              "answer": "SAINT",
+              "about_news_date": true,
+              "event_dependent": true,
+              "recognizable": true,
+              "single_answer": false,
+              "factual_support": true,
+              "fair": true,
+              "matches_difficulty": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "A bit generic but acceptable."
             }
           }
         ]
       },
       "corpus": "e4e25aeabcbec159c82b3ae2e19ee0e1089899ce4ab465e510b6da4219559c1e",
-      "puzzle": "83b93cde63a527e46ef92c931d110b9bba5cc8ef996c7c131fa1db86c2768014",
-      "control": "596a479e93bafb8de2938f68285e40c1dbe77d9f5070b0ba4d06bffb96c7fc2a"
+      "puzzle": "03d04d2640f06c9ee5deeb89d4b5d5eeb0e55c2672526591f82897b8f4b69839",
+      "control": "3b04a7f1b995bf0d26bdbb57ca88e3a271bd2d7142ce250fad79f106e50215a9"
     },
     {
       "day": "2026-12-20",
       "actual": {
         "scores": [
-          6,
-          5,
+          7,
+          7,
           6
         ],
-        "loss": 0,
-        "in_band": 3
+        "loss": 2,
+        "in_band": 1
       },
       "baseline": {
         "scores": [
-          6,
           8,
-          4
+          8,
+          8
         ],
-        "loss": 3,
-        "in_band": 1
+        "loss": 6,
+        "in_band": 0
       },
       "before": {
         "version": 1,
@@ -662,15 +570,17 @@
           "current_affairs": 2
         },
         "open_slots": {
-          "sports": 2,
+          "sports": 0,
           "entertainment": 1,
           "current_affairs": 0
         },
+        "inside_difficulty": 1,
         "lessons": [
           {
             "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "text": "Use more specific cultural or industry-standard identifiers for entertainment clues to increase difficulty.",
+            "direction": "harder",
+            "evidence": "Multiple personas struggled with specific entertainment studio and director names, leading to high solve rates that exceeded the target range.",
             "added_round": "train-1"
           }
         ]
@@ -683,16 +593,25 @@
           "current_affairs": 2
         },
         "open_slots": {
-          "sports": 2,
-          "entertainment": 1,
+          "sports": 0,
+          "entertainment": 0,
           "current_affairs": 0
         },
+        "inside_difficulty": 1,
         "lessons": [
           {
             "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "text": "Use more specific cultural or industry-standard identifiers for entertainment clues to increase difficulty.",
+            "direction": "harder",
+            "evidence": "Multiple personas struggled with specific entertainment studio and director names, leading to high solve rates that exceeded the target range.",
             "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Incorporate specific, verifiable event details or secondary identifiers for current affairs and sports clues to increase difficulty.",
+            "direction": "harder",
+            "evidence": "Personas consistently solved clues too easily, with scores of 7, 7, and 6, indicating that current affairs and sports clues lacked sufficient complexity to challenge them.",
+            "added_round": "train-2"
           }
         ]
       },
@@ -710,1534 +629,40 @@
           "current_affairs": 2
         },
         "open_slots_before": {
-          "sports": 2,
+          "sports": 0,
           "entertainment": 1,
           "current_affairs": 0
         },
         "open_slots_after": {
-          "sports": 2,
-          "entertainment": 1,
+          "sports": 0,
+          "entertainment": 0,
           "current_affairs": 0
         },
-        "votes": {},
-        "number_reason": "All personas in target 5-6 band; numbers unchanged.",
-        "lessons_added": [],
+        "inside_difficulty_before": 1,
+        "inside_difficulty_after": 1,
+        "votes": {
+          "entertainment": 1
+        },
+        "number_reason": "Persona above 6 (excess=2, deficit=0): reduced open_slots[entertainment] by -1.",
+        "lessons_added": [
+          {
+            "id": "L2",
+            "text": "Incorporate specific, verifiable event details or secondary identifiers for current affairs and sports clues to increase difficulty.",
+            "direction": "harder",
+            "evidence": "Personas consistently solved clues too easily, with scores of 7, 7, and 6, indicating that current affairs and sports clues lacked sufficient complexity to challenge them.",
+            "added_round": "train-2"
+          }
+        ],
         "lessons_removed": [],
-        "lesson_reason": "All personas in 5-6 band; no lesson edit needed.",
+        "rejected_lessons": [],
+        "lesson_reason": "The current difficulty level is resulting in solve rates above the target range (5-6), necessitating a harder constraint on clue specificity.",
         "measurements": {
           "puzzle_id": "train-2",
           "news_date": "2026-12-20",
           "scores": [
-            6,
-            5,
-            6
-          ],
-          "total_loss": 0,
-          "in_band": 3,
-          "per_persona": {
-            "sports_fan": {
-              "words_solved": 6,
-              "in_band": true,
-              "distance": 0,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "SONE"
-                },
-                {
-                  "turn": 2,
-                  "word": "5A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "EUROPEAN"
-                },
-                {
-                  "turn": 3,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "SURAT"
-                },
-                {
-                  "turn": 4,
-                  "word": "4D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "LUCAS"
-                },
-                {
-                  "turn": 5,
-                  "word": "2D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "MAPPA"
-                },
-                {
-                  "turn": 6,
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 7,
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "CNN"
-                },
-                {
-                  "turn": 8,
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "SAU"
-                },
-                {
-                  "turn": 9,
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "CERT"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "First part of the embassy name targeted in Amman.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "First part of the embassy name targeted in Amman.",
-                  "wrong_guess": "SAU"
-                },
-                {
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "Bangladeshi government body reporting AI usage in cyberattacks.",
-                  "wrong_guess": "CERT"
-                }
-              ]
-            },
-            "entertainment_fan": {
-              "words_solved": 5,
-              "in_band": true,
-              "distance": 0,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "2D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "MAPPA"
-                },
-                {
-                  "turn": 2,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "SURAT"
-                },
-                {
-                  "turn": 3,
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "CNN"
-                },
-                {
-                  "turn": 4,
-                  "word": "5A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "EUROPEAN"
-                },
-                {
-                  "turn": 5,
-                  "word": "4D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "LUCAS"
-                },
-                {
-                  "turn": 6,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "SONI"
-                },
-                {
-                  "turn": 7,
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 8,
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "BGDG"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Aluko, the caretaker manager left in charge at Ipswich.",
-                  "wrong_guess": "SONI"
-                },
-                {
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "First part of the embassy name targeted in Amman.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "Bangladeshi government body reporting AI usage in cyberattacks.",
-                  "wrong_guess": "BGDG"
-                }
-              ]
-            },
-            "current_affairs_fan": {
-              "words_solved": 6,
-              "in_band": true,
-              "distance": 0,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "SURAT"
-                },
-                {
-                  "turn": 2,
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "CIRT"
-                },
-                {
-                  "turn": 3,
-                  "word": "3A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "SRI"
-                },
-                {
-                  "turn": 4,
-                  "word": "4D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "LUCAS"
-                },
-                {
-                  "turn": 5,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "SARA"
-                },
-                {
-                  "turn": 6,
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "AFP"
-                },
-                {
-                  "turn": 7,
-                  "word": "5A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "EUROPEAN"
-                },
-                {
-                  "turn": 8,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "SARA"
-                },
-                {
-                  "turn": 9,
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "AFP"
-                },
-                {
-                  "turn": 10,
-                  "word": "2D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "MAPPA"
-                },
-                {
-                  "turn": 11,
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "AFP"
-                },
-                {
-                  "turn": 12,
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "SION"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Aluko, the caretaker manager left in charge at Ipswich.",
-                  "wrong_guess": "SARA"
-                },
-                {
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "News outlet cited for the report on Iran banning a popular American video game.",
-                  "wrong_guess": "AFP"
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Aluko, the caretaker manager left in charge at Ipswich.",
-                  "wrong_guess": "SARA"
-                },
-                {
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "News outlet cited for the report on Iran banning a popular American video game.",
-                  "wrong_guess": "AFP"
-                },
-                {
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "News outlet cited for the report on Iran banning a popular American video game.",
-                  "wrong_guess": "AFP"
-                },
-                {
-                  "word": "7A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Aluko, the caretaker manager left in charge at Ipswich.",
-                  "wrong_guess": "SION"
-                }
-              ]
-            }
-          }
-        }
-      },
-      "trace": {
-        "verified_candidates": 70,
-        "drafted": 48,
-        "approved": 64,
-        "rejected": 0,
-        "sample_rejected": []
-      },
-      "corpus": "bc7f129013c74d2bb97ae24a0273beac4d2d417968d5ca0825aa4d51f99359f8",
-      "puzzle": "7734bd13303528909701bef61bffc2235393489c83954dedf415bd83534432c3",
-      "control": "b3c466b46d998446a9eb03d9d38c03a941b51e7fcd7e24b2bbf7a7ce59f99545"
-    },
-    {
-      "day": "2026-12-21",
-      "actual": {
-        "scores": [
-          5,
-          5,
-          4
-        ],
-        "loss": 1,
-        "in_band": 2
-      },
-      "baseline": {
-        "scores": [
-          3,
-          5,
-          5
-        ],
-        "loss": 2,
-        "in_band": 2
-      },
-      "before": {
-        "version": 2,
-        "topics": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots": {
-          "sports": 2,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "lessons": [
-          {
-            "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
-            "added_round": "train-1"
-          }
-        ]
-      },
-      "after": {
-        "version": 3,
-        "topics": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots": {
-          "sports": 2,
-          "entertainment": 2,
-          "current_affairs": 0
-        },
-        "lessons": [
-          {
-            "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
-            "added_round": "train-1"
-          },
-          {
-            "id": "L2",
-            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
-            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
-            "added_round": "train-3"
-          }
-        ]
-      },
-      "diff": {
-        "version_before": 2,
-        "version_after": 3,
-        "topics_before": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "topics_after": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots_before": {
-          "sports": 2,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "open_slots_after": {
-          "sports": 2,
-          "entertainment": 2,
-          "current_affairs": 0
-        },
-        "votes": {
-          "entertainment": 2,
-          "sports": 1
-        },
-        "number_reason": "Adjusted open_slots[entertainment] by +1 (votes={'entertainment': 2, 'sports': 1}).",
-        "lessons_added": [
-          {
-            "id": "L2",
-            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
-            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
-            "added_round": "train-3"
-          }
-        ],
-        "lessons_removed": [],
-        "lesson_reason": "The current affairs fan fell below the target threshold, and multiple personas struggled with highly specific, transient trivia regarding anime studios and niche sports results, indicating a need for broader, more accessible clue topics.",
-        "measurements": {
-          "puzzle_id": "train-3",
-          "news_date": "2026-12-21",
-          "scores": [
-            5,
-            5,
-            4
-          ],
-          "total_loss": 1,
-          "in_band": 2,
-          "per_persona": {
-            "sports_fan": {
-              "words_solved": 5,
-              "in_band": true,
-              "distance": 0,
-              "gave_up": true,
-              "give_up_turn": 8,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "1D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "HALLBERG"
-                },
-                {
-                  "turn": 2,
-                  "word": "5D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "SENEGAL"
-                },
-                {
-                  "turn": 3,
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "BRANDON"
-                },
-                {
-                  "turn": 4,
-                  "word": "2A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ZAHID"
-                },
-                {
-                  "turn": 5,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "HELLO"
-                },
-                {
-                  "turn": 6,
-                  "word": "8A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 7,
-                  "word": "7D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 8,
-                  "word": "4A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "LANI"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "8A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "Studio behind the anime series about a reborn goblin that finished its run this December.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "7D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "Studio that produced the anime series 'My Girlfriend's Friend' which ended this December.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "4A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "Duterte, the former vice president removed from office after an impeachment conviction.",
-                  "wrong_guess": "LANI"
-                }
-              ]
-            },
-            "entertainment_fan": {
-              "words_solved": 5,
-              "in_band": true,
-              "distance": 0,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "HELLO"
-                },
-                {
-                  "turn": 2,
-                  "word": "7D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "QUAD"
-                },
-                {
-                  "turn": 3,
-                  "word": "8A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "BAKKKA"
-                },
-                {
-                  "turn": 4,
-                  "word": "5D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "SENEGAL"
-                },
-                {
-                  "turn": 5,
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 6,
-                  "word": "2A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ZAHID"
-                },
-                {
-                  "turn": 7,
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 8,
-                  "word": "4A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "LENI"
-                },
-                {
-                  "turn": 9,
-                  "word": "1D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Hornets player who faces off against Cooper Flagg in a late December NBA matchup.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Hornets player who faces off against Cooper Flagg in a late December NBA matchup.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "4A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "clue": "Duterte, the former vice president removed from office after an impeachment conviction.",
-                  "wrong_guess": "LENI"
-                },
-                {
-                  "word": "1D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Eduard who placed behind Loïc Meillard and Clément Noël in the December 21 alpine results.",
-                  "wrong_guess": ""
-                }
-              ]
-            },
-            "current_affairs_fan": {
-              "words_solved": 4,
-              "in_band": false,
-              "distance": 1,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "2A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ZAHID"
-                },
-                {
-                  "turn": 2,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "HELLO"
-                },
-                {
-                  "turn": 3,
-                  "word": "4A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "SARA"
-                },
-                {
-                  "turn": 4,
-                  "word": "5D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "SENEGAL"
-                },
-                {
-                  "turn": 5,
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 6,
-                  "word": "8A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 7,
-                  "word": "1D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "HADALINX"
-                },
-                {
-                  "turn": 8,
-                  "word": "7D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": ""
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "6A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Hornets player who faces off against Cooper Flagg in a late December NBA matchup.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "8A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "Studio behind the anime series about a reborn goblin that finished its run this December.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "1D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Eduard who placed behind Loïc Meillard and Clément Noël in the December 21 alpine results.",
-                  "wrong_guess": "HADALINX"
-                },
-                {
-                  "word": "7D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "clue": "Studio that produced the anime series 'My Girlfriend's Friend' which ended this December.",
-                  "wrong_guess": ""
-                }
-              ]
-            }
-          }
-        }
-      },
-      "trace": {
-        "verified_candidates": 54,
-        "drafted": 47,
-        "approved": 53,
-        "rejected": 1,
-        "sample_rejected": [
-          {
-            "candidate": {
-              "answer": "GIRL",
-              "topic": "entertainment",
-              "level": "open",
-              "supporting_sentence": "December 21 — Magical Girl Raising Project: Restart — 12 — SynergySP — Hiroyuki Hashimoto — Mahō Shōjo Ikusei Keikaku: Restart",
-              "is_disaster": false,
-              "avg_daily_views": 170.1,
-              "source": {
-                "title": "Magical Girl Raising Project Restart anime series ends",
-                "url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
-                "published_date": "2026-12-21"
-              },
-              "clue": "Magical protagonist whose anime series just wrapped up its Restart season."
-            },
-            "judgment": {
-              "answer": "GIRL",
-              "about_news_date": true,
-              "event_dependent": true,
-              "recognizable": true,
-              "single_answer": false,
-              "factual_support": true,
-              "fair": true,
-              "fun": 3,
-              "approved": true,
-              "reason": "The clue is a bit broad but acceptable given the specific context of the anime title."
-            }
-          }
-        ]
-      },
-      "corpus": "0880b3ed6834c62f1990a301f9c2cfad287eda4283a089fd5b0f5fa01b42f0b4",
-      "puzzle": "17f1d9e90175ffe4579f3b097ed07fbec6d0311ba1975afe91addce5d446e50f",
-      "control": "5e0292dd7af3c0cd1c7f036b7ebde70cf5a52b4f79439067c849fadebdac0046"
-    },
-    {
-      "day": "2026-12-22",
-      "actual": {
-        "scores": [
-          8,
-          8,
-          8
-        ],
-        "loss": 6,
-        "in_band": 0
-      },
-      "baseline": {
-        "scores": [
-          6,
-          6,
-          4
-        ],
-        "loss": 1,
-        "in_band": 2
-      },
-      "before": {
-        "version": 3,
-        "topics": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots": {
-          "sports": 2,
-          "entertainment": 2,
-          "current_affairs": 0
-        },
-        "lessons": [
-          {
-            "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
-            "added_round": "train-1"
-          },
-          {
-            "id": "L2",
-            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
-            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
-            "added_round": "train-3"
-          }
-        ]
-      },
-      "after": {
-        "version": 4,
-        "topics": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots": {
-          "sports": 2,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "lessons": [
-          {
-            "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
-            "added_round": "train-1"
-          },
-          {
-            "id": "L2",
-            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
-            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
-            "added_round": "train-3"
-          },
-          {
-            "id": "L3",
-            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
-            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
-            "added_round": "train-4"
-          }
-        ]
-      },
-      "diff": {
-        "version_before": 3,
-        "version_after": 4,
-        "topics_before": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "topics_after": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots_before": {
-          "sports": 2,
-          "entertainment": 2,
-          "current_affairs": 0
-        },
-        "open_slots_after": {
-          "sports": 2,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "votes": {
-          "entertainment": -8,
-          "sports": -8
-        },
-        "number_reason": "Adjusted open_slots[entertainment] by -1 (votes={'entertainment': -8, 'sports': -8}).",
-        "lessons_added": [
-          {
-            "id": "L3",
-            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
-            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
-            "added_round": "train-4"
-          }
-        ],
-        "lessons_removed": [],
-        "lesson_reason": "While all personas eventually solved the puzzle, they all struggled with the same hyper-specific sports clue, indicating that the current difficulty level for 'open' slots is too high for consistent performance.",
-        "measurements": {
-          "puzzle_id": "train-4",
-          "news_date": "2026-12-22",
-          "scores": [
-            8,
-            8,
-            8
-          ],
-          "total_loss": 6,
-          "in_band": 0,
-          "per_persona": {
-            "sports_fan": {
-              "words_solved": 8,
-              "in_band": false,
-              "distance": 2,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "2D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "NHL"
-                },
-                {
-                  "turn": 2,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "MCGURK"
-                },
-                {
-                  "turn": 3,
-                  "word": "5D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "RUTO"
-                },
-                {
-                  "turn": 4,
-                  "word": "3A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "MOLE"
-                },
-                {
-                  "turn": 5,
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "BOO"
-                },
-                {
-                  "turn": 6,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "MAGI"
-                },
-                {
-                  "turn": 7,
-                  "word": "1A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "IDF"
-                },
-                {
-                  "turn": 8,
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "BOO"
-                },
-                {
-                  "turn": 9,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "MAGE"
-                },
-                {
-                  "turn": 10,
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "BOX"
-                },
-                {
-                  "turn": 11,
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ISLAMIC"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Office revenue metric that just hit a $10 billion milestone for the first time since 2019.",
-                  "wrong_guess": "BOO"
-                },
-                {
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Fantasy anime protagonist who just finished his second lease on life.",
-                  "wrong_guess": "MAGI"
-                },
-                {
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Office revenue metric that just hit a $10 billion milestone for the first time since 2019.",
-                  "wrong_guess": "BOO"
-                }
-              ]
-            },
-            "entertainment_fan": {
-              "words_solved": 8,
-              "in_band": false,
-              "distance": 2,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "2D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "NHL"
-                },
-                {
-                  "turn": 2,
-                  "word": "3A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "MOLE"
-                },
-                {
-                  "turn": 3,
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "BOX"
-                },
-                {
-                  "turn": 4,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "MARE"
-                },
-                {
-                  "turn": 5,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "FRASER"
-                },
-                {
-                  "turn": 6,
-                  "word": "5D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "RUTO"
-                },
-                {
-                  "turn": 7,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 8,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "MAGE"
-                },
-                {
-                  "turn": 9,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 10,
-                  "word": "1A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "IDF"
-                },
-                {
-                  "turn": 11,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 12,
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ISLAMIC"
-                },
-                {
-                  "turn": 13,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "MCGURK"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Fantasy anime protagonist who just finished his second lease on life.",
-                  "wrong_guess": "MARE"
-                },
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": "FRASER"
-                },
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": ""
-                }
-              ]
-            },
-            "current_affairs_fan": {
-              "words_solved": 8,
-              "in_band": false,
-              "distance": 2,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "1A",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "IDF"
-                },
-                {
-                  "turn": 2,
-                  "word": "2D",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "NHL"
-                },
-                {
-                  "turn": 3,
-                  "word": "3A",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "MOLE"
-                },
-                {
-                  "turn": 4,
-                  "word": "5D",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "RUTO"
-                },
-                {
-                  "turn": 5,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 6,
-                  "word": "6A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "BOX"
-                },
-                {
-                  "turn": 7,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 8,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "MAGE"
-                },
-                {
-                  "turn": 9,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
-                },
-                {
-                  "turn": 10,
-                  "word": "1D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ISLAMIC"
-                },
-                {
-                  "turn": 11,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "MCGURK"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": ""
-                },
-                {
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
-                  "wrong_guess": ""
-                }
-              ]
-            }
-          }
-        }
-      },
-      "trace": {
-        "verified_candidates": 66,
-        "drafted": 47,
-        "approved": 63,
-        "rejected": 0,
-        "sample_rejected": []
-      },
-      "corpus": "dce0f6b941540b134c86cbdc500a7e5a5ef3ad8a29068dae59205767160aacb0",
-      "puzzle": "c7973f7e08f29e8ab35f6a5e4bf7e1c31ba787d651743b9bded5257b0dcb0081",
-      "control": "b6f6a383f8b51697d43d5566832c421baa61c6d92df9e823f9fb0fe8b45a71a1"
-    },
-    {
-      "day": "2026-12-23",
-      "actual": {
-        "scores": [
-          7,
-          6,
-          7
-        ],
-        "loss": 2,
-        "in_band": 1
-      },
-      "baseline": {
-        "scores": [
-          5,
-          6,
-          5
-        ],
-        "loss": 0,
-        "in_band": 3
-      },
-      "before": {
-        "version": 4,
-        "topics": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots": {
-          "sports": 2,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "lessons": [
-          {
-            "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
-            "added_round": "train-1"
-          },
-          {
-            "id": "L2",
-            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
-            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
-            "added_round": "train-3"
-          },
-          {
-            "id": "L3",
-            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
-            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
-            "added_round": "train-4"
-          }
-        ]
-      },
-      "after": {
-        "version": 5,
-        "topics": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots": {
-          "sports": 1,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "lessons": [
-          {
-            "id": "L1",
-            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
-            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
-            "added_round": "train-1"
-          },
-          {
-            "id": "L2",
-            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
-            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
-            "added_round": "train-3"
-          },
-          {
-            "id": "L3",
-            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
-            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
-            "added_round": "train-4"
-          },
-          {
-            "id": "L4",
-            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
-            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
-            "added_round": "train-5"
-          }
-        ]
-      },
-      "diff": {
-        "version_before": 4,
-        "version_after": 5,
-        "topics_before": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "topics_after": {
-          "sports": 3,
-          "entertainment": 3,
-          "current_affairs": 2
-        },
-        "open_slots_before": {
-          "sports": 2,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "open_slots_after": {
-          "sports": 1,
-          "entertainment": 1,
-          "current_affairs": 0
-        },
-        "votes": {
-          "sports": -2,
-          "entertainment": -1
-        },
-        "number_reason": "Adjusted open_slots[sports] by -1 (votes={'sports': -2, 'entertainment': -1}).",
-        "lessons_added": [
-          {
-            "id": "L4",
-            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
-            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
-            "added_round": "train-5"
-          }
-        ],
-        "lessons_removed": [],
-        "lesson_reason": "While the entertainment clue (7A) was difficult, the sports clue (1A) caused consistent failure across all personas due to its extreme specificity, necessitating a new lesson to improve accessibility.",
-        "measurements": {
-          "puzzle_id": "train-5",
-          "news_date": "2026-12-23",
-          "scores": [
             7,
-            6,
-            7
+            7,
+            6
           ],
           "total_loss": 2,
           "in_band": 1,
@@ -2251,199 +676,95 @@
               "attempt_order": [
                 {
                   "turn": 1,
-                  "word": "1A",
+                  "word": "3A",
                   "topic": "sports",
                   "level": "inside",
                   "correct": true,
-                  "guess": "JEWEL"
+                  "guess": "ALTA"
                 },
                 {
                   "turn": 2,
                   "word": "2D",
-                  "topic": "current_affairs",
-                  "level": "inside",
+                  "topic": "entertainment",
+                  "level": "open",
                   "correct": true,
-                  "guess": "EBOLA"
+                  "guess": "SURAT"
                 },
                 {
                   "turn": 3,
-                  "word": "4A",
+                  "word": "4D",
                   "topic": "sports",
-                  "level": "open",
+                  "level": "inside",
                   "correct": true,
-                  "guess": "WODI"
+                  "guess": "ANTONIO"
                 },
                 {
                   "turn": 4,
-                  "word": "5D",
+                  "word": "3D",
                   "topic": "current_affairs",
                   "level": "inside",
-                  "correct": true,
-                  "guess": "TOKYO"
+                  "correct": false,
+                  "guess": "ABUJA"
                 },
                 {
                   "turn": 5,
-                  "word": "5A",
-                  "topic": "sports",
-                  "level": "open",
+                  "word": "7A",
+                  "topic": "current_affairs",
+                  "level": "inside",
                   "correct": true,
-                  "guess": "TAKEKURA"
+                  "guess": "IRAN"
                 },
                 {
                   "turn": 6,
-                  "word": "3D",
-                  "topic": "entertainment",
+                  "word": "6A",
+                  "topic": "sports",
                   "level": "inside",
                   "correct": true,
-                  "guess": "HULU"
+                  "guess": "TEAM"
                 },
                 {
                   "turn": 7,
-                  "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": ""
+                  "word": "3D",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "AMMAN"
                 },
                 {
                   "turn": 8,
-                  "word": "6D",
+                  "word": "5A",
                   "topic": "entertainment",
                   "level": "inside",
                   "correct": true,
-                  "guess": "ROVIO"
+                  "guess": "UDA"
                 },
                 {
                   "turn": 9,
-                  "word": "7A",
+                  "word": "1D",
                   "topic": "entertainment",
-                  "level": "open",
+                  "level": "inside",
                   "correct": false,
                   "guess": ""
                 }
               ],
               "failed_clues": [
                 {
-                  "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Band that released The Circus in late December.",
-                  "wrong_guess": ""
+                  "word": "3D",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "clue": "Capital city where a stabbing occurred at the Sri Lankan embassy.",
+                  "wrong_guess": "ABUJA"
                 },
                 {
-                  "word": "7A",
+                  "word": "1D",
                   "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Band that released The Circus in late December.",
+                  "level": "inside",
+                  "clue": "Nakanishi, the director for the Timid Noble Girl anime season finale.",
                   "wrong_guess": ""
                 }
               ]
             },
             "entertainment_fan": {
-              "words_solved": 6,
-              "in_band": true,
-              "distance": 0,
-              "gave_up": false,
-              "give_up_turn": null,
-              "attempt_order": [
-                {
-                  "turn": 1,
-                  "word": "3D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "HULU"
-                },
-                {
-                  "turn": 2,
-                  "word": "2D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "EBOLA"
-                },
-                {
-                  "turn": 3,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "WODI"
-                },
-                {
-                  "turn": 4,
-                  "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "MANWITH"
-                },
-                {
-                  "turn": 5,
-                  "word": "5D",
-                  "topic": "current_affairs",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "TOKYO"
-                },
-                {
-                  "turn": 6,
-                  "word": "5A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "TAKEKURA"
-                },
-                {
-                  "turn": 7,
-                  "word": "6D",
-                  "topic": "entertainment",
-                  "level": "inside",
-                  "correct": true,
-                  "guess": "ROVIO"
-                },
-                {
-                  "turn": 8,
-                  "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "correct": false,
-                  "guess": "MANWITH"
-                },
-                {
-                  "turn": 9,
-                  "word": "1A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "correct": false,
-                  "guess": "RENEE"
-                }
-              ],
-              "failed_clues": [
-                {
-                  "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Band that released The Circus in late December.",
-                  "wrong_guess": "MANWITH"
-                },
-                {
-                  "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
-                  "clue": "Band that released The Circus in late December.",
-                  "wrong_guess": "MANWITH"
-                },
-                {
-                  "word": "1A",
-                  "topic": "sports",
-                  "level": "inside",
-                  "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown.",
-                  "wrong_guess": "RENEE"
-                }
-              ]
-            },
-            "current_affairs_fan": {
               "words_solved": 7,
               "in_band": false,
               "distance": 1,
@@ -2453,105 +774,194 @@
                 {
                   "turn": 1,
                   "word": "2D",
-                  "topic": "current_affairs",
-                  "level": "inside",
+                  "topic": "entertainment",
+                  "level": "open",
                   "correct": true,
-                  "guess": "EBOLA"
+                  "guess": "SURAT"
                 },
                 {
                   "turn": 2,
-                  "word": "5D",
-                  "topic": "current_affairs",
+                  "word": "3A",
+                  "topic": "sports",
                   "level": "inside",
                   "correct": true,
-                  "guess": "TOKYO"
+                  "guess": "ALTA"
                 },
                 {
                   "turn": 3,
                   "word": "5A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "TAKEKURA"
-                },
-                {
-                  "turn": 4,
-                  "word": "4A",
-                  "topic": "sports",
-                  "level": "open",
-                  "correct": true,
-                  "guess": "WODI"
-                },
-                {
-                  "turn": 5,
-                  "word": "3D",
                   "topic": "entertainment",
                   "level": "inside",
                   "correct": true,
-                  "guess": "HULU"
+                  "guess": "UDA"
+                },
+                {
+                  "turn": 4,
+                  "word": "1D",
+                  "topic": "entertainment",
+                  "level": "inside",
+                  "correct": false,
+                  "guess": ""
+                },
+                {
+                  "turn": 5,
+                  "word": "6A",
+                  "topic": "sports",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "TEAM"
                 },
                 {
                   "turn": 6,
-                  "word": "1A",
-                  "topic": "sports",
+                  "word": "1D",
+                  "topic": "entertainment",
                   "level": "inside",
-                  "correct": false,
-                  "guess": "RENAN"
+                  "correct": true,
+                  "guess": "NOBUAKI"
                 },
                 {
                   "turn": 7,
                   "word": "7A",
-                  "topic": "entertainment",
-                  "level": "open",
+                  "topic": "current_affairs",
+                  "level": "inside",
                   "correct": true,
-                  "guess": "MISSION"
+                  "guess": "IRAN"
                 },
                 {
                   "turn": 8,
-                  "word": "1A",
-                  "topic": "sports",
+                  "word": "3D",
+                  "topic": "current_affairs",
                   "level": "inside",
                   "correct": false,
-                  "guess": "REINA"
+                  "guess": ""
                 },
                 {
                   "turn": 9,
-                  "word": "6D",
-                  "topic": "entertainment",
+                  "word": "4D",
+                  "topic": "sports",
                   "level": "inside",
                   "correct": true,
-                  "guess": "ROVIO"
+                  "guess": "ANTONIO"
                 },
                 {
                   "turn": 10,
-                  "word": "1A",
-                  "topic": "sports",
+                  "word": "3D",
+                  "topic": "current_affairs",
                   "level": "inside",
                   "correct": false,
-                  "guess": "RENNA"
+                  "guess": ""
                 }
               ],
               "failed_clues": [
                 {
-                  "word": "1A",
-                  "topic": "sports",
+                  "word": "1D",
+                  "topic": "entertainment",
                   "level": "inside",
-                  "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown.",
-                  "wrong_guess": "RENAN"
+                  "clue": "Nakanishi, the director for the Timid Noble Girl anime season finale.",
+                  "wrong_guess": ""
                 },
                 {
-                  "word": "1A",
-                  "topic": "sports",
+                  "word": "3D",
+                  "topic": "current_affairs",
                   "level": "inside",
-                  "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown.",
-                  "wrong_guess": "REINA"
+                  "clue": "Capital city where a stabbing occurred at the Sri Lankan embassy.",
+                  "wrong_guess": ""
                 },
                 {
-                  "word": "1A",
+                  "word": "3D",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "clue": "Capital city where a stabbing occurred at the Sri Lankan embassy.",
+                  "wrong_guess": ""
+                }
+              ]
+            },
+            "current_affairs_fan": {
+              "words_solved": 6,
+              "in_band": true,
+              "distance": 0,
+              "gave_up": false,
+              "give_up_turn": null,
+              "attempt_order": [
+                {
+                  "turn": 1,
+                  "word": "2D",
+                  "topic": "entertainment",
+                  "level": "open",
+                  "correct": true,
+                  "guess": "SURAT"
+                },
+                {
+                  "turn": 2,
+                  "word": "3D",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "AMMAN"
+                },
+                {
+                  "turn": 3,
+                  "word": "3A",
                   "topic": "sports",
                   "level": "inside",
-                  "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown.",
-                  "wrong_guess": "RENNA"
+                  "correct": true,
+                  "guess": "ALTA"
+                },
+                {
+                  "turn": 4,
+                  "word": "7A",
+                  "topic": "current_affairs",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "IRAN"
+                },
+                {
+                  "turn": 5,
+                  "word": "5A",
+                  "topic": "entertainment",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "UDA"
+                },
+                {
+                  "turn": 6,
+                  "word": "6A",
+                  "topic": "sports",
+                  "level": "inside",
+                  "correct": true,
+                  "guess": "TEAM"
+                },
+                {
+                  "turn": 7,
+                  "word": "4D",
+                  "topic": "sports",
+                  "level": "inside",
+                  "correct": false,
+                  "guess": "ADRIANO"
+                },
+                {
+                  "turn": 8,
+                  "word": "1D",
+                  "topic": "entertainment",
+                  "level": "inside",
+                  "correct": false,
+                  "guess": ""
+                }
+              ],
+              "failed_clues": [
+                {
+                  "word": "4D",
+                  "topic": "sports",
+                  "level": "inside",
+                  "clue": "Calabro, who was linked to the Lecce managerial vacancy.",
+                  "wrong_guess": "ADRIANO"
+                },
+                {
+                  "word": "1D",
+                  "topic": "entertainment",
+                  "level": "inside",
+                  "clue": "Nakanishi, the director for the Timid Noble Girl anime season finale.",
+                  "wrong_guess": ""
                 }
               ]
             }
@@ -2559,128 +969,15 @@
         }
       },
       "trace": {
-        "verified_candidates": 54,
-        "drafted": 43,
-        "approved": 50,
-        "rejected": 4,
-        "sample_rejected": [
-          {
-            "candidate": {
-              "answer": "THUNDER",
-              "topic": "sports",
-              "level": "inside",
-              "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
-              "is_disaster": false,
-              "avg_daily_views": 218.0,
-              "source": {
-                "title": "Sydney Thunder Faces Adelaide Strikers in Cricket Match",
-                "url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
-                "published_date": "2026-12-23"
-              },
-              "clue": "Cricket side that finished at 9/133 against the Strikers."
-            },
-            "judgment": {
-              "answer": "THUNDER",
-              "about_news_date": false,
-              "event_dependent": true,
-              "recognizable": true,
-              "single_answer": true,
-              "factual_support": true,
-              "fair": true,
-              "fun": 2,
-              "approved": false,
-              "reason": "Clue refers to a 2025 event, not the 2026 news date."
-            }
-          },
-          {
-            "candidate": {
-              "answer": "STRIKERS",
-              "topic": "sports",
-              "level": "inside",
-              "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
-              "is_disaster": false,
-              "avg_daily_views": 218.0,
-              "source": {
-                "title": "Sydney Thunder Faces Adelaide Strikers in Cricket Match",
-                "url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
-                "published_date": "2026-12-23"
-              },
-              "clue": "Adelaide-based team that faced Sydney's cricket squad."
-            },
-            "judgment": {
-              "answer": "STRIKERS",
-              "about_news_date": false,
-              "event_dependent": true,
-              "recognizable": true,
-              "single_answer": true,
-              "factual_support": true,
-              "fair": true,
-              "fun": 2,
-              "approved": false,
-              "reason": "Clue refers to a 2025 event, not the 2026 news date."
-            }
-          },
-          {
-            "candidate": {
-              "answer": "OVAL",
-              "topic": "sports",
-              "level": "inside",
-              "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
-              "is_disaster": false,
-              "avg_daily_views": 218.0,
-              "source": {
-                "title": "Sydney Thunder Faces Adelaide Strikers in Cricket Match",
-                "url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
-                "published_date": "2026-12-23"
-              },
-              "clue": "Venue where Sydney and Adelaide played their December 23 cricket match."
-            },
-            "judgment": {
-              "answer": "OVAL",
-              "about_news_date": false,
-              "event_dependent": true,
-              "recognizable": true,
-              "single_answer": true,
-              "factual_support": true,
-              "fair": true,
-              "fun": 2,
-              "approved": false,
-              "reason": "Clue refers to a 2025 event, not the 2026 news date."
-            }
-          },
-          {
-            "candidate": {
-              "answer": "SYDNEY",
-              "topic": "sports",
-              "level": "open",
-              "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
-              "is_disaster": false,
-              "avg_daily_views": 218.0,
-              "source": {
-                "title": "Sydney Thunder Faces Adelaide Strikers in Cricket Match",
-                "url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
-                "published_date": "2026-12-23"
-              },
-              "clue": "Thunder cricket team that traveled to the Adelaide Oval for a December match."
-            },
-            "judgment": {
-              "answer": "SYDNEY",
-              "about_news_date": false,
-              "event_dependent": true,
-              "recognizable": true,
-              "single_answer": true,
-              "factual_support": true,
-              "fair": true,
-              "fun": 2,
-              "approved": false,
-              "reason": "The support indicates the event occurred on December 23, 2025, not 2026."
-            }
-          }
-        ]
+        "verified_candidates": 70,
+        "drafted": 47,
+        "approved": 63,
+        "rejected": 0,
+        "sample_rejected": []
       },
-      "corpus": "6dc0f38e4e96bf781432a2c76dc602ddcb7d3a891ae85cccf5db626dadd3b437",
-      "puzzle": "a623310bec8e0a6cdaee4cab4d8cf438e819520b6fbee12e3feef413132f226f",
-      "control": "29f239ac549f05006b95cb0b076b3a77a8a46e527c2c20b8a02430ab2fd48237"
+      "corpus": "bc7f129013c74d2bb97ae24a0273beac4d2d417968d5ca0825aa4d51f99359f8",
+      "puzzle": "20edcd87c9d7523a692935f472ea8c43707a663ae9a9665ecc02e9a04bdb4d5a",
+      "control": "a9bb6babc38f7448c9008db1f11c33acf9ac4a7ed04ee82e4f023875c42f2dc9"
     }
   ]
 }

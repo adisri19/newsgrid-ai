@@ -1,0 +1,22 @@
+{
+  "key": "1b1d4b2b27809f5f72c6e3eb54951f7400e0d8b5d1061ad15776133879fdbfef",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "BRESCIA",
+    "reason": "The Autostrada A4 passes through the city of Brescia in Italy, which fits the 7-letter pattern ..E...A."
+  },
+  "usage": {
+    "promptTokenCount": 1144,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1202,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1144
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

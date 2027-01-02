@@ -1,0 +1,297 @@
+{
+  "key": "4cb83c1df0d2ad73d072bf26818d33ef196f191c36c7e9236561d41369d90cd7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "CAPE",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "open",
+        "clue": "Geographic point where South Africa celebrated a dominant cricket win."
+      },
+      {
+        "answer": "TOWN",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "open",
+        "clue": "Urban setting for South Africa's decisive cricket victory this December."
+      },
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "open",
+        "clue": "Sport in which South Africa secured a dominant win at Newlands."
+      },
+      {
+        "answer": "CONNOR",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "open",
+        "clue": "Oilers star who reached a milestone 1,300th career point."
+      },
+      {
+        "answer": "POINT",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "open",
+        "clue": "Statistical unit McDavid reached 1,300 of in his NHL career."
+      },
+      {
+        "answer": "SAALBACH",
+        "source_url": "https://en.wikipedia.org/wiki/Val_Gardena",
+        "level": "open",
+        "clue": "Austrian ski venue that pushed its event back to February."
+      },
+      {
+        "answer": "ELCHE",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "open",
+        "clue": "Spanish club that hired Eduardo Coudet as their new manager."
+      },
+      {
+        "answer": "COUDET",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "open",
+        "clue": "New manager appointed to lead Elche this December."
+      },
+      {
+        "answer": "WODI",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "inside",
+        "clue": "Format of the 1579 match played at Newlands."
+      },
+      {
+        "answer": "NEWLANDS",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "inside",
+        "clue": "Cricket ground in Cape Town where South Africa won."
+      },
+      {
+        "answer": "OILERS",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "inside",
+        "clue": "Edmonton team that forward Connor McDavid plays for."
+      },
+      {
+        "answer": "EDMONTON",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "inside",
+        "clue": "City home to the Oilers forward who hit 1,300 points."
+      },
+      {
+        "answer": "NHL",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "inside",
+        "clue": "League where McDavid recorded his 1,300th career point."
+      },
+      {
+        "answer": "MODI",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "level": "inside",
+        "clue": "Name of the stadium in Ahmedabad hosting the India cricket match."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "level": "inside",
+        "clue": "Venue type in Ahmedabad where India won by nine wickets."
+      },
+      {
+        "answer": "NARENDRA",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "level": "inside",
+        "clue": "First name of the Ahmedabad cricket venue."
+      },
+      {
+        "answer": "MADRID",
+        "source_url": "https://en.wikipedia.org/wiki/Madrid",
+        "level": "open",
+        "clue": "Spanish capital hosting the 32nd annual Forqué Awards."
+      },
+      {
+        "answer": "ROMELIA",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "level": "open",
+        "clue": "War Chronicle series that wrapped up its first season."
+      },
+      {
+        "answer": "MAGIC",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "level": "open",
+        "clue": "Repo Man anime that aired its final episode."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "level": "open",
+        "clue": "Explorer anime series that finished its season."
+      },
+      {
+        "answer": "EXPLORER",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "level": "open",
+        "clue": "Magical anime series that completed its run."
+      },
+      {
+        "answer": "SAINT",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "open",
+        "clue": "Secret series that concluded its season."
+      },
+      {
+        "answer": "VERTEX",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "open",
+        "clue": "Force anime series that finished its run."
+      },
+      {
+        "answer": "FORCE",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "open",
+        "clue": "Vertex anime series that finished its run."
+      },
+      {
+        "answer": "EGEDA",
+        "source_url": "https://en.wikipedia.org/wiki/Madrid",
+        "level": "inside",
+        "clue": "Organization behind the Forqué Awards in Madrid."
+      },
+      {
+        "answer": "ATRA",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "level": "inside",
+        "clue": "Studio that produced Romelia War Chronicle."
+      },
+      {
+        "answer": "FAIRY",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "level": "inside",
+        "clue": "Cute support character in the Magic Repo Man series."
+      },
+      {
+        "answer": "FOX",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "level": "inside",
+        "clue": "Studio White ___ produced Magical Explorer."
+      },
+      {
+        "answer": "FELIX",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "inside",
+        "clue": "Studio ___ Film produced A Tale of the Secret Saint."
+      },
+      {
+        "answer": "FILM",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "inside",
+        "clue": "Felix ___ produced A Tale of the Secret Saint."
+      },
+      {
+        "answer": "TOMOE",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "inside",
+        "clue": "Director ___ Makino of A Tale of the Secret Saint."
+      },
+      {
+        "answer": "HITOSHI",
+        "source_url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
+        "level": "inside",
+        "clue": "Director ___ Nanba of Please Excuse My Younger Brothers."
+      },
+      {
+        "answer": "BURNHAM",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Politician demanding an end to briefings against the monarch."
+      },
+      {
+        "answer": "CHARLES",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Monarch whose palace intervention sparked recent government leaks."
+      },
+      {
+        "answer": "PROTESTS",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "open",
+        "clue": "Events in France and Israel involving arrests and clashes."
+      },
+      {
+        "answer": "AGAINST",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Preposition used in headlines about government opposition."
+      },
+      {
+        "answer": "KING",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Royal figure targeted by anonymous government briefings."
+      },
+      {
+        "answer": "DURING",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Word linking the violent clashes to the Israeli government protests."
+      },
+      {
+        "answer": "PALACE",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "Buckingham ___ intervention criticized by government sources."
+      },
+      {
+        "answer": "LORDS",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "House of ___ abolition plans caused palace friction."
+      },
+      {
+        "answer": "KEMI",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "Conservative leader ___ Badenoch calling for leak inquiries."
+      },
+      {
+        "answer": "LYON",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "French city experiencing cost-of-living riots."
+      },
+      {
+        "answer": "PARIS",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "Capital city where French protesters were arrested."
+      },
+      {
+        "answer": "RIOTS",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "Unrest in France involving thousands of protesters."
+      },
+      {
+        "answer": "ISRAEL",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Nation where protesters clashed in Tel Aviv."
+      },
+      {
+        "answer": "ROCKS",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Projectiles thrown by protesters in Tel Aviv."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4304,
+    "candidatesTokenCount": 2953,
+    "totalTokenCount": 7257,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4304
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

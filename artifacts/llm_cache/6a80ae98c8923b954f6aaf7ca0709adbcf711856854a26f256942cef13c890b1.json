@@ -1,0 +1,22 @@
+{
+  "key": "6a80ae98c8923b954f6aaf7ca0709adbcf711856854a26f256942cef13c890b1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "MULPANI",
+    "reason": "The reading material explicitly states that Mulpani hosted an international cricket match victory on 20 December 2026."
+  },
+  "usage": {
+    "promptTokenCount": 1120,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1176,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1120
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

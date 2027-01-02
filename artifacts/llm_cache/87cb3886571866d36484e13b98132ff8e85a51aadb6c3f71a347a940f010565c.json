@@ -1,0 +1,22 @@
+{
+  "key": "87cb3886571866d36484e13b98132ff8e85a51aadb6c3f71a347a940f010565c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "IRAN",
+    "reason": "The US defense bill dispute mentioned in the reading material specifically concerns restricting US operations in the 2026 Iran war."
+  },
+  "usage": {
+    "promptTokenCount": 1266,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1320,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1266
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

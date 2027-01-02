@@ -1,0 +1,22 @@
+{
+  "key": "c3189923a47bb16faedf294b35c7ac74b2694779b0375126af7dcf70cec781db",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "UDA",
+    "reason": "Kōnosuke Uda is the director of the Ranma 1/2 season three, fitting the 3-letter pattern ..A."
+  },
+  "usage": {
+    "promptTokenCount": 1267,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1325,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1267
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

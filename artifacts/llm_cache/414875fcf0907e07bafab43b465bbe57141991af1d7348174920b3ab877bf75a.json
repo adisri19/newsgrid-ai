@@ -1,0 +1,22 @@
+{
+  "key": "414875fcf0907e07bafab43b465bbe57141991af1d7348174920b3ab877bf75a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "UDA",
+    "reason": "The reading material mentions 'Ranma 1/2 season three concludes production' and the director is Kōnosuke Uda."
+  },
+  "usage": {
+    "promptTokenCount": 1308,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1363,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1308
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

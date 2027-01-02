@@ -1,0 +1,22 @@
+{
+  "key": "3a6ae3b8ba8ebeff4b5c8a43aa5c393fbb9f13950bdb1e1f487a63aa4a684822",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ALTA",
+    "reason": "The reading material states that Lucas Pinheiro Braathen won the Alta Badia ski race on December 20, and the clue asks for the first part of the Badia ski resort name."
+  },
+  "usage": {
+    "promptTokenCount": 1132,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1201,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1132
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

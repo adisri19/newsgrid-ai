@@ -1,0 +1,22 @@
+{
+  "key": "fc79e1bf090416eac213f2616a7f334ba956a4e41a9cecf9fc8baf95ebe5c9a3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "IRAN",
+    "reason": "The clue refers to a country involved in a war dispute that stalled the US defense bill, and Iran is a prominent country in the news context provided."
+  },
+  "usage": {
+    "promptTokenCount": 999,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1058,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 999
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

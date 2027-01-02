@@ -1,0 +1,22 @@
+{
+  "key": "b957a9e80d233d8d2ff8e8d9d08381e2eb7f67d5a75f9670d54aba6d4c8b71ed",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "ABUJA",
+    "reason": "The stabbing at the Sri Lankan embassy occurred in Abuja, Nigeria, which fits the 5-letter pattern A..A."
+  },
+  "usage": {
+    "promptTokenCount": 923,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 978,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 923
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

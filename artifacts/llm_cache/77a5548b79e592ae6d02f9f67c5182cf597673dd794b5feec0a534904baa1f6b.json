@@ -1,0 +1,22 @@
+{
+  "key": "77a5548b79e592ae6d02f9f67c5182cf597673dd794b5feec0a534904baa1f6b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "LEAKS",
+    "reason": "The clue refers to unauthorized briefings against King Charles that Kemi Badenoch wants investigated, which are described as 'leaks' in the provided reading material."
+  },
+  "usage": {
+    "promptTokenCount": 1165,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1225,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1165
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

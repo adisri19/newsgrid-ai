@@ -1,0 +1,22 @@
+{
+  "key": "ff6bee1ab844f71bd7dcc05193aaf4f5da43637dff7193c8e43a7acf0719d3f9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LYON",
+    "reason": "The reading material mentions France experiencing cost-of-living protests, and Lyon is a major French city that fits the 4-letter pattern ending in N."
+  },
+  "usage": {
+    "promptTokenCount": 801,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 862,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 801
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

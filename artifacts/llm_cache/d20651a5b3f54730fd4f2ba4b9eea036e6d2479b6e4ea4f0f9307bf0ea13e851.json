@@ -1,0 +1,229 @@
+{
+  "key": "d20651a5b3f54730fd4f2ba4b9eea036e6d2479b6e4ea4f0f9307bf0ea13e851",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "DAMBULLA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "RANGIRI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good inside clue."
+      },
+      {
+        "answer": "MULPANI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate based on support."
+      },
+      {
+        "answer": "TMS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "KAZUKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "PIERROT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "POLYGON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "TOMOE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "MAKINO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "JUMONDOU",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "NOBUAKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "GUJARAT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "CNN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Standard inside clue."
+      },
+      {
+        "answer": "MAGICAL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Simple open clue."
+      },
+      {
+        "answer": "TANK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Simple open clue."
+      },
+      {
+        "answer": "UNCLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Simple open clue."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1785,
+    "candidatesTokenCount": 1639,
+    "totalTokenCount": 3424,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1785
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

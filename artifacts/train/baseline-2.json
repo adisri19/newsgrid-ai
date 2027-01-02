@@ -2,47 +2,17 @@
   "puzzle_id": "baseline-2",
   "news_date": "2026-12-20",
   "grid": [
-    "##G######",
-    "##U#M#SRI",
-    "B#J#U#U##",
+    "#########",
+    "####M#S##",
+    "B#K#U#UDA",
     "R#A#L#R##",
     "EUROPEAN#",
     "S#A#A#T##",
-    "C#T#N####",
-    "I###IRAQ#",
+    "C#K#N####",
+    "I###IRAN#",
     "ALTA#####"
   ],
   "words": [
-    {
-      "answer": "GUJARAT",
-      "topic": "current_affairs",
-      "level": "inside",
-      "supporting_sentence": "20 December – A fire breaks out at a furniture manufacturing unit in Surat, Gujarat, killing nine workers.",
-      "is_disaster": false,
-      "avg_daily_views": 1652.6,
-      "source": {
-        "title": "Surat furniture factory fire kills nine workers",
-        "url": "https://en.wikipedia.org/wiki/Gujarat",
-        "published_date": "2026-12-20"
-      },
-      "clue": "Indian state where a furniture factory fire killed nine workers.",
-      "judge": {
-        "answer": "GUJARAT",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 2,
-        "approved": true,
-        "reason": "Acceptable."
-      },
-      "row": 1,
-      "col": 3,
-      "direction": "down",
-      "id": "1D"
-    },
     {
       "answer": "MULPANI",
       "topic": "sports",
@@ -55,7 +25,7 @@
         "url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
         "published_date": "2026-12-20"
       },
-      "clue": "Nepal venue where an ODI match was won by 19 runs on December 20.",
+      "clue": "The site of the international cricket victory in Nepal today.",
       "judge": {
         "answer": "MULPANI",
         "about_news_date": true,
@@ -64,44 +34,15 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
-        "reason": "Accurate sports clue."
+        "reason": "Clear and accurate."
       },
       "row": 2,
       "col": 5,
       "direction": "down",
-      "id": "2D"
-    },
-    {
-      "answer": "SRI",
-      "topic": "current_affairs",
-      "level": "inside",
-      "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
-      "is_disaster": false,
-      "avg_daily_views": 3154.0,
-      "source": {
-        "title": "Jordan executes nine convicted terrorism offenders",
-        "url": "https://en.wikipedia.org/wiki/Jordan",
-        "published_date": "2026-12-20"
-      },
-      "clue": "Lankan embassy site of a stabbing in Amman.",
-      "judge": {
-        "answer": "SRI",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 2,
-        "approved": true,
-        "reason": "Acceptable."
-      },
-      "row": 2,
-      "col": 7,
-      "direction": "across",
-      "id": "3A"
+      "id": "1D"
     },
     {
       "answer": "SURAT",
@@ -115,7 +56,7 @@
         "url": "https://en.wikipedia.org/wiki/India",
         "published_date": "2026-12-20"
       },
-      "clue": "Indian city where a warehouse fire tragically claimed nine lives.",
+      "clue": "Indian city where a warehouse fire claimed nine lives.",
       "judge": {
         "answer": "SURAT",
         "about_news_date": true,
@@ -124,14 +65,15 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
-        "reason": "Good current affairs clue."
+        "reason": "Clear and accurate."
       },
       "row": 2,
       "col": 7,
       "direction": "down",
-      "id": "3D"
+      "id": "2D"
     },
     {
       "answer": "BRESCIA",
@@ -145,7 +87,7 @@
         "url": "https://en.wikipedia.org/wiki/Lombardy",
         "published_date": "2026-12-20"
       },
-      "clue": "City near where the fatal A4 highway accident occurred.",
+      "clue": "City near where the Autostrada A4 car collision took place.",
       "judge": {
         "answer": "BRESCIA",
         "about_news_date": true,
@@ -154,14 +96,77 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Acceptable."
+        "reason": "Clear and accurate."
       },
       "row": 3,
       "col": 1,
       "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "KARAK",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+      "is_disaster": false,
+      "avg_daily_views": 3154.0,
+      "source": {
+        "title": "Jordan executes nine convicted terrorism offenders",
+        "url": "https://en.wikipedia.org/wiki/Jordan",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Al-, the location of a 2016 attack mentioned in the Jordan execution report.",
+      "judge": {
+        "answer": "KARAK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 3,
+      "direction": "down",
       "id": "4D"
+    },
+    {
+      "answer": "UDA",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+      "is_disaster": false,
+      "avg_daily_views": 624.7,
+      "source": {
+        "title": "Ranma ½ season three concludes production",
+        "url": "https://en.wikipedia.org/wiki/MAPPA",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Kōnosuke, the director of the Ranma 1/2 season.",
+      "judge": {
+        "answer": "UDA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 7,
+      "direction": "across",
+      "id": "5A"
     },
     {
       "answer": "EUROPEAN",
@@ -175,7 +180,7 @@
         "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
         "published_date": "2026-12-20"
       },
-      "clue": "Continental women's tournament concludes across four nations this December.",
+      "clue": "What continent just wrapped up a major women's handball tournament across four different host nations?",
       "judge": {
         "answer": "EUROPEAN",
         "about_news_date": true,
@@ -184,44 +189,46 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
-        "reason": "Solid clue for a major sporting event."
+        "reason": "Clear and accurate."
       },
       "row": 5,
       "col": 1,
       "direction": "across",
-      "id": "5A"
+      "id": "6A"
     },
     {
-      "answer": "IRAQ",
-      "topic": "entertainment",
+      "answer": "IRAN",
+      "topic": "current_affairs",
       "level": "inside",
-      "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+      "supporting_sentence": "December 20 – The US Senate fails to advance the annual National Defense Authorization Act, ending a 65-year streak of Congress passing the defense policy bill amid a dispute over restricting US operations in the 2026 Iran war.",
       "is_disaster": false,
-      "avg_daily_views": 6250.9,
+      "avg_daily_views": 308.5,
       "source": {
-        "title": "Iran bans Grand Theft Auto VI video game",
-        "url": "https://en.wikipedia.org/wiki/Iran",
+        "title": "US Senate fails to pass defense policy bill",
+        "url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
         "published_date": "2026-12-20"
       },
-      "clue": "Neighboring nation that also prohibited the sale of Grand Theft Auto VI.",
+      "clue": "Country whose 2026 war operations were at the center of a US defense bill dispute.",
       "judge": {
-        "answer": "IRAQ",
+        "answer": "IRAN",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Acceptable."
+        "reason": "Clear and accurate."
       },
       "row": 8,
       "col": 5,
       "direction": "across",
-      "id": "6A"
+      "id": "7A"
     },
     {
       "answer": "ALTA",
@@ -235,7 +242,7 @@
         "url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
         "published_date": "2026-12-20"
       },
-      "clue": "Badia ski area where the Gran Risa slope saw a 69% grade.",
+      "clue": "First part of the Badia ski resort name where Braathen won on December 20.",
       "judge": {
         "answer": "ALTA",
         "about_news_date": true,
@@ -244,14 +251,15 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 2,
         "approved": true,
-        "reason": "Acceptable."
+        "reason": "Clear and accurate."
       },
       "row": 9,
       "col": 1,
       "direction": "across",
-      "id": "7A"
+      "id": "8A"
     }
   ],
   "plays": [
@@ -260,98 +268,74 @@
       "attempts": [
         {
           "word": "2D",
+          "guess": "SURAT"
+        },
+        {
+          "word": "8A",
+          "guess": "ALTA"
+        },
+        {
+          "word": "1D",
           "guess": "MULPANI"
         },
         {
           "word": "6A",
-          "guess": "IRAN"
-        },
-        {
-          "word": "7A",
-          "guess": "ALTA"
-        },
-        {
-          "word": "6A",
-          "guess": "IRAN"
-        },
-        {
-          "word": "1D",
-          "guess": "GUJARAT"
-        },
-        {
-          "word": "3D",
-          "guess": "SURAT"
-        },
-        {
-          "word": "6A",
-          "guess": "IRAN"
-        },
-        {
-          "word": "3A",
-          "guess": "SRI"
-        },
-        {
-          "word": "6A",
-          "guess": "IRAN"
-        },
-        {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
           "guess": "EUROPEAN"
         },
         {
-          "word": "6A",
-          "guess": "IRAN"
+          "word": "5A",
+          "guess": "UDA"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "KARAK"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BRESCIA"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "IRAQ"
-        },
-        {
-          "word": "3D",
+          "word": "2D",
           "guess": "SURAT"
         },
         {
-          "word": "1D",
-          "guess": "GUJARAT"
+          "word": "5A",
+          "guess": "UDA"
         },
         {
-          "word": "2D",
-          "guess": "MULPANI"
-        },
-        {
-          "word": "4D",
-          "guess": "BRESCIA"
-        },
-        {
-          "word": "7A",
+          "word": "8A",
           "guess": "ALTA"
         },
         {
-          "word": "5A",
-          "guess": ""
+          "word": "3D",
+          "guess": "BRESCIA"
         },
         {
-          "word": "3A",
-          "guess": "SRI"
+          "word": "1D",
+          "guess": "MULPANI"
         },
         {
-          "word": "5A",
+          "word": "6A",
           "guess": "EUROPEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "4D",
+          "guess": "KARAK"
         }
       ],
       "gave_up": false,
@@ -361,48 +345,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
+          "word": "2D",
           "guess": "SURAT"
         },
         {
-          "word": "1D",
-          "guess": "GUJARAT"
-        },
-        {
-          "word": "3A",
-          "guess": "SRI"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "6A",
-          "guess": "IRAN"
-        },
-        {
-          "word": "7A",
+          "word": "8A",
           "guess": "ALTA"
         },
         {
-          "word": "6A",
-          "guess": "IRAN"
-        },
-        {
-          "word": "2D",
-          "guess": "KIRTIPU"
-        },
-        {
           "word": "4D",
-          "guess": ""
+          "guess": "KARAK"
         },
         {
           "word": "5A",
-          "guess": ""
+          "guess": "UDA"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "1D",
+          "guess": "MULPANI"
+        },
+        {
+          "word": "6A",
+          "guess": "EUROPEAN"
+        },
+        {
+          "word": "3D",
+          "guess": "BRESCIA"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 8
     }
   ]
 }

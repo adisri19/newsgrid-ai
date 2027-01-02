@@ -1,0 +1,22 @@
+{
+  "key": "0434ecd1fa835e4f853961c7836562258086e7575885d6c5742cc8dac13498a3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "NAKANIS",
+    "reason": "The reading material explicitly states that Nobuaki Nakanishi is the director for the Timid Noble Girl anime season finale."
+  },
+  "usage": {
+    "promptTokenCount": 1080,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1135,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1080
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

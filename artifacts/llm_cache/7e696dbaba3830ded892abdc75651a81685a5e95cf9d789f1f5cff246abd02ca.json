@@ -1,0 +1,22 @@
+{
+  "key": "7e696dbaba3830ded892abdc75651a81685a5e95cf9d789f1f5cff246abd02ca",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "EUROPEAN",
+    "reason": "The European Women's Handball Championship is a major tournament that recently concluded across four host nations, fitting the 8-letter pattern ..R.P.A. (E-U-R-O-P-E-A-N)."
+  },
+  "usage": {
+    "promptTokenCount": 1189,
+    "candidatesTokenCount": 80,
+    "totalTokenCount": 1269,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1189
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

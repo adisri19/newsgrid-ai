@@ -1,0 +1,22 @@
+{
+  "key": "bb5a2e480047bad31516fbf5b3b1e53fa05b3fb3ce31eb4dbf9de8c652c65051",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "EDMONTON",
+    "reason": "Connor McDavid plays for the Edmonton Oilers and recently reached 1,300 career points."
+  },
+  "usage": {
+    "promptTokenCount": 1279,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1329,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1279
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

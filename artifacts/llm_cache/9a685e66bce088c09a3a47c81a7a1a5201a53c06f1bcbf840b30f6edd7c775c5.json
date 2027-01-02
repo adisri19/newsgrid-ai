@@ -1,0 +1,22 @@
+{
+  "key": "9a685e66bce088c09a3a47c81a7a1a5201a53c06f1bcbf840b30f6edd7c775c5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "CAPE",
+    "reason": "The reading material states that South Africa secured a dominant cricket victory in Cape Town, and the pattern .A.. fits CAPE."
+  },
+  "usage": {
+    "promptTokenCount": 1351,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1405,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1351
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

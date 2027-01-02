@@ -2,76 +2,78 @@
   "puzzle_id": "train-1",
   "news_date": "2026-12-19",
   "grid": [
-    "#P#######",
-    "FOX###M##",
-    "#L##LEAKS",
-    "#I#C##D#M",
-    "#CONNOR#D",
-    "#E#X##I#E",
-    "####WODI#",
     "#########",
-    "#########"
+    "#EDMONTON",
+    "########A",
+    "###M#LYON",
+    "##CAPE##B",
+    "###D#ATRA",
+    "###R#K###",
+    "MODI#S###",
+    "###D#####"
   ],
   "words": [
     {
-      "answer": "POLICE",
-      "topic": "current_affairs",
+      "answer": "EDMONTON",
+      "topic": "sports",
       "level": "inside",
-      "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
-      "is_disaster": true,
-      "avg_daily_views": 29750.5,
+      "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+      "is_disaster": false,
+      "avg_daily_views": 1626.3,
       "source": {
-        "title": "Violent clashes erupt during protests against Israeli government",
-        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "title": "Connor McDavid reaches milestone 1,300th NHL career point",
+        "url": "https://en.wikipedia.org/wiki/Connor_McDavid",
         "published_date": "2026-12-19"
       },
-      "clue": "Target of rocks and pyrotechnics, with 43 members injured during the Tel Aviv unrest.",
+      "clue": "City home to the Oilers forward who hit 1,300 points.",
       "judge": {
-        "answer": "POLICE",
+        "answer": "EDMONTON",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
-        "reason": "Good, relevant clue."
+        "reason": "Clear and accurate."
       },
-      "row": 1,
+      "row": 2,
       "col": 2,
-      "direction": "down",
-      "id": "1D"
+      "direction": "across",
+      "id": "1A"
     },
     {
-      "answer": "FOX",
+      "answer": "NANBA",
       "topic": "entertainment",
       "level": "inside",
-      "supporting_sentence": "December 19 — Magical Explorer — 13 — White Fox — Kazuki Ohashi — Magical Explorer: Eroge no Yūjin Chara ni Tensei Shita kedo, Game Chishiki Tsukatte Jiyū ni Ikiru",
+      "supporting_sentence": "December 19 — Please Excuse My Younger Brothers — 24 — Lay-duce — Hitoshi Nanba — Uchi no Otōto-domo ga Sumimasen",
       "is_disaster": false,
-      "avg_daily_views": 486.6,
+      "avg_daily_views": 347.1,
       "source": {
-        "title": "Magical Explorer anime series completes its season",
-        "url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "title": "Please Excuse My Younger Brothers anime series ends",
+        "url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
         "published_date": "2026-12-19"
       },
-      "clue": "White studio that produced the Magical Explorer anime.",
+      "clue": "Hitoshi, the director behind the recently concluded Please Excuse My Younger Brothers anime.",
       "judge": {
-        "answer": "FOX",
+        "answer": "NANBA",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Valid clue."
+        "reason": "Clear and accurate."
       },
       "row": 2,
-      "col": 1,
-      "direction": "across",
-      "id": "2A"
+      "col": 9,
+      "direction": "down",
+      "id": "2D"
     },
     {
       "answer": "MADRID",
@@ -85,7 +87,7 @@
         "url": "https://en.wikipedia.org/wiki/Madrid",
         "published_date": "2026-12-19"
       },
-      "clue": "Spanish capital currently hosting the 32nd annual Forqué Awards.",
+      "clue": "Spanish capital hosting the 32nd annual Forqué Awards.",
       "judge": {
         "answer": "MADRID",
         "about_news_date": true,
@@ -94,14 +96,46 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Valid clue."
+        "reason": "Clear and accurate."
       },
-      "row": 2,
-      "col": 7,
+      "row": 4,
+      "col": 4,
       "direction": "down",
       "id": "3D"
+    },
+    {
+      "answer": "LYON",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+      "is_disaster": false,
+      "avg_daily_views": 7640.1,
+      "source": {
+        "title": "France arrests hundreds amid widespread cost-of-living protests",
+        "url": "https://en.wikipedia.org/wiki/France",
+        "published_date": "2026-12-19"
+      },
+      "clue": "French city experiencing cost-of-living riots.",
+      "judge": {
+        "answer": "LYON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 4,
+      "col": 6,
+      "direction": "across",
+      "id": "4A"
     },
     {
       "answer": "LEAKS",
@@ -115,7 +149,7 @@
         "url": "https://en.wikipedia.org/wiki/Charles_III",
         "published_date": "2026-12-19"
       },
-      "clue": "Kemi Badenoch wants an inquiry into these damaging bits of information.",
+      "clue": "Unauthorized briefings against King Charles that Kemi Badenoch wants investigated.",
       "judge": {
         "answer": "LEAKS",
         "about_news_date": true,
@@ -124,109 +158,20 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
-        "reason": "Direct and accurate."
-      },
-      "row": 3,
-      "col": 5,
-      "direction": "across",
-      "id": "4A"
-    },
-    {
-      "answer": "SMDE",
-      "topic": "entertainment",
-      "level": "inside",
-      "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
-      "is_disaster": false,
-      "avg_daily_views": 164.6,
-      "source": {
-        "title": "Vertex Force anime series finishes its run",
-        "url": "https://en.wikipedia.org/wiki/Vertex_Force",
-        "published_date": "2026-12-19"
-      },
-      "clue": "The animation studio responsible for the 12-episode run of Vertex Force.",
-      "judge": {
-        "answer": "SMDE",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": false,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 1,
-        "approved": true,
-        "reason": "Extremely niche studio name."
-      },
-      "row": 3,
-      "col": 9,
-      "direction": "down",
-      "id": "5D"
-    },
-    {
-      "answer": "CNX",
-      "topic": "sports",
-      "level": "inside",
-      "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
-      "is_disaster": false,
-      "avg_daily_views": 32.8,
-      "source": {
-        "title": "Heavy snowfall forces cancellation of ski event",
-        "url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
-        "published_date": "2026-12-19"
-      },
-      "clue": "Abbreviated status for the event now pushed to February.",
-      "judge": {
-        "answer": "CNX",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 2,
-        "approved": true,
-        "reason": "Standard abbreviation clue."
+        "reason": "Clear and accurate."
       },
       "row": 4,
-      "col": 4,
+      "col": 6,
       "direction": "down",
-      "id": "6D"
+      "id": "4D"
     },
     {
-      "answer": "CONNOR",
+      "answer": "CAPE",
       "topic": "sports",
       "level": "open",
-      "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
-      "is_disaster": false,
-      "avg_daily_views": 1626.3,
-      "source": {
-        "title": "Connor McDavid reaches milestone 1,300th NHL career point",
-        "url": "https://en.wikipedia.org/wiki/Connor_McDavid",
-        "published_date": "2026-12-19"
-      },
-      "clue": "Oilers star who recently reached a milestone 1,300th career point.",
-      "judge": {
-        "answer": "CONNOR",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 3,
-        "approved": true,
-        "reason": "Good sports clue."
-      },
-      "row": 5,
-      "col": 2,
-      "direction": "across",
-      "id": "7A"
-    },
-    {
-      "answer": "WODI",
-      "topic": "sports",
-      "level": "inside",
       "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
       "is_disaster": false,
       "avg_daily_views": 1853.4,
@@ -235,23 +180,86 @@
         "url": "https://en.wikipedia.org/wiki/Cape_Town",
         "published_date": "2026-12-19"
       },
-      "clue": "Format of the 1579 international match won by South Africa in Newlands.",
+      "clue": "Geographic point where South Africa celebrated a dominant cricket win.",
       "judge": {
-        "answer": "WODI",
+        "answer": "CAPE",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Valid clue."
+        "reason": "Clear and accurate."
       },
-      "row": 7,
-      "col": 5,
+      "row": 5,
+      "col": 3,
       "direction": "across",
-      "id": "8A"
+      "id": "5A"
+    },
+    {
+      "answer": "ATRA",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 19 — Romelia War Chronicle (part 1) — 12 — Atra — Kōji Saitō — Romelia Senki",
+      "is_disaster": false,
+      "avg_daily_views": 1225.3,
+      "source": {
+        "title": "Romelia War Chronicle concludes its first season",
+        "url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Studio that produced Romelia War Chronicle.",
+      "judge": {
+        "answer": "ATRA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 6,
+      "col": 6,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "MODI",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+      "is_disaster": false,
+      "avg_daily_views": 932.3,
+      "source": {
+        "title": "India claims decisive cricket victory in Ahmedabad",
+        "url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Name of the stadium in Ahmedabad hosting the India cricket match.",
+      "judge": {
+        "answer": "MODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
     }
   ],
   "plays": [
@@ -259,56 +267,40 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": "CNX"
+          "word": "1A",
+          "guess": "EDMONTON"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "MODI"
+        },
+        {
+          "word": "5A",
+          "guess": "CAPE"
         },
         {
           "word": "3D",
           "guess": "MADRID"
         },
         {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": "WODI"
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
           "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": "LEAKS"
         },
         {
-          "word": "7A",
-          "guess": ""
+          "word": "4A",
+          "guess": "LYON"
         },
         {
-          "word": "1D",
-          "guess": "POLICE"
+          "word": "6A",
+          "guess": "AONE"
         },
         {
-          "word": "7A",
-          "guess": "CONNOR"
-        },
-        {
-          "word": "2A",
-          "guess": "JOC"
-        },
-        {
-          "word": "5D",
-          "guess": "SUNS"
+          "word": "2D",
+          "guess": "NANTO"
         }
       ],
       "gave_up": false,
@@ -318,8 +310,8 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "FOX"
+          "word": "5A",
+          "guess": "CAPE"
         },
         {
           "word": "3D",
@@ -327,59 +319,31 @@
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "MODI"
         },
         {
-          "word": "6D",
-          "guess": "TBD"
+          "word": "2D",
+          "guess": "NANBA"
         },
         {
-          "word": "5D",
-          "guess": "SMDE"
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": "TBD"
+          "word": "6A",
+          "guess": "ATRA"
         },
         {
           "word": "4A",
+          "guess": "LYON"
+        },
+        {
+          "word": "4D",
           "guess": "LEAKS"
         },
         {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": "TBD"
-        },
-        {
-          "word": "1D",
-          "guess": "POLICE"
-        },
-        {
-          "word": "6D",
-          "guess": "TBD"
-        },
-        {
-          "word": "7A",
-          "guess": "CONNOR"
-        },
-        {
-          "word": "6D",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
+          "word": "1A",
+          "guess": "EDMONTON"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
@@ -389,40 +353,36 @@
           "guess": "MADRID"
         },
         {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "1D",
-          "guess": "POLICE"
+          "word": "5A",
+          "guess": "CAPE"
         },
         {
           "word": "7A",
-          "guess": "CONNOR"
+          "guess": "MODI"
+        },
+        {
+          "word": "1A",
+          "guess": "EDMONTON"
         },
         {
           "word": "4A",
+          "guess": "LYON"
+        },
+        {
+          "word": "2D",
+          "guess": "NANBA"
+        },
+        {
+          "word": "4D",
           "guess": "LEAKS"
         },
         {
-          "word": "6D",
-          "guess": ""
-        },
-        {
-          "word": "2A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": "STUD"
+          "word": "6A",
+          "guess": "AQUA"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 7
     }
   ]
 }

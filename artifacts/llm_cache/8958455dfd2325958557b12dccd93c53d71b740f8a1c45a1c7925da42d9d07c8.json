@@ -1,0 +1,22 @@
+{
+  "key": "8958455dfd2325958557b12dccd93c53d71b740f8a1c45a1c7925da42d9d07c8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "SURAT",
+    "reason": "The reading material explicitly states 'Nine killed in Surat warehouse fire', which matches the clue about a Gujarat city where a warehouse fire claimed nine lives."
+  },
+  "usage": {
+    "promptTokenCount": 1142,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1200,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1142
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

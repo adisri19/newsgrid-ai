@@ -1,0 +1,22 @@
+{
+  "key": "4f256bdc402b776acaa7a37401a8471449701bc18d505ebf218880c17c255849",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "LEAKS",
+    "reason": "The headline mentions Burnham demands an end to briefings against King Charles, and the clue refers to unauthorized briefings, which are commonly called leaks."
+  },
+  "usage": {
+    "promptTokenCount": 730,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 786,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 730
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

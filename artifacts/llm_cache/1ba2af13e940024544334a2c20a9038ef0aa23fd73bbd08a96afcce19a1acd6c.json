@@ -1,0 +1,22 @@
+{
+  "key": "1ba2af13e940024544334a2c20a9038ef0aa23fd73bbd08a96afcce19a1acd6c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MODI",
+    "reason": "The stadium in Ahmedabad is the Narendra Modi Stadium, which fits the 4-letter pattern ending in I."
+  },
+  "usage": {
+    "promptTokenCount": 909,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 960,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 909
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

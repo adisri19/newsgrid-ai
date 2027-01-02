@@ -1,0 +1,303 @@
+{
+  "key": "6cde0ae47426fb0e6b741529d5721a4b1e407570f73b6e0056d0bc944dafe956",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "BRANDON",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Hornets star who recently faced off against the top-ranked prospect Cooper Flagg on the hardwood."
+      },
+      {
+        "answer": "MILLER",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Charlotte forward who battled Dallas rookie sensation Cooper Flagg in a late December NBA showdown."
+      },
+      {
+        "answer": "COOPER",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Dallas Mavericks prospect who tested his skills against Brandon Miller in a recent professional matchup."
+      },
+      {
+        "answer": "SENEGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "open",
+        "clue": "West African nation currently gearing up for the upcoming 2025 continental football championship tournament."
+      },
+      {
+        "answer": "ADELAIDE",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "level": "open",
+        "clue": "South Australian city where the national cricket team recently claimed a 77-run test match victory."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Nepali town hosting the venue where the home side secured a dominant 210-run ODI win."
+      },
+      {
+        "answer": "MEILLARD",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "level": "open",
+        "clue": "Swiss alpine skier who topped the results board in the December 21 competition."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Cricket venue where Hong Kong celebrated a 96-run victory in a December ODI match."
+      },
+      {
+        "answer": "HORNETS",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "inside",
+        "clue": "The Charlotte team featuring Brandon Miller that played the Mavericks."
+      },
+      {
+        "answer": "DALLAS",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "inside",
+        "clue": "The Mavericks city where Cooper Flagg currently plays."
+      },
+      {
+        "answer": "FOOTBALL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "inside",
+        "clue": "The sport Senegal is preparing to play in the 2025 Africa Cup."
+      },
+      {
+        "answer": "WANDERERS",
+        "source_url": "https://en.wikipedia.org/wiki/Johannesburg",
+        "level": "inside",
+        "clue": "The Johannesburg stadium where South Africa won their recent cricket test."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "level": "inside",
+        "clue": "The Adelaide cricket ground where Australia secured their 77-run test win."
+      },
+      {
+        "answer": "MAUNGANUI",
+        "source_url": "https://en.wikipedia.org/wiki/Duckworth%E2%80%93Lewis%E2%80%93Stern_method",
+        "level": "inside",
+        "clue": "The Bay location in New Zealand where a women's cricket match was decided by DLS."
+      },
+      {
+        "answer": "HALLBERG",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "level": "inside",
+        "clue": "Eduard, who finished behind Loïc Meillard in the December 21 alpine skiing results."
+      },
+      {
+        "answer": "WITCH",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "open",
+        "clue": "Magical title character whose anime series finished its 12-episode run on December 21."
+      },
+      {
+        "answer": "HELLO",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "open",
+        "clue": "First word of the anime series title about a potion-making protagonist that concluded recently."
+      },
+      {
+        "answer": "GOBLIN",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "open",
+        "clue": "Creature in the title of the anime series that wrapped up its 12-episode run."
+      },
+      {
+        "answer": "REBORN",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "open",
+        "clue": "State of the main character in the title of the anime series that ended December 21."
+      },
+      {
+        "answer": "MIKE",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "level": "open",
+        "clue": "Musician whose series concluded its run with a final episode on December 21."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Adjective in the title of the anime series 'Restart' that finished its broadcast."
+      },
+      {
+        "answer": "PROJECT",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Final word in the title of the 'Restart' anime series that ended on December 21."
+      },
+      {
+        "answer": "RESTART",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Subtitle of the anime series about a girl-raising project that concluded its run."
+      },
+      {
+        "answer": "POTION",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "The love concoction the witch was asked to create in the anime title."
+      },
+      {
+        "answer": "LOVE",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "The type of potion requested in the anime series that ended December 21."
+      },
+      {
+        "answer": "CRUSH",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "The person who asked the witch for a potion in the anime title."
+      },
+      {
+        "answer": "FRIEND",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "The title character in the anime series that finished its run on December 21."
+      },
+      {
+        "answer": "QUAD",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "The studio behind the anime series 'My Girlfriend's Friend'."
+      },
+      {
+        "answer": "TAKASHI",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "Andō, the director of the anime series 'My Girlfriend's Friend'."
+      },
+      {
+        "answer": "BAKKKA",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "inside",
+        "clue": "The studio that produced the 'Reborn as a Goblin' anime."
+      },
+      {
+        "answer": "WORSE",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "level": "inside",
+        "clue": "The word following 'Gets' in the title of the Mike series finale."
+      },
+      {
+        "answer": "MARCOS",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Philippine president who nominated a new vice president to replace the impeached Sara Duterte."
+      },
+      {
+        "answer": "SOTTO",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Senate president pro tempore nominated by the Philippine leader for the vice presidency."
+      },
+      {
+        "answer": "ANWAR",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "open",
+        "clue": "Malaysian leader whose unity government lost support from the Barisan Nasional coalition."
+      },
+      {
+        "answer": "IBRAHIM",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "open",
+        "clue": "Surname of the Malaysian Prime Minister facing a cabinet resignation crisis."
+      },
+      {
+        "answer": "ICELAND",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "open",
+        "clue": "Arctic nation where police recently shot two polar bears after a lengthy search."
+      },
+      {
+        "answer": "STARSHIP",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "level": "open",
+        "clue": "SpaceX vessel that successfully completed a flight and booster recovery tower catch in Texas."
+      },
+      {
+        "answer": "GENDRON",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "level": "open",
+        "clue": "White supremacist convicted of federal hate crimes for the 2022 Buffalo shooting."
+      },
+      {
+        "answer": "HAFTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "open",
+        "clue": "Libyan commander who recently transferred his leadership powers to his son."
+      },
+      {
+        "answer": "SARA",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "inside",
+        "clue": "Duterte, the Philippine official removed from office following an impeachment conviction."
+      },
+      {
+        "answer": "ZAHID",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "inside",
+        "clue": "Ahmad Hamidi, the BN leader whose potential removal sparked a government crisis."
+      },
+      {
+        "answer": "BEARS",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "inside",
+        "clue": "The polar animals shot by police in Iceland."
+      },
+      {
+        "answer": "SKAGI",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "inside",
+        "clue": "The peninsula where the polar bears were first spotted in Iceland."
+      },
+      {
+        "answer": "TEXAS",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "level": "inside",
+        "clue": "The US state where the Starship launch and booster catch occurred."
+      },
+      {
+        "answer": "BUFFALO",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "level": "inside",
+        "clue": "The New York city where the 2022 shooting occurred."
+      },
+      {
+        "answer": "LIBYAN",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "inside",
+        "clue": "Nationality of the National Army commander who transferred power."
+      },
+      {
+        "answer": "SADDAM",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "inside",
+        "clue": "The son who received leadership powers from Khalifa Haftar."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4138,
+    "candidatesTokenCount": 3517,
+    "totalTokenCount": 7655,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4138
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

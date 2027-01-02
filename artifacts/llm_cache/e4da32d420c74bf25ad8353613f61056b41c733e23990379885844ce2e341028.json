@@ -1,0 +1,22 @@
+{
+  "key": "e4da32d420c74bf25ad8353613f61056b41c733e23990379885844ce2e341028",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ANTONIO",
+    "reason": "The reading material explicitly mentions Antonio Calabro as being linked to the Lecce managerial vacancy."
+  },
+  "usage": {
+    "promptTokenCount": 1110,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1158,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1110
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

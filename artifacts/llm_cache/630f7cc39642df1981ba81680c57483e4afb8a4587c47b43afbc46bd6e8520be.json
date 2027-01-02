@@ -1,0 +1,22 @@
+{
+  "key": "630f7cc39642df1981ba81680c57483e4afb8a4587c47b43afbc46bd6e8520be",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "SKAGA",
+    "reason": "The news article mentions polar bears in Iceland, and the Skagi peninsula is a known location in Iceland."
+  },
+  "usage": {
+    "promptTokenCount": 798,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 848,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 798
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

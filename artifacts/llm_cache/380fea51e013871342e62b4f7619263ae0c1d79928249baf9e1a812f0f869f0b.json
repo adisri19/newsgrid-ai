@@ -1,0 +1,22 @@
+{
+  "key": "380fea51e013871342e62b4f7619263ae0c1d79928249baf9e1a812f0f869f0b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ALTA",
+    "reason": "The reading material explicitly states that Lucas Pinheiro Braathen won the Alta Badia ski race on December 20, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 1163,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1223,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1163
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

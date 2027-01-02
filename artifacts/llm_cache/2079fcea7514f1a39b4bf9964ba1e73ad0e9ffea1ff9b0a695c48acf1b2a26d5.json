@@ -1,0 +1,22 @@
+{
+  "key": "2079fcea7514f1a39b4bf9964ba1e73ad0e9ffea1ff9b0a695c48acf1b2a26d5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "DALLAS",
+    "reason": "The reading material explicitly states Cooper Flagg plays for the Dallas Mavericks."
+  },
+  "usage": {
+    "promptTokenCount": 909,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 953,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 909
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

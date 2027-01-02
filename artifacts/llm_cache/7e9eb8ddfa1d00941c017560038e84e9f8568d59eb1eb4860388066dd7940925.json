@@ -1,0 +1,22 @@
+{
+  "key": "7e9eb8ddfa1d00941c017560038e84e9f8568d59eb1eb4860388066dd7940925",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MADRID",
+    "reason": "The reading material explicitly states that Madrid is the city hosting the 32nd annual Forqué Awards, and it fits the pattern .A.... (M A D R I D)."
+  },
+  "usage": {
+    "promptTokenCount": 946,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1012,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 946
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

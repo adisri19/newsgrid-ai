@@ -1,0 +1,22 @@
+{
+  "key": "178aedc6694a47170a5976883449963adb90cc6628a49b5d370fe3c769c56da3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MODI",
+    "reason": "The India cricket match in Ahmedabad is hosted at the Narendra Modi Stadium, which fits the 4-letter pattern ending in I."
+  },
+  "usage": {
+    "promptTokenCount": 1316,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1371,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1316
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

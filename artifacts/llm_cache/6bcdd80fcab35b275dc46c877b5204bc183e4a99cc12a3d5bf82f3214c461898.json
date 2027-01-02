@@ -1,0 +1,22 @@
+{
+  "key": "6bcdd80fcab35b275dc46c877b5204bc183e4a99cc12a3d5bf82f3214c461898",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LYON",
+    "reason": "The reading material mentions that cost-of-living protests and riots occurred in Paris and other cities such as Lyon and Marseille. Lyon fits the 4-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 1240,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1303,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1240
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "9283d1cbd57eb76861638c8be9ea16090e743bd9a4a1d619e29224724322a208",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "ATRA",
+    "reason": "The reading material explicitly states that Romelia War Chronicle was produced by Atra."
+  },
+  "usage": {
+    "promptTokenCount": 834,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 878,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 834
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

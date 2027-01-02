@@ -1,0 +1,22 @@
+{
+  "key": "573c035314deda916ba4519cf51f4660c941f81b86e6a5cf2c826830bfb9dcbb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "MULPANI",
+    "reason": "The reading material explicitly states that Mulpani hosts an international cricket match victory."
+  },
+  "usage": {
+    "promptTokenCount": 1223,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1269,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1223
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

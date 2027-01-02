@@ -1,0 +1,22 @@
+{
+  "key": "ee640a085e2d7526f6b8d7b8ca3457d051e85f7a9cdb52e35f529d17dc19786d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "PARIS",
+    "reason": "The news mentions France arresting hundreds amid widespread cost-of-living protests, and Paris is the most prominent French city associated with such events."
+  },
+  "usage": {
+    "promptTokenCount": 764,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 821,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 764
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

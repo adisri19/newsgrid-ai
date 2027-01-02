@@ -1,0 +1,22 @@
+{
+  "key": "2e54eac42a489f00962296e68da97ac3b895f3ab4c7b117e5101678b61ad70f5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "CAPE",
+    "reason": "The reading material explicitly states that South Africa secured a dominant cricket victory in Cape Town."
+  },
+  "usage": {
+    "promptTokenCount": 836,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 881,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 836
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

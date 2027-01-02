@@ -2,106 +2,47 @@
   "puzzle_id": "train-2",
   "news_date": "2026-12-20",
   "grid": [
-    "########C",
-    "####M#SRI",
-    "####A#U#R",
-    "#L##P#R#T",
-    "EUROPEAN#",
-    "#C##A#T##",
-    "#A#C#####",
-    "#SONE####",
-    "###N#####"
+    "N#S######",
+    "O#U#ALTA#",
+    "B#R#M##N#",
+    "UDA#M##T#",
+    "A#TEAM#O#",
+    "K###N##N#",
+    "IRAN###I#",
+    "#######O#",
+    "#########"
   ],
   "words": [
     {
-      "answer": "CIRT",
-      "topic": "current_affairs",
-      "level": "inside",
-      "supporting_sentence": "BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
-      "is_disaster": false,
-      "avg_daily_views": 346.6,
-      "source": {
-        "title": "Bangladeshi banks suspend services amid cyberattack fears",
-        "url": "https://en.wikipedia.org/wiki/Cyberattack",
-        "published_date": "2026-12-20"
-      },
-      "clue": "Bangladeshi government body reporting AI usage in cyberattacks.",
-      "judge": {
-        "answer": "CIRT",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 2,
-        "approved": true,
-        "reason": "Accurate."
-      },
-      "row": 1,
-      "col": 9,
-      "direction": "down",
-      "id": "1D"
-    },
-    {
-      "answer": "MAPPA",
+      "answer": "NOBUAKI",
       "topic": "entertainment",
       "level": "inside",
-      "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+      "supporting_sentence": "December 20 — Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé — 12 — Jumondou — Nobuaki Nakanishi — Yowaki MAX Reijō nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "is_disaster": false,
-      "avg_daily_views": 624.7,
+      "avg_daily_views": 547.1,
       "source": {
-        "title": "Ranma ½ season three concludes production",
-        "url": "https://en.wikipedia.org/wiki/MAPPA",
+        "title": "Timid Noble Girl anime series finishes season",
+        "url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
         "published_date": "2026-12-20"
       },
-      "clue": "Animation studio behind the production of the third season of Ranma ½.",
+      "clue": "Nakanishi, the director for the Timid Noble Girl anime season finale.",
       "judge": {
-        "answer": "MAPPA",
+        "answer": "NOBUAKI",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Accurate."
+        "reason": "Standard inside clue."
       },
-      "row": 2,
-      "col": 5,
+      "row": 1,
+      "col": 1,
       "direction": "down",
-      "id": "2D"
-    },
-    {
-      "answer": "SRI",
-      "topic": "current_affairs",
-      "level": "inside",
-      "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
-      "is_disaster": false,
-      "avg_daily_views": 3154.0,
-      "source": {
-        "title": "Jordan executes nine convicted terrorism offenders",
-        "url": "https://en.wikipedia.org/wiki/Jordan",
-        "published_date": "2026-12-20"
-      },
-      "clue": "First part of the embassy name targeted in Amman.",
-      "judge": {
-        "answer": "SRI",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 2,
-        "approved": true,
-        "reason": "Accurate."
-      },
-      "row": 2,
-      "col": 7,
-      "direction": "across",
-      "id": "3A"
+      "id": "1D"
     },
     {
       "answer": "SURAT",
@@ -115,7 +56,7 @@
         "url": "https://en.wikipedia.org/wiki/India",
         "published_date": "2026-12-20"
       },
-      "clue": "Indian city where a warehouse fire tragically claimed nine lives.",
+      "clue": "Gujarat city where a warehouse fire claimed nine lives.",
       "judge": {
         "answer": "SURAT",
         "about_news_date": true,
@@ -124,19 +65,20 @@
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
         "reason": "Clear and accurate."
       },
-      "row": 2,
-      "col": 7,
+      "row": 1,
+      "col": 3,
       "direction": "down",
-      "id": "3D"
+      "id": "2D"
     },
     {
-      "answer": "LUCAS",
+      "answer": "ALTA",
       "topic": "sports",
-      "level": "open",
+      "level": "inside",
       "supporting_sentence": "2011 — 11 — 20 December 2026 — Alta Badia (Gran Risa 69%) — 480 — Lucas Pinheiro Braathen — Loïc Meillard — Stefan Brennsteiner",
       "is_disaster": false,
       "avg_daily_views": 475.7,
@@ -145,29 +87,123 @@
         "url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
         "published_date": "2026-12-20"
       },
-      "clue": "Pinheiro Braathen who conquered the Alta Badia slopes.",
+      "clue": "Badia ski race location where Lucas Pinheiro Braathen triumphed.",
       "judge": {
-        "answer": "LUCAS",
+        "answer": "ALTA",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 2,
+      "col": 5,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "AMMAN",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+      "is_disaster": false,
+      "avg_daily_views": 3154.0,
+      "source": {
+        "title": "Jordan executes nine convicted terrorism offenders",
+        "url": "https://en.wikipedia.org/wiki/Jordan",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Capital city where a stabbing occurred at the Sri Lankan embassy.",
+      "judge": {
+        "answer": "AMMAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "ANTONIO",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Lecce — Eusebio Di Francesco — Mutual consent — 20 December 2026 — 16th — Antonio Calabro — 26 December 2026",
+      "is_disaster": false,
+      "avg_daily_views": 108.4,
+      "source": {
+        "title": "Lecce manager Eusebio Di Francesco leaves by consent",
+        "url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Calabro, who was linked to the Lecce managerial vacancy.",
+      "judge": {
+        "answer": "ANTONIO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "UDA",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+      "is_disaster": false,
+      "avg_daily_views": 624.7,
+      "source": {
+        "title": "Ranma ½ season three concludes production",
+        "url": "https://en.wikipedia.org/wiki/MAPPA",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Kōnosuke, the director of the Ranma 1/2 season three.",
+      "judge": {
+        "answer": "UDA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
         "reason": "Clear and accurate."
       },
       "row": 4,
-      "col": 2,
-      "direction": "down",
-      "id": "4D"
+      "col": 1,
+      "direction": "across",
+      "id": "5A"
     },
     {
-      "answer": "EUROPEAN",
+      "answer": "TEAM",
       "topic": "sports",
-      "level": "open",
-      "supporting_sentence": "3–20 December 2026 European Women's Handball Championship in , , , and The tournament is held from 3 to 20 December 2026.",
+      "level": "inside",
+      "supporting_sentence": "The All-Star Team and awards were announced on 20 December 2026.",
       "is_disaster": false,
       "avg_daily_views": 6696.3,
       "source": {
@@ -175,81 +211,53 @@
         "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
         "published_date": "2026-12-20"
       },
-      "clue": "Continental women's handball championship concludes across four nations.",
+      "clue": "An All-Star group named on December 20 for the handball tournament.",
       "judge": {
-        "answer": "EUROPEAN",
+        "answer": "TEAM",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
+        "matches_difficulty": true,
         "fun": 3,
         "approved": true,
         "reason": "Clear and accurate."
       },
       "row": 5,
-      "col": 1,
+      "col": 3,
       "direction": "across",
-      "id": "5A"
+      "id": "6A"
     },
     {
-      "answer": "CNN",
-      "topic": "entertainment",
+      "answer": "IRAN",
+      "topic": "current_affairs",
       "level": "inside",
-      "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so. (CNN)",
+      "supporting_sentence": "December 20 – The US Senate fails to advance the annual National Defense Authorization Act, ending a 65-year streak of Congress passing the defense policy bill amid a dispute over restricting US operations in the 2026 Iran war.",
       "is_disaster": false,
-      "avg_daily_views": 6250.9,
+      "avg_daily_views": 308.5,
       "source": {
-        "title": "Iran bans Grand Theft Auto VI video game",
-        "url": "https://en.wikipedia.org/wiki/Iran",
+        "title": "US Senate fails to pass defense policy bill",
+        "url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
         "published_date": "2026-12-20"
       },
-      "clue": "News outlet cited for the report on Iran banning a popular American video game.",
+      "clue": "Country involved in a war dispute that stalled the US defense bill.",
       "judge": {
-        "answer": "CNN",
+        "answer": "IRAN",
         "about_news_date": true,
         "event_dependent": true,
         "recognizable": true,
         "single_answer": true,
         "factual_support": true,
         "fair": true,
-        "fun": 2,
+        "matches_difficulty": true,
+        "fun": 3,
         "approved": true,
-        "reason": "Standard trivia clue."
+        "reason": "Clear and accurate."
       },
       "row": 7,
-      "col": 4,
-      "direction": "down",
-      "id": "6D"
-    },
-    {
-      "answer": "SONE",
-      "topic": "sports",
-      "level": "inside",
-      "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Sone Aluko (caretaker) — 20 December 2026",
-      "is_disaster": false,
-      "avg_daily_views": 74.7,
-      "source": {
-        "title": "Ipswich Town parts ways with manager Gary O'Neil",
-        "url": "https://en.wikipedia.org/wiki/Sone_Aluko",
-        "published_date": "2026-12-20"
-      },
-      "clue": "Aluko, the caretaker manager left in charge at Ipswich.",
-      "judge": {
-        "answer": "SONE",
-        "about_news_date": true,
-        "event_dependent": true,
-        "recognizable": true,
-        "single_answer": true,
-        "factual_support": true,
-        "fair": true,
-        "fun": 2,
-        "approved": true,
-        "reason": "Accurate."
-      },
-      "row": 8,
-      "col": 2,
+      "col": 1,
       "direction": "across",
       "id": "7A"
     }
@@ -259,134 +267,126 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "SONE"
+          "word": "3A",
+          "guess": "ALTA"
         },
         {
-          "word": "5A",
-          "guess": "EUROPEAN"
-        },
-        {
-          "word": "3D",
+          "word": "2D",
           "guess": "SURAT"
         },
         {
           "word": "4D",
-          "guess": "LUCAS"
+          "guess": "ANTONIO"
         },
         {
-          "word": "2D",
-          "guess": "MAPPA"
+          "word": "3D",
+          "guess": "ABUJA"
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "7A",
+          "guess": "IRAN"
         },
         {
-          "word": "6D",
-          "guess": "CNN"
+          "word": "6A",
+          "guess": "TEAM"
         },
         {
-          "word": "3A",
-          "guess": "SAU"
+          "word": "3D",
+          "guess": "AMMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "UDA"
         },
         {
           "word": "1D",
-          "guess": "CERT"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 7
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "2D",
-          "guess": "MAPPA"
-        },
-        {
-          "word": "3D",
           "guess": "SURAT"
         },
         {
-          "word": "6D",
-          "guess": "CNN"
+          "word": "3A",
+          "guess": "ALTA"
         },
         {
           "word": "5A",
-          "guess": "EUROPEAN"
-        },
-        {
-          "word": "4D",
-          "guess": "LUCAS"
-        },
-        {
-          "word": "7A",
-          "guess": "SONI"
-        },
-        {
-          "word": "3A",
-          "guess": ""
+          "guess": "UDA"
         },
         {
           "word": "1D",
-          "guess": "BGDG"
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "TEAM"
+        },
+        {
+          "word": "1D",
+          "guess": "NOBUAKI"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ANTONIO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
+          "word": "2D",
           "guess": "SURAT"
         },
         {
-          "word": "1D",
-          "guess": "CIRT"
+          "word": "3D",
+          "guess": "AMMAN"
         },
         {
           "word": "3A",
-          "guess": "SRI"
-        },
-        {
-          "word": "4D",
-          "guess": "LUCAS"
+          "guess": "ALTA"
         },
         {
           "word": "7A",
-          "guess": "SARA"
-        },
-        {
-          "word": "6D",
-          "guess": "AFP"
+          "guess": "IRAN"
         },
         {
           "word": "5A",
-          "guess": "EUROPEAN"
+          "guess": "UDA"
         },
         {
-          "word": "7A",
-          "guess": "SARA"
+          "word": "6A",
+          "guess": "TEAM"
         },
         {
-          "word": "6D",
-          "guess": "AFP"
+          "word": "4D",
+          "guess": "ADRIANO"
         },
         {
-          "word": "2D",
-          "guess": "MAPPA"
-        },
-        {
-          "word": "6D",
-          "guess": "AFP"
-        },
-        {
-          "word": "7A",
-          "guess": "SION"
+          "word": "1D",
+          "guess": ""
         }
       ],
       "gave_up": false,

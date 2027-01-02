@@ -1,0 +1,112 @@
+{
+  "key": "724a18ffe8d0e1764ef6b4285c6e08791943a465e4e0eb07b459fe4ee244da67",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "GIRL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": false,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue, though the answer is a common noun and slightly ambiguous."
+      },
+      {
+        "answer": "HIROYUKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and well-supported inside clue."
+      },
+      {
+        "answer": "HASHIMOTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and well-supported inside clue."
+      },
+      {
+        "answer": "YOUNG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate and well-supported open clue."
+      },
+      {
+        "answer": "SAINI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and well-supported inside clue."
+      },
+      {
+        "answer": "JOANNE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and well-supported inside clue."
+      },
+      {
+        "answer": "TREATY",
+        "about_news_date": false,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "matches_difficulty": true,
+        "fun": 3,
+        "approved": false,
+        "reason": "The clue refers to a 2025 Act, violating the rule that the event must be from the NEWS_DATE year (2026)."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1004,
+    "candidatesTokenCount": 784,
+    "totalTokenCount": 1788,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1004
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

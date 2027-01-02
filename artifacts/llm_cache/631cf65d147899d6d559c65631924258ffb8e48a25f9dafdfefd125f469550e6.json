@@ -1,0 +1,22 @@
+{
+  "key": "631cf65d147899d6d559c65631924258ffb8e48a25f9dafdfefd125f469550e6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MADRID",
+    "reason": "The reading material explicitly states that Madrid hosts the 32nd annual Forqué Awards, which matches the clue and the pattern .A..I."
+  },
+  "usage": {
+    "promptTokenCount": 803,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 862,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 803
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "ce02fdb92c1d462838842b2b0a5be1abfb3a53d09f1fa7f4ecaaf3584cbbfe99",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "NANBA",
+    "reason": "The director of the anime Please Excuse My Younger Brothers is Hitoshi Nanba."
+  },
+  "usage": {
+    "promptTokenCount": 1208,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1254,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1208
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

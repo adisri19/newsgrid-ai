@@ -1,0 +1,22 @@
+{
+  "key": "61841922e19bf724534b4b19ac1bdad5b254c821302e0a3d96424230e5bc7906",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "UDA",
+    "reason": "The director of the Ranma 1/2 season is Kōnosuke Uda, which fits the pattern U.. and the length 3."
+  },
+  "usage": {
+    "promptTokenCount": 1047,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1106,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1047
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

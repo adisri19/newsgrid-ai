@@ -1,0 +1,22 @@
+{
+  "key": "82e67843ca59f81fb598bd31033e521121c8ed327363c4098cbdc66aab68ce41",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "NAKANISHI",
+    "reason": "The clue asks for the director of the Timid Noble Girl anime season finale, and the name Nakanishi fits the pattern ...U..I (7 letters) perfectly."
+  },
+  "usage": {
+    "promptTokenCount": 1146,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1212,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1146
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

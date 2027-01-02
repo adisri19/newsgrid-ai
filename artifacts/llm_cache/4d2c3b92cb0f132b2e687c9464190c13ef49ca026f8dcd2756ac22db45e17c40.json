@@ -1,0 +1,22 @@
+{
+  "key": "4d2c3b92cb0f132b2e687c9464190c13ef49ca026f8dcd2756ac22db45e17c40",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7D",
+    "guess": "YOUNG",
+    "reason": "The reading material mentions Philip Young was sentenced to life for sexual offences, which fits the context of a judge condemning someone for depravity."
+  },
+  "usage": {
+    "promptTokenCount": 839,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 895,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 839
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

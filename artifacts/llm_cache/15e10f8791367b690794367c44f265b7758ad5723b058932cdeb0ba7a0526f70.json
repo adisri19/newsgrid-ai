@@ -1,0 +1,105 @@
+{
+  "key": "15e10f8791367b690794367c44f265b7758ad5723b058932cdeb0ba7a0526f70",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "ANTONIO",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "inside",
+        "clue": "José, the Elche official who welcomed Eduardo Coudet to the club this December."
+      },
+      {
+        "answer": "CONTRERAS",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "inside",
+        "clue": "José Antonio, the Elche executive overseeing the hiring of Eduardo Coudet."
+      },
+      {
+        "answer": "CNX",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "level": "inside",
+        "clue": "The official status for the ski event in Saalbach-Hinterglemm due to the winter weather."
+      },
+      {
+        "answer": "SNOWFALL",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "level": "open",
+        "clue": "White powder accumulation that forced the cancellation of the recent ski competition."
+      },
+      {
+        "answer": "CHRONICLE",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "level": "open",
+        "clue": "The Romelia War series that just wrapped up its debut season."
+      },
+      {
+        "answer": "NANBA",
+        "source_url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
+        "level": "inside",
+        "clue": "Hitoshi, the director behind the recently concluded Please Excuse My Younger Brothers anime."
+      },
+      {
+        "answer": "SMDE",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "inside",
+        "clue": "The studio responsible for animating the Vertex Force series that finished its run."
+      },
+      {
+        "answer": "KAZUHIRO",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "inside",
+        "clue": "Takamura, the creator who helmed the Vertex Force series that just ended."
+      },
+      {
+        "answer": "POLICE",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Forces that clashed with Netanyahu supporters in Tel Aviv, suffering 43 injuries."
+      },
+      {
+        "answer": "AYALON",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "The highway blocked by protesters during the unrest in Tel Aviv."
+      },
+      {
+        "answer": "GADI",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Eisenkot, the current Prime Minister facing protests in Israel."
+      },
+      {
+        "answer": "MARSEILLE",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "French city where cost-of-living riots occurred alongside Paris and Lyon."
+      },
+      {
+        "answer": "LEAKS",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "Unauthorized briefings against King Charles that Kemi Badenoch wants investigated."
+      },
+      {
+        "answer": "AMID",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "open",
+        "clue": "In the middle of; the preposition describing the chaos during French protests."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1409,
+    "candidatesTokenCount": 989,
+    "totalTokenCount": 2398,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1409
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

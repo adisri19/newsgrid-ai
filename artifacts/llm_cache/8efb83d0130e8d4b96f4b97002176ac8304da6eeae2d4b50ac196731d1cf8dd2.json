@@ -1,0 +1,22 @@
+{
+  "key": "8efb83d0130e8d4b96f4b97002176ac8304da6eeae2d4b50ac196731d1cf8dd2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "IRAN",
+    "reason": "The reading material explicitly mentions 'Iran bans Grand Theft Auto VI video game' and the clue asks for a country whose 2026 war operations were at the center of a US defense bill dispute, which aligns with current geopolitical news context often associated with Iran in such bills."
+  },
+  "usage": {
+    "promptTokenCount": 960,
+    "candidatesTokenCount": 85,
+    "totalTokenCount": 1045,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 960
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

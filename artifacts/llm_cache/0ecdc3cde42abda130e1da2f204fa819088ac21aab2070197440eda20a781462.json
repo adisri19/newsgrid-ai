@@ -1,0 +1,22 @@
+{
+  "key": "0ecdc3cde42abda130e1da2f204fa819088ac21aab2070197440eda20a781462",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "EDMONTON",
+    "reason": "Connor McDavid plays for the Edmonton Oilers, and the city name fits the 8-letter pattern ending in N."
+  },
+  "usage": {
+    "promptTokenCount": 728,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 782,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 728
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

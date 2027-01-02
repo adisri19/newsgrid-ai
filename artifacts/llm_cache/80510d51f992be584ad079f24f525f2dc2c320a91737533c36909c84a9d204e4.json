@@ -1,0 +1,22 @@
+{
+  "key": "80510d51f992be584ad079f24f525f2dc2c320a91737533c36909c84a9d204e4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "KARAK",
+    "reason": "The Jordan execution report mentions the 2016 attack in Al-Karak."
+  },
+  "usage": {
+    "promptTokenCount": 1005,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1053,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1005
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

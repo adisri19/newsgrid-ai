@@ -1,0 +1,22 @@
+{
+  "key": "f3c62ce532117f0399da809d63d2af1d281f6d18ce185910643138ad889f3fa2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "AONE",
+    "reason": "The studio A-1 Pictures is commonly referred to as AONE in crossword puzzles and produced the Romelia War Chronicle."
+  },
+  "usage": {
+    "promptTokenCount": 695,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 748,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 695
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

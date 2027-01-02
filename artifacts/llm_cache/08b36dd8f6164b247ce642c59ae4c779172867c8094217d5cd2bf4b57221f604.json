@@ -1,0 +1,22 @@
+{
+  "key": "08b36dd8f6164b247ce642c59ae4c779172867c8094217d5cd2bf4b57221f604",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "KARAK",
+    "reason": "The reading material explicitly mentions a 2016 attack in Al-Karak, Jordan, which fits the 5-letter pattern for 4D."
+  },
+  "usage": {
+    "promptTokenCount": 1349,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1411,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1349
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "07c8f2f3253d3eac8c2785cfa426af985551a62c220db7035fe9a2f5b2fa67c0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "OVAL",
+    "reason": "The reading material explicitly states that Australia secured their 77-run test win at the Adelaide Oval."
+  },
+  "usage": {
+    "promptTokenCount": 989,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1039,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 989
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

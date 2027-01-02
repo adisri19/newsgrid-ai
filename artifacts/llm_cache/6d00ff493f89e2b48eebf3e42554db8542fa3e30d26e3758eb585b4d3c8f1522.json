@@ -1,0 +1,22 @@
+{
+  "key": "6d00ff493f89e2b48eebf3e42554db8542fa3e30d26e3758eb585b4d3c8f1522",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "CAPE",
+    "reason": "The reading material explicitly states that South Africa secured a dominant cricket victory in Cape Town, which fits the 4-letter pattern for 5A."
+  },
+  "usage": {
+    "promptTokenCount": 979,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1037,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 979
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

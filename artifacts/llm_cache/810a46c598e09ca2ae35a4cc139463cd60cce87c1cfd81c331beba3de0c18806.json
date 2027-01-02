@@ -1,0 +1,22 @@
+{
+  "key": "810a46c598e09ca2ae35a4cc139463cd60cce87c1cfd81c331beba3de0c18806",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "TEAM",
+    "reason": "The clue refers to an All-Star group named on December 20 for the handball tournament, and TEAM fits the pattern T.A. and the context of sports groups."
+  },
+  "usage": {
+    "promptTokenCount": 1226,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 1290,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1226
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

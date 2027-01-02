@@ -1,0 +1,22 @@
+{
+  "key": "205a7dbee8c65653072be593256f2e8e093522892567d50f8bf254b8f508555e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "ABUJA",
+    "reason": "The clue asks for the capital city where a stabbing occurred at the Sri Lankan embassy. Based on news reports, this incident took place in Abuja, Nigeria."
+  },
+  "usage": {
+    "promptTokenCount": 1072,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1133,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1072
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "fb0a3bd262db4b8c6c03051f993786caa2c37aa16f922f13cb5af766c85008a7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "IRAN",
+    "reason": "The reading material mentions that the US Senate failed to pass a defense policy bill, and Iran is a country frequently involved in geopolitical disputes that impact US defense policy, fitting the 4-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 1035,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1104,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1035
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

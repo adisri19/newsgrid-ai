@@ -1,0 +1,28 @@
+{
+  "key": "118050a856157c6bf4465838aa1ce6d8285331718630cf568fb1a58abaf59614",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "add": [
+      {
+        "text": "Use more specific cultural or industry-standard identifiers for entertainment clues to increase difficulty.",
+        "direction": "harder",
+        "evidence": "Multiple personas struggled with specific entertainment studio and director names, leading to high solve rates that exceeded the target range."
+      }
+    ],
+    "remove_ids": [],
+    "reason": "The average solve rate across personas was 7, which is above the target range of 5-6. A harder lesson focusing on entertainment clues is appropriate given the high performance."
+  },
+  "usage": {
+    "promptTokenCount": 1610,
+    "candidatesTokenCount": 127,
+    "totalTokenCount": 1737,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1610
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

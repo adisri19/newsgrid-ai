@@ -1,0 +1,63 @@
+{
+  "key": "107f56004e108839bc875be2383a2ced8f775229bfa0a7cc00f5944b9d80d844",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "GIRL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Magical protagonist whose anime series just wrapped up its latest restart."
+      },
+      {
+        "answer": "HIROYUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "inside",
+        "clue": "First name of the director, Hashimoto, who helmed the anime series ending this December."
+      },
+      {
+        "answer": "HASHIMOTO",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "inside",
+        "clue": "Surname of the director Hiroyuki who oversaw the recently concluded anime series."
+      },
+      {
+        "answer": "YOUNG",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "open",
+        "clue": "Former councillor sentenced to life this December for horrific sexual offences against his spouse."
+      },
+      {
+        "answer": "SAINI",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "inside",
+        "clue": "Judge who condemned the former councillor for plumbing the depths of online depravity."
+      },
+      {
+        "answer": "JOANNE",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "inside",
+        "clue": "Wife of the convicted councillor who was drugged and exploited by her husband."
+      },
+      {
+        "answer": "TREATY",
+        "source_url": "https://en.wikipedia.org/wiki/Statewide_Treaty_Act_2025",
+        "level": "inside",
+        "clue": "The 2025 Act that thousands gathered outside Parliament to defend against repeal."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 848,
+    "candidatesTokenCount": 518,
+    "totalTokenCount": 1366,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 848
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

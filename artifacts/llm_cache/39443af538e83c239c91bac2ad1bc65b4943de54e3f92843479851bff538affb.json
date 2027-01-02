@@ -1,0 +1,22 @@
+{
+  "key": "39443af538e83c239c91bac2ad1bc65b4943de54e3f92843479851bff538affb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "TEAM",
+    "reason": "The reading material mentions the All-Star Team was announced on December 20 for the handball tournament, and the pattern T... fits TEAM."
+  },
+  "usage": {
+    "promptTokenCount": 1036,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1093,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1036
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

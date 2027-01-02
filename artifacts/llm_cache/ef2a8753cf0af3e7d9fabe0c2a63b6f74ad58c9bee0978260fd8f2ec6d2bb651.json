@@ -1,0 +1,22 @@
+{
+  "key": "ef2a8753cf0af3e7d9fabe0c2a63b6f74ad58c9bee0978260fd8f2ec6d2bb651",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "QUAD",
+    "reason": "The reading material explicitly states 'My Girlfriend's Friend — 12 — Quad', confirming the studio name."
+  },
+  "usage": {
+    "promptTokenCount": 932,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 983,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 932
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

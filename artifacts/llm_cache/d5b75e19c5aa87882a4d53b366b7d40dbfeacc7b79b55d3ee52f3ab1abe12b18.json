@@ -1,0 +1,117 @@
+{
+  "key": "d5b75e19c5aa87882a4d53b366b7d40dbfeacc7b79b55d3ee52f3ab1abe12b18",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "DAMBULLA",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "open",
+        "clue": "Sri Lankan city hosting a women's international cricket match today."
+      },
+      {
+        "answer": "RANGIRI",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "inside",
+        "clue": "The first name of the Dambulla international stadium where the women's cricket match occurred."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "The site of the international cricket victory in Nepal today."
+      },
+      {
+        "answer": "TMS",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "inside",
+        "clue": "The animation studio behind the second season of Aoashi."
+      },
+      {
+        "answer": "KAZUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "inside",
+        "clue": "The first name of the director for the Aoashi season two finale."
+      },
+      {
+        "answer": "PIERROT",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "level": "inside",
+        "clue": "The studio that wrapped up the second part of Magical Sisters LuluttoLilly."
+      },
+      {
+        "answer": "POLYGON",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "level": "inside",
+        "clue": "The animation house that produced the Tank Chair series finale."
+      },
+      {
+        "answer": "TOMOE",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "The first name of the director for Uncle's Obsession with Cute Things."
+      },
+      {
+        "answer": "MAKINO",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "The surname of the director who finished the Uncle's Obsession with Cute Things anime."
+      },
+      {
+        "answer": "JUMONDOU",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "inside",
+        "clue": "The animation studio that finished the season of the Timid Noble Girl series."
+      },
+      {
+        "answer": "NOBUAKI",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "inside",
+        "clue": "The first name of the director for the Timid Noble Girl anime finale."
+      },
+      {
+        "answer": "GUJARAT",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "inside",
+        "clue": "The Indian state where a warehouse fire in Surat killed nine people."
+      },
+      {
+        "answer": "CNN",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "inside",
+        "clue": "The news outlet that reported on Iran banning the Grand Theft Auto VI game."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "level": "open",
+        "clue": "The first word in the title of the sisters' anime that concluded its second part today."
+      },
+      {
+        "answer": "TANK",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "level": "open",
+        "clue": "The first word in the title of the anime series that finished its season today."
+      },
+      {
+        "answer": "UNCLE",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "open",
+        "clue": "The first word in the title of the anime about cute things that concluded today."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1565,
+    "candidatesTokenCount": 1210,
+    "totalTokenCount": 2775,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1565
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

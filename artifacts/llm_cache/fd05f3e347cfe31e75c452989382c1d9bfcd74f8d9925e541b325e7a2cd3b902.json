@@ -1,0 +1,22 @@
+{
+  "key": "fd05f3e347cfe31e75c452989382c1d9bfcd74f8d9925e541b325e7a2cd3b902",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "IRAN",
+    "reason": "The clue refers to a country whose 2026 war operations were at the center of a US defense bill dispute. Iran is a prominent country often involved in such geopolitical discussions and fits the 4-letter pattern starting with I."
+  },
+  "usage": {
+    "promptTokenCount": 975,
+    "candidatesTokenCount": 77,
+    "totalTokenCount": 1052,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 975
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

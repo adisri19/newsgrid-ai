@@ -1,0 +1,22 @@
+{
+  "key": "d8ee44471e8a6d8d1eef0a872a68dd8322e1b6c662e7c4dc4b93aaeba423b059",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "EUROPEAN",
+    "reason": "The reading material explicitly states that the European Women's Handball Championship concluded across four nations, and the pattern E...P.A. fits EUROPEAN."
+  },
+  "usage": {
+    "promptTokenCount": 1019,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1080,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1019
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

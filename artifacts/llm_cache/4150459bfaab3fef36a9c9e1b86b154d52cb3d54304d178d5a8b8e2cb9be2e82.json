@@ -1,0 +1,22 @@
+{
+  "key": "4150459bfaab3fef36a9c9e1b86b154d52cb3d54304d178d5a8b8e2cb9be2e82",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "AQUA",
+    "reason": "The anime studio Aqua produced Romelia War Chronicle, fitting the 4-letter pattern A..A."
+  },
+  "usage": {
+    "promptTokenCount": 1128,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1178,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1128
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

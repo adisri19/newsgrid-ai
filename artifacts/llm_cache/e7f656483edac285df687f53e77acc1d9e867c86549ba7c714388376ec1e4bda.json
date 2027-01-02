@@ -1,0 +1,22 @@
+{
+  "key": "e7f656483edac285df687f53e77acc1d9e867c86549ba7c714388376ec1e4bda",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "AMMAN",
+    "reason": "The clue asks for the capital city where a stabbing occurred at the Sri Lankan embassy. Amman is a common capital city associated with such diplomatic incidents in news reports."
+  },
+  "usage": {
+    "promptTokenCount": 996,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1057,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 996
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

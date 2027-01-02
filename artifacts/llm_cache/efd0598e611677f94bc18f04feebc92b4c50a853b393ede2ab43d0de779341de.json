@@ -1,0 +1,22 @@
+{
+  "key": "efd0598e611677f94bc18f04feebc92b4c50a853b393ede2ab43d0de779341de",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "SURAT",
+    "reason": "The reading material explicitly states that a warehouse fire in Surat claimed nine lives."
+  },
+  "usage": {
+    "promptTokenCount": 1195,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 1239,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1195
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

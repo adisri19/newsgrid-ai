@@ -245,10 +245,10 @@ sequenceDiagram
         Main->>Game: play(words, docs, persona)
         Game->>Player: packet() + public() only
         Player-->>Game: choose(eligible, reading) returns guess and word_id
-        Game->>Game: Reveal letters on hit; track misses vs LIMIT
+        Game->>Game: Reveal letters on hit and track misses vs LIMIT
     end
     Main->>Learn: learn(policy, puzzle)
-    Learn-->>Main: measure_round() + nudge_numbers() + policy v_{k+1}
+    Learn-->>Main: measure_round() + nudge_numbers() + next policy version
 ```
 
 ### Agent Visibility & Information Boundaries

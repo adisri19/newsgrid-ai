@@ -164,6 +164,7 @@ def generate_json(
                 if exc.code not in (429, 500, 502, 503, 504) or "PerDay" in detail or "GenerateRequestsPerDay" in detail:
                     raise RuntimeError(f"Gemini API error {exc.code}: {detail[:500]}") from exc
             if attempt < LLM_MAX_RETRIES:
-                wait = 2 ** (attempt + 1)
+                is_429 = isinstance(exc, urllib.error.HTTPError) and exc.code == 429
+                wait = 15 * (attempt + 1) if is_429 else 2 ** (attempt + 1)
                 time.sleep(wait)
     raise RuntimeError(f"Gemini API failed after retries: {last_err}")

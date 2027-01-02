@@ -105,8 +105,8 @@ def report(rows: list[dict]) -> str:
         "",
         "Scores follow sports, entertainment, current affairs. Loss sums distances to 5–6. Open counts open-level slots in that same order.",
         "",
-        "|Date|Scores|Loss|Initial policy scores|Initial loss|Open before|Open after|Lessons|",
-        "|---|---|---|---|---|---|---|---|",
+        "|Date|Scores|Loss|Initial policy scores|Initial loss|Open before|Open after|Diff before|Diff after|Lessons|",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
 
     def values(d):
@@ -116,9 +116,11 @@ def report(rows: list[dict]) -> str:
         a, b = r["actual"], r["baseline"]
         nb = values(r["before"]["open_slots"])
         na = values(r["after"]["open_slots"])
+        db = r["before"].get("inside_difficulty", 1)
+        da = r["after"].get("inside_difficulty", 1)
         n_les = len(r["after"].get("lessons", []))
         lines.append(
-            f"|{r['day']}|{a['scores']}|{a['loss']}|{b['scores']}|{b['loss']}|{nb}|{na}|{n_les}|"
+            f"|{r['day']}|{a['scores']}|{a['loss']}|{b['scores']}|{b['loss']}|{nb}|{na}|{db}|{da}|{n_les}|"
         )
     for key in ["actual", "baseline"]:
         lines.append(
@@ -273,6 +275,8 @@ def main() -> None:
     one = cmds.add_parser("one")
     one.add_argument("--date", default=DATES["dev"][0])
     one.add_argument("--out", type=Path, required=True)
+    one.add_argument("--difficulty", type=int, default=1, choices=[1, 2, 3])
+    one.add_argument("--open-slots", default=None, help="Override open slots S/E/CA, e.g. 0/0/0 (dev testing only)")
 
     ver = cmds.add_parser("verify")
     ver.add_argument("files", type=Path, nargs="+")
@@ -297,16 +301,30 @@ def main() -> None:
             print((args.out / "evaluation.md").read_text(encoding="utf-8"))
             _ = res
         elif args.mode == "one":
+            if args.date in set(DATES["train"]) or args.date in set(DATES["final"]):
+                raise ValueError(f"Refusing to run 'one' on train/final date {args.date}; use dev dates only.")
+            one_policy = {
+                "version": 0,
+                "topics": dict(INITIAL_POLICY["topics"]),
+                "open_slots": dict(INITIAL_POLICY["open_slots"]),
+                "inside_difficulty": args.difficulty,
+                "lessons": [],
+            }
+            if args.open_slots:
+                parts = [int(x) for x in args.open_slots.split("/")]
+                if len(parts) != 3:
+                    raise ValueError("--open-slots must be S/E/CA, e.g. 0/0/0")
+                one_policy["open_slots"] = dict(zip(("sports", "entertainment", "current_affairs"), parts))
             docs = load(args.date)
             doc_counts = {t: sum(1 for d in docs if d["topic"] == t) for t in ("sports", "entertainment", "current_affairs")}
-            pool, trace = candidates(docs, INITIAL_POLICY, repeat=0)
+            pool, trace = candidates(docs, one_policy, repeat=0)
             clue_counts = {t: len(pool.get((t, True), [])) + len(pool.get((t, False), [])) for t in ("sports", "entertainment", "current_affairs")}
             try:
-                grid, words = build(pool, plan(INITIAL_POLICY))
+                grid, words = build(pool, plan(one_policy))
             except ValueError as err:
                 raise ValueError(f"{err} | docs_per_topic={doc_counts} | approved_clues_per_topic={clue_counts}") from err
             puzzle = {
-                "puzzle_id": f"dev-{args.date}",
+                "puzzle_id": f"dev-{args.date}-d{args.difficulty}",
                 "news_date": args.date,
                 "grid": grid,
                 "words": words,

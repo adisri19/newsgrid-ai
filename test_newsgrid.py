@@ -9,11 +9,11 @@ from unittest.mock import patch
 
 from newsgrid.__main__ import verify
 from newsgrid.config import LIMIT, TOPICS
-from newsgrid.creator import INITIAL_POLICY, _clue_has_leak, _verify_candidate, distance
+from newsgrid.creator import INITIAL_POLICY, _clue_has_leak, _verify_candidate, distance, write_clues
 from newsgrid.game import packet, play, public
 from newsgrid.grid import placements
 from newsgrid.judge import judge_clues
-from newsgrid.learn import MAX_LESSONS, learn
+from newsgrid.learn import MAX_LESSONS, learn, nudge_numbers
 from newsgrid.llm import generate_json
 from newsgrid.news import (
     _has_field_value,
@@ -174,7 +174,7 @@ class Tests(unittest.TestCase):
         low["plays"][0]["words_solved"] = 2
         low["plays"][0]["attempts"] = [{"word": w["id"], "guess": "BAD"} for w in low["words"][:3]]
         mock_edit = {
-            "add": [{"text": "Avoid obscure inside clues", "evidence": "sports_fan solved 2/8"}],
+            "add": [{"text": "Avoid obscure inside clues", "direction": "easier", "evidence": "sports_fan solved 2/8"}],
             "remove_ids": [],
             "reason": "Sports fan missed 3 inside clues.",
         }
@@ -182,8 +182,128 @@ class Tests(unittest.TestCase):
             pol2, diff2 = learn(INITIAL_POLICY, low)
         self.assertEqual(sum(pol2["open_slots"].values()), sum(INITIAL_POLICY["open_slots"].values()) + 1)
         self.assertEqual(len(pol2["lessons"]), 1)
+        self.assertEqual(pol2["lessons"][0]["direction"], "easier")
         self.assertLessEqual(len(pol2["lessons"]), MAX_LESSONS)
         self.assertEqual(diff2["lessons_added"][0]["id"], "L1")
+
+    def test_difficulty_controller_ladder_and_directional_lessons(self):
+        self.assertEqual(INITIAL_POLICY["inside_difficulty"], 1)
+        pol = json.loads(json.dumps(INITIAL_POLICY))
+        high = json.loads(json.dumps(self.p))
+        for w in high["words"]:
+            w["level"] = "open"
+        high["plays"][0]["words_solved"] = 7
+        high["plays"][1]["words_solved"] = 6
+        high["plays"][2]["words_solved"] = 7
+
+        # Step harder strictly one step per round: open_slots (2 -> 1 -> 0) then inside_difficulty (1 -> 2 -> 3).
+        expected_steps = [
+            (1, 1),  # 2 -> 1 open slot, diff=1
+            (0, 1),  # 1 -> 0 open slots, diff=1
+            (0, 2),  # open=0, diff 1 -> 2
+            (0, 3),  # open=0, diff 2 -> 3
+            (0, 3),  # capped at open=0, diff=3
+        ]
+        for exp_open, exp_diff in expected_steps:
+            t, o, d, _, _ = nudge_numbers(pol, high)
+            self.assertEqual((sum(o.values()), d), (exp_open, exp_diff))
+            pol = dict(pol, topics=t, open_slots=o, inside_difficulty=d)
+
+        # Reverse direction when a persona scores < 5: lower inside_difficulty (3 -> 2 -> 1) then raise open_slots.
+        low = json.loads(json.dumps(self.p))
+        for w in low["words"]:
+            w["level"] = "inside"
+        low["plays"][0]["words_solved"] = 4
+        low["plays"][1]["words_solved"] = 5
+        low["plays"][2]["words_solved"] = 5
+        reverse_steps = [
+            (0, 2),  # diff 3 -> 2
+            (0, 1),  # diff 2 -> 1
+            (1, 1),  # diff=1, open 0 -> 1
+        ]
+        for exp_open, exp_diff in reverse_steps:
+            t, o, d, _, _ = nudge_numbers(pol, low)
+            self.assertEqual((sum(o.values()), d), (exp_open, exp_diff))
+            pol = dict(pol, topics=t, open_slots=o, inside_difficulty=d)
+
+        # In-range round never calls LLM and adds no lessons even if mocked.
+        with patch("newsgrid.learn.generate_json", side_effect=AssertionError("LLM must not be called in-band")):
+            pol_inband, diff_inband = learn(pol, self.p)
+        self.assertEqual(pol_inband["inside_difficulty"], pol["inside_difficulty"])
+        self.assertEqual(diff_inband["lessons_added"], [])
+
+        # Wrong-direction lesson is rejected, right-direction lesson is accepted.
+        wrong_dir = {
+            "add": [{"text": "Make clues harder", "direction": "harder", "evidence": "sports_fan solved 4/8"}],
+            "remove_ids": [],
+            "reason": "Mismatch direction",
+        }
+        with patch("newsgrid.learn.generate_json", return_value=wrong_dir):
+            pol_rej, diff_rej = learn(INITIAL_POLICY, low)
+        self.assertEqual(pol_rej["lessons"], [])
+        self.assertEqual(len(diff_rej["rejected_lessons"]), 1)
+
+        right_dir = {
+            "add": [{"text": "Describe subjects indirectly", "direction": "harder", "evidence": "sports_fan solved 7/8"}],
+            "remove_ids": [],
+            "reason": "Too easy",
+        }
+        with patch("newsgrid.learn.generate_json", return_value=right_dir):
+            pol_acc, diff_acc = learn(INITIAL_POLICY, high)
+        self.assertEqual(len(pol_acc["lessons"]), 1)
+        self.assertEqual(pol_acc["lessons"][0]["direction"], "harder")
+        self.assertEqual(len(diff_acc["lessons_added"]), 1)
+
+    def test_inside_difficulty_prompts(self):
+        cand = {
+            "answer": "ARSENAL",
+            "topic": "sports",
+            "level": "inside",
+            "supporting_sentence": "Arsenal won 3-1 at Emirates Stadium on December 4, 2026.",
+            "source": {
+                "title": "London club wins Premier League clash",
+                "url": "https://en.wikipedia.org/wiki/ArsenalTest",
+                "published_date": "2026-12-04",
+            },
+        }
+        seen_write_prompts = []
+        seen_judge_prompts = []
+
+        def fake_write(prompt, *args, **kwargs):
+            seen_write_prompts.append(prompt)
+            return {"clues": [{"answer": "ARSENAL", "source_url": cand["source"]["url"], "clue": "Red London side"}]}
+
+        def fake_judge(prompt, *args, **kwargs):
+            seen_judge_prompts.append(prompt)
+            return {
+                "judgments": [
+                    {
+                        "answer": "ARSENAL",
+                        "about_news_date": True,
+                        "event_dependent": True,
+                        "recognizable": True,
+                        "single_answer": True,
+                        "factual_support": True,
+                        "fair": True,
+                        "matches_difficulty": True,
+                        "fun": 4,
+                        "approved": True,
+                        "reason": "OK",
+                    }
+                ]
+            }
+
+        with patch("newsgrid.creator.generate_json", side_effect=fake_write), patch("newsgrid.judge.generate_json", side_effect=fake_judge):
+            for lvl in (1, 2, 3):
+                drafted = write_clues([cand], [], inside_difficulty=lvl)
+                judge_clues(drafted, news_date="2026-12-04", inside_difficulty=lvl)
+
+        self.assertIn("inside difficulty 1", seen_write_prompts[0])
+        self.assertIn("inside difficulty 2", seen_write_prompts[1])
+        self.assertIn("inside difficulty 3", seen_write_prompts[2])
+        self.assertIn("INSIDE_DIFFICULTY: 1", seen_judge_prompts[0])
+        self.assertIn("INSIDE_DIFFICULTY: 2", seen_judge_prompts[1])
+        self.assertIn("INSIDE_DIFFICULTY: 3", seen_judge_prompts[2])
 
     def test_reject_oman_yoon_grammy_sentences(self):
         oman_sent = "firstodidate = 5 February | firstodiyear = 2020 | firstodihome = Nepal | firstodiaway = Oman"

@@ -12,7 +12,14 @@ INITIAL_POLICY = {
     "version": 0,
     "topics": {"sports": 3, "entertainment": 3, "current_affairs": 2},
     "open_slots": {"sports": 1, "entertainment": 1, "current_affairs": 0},
+    "inside_difficulty": 1,
     "lessons": [],
+}
+
+INSIDE_DIFFICULTY_GUIDANCE = {
+    1: "inside difficulty 1 (Direct): Name the subject/entity clearly so anyone reading the dated text spots it directly.",
+    2: "inside difficulty 2 (Indirect): Describe the subject/entity indirectly (via role, title, country, or event context — do NOT name the key proper noun or subject directly), while keeping a unique answer.",
+    3: "inside difficulty 3 (Indirect + article detail): Describe the subject/entity indirectly (do NOT name the subject directly) AND require a specific detail from SUPPORT that is NOT in HEADLINE, so reading the dated text is essential.",
 }
 
 INITIAL = INITIAL_POLICY["open_slots"]
@@ -207,12 +214,19 @@ def _clue_has_leak(answer: str, clue: str) -> bool:
     return answer.lower() in re.sub(r"[^a-z]", "", clue.lower())
 
 
-def write_clues(candidates: list[dict], lessons: list[dict], repeat: int = 0) -> list[dict]:
-    """Write original, fun clues at 'open' and 'inside' levels, applying learned lessons."""
+def write_clues(
+    candidates: list[dict],
+    lessons: list[dict],
+    inside_difficulty: int = 1,
+    repeat: int = 0,
+) -> list[dict]:
+    """Write original, fun clues at 'open' and 'inside' levels, applying difficulty and lessons."""
     if not candidates:
         return []
+    diff = max(1, min(3, int(inside_difficulty)))
+    diff_rule = INSIDE_DIFFICULTY_GUIDANCE[diff]
     lesson_text = (
-        "\n".join(f"- {l['text']}" for l in lessons)
+        "\n".join(f"- [{l.get('direction', 'calibration')}] {l['text']}" for l in lessons)
         if lessons
         else "- Write crisp, fair, fun clues; never copy-paste blanked article sentences."
     )
@@ -226,8 +240,9 @@ def write_clues(candidates: list[dict], lessons: list[dict], repeat: int = 0) ->
         "Rules:\n"
         "1. NEVER include the answer word (even across word boundaries after removing spaces/punctuation) or '___' blanks.\n"
         "2. Every clue MUST depend on THAT DAY'S news event (who/what/where/outcome). NEVER write pure general-knowledge clues (e.g. 'state of a city') or synonym giveaways (e.g. 'concluding stage' for FINALS).\n"
-        "3. 'open' clues should be solvable by someone who read the HEADLINE; 'inside' clues should require a detail from SUPPORT that is NOT in HEADLINE.\n"
-        "4. Make clues witty, natural, and unambiguous.\n"
+        "3. For LEVEL=open: make the clue solvable from HEADLINE alone.\n"
+        f"4. For LEVEL=inside: {diff_rule}\n"
+        "5. Make clues witty, natural, and unambiguous.\n"
         f"Learned editorial lessons to follow:\n{lesson_text}\n\n"
         f"Candidates:\n{items_text}"
     )
@@ -257,7 +272,9 @@ def write_clues(candidates: list[dict], lessons: list[dict], repeat: int = 0) ->
 
 def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) -> tuple[dict, dict]:
     """Full creator pipeline: propose 40+, verify, write clues, judge, replace rejects."""
-    lessons = (policy or INITIAL_POLICY).get("lessons", [])
+    active_policy = policy or INITIAL_POLICY
+    lessons = active_policy.get("lessons", [])
+    inside_difficulty = max(1, min(3, int(active_policy.get("inside_difficulty", 1))))
     verified = propose_candidates(docs, repeat=repeat)
     if len(verified) < 16:
         raise ValueError(f"Too few verified candidates: {len(verified)}")
@@ -277,14 +294,19 @@ def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) ->
     reserve = [c for c in verified if (c["answer"], c["source"]["url"]) not in selected_keys]
 
     news_date = docs[0]["published_date"]
-    drafted = write_clues(selected, lessons, repeat=repeat)
-    approved, rejected = judge_clues(drafted, news_date=news_date, repeat=repeat)
+    drafted = write_clues(selected, lessons, inside_difficulty=inside_difficulty, repeat=repeat)
+    approved, rejected = judge_clues(drafted, news_date=news_date, inside_difficulty=inside_difficulty, repeat=repeat)
 
     # Replace rejected clues using reserve candidates.
     replacements_pool = reserve[:16]
     if replacements_pool:
-        redrafted = write_clues(replacements_pool, lessons, repeat=repeat + 100)
-        reapproved, rerejected = judge_clues(redrafted, news_date=news_date, repeat=repeat + 100)
+        redrafted = write_clues(replacements_pool, lessons, inside_difficulty=inside_difficulty, repeat=repeat + 100)
+        reapproved, rerejected = judge_clues(
+            redrafted,
+            news_date=news_date,
+            inside_difficulty=inside_difficulty,
+            repeat=repeat + 100,
+        )
         approved.extend(reapproved)
         rejected.extend(rerejected)
 
@@ -293,13 +315,14 @@ def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) ->
         # Prefer non-disaster entries first in grid search.
         pool[item["topic"], item["level"] == "open"].append(item)
 
-    # If a topic has fewer than 6 open clues, promote inside clues whose answer is in the headline.
+    # If a topic has fewer than 6 open clues, promote inside clues whose answer is in the headline,
+    # keeping genuine open clues prioritized ahead of promoted fallbacks.
     for t in TOPICS:
         if len(pool[t, True]) < 6:
             keep_inside = []
             for item in pool[t, False]:
                 if len(pool[t, True]) < 6 and re.search(rf"\b{item['answer'].lower()}\b", item["source"]["title"].lower()):
-                    promoted = dict(item, level="open")
+                    promoted = dict(item, level="open", _promoted=True)
                     pool[t, True].append(promoted)
                 else:
                     keep_inside.append(item)
@@ -308,13 +331,17 @@ def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) ->
     for k in pool:
         pool[k].sort(
             key=lambda x: (
+                bool(x.get("_promoted", False)),
                 x.get("is_disaster", False),
+                -int(x.get("judge", {}).get("matches_difficulty", True)),
                 -int(x.get("judge", {}).get("event_dependent", True)),
                 -int(x.get("judge", {}).get("recognizable", True)),
                 -x.get("judge", {}).get("fun", 3),
                 -x.get("avg_daily_views", 0.0),
             )
         )
+        for x in pool[k]:
+            x.pop("_promoted", None)
 
     trace = {
         "verified_candidates": len(verified),

@@ -1,0 +1,428 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#P#######",
+    "FOX###M##",
+    "#L##LEAKS",
+    "#I#C##D#M",
+    "#CONNOR#D",
+    "#E#X##I#E",
+    "####WODI#",
+    "#########",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "POLICE",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+      "is_disaster": true,
+      "avg_daily_views": 29750.5,
+      "source": {
+        "title": "Violent clashes erupt during protests against Israeli government",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Target of rocks and pyrotechnics, with 43 members injured during the Tel Aviv unrest.",
+      "judge": {
+        "answer": "POLICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good, relevant clue."
+      },
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "FOX",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 19 — Magical Explorer — 13 — White Fox — Kazuki Ohashi — Magical Explorer: Eroge no Yūjin Chara ni Tensei Shita kedo, Game Chishiki Tsukatte Jiyū ni Ikiru",
+      "is_disaster": false,
+      "avg_daily_views": 486.6,
+      "source": {
+        "title": "Magical Explorer anime series completes its season",
+        "url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "published_date": "2026-12-19"
+      },
+      "clue": "White studio that produced the Magical Explorer anime.",
+      "judge": {
+        "answer": "FOX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue."
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "MADRID",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 19 — 32nd Forqué Awards — EGEDA — Madrid, Spain",
+      "is_disaster": false,
+      "avg_daily_views": 2143.7,
+      "source": {
+        "title": "Madrid hosts the 32nd annual Forqué Awards",
+        "url": "https://en.wikipedia.org/wiki/Madrid",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Spanish capital currently hosting the 32nd annual Forqué Awards.",
+      "judge": {
+        "answer": "MADRID",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue."
+      },
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "LEAKS",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Conservative leader Kemi Badenoch calls for an inquiry into the leaks.",
+      "is_disaster": false,
+      "avg_daily_views": 11753.1,
+      "source": {
+        "title": "Burnham demands end to briefings against King Charles",
+        "url": "https://en.wikipedia.org/wiki/Charles_III",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Kemi Badenoch wants an inquiry into these damaging bits of information.",
+      "judge": {
+        "answer": "LEAKS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Direct and accurate."
+      },
+      "row": 3,
+      "col": 5,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "SMDE",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
+      "is_disaster": false,
+      "avg_daily_views": 164.6,
+      "source": {
+        "title": "Vertex Force anime series finishes its run",
+        "url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "published_date": "2026-12-19"
+      },
+      "clue": "The animation studio responsible for the 12-episode run of Vertex Force.",
+      "judge": {
+        "answer": "SMDE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Extremely niche studio name."
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "CNX",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
+      "is_disaster": false,
+      "avg_daily_views": 32.8,
+      "source": {
+        "title": "Heavy snowfall forces cancellation of ski event",
+        "url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Abbreviated status for the event now pushed to February.",
+      "judge": {
+        "answer": "CNX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard abbreviation clue."
+      },
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "CONNOR",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+      "is_disaster": false,
+      "avg_daily_views": 1626.3,
+      "source": {
+        "title": "Connor McDavid reaches milestone 1,300th NHL career point",
+        "url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Oilers star who recently reached a milestone 1,300th career point.",
+      "judge": {
+        "answer": "CONNOR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good sports clue."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "WODI",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+      "is_disaster": false,
+      "avg_daily_views": 1853.4,
+      "source": {
+        "title": "South Africa secures dominant cricket victory in Cape Town",
+        "url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Format of the 1579 international match won by South Africa in Newlands.",
+      "judge": {
+        "answer": "WODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue."
+      },
+      "row": 7,
+      "col": 5,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "CNX"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "WODI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "LEAKS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "7A",
+          "guess": "CONNOR"
+        },
+        {
+          "word": "2A",
+          "guess": "JOC"
+        },
+        {
+          "word": "5D",
+          "guess": "SUNS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "FOX"
+        },
+        {
+          "word": "3D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "5D",
+          "guess": "SMDE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "4A",
+          "guess": "LEAKS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "1D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "7A",
+          "guess": "CONNOR"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "7A",
+          "guess": "CONNOR"
+        },
+        {
+          "word": "4A",
+          "guess": "LEAKS"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "STUD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

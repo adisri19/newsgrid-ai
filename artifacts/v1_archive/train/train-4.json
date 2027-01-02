@@ -1,0 +1,420 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#IDF#N###",
+    "#S###H###",
+    "#L#MOLE##",
+    "#A#A#####",
+    "#MCGURK##",
+    "#I#E#U###",
+    "#C###T###",
+    "####BOX##",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "IDF",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+      "is_disaster": false,
+      "avg_daily_views": 30423.2,
+      "source": {
+        "title": "Netanyahu Confirms Ordering Strike Against Iran",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Military force whose soldiers Lieberman claimed would be endangered by the strike.",
+      "judge": {
+        "answer": "IDF",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 1,
+      "col": 2,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "ISLAMIC",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria",
+      "is_disaster": false,
+      "avg_daily_views": 98.0,
+      "source": {
+        "title": "Niger and Nigeria Address Regional Security Crisis",
+        "url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Type of extremism cited in reports regarding security crises in Northern Nigeria.",
+      "judge": {
+        "answer": "ISLAMIC",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "NHL",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "On December 22, 2026, Winnipeg Jets forward Mark Scheifele played his 1,000th NHL game, becoming the 432nd player to reach the mark.",
+      "is_disaster": false,
+      "avg_daily_views": 240.1,
+      "source": {
+        "title": "Mark Scheifele Plays 1,000th NHL Career Game",
+        "url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "published_date": "2026-12-22"
+      },
+      "clue": "League where Mark Scheifele reached his 1,000th career game milestone.",
+      "judge": {
+        "answer": "NHL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      "row": 1,
+      "col": 6,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "MOLE",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "22 December — The Secret Diary of Adrian Mole, Aged 13¾ — BBC One The series is set to broadcast as part of the BBC One 2026 Christmas schedule with the first two episodes broadcast back-to-back on 22 December 2026.",
+      "is_disaster": false,
+      "avg_daily_views": 136.4,
+      "source": {
+        "title": "Adrian Mole Diary Adaptation Airs on BBC",
+        "url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Adrian, whose teenage diary entries hit BBC screens this December.",
+      "judge": {
+        "answer": "MOLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      "row": 3,
+      "col": 4,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "MAGE",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 22 — The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life — 12 — P.A. Works — Shū Honma — Tsuihō Sareta Cheat Fuyo Majutsushi wa Kimamana Second Life o Ōka Suru",
+      "is_disaster": false,
+      "avg_daily_views": 1435.5,
+      "source": {
+        "title": "Laid-Off Cheat-Granting Mage Anime Season Concludes",
+        "url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Fantasy anime protagonist who just finished his second lease on life.",
+      "judge": {
+        "answer": "MAGE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 4,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "MCGURK",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "On 22 December, 2026, during a BBL match against the Sydney Sixers, McGurk hit his maiden T20 century, scoring 136 runs off 50 balls, including scoring his century off just 32 balls, giving him the record for the fastest century in BBL history.",
+      "is_disaster": false,
+      "avg_daily_views": 334.3,
+      "source": {
+        "title": "Jake Fraser-McGurk Stars in Renegades Cricket Victory",
+        "url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
+      "judge": {
+        "answer": "MCGURK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 4,
+        "approved": true,
+        "reason": "Good sports clue."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "RUTO",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+      "is_disaster": false,
+      "avg_daily_views": 2850.4,
+      "source": {
+        "title": "Kenya President Ruto Signs Stricter Anti-Doping Law",
+        "url": "https://en.wikipedia.org/wiki/Kenya",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Kenyan leader who recently tightened rules regarding performance-enhancing substances for athletes.",
+      "judge": {
+        "answer": "RUTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 5,
+      "col": 6,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "BOX",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.",
+      "is_disaster": false,
+      "avg_daily_views": 3508.3,
+      "source": {
+        "title": "North American Box Office Revenue Surpasses Milestone",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Office revenue metric that just hit a $10 billion milestone for the first time since 2019.",
+      "judge": {
+        "answer": "BOX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "id": "6A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NHL"
+        },
+        {
+          "word": "4A",
+          "guess": "MCGURK"
+        },
+        {
+          "word": "5D",
+          "guess": "RUTO"
+        },
+        {
+          "word": "3A",
+          "guess": "MOLE"
+        },
+        {
+          "word": "6A",
+          "guess": "BOO"
+        },
+        {
+          "word": "3D",
+          "guess": "MAGI"
+        },
+        {
+          "word": "1A",
+          "guess": "IDF"
+        },
+        {
+          "word": "6A",
+          "guess": "BOO"
+        },
+        {
+          "word": "3D",
+          "guess": "MAGE"
+        },
+        {
+          "word": "6A",
+          "guess": "BOX"
+        },
+        {
+          "word": "1D",
+          "guess": "ISLAMIC"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NHL"
+        },
+        {
+          "word": "3A",
+          "guess": "MOLE"
+        },
+        {
+          "word": "6A",
+          "guess": "BOX"
+        },
+        {
+          "word": "3D",
+          "guess": "MARE"
+        },
+        {
+          "word": "4A",
+          "guess": "FRASER"
+        },
+        {
+          "word": "5D",
+          "guess": "RUTO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "MAGE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "IDF"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "ISLAMIC"
+        },
+        {
+          "word": "4A",
+          "guess": "MCGURK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "IDF"
+        },
+        {
+          "word": "2D",
+          "guess": "NHL"
+        },
+        {
+          "word": "3A",
+          "guess": "MOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "RUTO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "BOX"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "MAGE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "ISLAMIC"
+        },
+        {
+          "word": "4A",
+          "guess": "MCGURK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

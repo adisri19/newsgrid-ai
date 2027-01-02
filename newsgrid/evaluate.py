@@ -91,6 +91,7 @@ def run_evaluation(
             "version": final_policy.get("version", 0),
             "topics": dict(final_policy["topics"]),
             "open_slots": dict(final_policy["open_slots"]),
+            "inside_difficulty": final_policy.get("inside_difficulty", 1),
             "lessons": [],
         }
 

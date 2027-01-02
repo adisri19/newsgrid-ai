@@ -1,0 +1,392 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-23",
+  "grid": [
+    "JEWEL####",
+    "#B###H###",
+    "WODI#U###",
+    "#L###L###",
+    "TAKEKURA#",
+    "O#####O##",
+    "K#####V##",
+    "Y#MISSION",
+    "O#####O##"
+  ],
+  "words": [
+    {
+      "answer": "JEWEL",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+      "is_disaster": false,
+      "avg_daily_views": 425.7,
+      "source": {
+        "title": "Ara and Hiro Iijima Compete in JTO Tag Match",
+        "url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown.",
+      "judge": {
+        "answer": "JEWEL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid sports clue."
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "EBOLA",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+      "is_disaster": false,
+      "avg_daily_views": 2854.6,
+      "source": {
+        "title": "Kenya Declares Country Ebola-Free After Outbreak",
+        "url": "https://en.wikipedia.org/wiki/Kenya",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Virus that Kenya was officially cleared of after forty-two days without new infections.",
+      "judge": {
+        "answer": "EBOLA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "HULU",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "The season premiered on Disney+ and Hulu on December 23, 2026.",
+      "is_disaster": false,
+      "avg_daily_views": 346.8,
+      "source": {
+        "title": "Disney Twisted-Wonderland Animation Season Two Airs",
+        "url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Streaming platform that aired the second season of Twisted-Wonderland.",
+      "judge": {
+        "answer": "HULU",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid entertainment clue."
+      },
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "WODI",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "WODI 1585 — 23 December — Bay Oval, Mount Maunganui — by 5 wickets",
+      "is_disaster": false,
+      "avg_daily_views": 86.1,
+      "source": {
+        "title": "WODI Match Concludes with Five Wicket Victory",
+        "url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Format of the cricket match at Bay Oval that ended in a five-wicket victory.",
+      "judge": {
+        "answer": "WODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid sports clue."
+      },
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "TAKEKURA",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "December 23 — Ryuya Takekura — JTO Final Show of the Year",
+      "is_disaster": false,
+      "avg_daily_views": 1.4,
+      "source": {
+        "title": "Ryuya Takekura Appears at JTO Final Show",
+        "url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Wrestler who made a surprise appearance at the final JTO event of the year.",
+      "judge": {
+        "answer": "TAKEKURA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue for a sports event on the news date."
+      },
+      "row": 5,
+      "col": 1,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "TOKYO",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "December 23 – A commuter train derails on the Keisei Oshiage Line in Tokyo, injuring five people.",
+      "is_disaster": false,
+      "avg_daily_views": 18.6,
+      "source": {
+        "title": "Commuter Train Derails on Tokyo Oshiage Line",
+        "url": "https://en.wikipedia.org/wiki/Keisei_Oshiage_Line",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Capital city where five people were injured in a commuter rail derailment.",
+      "judge": {
+        "answer": "TOKYO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      "row": 5,
+      "col": 1,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "ROVIO",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "Rovio Entertainment The Angry Birds Movie 3 premiered at the Paramount Pictures studio lot in Los Angeles on December 10, 2026, and was released in the United States on December 23, 2026, by Paramount Pictures.",
+      "is_disaster": false,
+      "avg_daily_views": 5689.3,
+      "source": {
+        "title": "Paramount Pictures Announces New Angry Birds Film",
+        "url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Entertainment company behind the third Angry Birds film released by Paramount.",
+      "judge": {
+        "answer": "ROVIO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid entertainment clue."
+      },
+      "row": 5,
+      "col": 7,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "MISSION",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+      "is_disaster": false,
+      "avg_daily_views": 462.2,
+      "source": {
+        "title": "Man with a Mission Releases The Circus",
+        "url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Band that released The Circus in late December.",
+      "judge": {
+        "answer": "MISSION",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid entertainment clue."
+      },
+      "row": 8,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JEWEL"
+        },
+        {
+          "word": "2D",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "WODI"
+        },
+        {
+          "word": "5D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "5A",
+          "guess": "TAKEKURA"
+        },
+        {
+          "word": "3D",
+          "guess": "HULU"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "ROVIO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "HULU"
+        },
+        {
+          "word": "2D",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "WODI"
+        },
+        {
+          "word": "7A",
+          "guess": "MANWITH"
+        },
+        {
+          "word": "5D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "5A",
+          "guess": "TAKEKURA"
+        },
+        {
+          "word": "6D",
+          "guess": "ROVIO"
+        },
+        {
+          "word": "7A",
+          "guess": "MANWITH"
+        },
+        {
+          "word": "1A",
+          "guess": "RENEE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "5D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "5A",
+          "guess": "TAKEKURA"
+        },
+        {
+          "word": "4A",
+          "guess": "WODI"
+        },
+        {
+          "word": "3D",
+          "guess": "HULU"
+        },
+        {
+          "word": "1A",
+          "guess": "RENAN"
+        },
+        {
+          "word": "7A",
+          "guess": "MISSION"
+        },
+        {
+          "word": "1A",
+          "guess": "REINA"
+        },
+        {
+          "word": "6D",
+          "guess": "ROVIO"
+        },
+        {
+          "word": "1A",
+          "guess": "RENNA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "key": "976fe156ecb70fbe14c156eed675282c490f333d5f4572324434e5b6297d1259",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "LISTED",
+    "reason": "The clue asks for the status of the twenty songs in Doja Cat's new release, and 'LISTED' fits the 6-letter pattern L..... and the context of a tracklist."
+  },
+  "usage": {
+    "promptTokenCount": 1156,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1226,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1156
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "926d9ab8f96d278115b9d54cb353afcd74d2023c024bff066460022de12bda4a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "LEAKED",
+    "reason": "The reading material explicitly states that the twenty songs in Doja Cat's Girljunk Mixtape are leaked and unreleased."
+  },
+  "usage": {
+    "promptTokenCount": 871,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 927,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 871
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

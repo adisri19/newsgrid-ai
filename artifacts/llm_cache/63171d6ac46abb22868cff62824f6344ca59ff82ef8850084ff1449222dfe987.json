@@ -1,0 +1,22 @@
+{
+  "key": "63171d6ac46abb22868cff62824f6344ca59ff82ef8850084ff1449222dfe987",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "BATTLE",
+    "reason": "The reading material mentions Mahiro Kiryu wins inaugural championship battle royal on December 26, which fits the 6-letter pattern ...T.. and the context of a multi-woman contest."
+  },
+  "usage": {
+    "promptTokenCount": 787,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 856,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 787
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "3d8bce7776282d2952080aca2e4e2b5f96926966c94f87268e1d0df39746ace0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "PEDRO",
+    "reason": "The reading material explicitly states 'João Pedro Leads Chelsea to Victory', and the pattern for 5D is 5 letters ending in O."
+  },
+  "usage": {
+    "promptTokenCount": 1002,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1059,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1002
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

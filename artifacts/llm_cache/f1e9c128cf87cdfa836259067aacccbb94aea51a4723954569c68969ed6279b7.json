@@ -1,0 +1,22 @@
+{
+  "key": "f1e9c128cf87cdfa836259067aacccbb94aea51a4723954569c68969ed6279b7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7D",
+    "guess": "SAN",
+    "reason": "The reading material explicitly mentions a mass shooting at a gurdwara in San Joaquin County, California."
+  },
+  "usage": {
+    "promptTokenCount": 1401,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1449,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1401
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

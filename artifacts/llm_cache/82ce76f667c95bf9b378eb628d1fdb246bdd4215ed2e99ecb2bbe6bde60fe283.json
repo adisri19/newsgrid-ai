@@ -1,0 +1,22 @@
+{
+  "key": "82ce76f667c95bf9b378eb628d1fdb246bdd4215ed2e99ecb2bbe6bde60fe283",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material mentions 'João Pedro Leads Chelsea to Victory' in a 3-1 away game, and the pattern for 3D is 5 letters ending in O."
+  },
+  "usage": {
+    "promptTokenCount": 1205,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1270,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1205
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

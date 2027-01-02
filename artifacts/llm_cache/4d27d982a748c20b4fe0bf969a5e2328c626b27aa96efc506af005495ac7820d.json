@@ -1,0 +1,22 @@
+{
+  "key": "4d27d982a748c20b4fe0bf969a5e2328c626b27aa96efc506af005495ac7820d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "HOLESHAS",
+    "reason": "The anime title 'Even the Student Council Has Its Holes' fits the 8-letter pattern for 4D."
+  },
+  "usage": {
+    "promptTokenCount": 845,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 900,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 845
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

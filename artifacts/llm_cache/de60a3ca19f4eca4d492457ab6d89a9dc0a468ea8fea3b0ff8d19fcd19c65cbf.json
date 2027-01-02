@@ -1,0 +1,22 @@
+{
+  "key": "de60a3ca19f4eca4d492457ab6d89a9dc0a468ea8fea3b0ff8d19fcd19c65cbf",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "PALETTEEE",
+    "reason": "The reading material confirms that the anime 'Horror Collector' aired its 12th episode today and is produced by Studio Palette. The pattern ..L.E.... fits PALETTEEE."
+  },
+  "usage": {
+    "promptTokenCount": 854,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 923,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 854
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

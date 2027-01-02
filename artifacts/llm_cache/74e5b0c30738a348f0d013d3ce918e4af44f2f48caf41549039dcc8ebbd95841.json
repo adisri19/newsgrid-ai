@@ -1,0 +1,22 @@
+{
+  "key": "74e5b0c30738a348f0d013d3ce918e4af44f2f48caf41549039dcc8ebbd95841",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "ANWAR",
+    "reason": "The reading material explicitly states that Barisan Nasional ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet."
+  },
+  "usage": {
+    "promptTokenCount": 1370,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1421,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1370
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

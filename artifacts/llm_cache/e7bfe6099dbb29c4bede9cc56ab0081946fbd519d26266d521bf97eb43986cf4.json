@@ -1,0 +1,22 @@
+{
+  "key": "e7bfe6099dbb29c4bede9cc56ab0081946fbd519d26266d521bf97eb43986cf4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "PASSIONE",
+    "reason": "The reading material explicitly states that the anime 'Even the Student Council Has Its Holes' is produced by Studio Passione."
+  },
+  "usage": {
+    "promptTokenCount": 775,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 828,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

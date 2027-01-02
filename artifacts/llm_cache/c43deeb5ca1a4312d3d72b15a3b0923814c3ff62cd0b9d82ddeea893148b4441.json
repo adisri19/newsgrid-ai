@@ -1,0 +1,22 @@
+{
+  "key": "c43deeb5ca1a4312d3d72b15a3b0923814c3ff62cd0b9d82ddeea893148b4441",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "CHIEFS",
+    "reason": "The headline '49ers and Chiefs Face Off in Super Bowl Rematch' confirms the Kansas City team is the Chiefs, which fits the 6-letter pattern ...E.. (C-H-I-E-F-S)."
+  },
+  "usage": {
+    "promptTokenCount": 1292,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 1371,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1292
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

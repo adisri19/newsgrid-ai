@@ -1,0 +1,22 @@
+{
+  "key": "13157f9d06b92b44d19620598272d127818b6c1fc224d3de440dfcd7e466cbc8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "SONGS",
+    "reason": "The reading material explicitly states that the Doja Cat Girljunk Mixtape features 20 songs."
+  },
+  "usage": {
+    "promptTokenCount": 927,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 977,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 927
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

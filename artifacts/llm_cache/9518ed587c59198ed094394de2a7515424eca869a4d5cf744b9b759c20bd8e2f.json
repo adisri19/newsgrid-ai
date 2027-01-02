@@ -1,0 +1,22 @@
+{
+  "key": "9518ed587c59198ed094394de2a7515424eca869a4d5cf744b9b759c20bd8e2f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "PANTHERS",
+    "reason": "The Florida Panthers are the NHL team previously coached by Gerard Gallant, who was recently named interim coach of the Maple Leafs."
+  },
+  "usage": {
+    "promptTokenCount": 1175,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1229,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1175
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

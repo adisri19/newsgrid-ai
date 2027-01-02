@@ -1,0 +1,22 @@
+{
+  "key": "bd66b0b7678e156b9a837dd5dd6f45444c63c1084d63bd0f223f0cef3550dc3e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material mentions 'João Pedro Leads Chelsea to Victory' in a 3-1 away match, fitting the pattern and clue."
+  },
+  "usage": {
+    "promptTokenCount": 926,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 982,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 926
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

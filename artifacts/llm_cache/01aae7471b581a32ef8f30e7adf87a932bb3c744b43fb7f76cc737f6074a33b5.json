@@ -1,0 +1,22 @@
+{
+  "key": "01aae7471b581a32ef8f30e7adf87a932bb3c744b43fb7f76cc737f6074a33b5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ASAHI",
+    "reason": "The anime 'Full Clearing Another World' (a goddess-themed isekai) aired its final episode on Asahi, which fits the pattern .S... and the context of Japanese anime broadcasting."
+  },
+  "usage": {
+    "promptTokenCount": 782,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 852,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 782
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

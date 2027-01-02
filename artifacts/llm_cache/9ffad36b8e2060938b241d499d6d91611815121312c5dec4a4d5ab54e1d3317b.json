@@ -1,0 +1,22 @@
+{
+  "key": "9ffad36b8e2060938b241d499d6d91611815121312c5dec4a4d5ab54e1d3317b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "ILAM",
+    "reason": "The article mentions strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan. Ilam fits the 4-letter pattern ..A. (I-L-A-M)."
+  },
+  "usage": {
+    "promptTokenCount": 1223,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 1294,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1223
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

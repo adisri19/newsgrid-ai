@@ -1,0 +1,412 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#########",
+    "####T####",
+    "#ANWAR##P",
+    "####L###E",
+    "#CHIEFS#D",
+    "A#O#####R",
+    "X#TORONTO",
+    "I#E######",
+    "SILVER###"
+  ],
+  "words": [
+    {
+      "answer": "TALE",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "27 December — A Tale of Two Cities It premiered on 6 September 2026 on MGM+, and will premiere on 27 December 2026 on BBC One.",
+      "is_disaster": false,
+      "avg_daily_views": 765.3,
+      "source": {
+        "title": "A Tale of Two Cities Adaptation Premieres",
+        "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Dickens adaptation that makes its BBC One debut today.",
+      "judge": {
+        "answer": "TALE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good entertainment clue."
+      },
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "ANWAR",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
+      "is_disaster": false,
+      "avg_daily_views": 5496.0,
+      "source": {
+        "title": "Barisan Nasional Ministers Remain in Malaysian Cabinet",
+        "url": "https://en.wikipedia.org/wiki/Malaysia",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Malaysian Prime Minister whose cabinet remains intact following a royal directive.",
+      "judge": {
+        "answer": "ANWAR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable inside clue."
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "across",
+      "id": "2A"
+    },
+    {
+      "answer": "PEDRO",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "João Pedro — Chelsea — 3–1 (A) — 27 December 2026",
+      "is_disaster": false,
+      "avg_daily_views": 941.9,
+      "source": {
+        "title": "João Pedro Leads Chelsea to Victory",
+        "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "published_date": "2026-12-27"
+      },
+      "clue": "First name of the player who led his team to a 3-1 away victory.",
+      "judge": {
+        "answer": "PEDRO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable inside clue."
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "CHIEFS",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "San Francisco 49ers — Kansas City Chiefs — CBS — Paramount+ — 34.2 — Late DH — Super Bowl LIV and Super Bowl LVIII rematch",
+      "is_disaster": false,
+      "avg_daily_views": 1655.9,
+      "source": {
+        "title": "49ers and Chiefs Face Off in Super Bowl Rematch",
+        "url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Kansas City squad prepping for a Super Bowl LIV and LVIII repeat matchup against San Francisco.",
+      "judge": {
+        "answer": "CHIEFS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid sports clue."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "HOTEL",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 27 — Hotel Inhumans (season 2) — 13 — Tetsurō Amino",
+      "is_disaster": false,
+      "avg_daily_views": 101.9,
+      "source": {
+        "title": "Hotel Inhumans Season Two Airs New Episode",
+        "url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Establishment housing Inhumans in the show that aired its thirteenth episode on December 27.",
+      "judge": {
+        "answer": "HOTEL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good entertainment-based clue."
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "AXIS",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "14–27 December – A series of cyberattacks and security incidents affects at least nine Indian banks, including Axis Bank, Bank of Maharashtra, and Kotak Mahindra Bank, leading six lenders to temporarily suspend digital banking services and resulting in ₹92.54 crore in unauthorized transfers.",
+      "is_disaster": false,
+      "avg_daily_views": 341.3,
+      "source": {
+        "title": "Cyberattacks Target Multiple Major Indian Banks",
+        "url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Major Indian bank affected by recent cyberattacks and security breaches.",
+      "judge": {
+        "answer": "AXIS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable inside clue."
+      },
+      "row": 6,
+      "col": 1,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "TORONTO",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Hiller was fired on December 27, 2026, just three months into his first season with Toronto, after the Maple Leafs began the season 12–21–7.",
+      "is_disaster": false,
+      "avg_daily_views": 1143.8,
+      "source": {
+        "title": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+        "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "published_date": "2026-12-27"
+      },
+      "clue": "City where the hockey team fired their coach after a dismal 12-21-7 start.",
+      "judge": {
+        "answer": "TORONTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable inside clue."
+      },
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "SILVER",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 27 — Mission: Yozakura Family (season 2, part 2) — 12 — Silver Link — Yozakura-san Chi no Daisakusen",
+      "is_disaster": false,
+      "avg_daily_views": 347.0,
+      "source": {
+        "title": "Mission Yozakura Family Season Two Continues Airing",
+        "url": "https://en.wikipedia.org/wiki/Mission:_Yozakura_Family",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Link in the name of the studio animating the Yozakura Family series.",
+      "judge": {
+        "answer": "SILVER",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable inside clue."
+      },
+      "row": 9,
+      "col": 1,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "7A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "TALE"
+        },
+        {
+          "word": "3D",
+          "guess": "JOAOO"
+        },
+        {
+          "word": "2A",
+          "guess": "ANWAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "HOTEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "ICIC"
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "ICIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TALE"
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "4A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "5D",
+          "guess": "HOTEL"
+        },
+        {
+          "word": "7A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "3D",
+          "guess": "JOAOO"
+        },
+        {
+          "word": "2A",
+          "guess": "ANWAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "ICIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TALE"
+        },
+        {
+          "word": "2A",
+          "guess": "ANWAR"
+        },
+        {
+          "word": "4A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "5D",
+          "guess": "HOTEL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "AXIS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "SILVER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

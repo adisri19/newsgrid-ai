@@ -1,0 +1,22 @@
+{
+  "key": "4a2b9c49229997b4f546d14138167add541ce5fdfa1d0acb03ae66f68e2d5225",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material mentions 'João Pedro Leads Chelsea to Victory', and the clue asks for the first name of the player who led his team to a 3-1 away victory, which matches the pattern ....O."
+  },
+  "usage": {
+    "promptTokenCount": 1128,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1200,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1128
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

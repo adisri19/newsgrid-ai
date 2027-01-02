@@ -1,0 +1,137 @@
+{
+  "key": "b60fccf1c56b65ec94accae3102879017b2a2aede1cfb57cf4965c2ee47f6ef7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "49ers and Chiefs Face Off in Super Bowl Rematch"
+      },
+      {
+        "idx": 1,
+        "headline": "Maple Leafs Fire Hiller and Name Gallant Interim Coach"
+      },
+      {
+        "idx": 2,
+        "headline": "João Pedro Leads Chelsea to Victory"
+      },
+      {
+        "idx": 3,
+        "headline": "Cricket Match Concludes With Seventeen Run Victory"
+      },
+      {
+        "idx": 4,
+        "headline": "Melbourne Renegades Defeat Sydney Thunder in Cricket Match"
+      },
+      {
+        "idx": 5,
+        "headline": "A Tale of Two Cities Adaptation Premieres"
+      },
+      {
+        "idx": 6,
+        "headline": "Space Mercenary Anime Series Airs Thirteenth Episode"
+      },
+      {
+        "idx": 7,
+        "headline": "Agatha Christie's Tommy and Tuppence Series Debuts"
+      },
+      {
+        "idx": 8,
+        "headline": "Full Clearing Another World Anime Airs Final Episode"
+      },
+      {
+        "idx": 9,
+        "headline": "Blue Box Season Two Concludes Its Run"
+      },
+      {
+        "idx": 10,
+        "headline": "Mission Yozakura Family Season Two Continues Airing"
+      },
+      {
+        "idx": 11,
+        "headline": "Spirit Circle Anime Series Airs Eighteenth Episode"
+      },
+      {
+        "idx": 12,
+        "headline": "Ace of Diamond Act II Season Two Continues"
+      },
+      {
+        "idx": 13,
+        "headline": "Hotel Inhumans Season Two Airs New Episode"
+      },
+      {
+        "idx": 14,
+        "headline": "Maldives Reverses Holiday Restrictions at Tourist Resorts"
+      },
+      {
+        "idx": 15,
+        "headline": "Lancang Mekong Cooperation Leaders Meet in China"
+      },
+      {
+        "idx": 16,
+        "headline": "Serbians Vote in Presidential Election Between Three Candidates"
+      },
+      {
+        "idx": 17,
+        "headline": "Barisan Nasional Ministers Remain in Malaysian Cabinet"
+      },
+      {
+        "idx": 18,
+        "headline": "Haiti Approves Presidential Candidates for Upcoming Election"
+      },
+      {
+        "idx": 19,
+        "headline": "Bangladesh Authorities Plan to Arrest Sheikh Hasina"
+      },
+      {
+        "idx": 20,
+        "headline": "Mass Shooting at California Gurdwara Leaves One Dead"
+      },
+      {
+        "idx": 21,
+        "headline": "Radomir Saičić Wins Serbian Presidential Election in Landslide"
+      },
+      {
+        "idx": 22,
+        "headline": "Cyberattacks Target Multiple Major Indian Banks"
+      },
+      {
+        "idx": 23,
+        "headline": "Seventy First Arima Kinen Horse Race Held"
+      },
+      {
+        "idx": 24,
+        "headline": "Suspect Arrested After California Gurdwara Shooting"
+      },
+      {
+        "idx": 25,
+        "headline": "Miyazaki Gubernatorial Election Held in Japan"
+      },
+      {
+        "idx": 26,
+        "headline": "Deadly Attack and Abductions Reported in Nigeria"
+      },
+      {
+        "idx": 27,
+        "headline": "Sudan Declares Ethiopia an Aggressor State"
+      },
+      {
+        "idx": 28,
+        "headline": "Ballistic Missile Strike Kills Eighteen Near Taiz"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1392,
+    "candidatesTokenCount": 910,
+    "totalTokenCount": 2302,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1392
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

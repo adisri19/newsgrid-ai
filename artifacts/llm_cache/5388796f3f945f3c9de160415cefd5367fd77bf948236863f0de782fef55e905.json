@@ -1,0 +1,22 @@
+{
+  "key": "5388796f3f945f3c9de160415cefd5367fd77bf948236863f0de782fef55e905",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "HOTEL",
+    "reason": "The reading material explicitly mentions 'Hotel Inhumans (season 2) — 13 — Tetsurō Amino' airing its thirteenth episode on December 27, which matches the clue description and the pattern H...L."
+  },
+  "usage": {
+    "promptTokenCount": 1051,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 1126,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1051
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

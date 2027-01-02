@@ -1,0 +1,22 @@
+{
+  "key": "ba3243dc5c62c1bce1779c7e7c1a2a4c3628102629ff0db1ed79a19cf4047c99",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material explicitly states that Joao Pedro led Chelsea to a 3-1 away victory, and the pattern matches the first name."
+  },
+  "usage": {
+    "promptTokenCount": 814,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 870,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 814
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

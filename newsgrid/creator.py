@@ -83,8 +83,9 @@ def _select_docs_for_topic(docs: list[dict], topic: str) -> list[dict]:
     non_disaster = [d for d in topic_docs if not d.get("is_disaster")]
     if len(non_disaster) >= 4:
         return non_disaster[:12]
-    # Keep at most 1 disaster doc as fallback only if non-disaster coverage is thin.
-    disaster = [d for d in topic_docs if d.get("is_disaster")][:1]
+    # Keep at most 1 disaster doc unless non-disaster has < 2 entries so >= 3 URLs remain reachable.
+    needed_disaster = max(1, 3 - len(non_disaster))
+    disaster = [d for d in topic_docs if d.get("is_disaster")][:needed_disaster]
     return (non_disaster + disaster)[:12]
 
 
@@ -197,6 +198,39 @@ def propose_candidates(docs: list[dict], repeat: int = 0) -> list[dict]:
                 if v and v["level"] == "open" and (v["answer"], v["source"]["url"]) not in seen_pairs:
                     seen_pairs.add((v["answer"], v["source"]["url"]))
                     topic_verified.append(v)
+
+        # If fewer than 3 distinct source URLs are covered, extract from uncovered docs and
+        # prepend them so single-URL dominance does not exhaust distinct-URL grid constraints.
+        covered_urls = {v["source"]["url"] for v in topic_verified}
+        if len(covered_urls) < 3:
+            uncovered_docs = [d for d in chosen_docs if d["url"] not in covered_urls]
+            if uncovered_docs:
+                supp_blocks = [
+                    f"URL: {d['url']}\nTOPIC: {d['topic']}\nHEADLINE: {d['title']}\nFULL_DATED_TEXT: {' '.join(d['body'])[:1800]}"
+                    for d in uncovered_docs
+                ]
+                supp_prompt = (
+                    f"From ONLY these uncovered {day_str} {topic} entries, propose 16 distinct crossword candidates "
+                    f"(3-9 A-Z letters, mix of 'open' and 'inside') strictly about {day_str}'s news.\n"
+                    f"Spread candidates across ALL different URLs below (at most 3 per URL) with verbatim supporting_sentence from FULL_DATED_TEXT.\n\n"
+                    + "\n\n---\n\n".join(supp_blocks)
+                )
+                supp_res = generate_json(
+                    supp_prompt,
+                    CANDIDATE_SCHEMA,
+                    model=CREATOR_MODEL,
+                    temperature=0.3,
+                    repeat=repeat,
+                )
+                supp_verified = []
+                per_url = defaultdict(int)
+                for cand in supp_res.get("candidates", []):
+                    v = _verify_candidate(cand, docs_by_url)
+                    if v and (v["answer"], v["source"]["url"]) not in seen_pairs and per_url[v["source"]["url"]] < 3:
+                        seen_pairs.add((v["answer"], v["source"]["url"]))
+                        per_url[v["source"]["url"]] += 1
+                        supp_verified.append(v)
+                topic_verified = supp_verified + topic_verified
 
         verified.extend(topic_verified)
 

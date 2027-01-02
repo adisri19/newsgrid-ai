@@ -1,0 +1,22 @@
+{
+  "key": "7900918971b42eaca310b9afc4bb2d88a2c95f2efe3ead321f71122a56d56779",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "RUMBLE",
+    "reason": "The clue refers to a 'Multi-woman ring scramble format' used to determine a titleholder, which is a common description for a 'battle royal' or 'rumble' match in professional wrestling, fitting the 6-letter length."
+  },
+  "usage": {
+    "promptTokenCount": 1107,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 1186,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1107
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

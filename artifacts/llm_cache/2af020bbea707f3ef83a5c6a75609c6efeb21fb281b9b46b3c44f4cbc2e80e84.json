@@ -1,0 +1,22 @@
+{
+  "key": "2af020bbea707f3ef83a5c6a75609c6efeb21fb281b9b46b3c44f4cbc2e80e84",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "PANTHERS",
+    "reason": "The reading material states Gerard Gallant was previously head coach of the Florida Panthers."
+  },
+  "usage": {
+    "promptTokenCount": 974,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 1019,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 974
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

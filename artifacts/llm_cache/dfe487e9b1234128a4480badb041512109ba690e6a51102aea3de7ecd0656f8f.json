@@ -1,0 +1,81 @@
+{
+  "key": "dfe487e9b1234128a4480badb041512109ba690e6a51102aea3de7ecd0656f8f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "SYDNEY",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "inside",
+        "clue": "The Showground Stadium hosted a defeat for this city's cricket team on December 27th."
+      },
+      {
+        "answer": "DRAGONS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "Gallant's most recent KHL coaching gig before taking the Maple Leafs interim job."
+      },
+      {
+        "answer": "JACKETS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "Columbus team coached by Gallant before he moved to Toronto as interim head coach."
+      },
+      {
+        "answer": "KNIGHTS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "Vegas team on Gallant's resume prior to his December 2026 hiring by the Leafs."
+      },
+      {
+        "answer": "THUNDER",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "open",
+        "clue": "The Renegades rolled over this cricket opponent in a recent match."
+      },
+      {
+        "answer": "DIAMOND",
+        "source_url": "https://en.wikipedia.org/wiki/OLM_(studio)",
+        "level": "inside",
+        "clue": "The sport featured in the OLM-produced series that aired its twelfth episode on December 27th."
+      },
+      {
+        "answer": "HIDEAKI",
+        "source_url": "https://en.wikipedia.org/wiki/OLM_(studio)",
+        "level": "inside",
+        "clue": "Ōba, the director behind the December 27th installment of the baseball anime sequel."
+      },
+      {
+        "answer": "HOTEL",
+        "source_url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "level": "inside",
+        "clue": "The setting for the show that aired its thirteenth episode under Tetsurō Amino's direction."
+      },
+      {
+        "answer": "AMINO",
+        "source_url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "level": "inside",
+        "clue": "Tetsurō, the director who oversaw the December 27th episode of the Inhumans series."
+      },
+      {
+        "answer": "MGM",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "level": "inside",
+        "clue": "The plus-branded network that originally aired the Dickens adaptation before its BBC One premiere."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1136,
+    "candidatesTokenCount": 760,
+    "totalTokenCount": 1896,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1136
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

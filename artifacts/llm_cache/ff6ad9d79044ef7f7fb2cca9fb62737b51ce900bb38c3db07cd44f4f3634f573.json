@@ -1,0 +1,105 @@
+{
+  "key": "ff6ad9d79044ef7f7fb2cca9fb62737b51ce900bb38c3db07cd44f4f3634f573",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "VENICE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "KISS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "HALLMARK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "CHANNEL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "CELEBRITY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+        "level": "open"
+      },
+      {
+        "answer": "WILD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+        "level": "open"
+      },
+      {
+        "answer": "FRONTIER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+        "level": "open"
+      },
+      {
+        "answer": "ZOMBIE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro",
+        "level": "open"
+      },
+      {
+        "answer": "ANIME",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro",
+        "level": "open"
+      },
+      {
+        "answer": "SERIES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro",
+        "level": "open"
+      },
+      {
+        "answer": "HOLEY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "supporting_sentence": "2 January — Holey Moley — ITV1",
+        "level": "open"
+      },
+      {
+        "answer": "MOLEY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "supporting_sentence": "2 January — Holey Moley — ITV1",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 457,
+    "candidatesTokenCount": 1117,
+    "totalTokenCount": 1574,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 457
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

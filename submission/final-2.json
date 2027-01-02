@@ -1,0 +1,388 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "##P######",
+    "##A#T####",
+    "#ANWAR###",
+    "##T#L#A#P",
+    "#CHIEFS#E",
+    "##E###A#D",
+    "##R#S#H#R",
+    "##S#AMINO",
+    "####N####"
+  ],
+  "words": [
+    {
+      "answer": "PANTHERS",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+      "is_disaster": false,
+      "avg_daily_views": 1143.8,
+      "source": {
+        "title": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+        "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Florida team previously coached by the man now leading the Maple Leafs.",
+      "judge": {
+        "answer": "PANTHERS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "TALE",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "27 December — A Tale of Two Cities It premiered on 6 September 2026 on MGM+, and will premiere on 27 December 2026 on BBC One.",
+      "is_disaster": false,
+      "avg_daily_views": 765.3,
+      "source": {
+        "title": "A Tale of Two Cities Adaptation Premieres",
+        "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "published_date": "2026-12-27"
+      },
+      "clue": "First word of the classic literary title adapted for a new TV series premiere.",
+      "judge": {
+        "answer": "TALE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 2,
+      "col": 5,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "ANWAR",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
+      "is_disaster": false,
+      "avg_daily_views": 5496.0,
+      "source": {
+        "title": "Barisan Nasional Ministers Remain in Malaysian Cabinet",
+        "url": "https://en.wikipedia.org/wiki/Malaysia",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Ibrahim, the Malaysian prime minister whose cabinet retained its ministers.",
+      "judge": {
+        "answer": "ANWAR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "ASAHI",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "The series aired from October 11 to December 27, 2026, on BS Asahi and other networks.",
+      "is_disaster": false,
+      "avg_daily_views": 542.1,
+      "source": {
+        "title": "Full Clearing Another World Anime Airs Final Episode",
+        "url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Network that broadcast the final episode of the goddess-themed isekai series.",
+      "judge": {
+        "answer": "ASAHI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "PEDRO",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "João Pedro — Chelsea — 3–1 (A) — 27 December 2026",
+      "is_disaster": false,
+      "avg_daily_views": 941.9,
+      "source": {
+        "title": "João Pedro Leads Chelsea to Victory",
+        "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "published_date": "2026-12-27"
+      },
+      "clue": "João who scored or starred in the 3-1 away win for Chelsea.",
+      "judge": {
+        "answer": "PEDRO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 4,
+      "col": 9,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "CHIEFS",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "San Francisco 49ers — Kansas City Chiefs — CBS — Paramount+ — 34.2 — Late DH — Super Bowl LIV and Super Bowl LVIII rematch",
+      "is_disaster": false,
+      "avg_daily_views": 1655.9,
+      "source": {
+        "title": "49ers and Chiefs Face Off in Super Bowl Rematch",
+        "url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Kansas City team preparing for a Super Bowl rematch against the 49ers.",
+      "judge": {
+        "answer": "CHIEFS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "SAN",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "December 27 – A mass shooting at a gurdwara in San Joaquin County, California, leaves seven people injured.",
+      "is_disaster": false,
+      "avg_daily_views": 226.9,
+      "source": {
+        "title": "Suspect Arrested After California Gurdwara Shooting",
+        "url": "https://en.wikipedia.org/wiki/Gurdwara",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Joaquin County, the site of the California shooting at a gurdwara.",
+      "judge": {
+        "answer": "SAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 7,
+      "col": 5,
+      "direction": "down",
+      "id": "7D"
+    },
+    {
+      "answer": "AMINO",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 27 — Hotel Inhumans (season 2) — 13 — Tetsurō Amino",
+      "is_disaster": false,
+      "avg_daily_views": 101.9,
+      "source": {
+        "title": "Hotel Inhumans Season Two Airs New Episode",
+        "url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "published_date": "2026-12-27"
+      },
+      "clue": "Tetsurō, the director who oversaw the December 27th episode of the Inhumans series.",
+      "judge": {
+        "answer": "AMINO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate reference to the director of the episode."
+      },
+      "row": 8,
+      "col": 5,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "1D",
+          "guess": "PANTHERS"
+        },
+        {
+          "word": "2D",
+          "guess": "TALE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "ANWAR"
+        },
+        {
+          "word": "7D",
+          "guess": "SAN"
+        },
+        {
+          "word": "4D",
+          "guess": "ASAHI"
+        },
+        {
+          "word": "8A",
+          "guess": "ARINO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TALE"
+        },
+        {
+          "word": "6A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "4D",
+          "guess": "ASAHI"
+        },
+        {
+          "word": "8A",
+          "guess": "AMINO"
+        },
+        {
+          "word": "5D",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "7D",
+          "guess": "SAN"
+        },
+        {
+          "word": "3A",
+          "guess": "ANWAR"
+        },
+        {
+          "word": "1D",
+          "guess": "PANTHERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "SAN"
+        },
+        {
+          "word": "3A",
+          "guess": "ANWAR"
+        },
+        {
+          "word": "2D",
+          "guess": "TALE"
+        },
+        {
+          "word": "6A",
+          "guess": "CHIEFS"
+        },
+        {
+          "word": "5D",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ASAHI"
+        },
+        {
+          "word": "1D",
+          "guess": "PANTHERS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

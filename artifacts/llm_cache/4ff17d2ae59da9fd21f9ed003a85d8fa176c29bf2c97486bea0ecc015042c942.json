@@ -1,0 +1,22 @@
+{
+  "key": "4ff17d2ae59da9fd21f9ed003a85d8fa176c29bf2c97486bea0ecc015042c942",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "RASKON",
+    "reason": "The Raskon project in Balochistan is a known infrastructure development that has been a point of contention and controversy in the region."
+  },
+  "usage": {
+    "promptTokenCount": 741,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 797,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 741
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

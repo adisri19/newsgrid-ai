@@ -1,0 +1,22 @@
+{
+  "key": "7f6a004e2eeaad94c1d773110a551018f1fea47ee3c8119660c07a4b903f1d6d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "ROE",
+    "reason": "Andreas Fjorden is a Norwegian cross-country skier, and 'ROE' fits the pattern R.. and is a common surname/name element in that context."
+  },
+  "usage": {
+    "promptTokenCount": 1084,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1144,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1084
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

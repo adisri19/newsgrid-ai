@@ -1,0 +1,428 @@
+{
+  "mode": "final",
+  "dates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2027-01-02"
+  ],
+  "code": "e8fe1398d2758916def48f5e6081ad00a5c71e553efd3cfb9e1ad11709b6cd49",
+  "parent": "db84f49bd04d89a649a220106b6e80c8c7bb1442b47c342961ffc84a79103dfd",
+  "submission_date": "2027-01-03",
+  "rounds": [
+    {
+      "day": "2026-12-26",
+      "actual": {
+        "scores": [
+          6,
+          7,
+          6
+        ],
+        "loss": 1,
+        "in_band": 2
+      },
+      "baseline": {
+        "scores": [
+          6,
+          7,
+          4
+        ],
+        "loss": 2,
+        "in_band": 1
+      },
+      "before": {
+        "version": 5,
+        "topics": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "open_slots": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "lessons": [
+          {
+            "id": "L1",
+            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
+            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
+            "added_round": "train-3"
+          },
+          {
+            "id": "L3",
+            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
+            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
+            "added_round": "train-4"
+          },
+          {
+            "id": "L4",
+            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
+            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
+            "added_round": "train-5"
+          }
+        ]
+      },
+      "after": {
+        "version": 5,
+        "topics": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "open_slots": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "lessons": [
+          {
+            "id": "L1",
+            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
+            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
+            "added_round": "train-3"
+          },
+          {
+            "id": "L3",
+            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
+            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
+            "added_round": "train-4"
+          },
+          {
+            "id": "L4",
+            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
+            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
+            "added_round": "train-5"
+          }
+        ]
+      },
+      "diff": {},
+      "trace": {
+        "verified_candidates": 62,
+        "drafted": 48,
+        "approved": 62,
+        "rejected": 0,
+        "sample_rejected": []
+      },
+      "corpus": "2527f0ebac6423e4b3e9013033d7b973ddd5ca69a880b97371e80b6eb0c61b3f",
+      "puzzle": "c012af4dfd35fb699582ecee7dbe4b305c715032812fdc0b28543bf73d1abf7b",
+      "control": "d4d1c97a08febd8d775b5d492d54979fb7982f0dbb089952739ed2d9b0516a68"
+    },
+    {
+      "day": "2026-12-27",
+      "actual": {
+        "scores": [
+          7,
+          8,
+          7
+        ],
+        "loss": 4,
+        "in_band": 0
+      },
+      "baseline": {
+        "scores": [
+          6,
+          6,
+          7
+        ],
+        "loss": 1,
+        "in_band": 2
+      },
+      "before": {
+        "version": 5,
+        "topics": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "open_slots": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "lessons": [
+          {
+            "id": "L1",
+            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
+            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
+            "added_round": "train-3"
+          },
+          {
+            "id": "L3",
+            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
+            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
+            "added_round": "train-4"
+          },
+          {
+            "id": "L4",
+            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
+            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
+            "added_round": "train-5"
+          }
+        ]
+      },
+      "after": {
+        "version": 5,
+        "topics": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "open_slots": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "lessons": [
+          {
+            "id": "L1",
+            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
+            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
+            "added_round": "train-3"
+          },
+          {
+            "id": "L3",
+            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
+            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
+            "added_round": "train-4"
+          },
+          {
+            "id": "L4",
+            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
+            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
+            "added_round": "train-5"
+          }
+        ]
+      },
+      "diff": {},
+      "trace": {
+        "verified_candidates": 57,
+        "drafted": 47,
+        "approved": 54,
+        "rejected": 3,
+        "sample_rejected": [
+          {
+            "candidate": {
+              "answer": "DRAGONS",
+              "topic": "sports",
+              "level": "inside",
+              "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+              "is_disaster": false,
+              "avg_daily_views": 1143.8,
+              "source": {
+                "title": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+                "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+                "published_date": "2026-12-27"
+              },
+              "clue": "Gallant's most recent KHL coaching gig before taking the Maple Leafs interim job."
+            },
+            "judgment": {
+              "answer": "DRAGONS",
+              "about_news_date": false,
+              "event_dependent": false,
+              "recognizable": true,
+              "single_answer": true,
+              "factual_support": true,
+              "fair": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "Factually correct, though the event is background information rather than the news date event."
+            }
+          },
+          {
+            "candidate": {
+              "answer": "JACKETS",
+              "topic": "sports",
+              "level": "inside",
+              "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+              "is_disaster": false,
+              "avg_daily_views": 1143.8,
+              "source": {
+                "title": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+                "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+                "published_date": "2026-12-27"
+              },
+              "clue": "Columbus team coached by Gallant before he moved to Toronto as interim head coach."
+            },
+            "judgment": {
+              "answer": "JACKETS",
+              "about_news_date": false,
+              "event_dependent": false,
+              "recognizable": true,
+              "single_answer": true,
+              "factual_support": true,
+              "fair": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "Factually correct, though the event is background information."
+            }
+          },
+          {
+            "candidate": {
+              "answer": "KNIGHTS",
+              "topic": "sports",
+              "level": "inside",
+              "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+              "is_disaster": false,
+              "avg_daily_views": 1143.8,
+              "source": {
+                "title": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+                "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+                "published_date": "2026-12-27"
+              },
+              "clue": "Vegas team on Gallant's resume prior to his December 2026 hiring by the Leafs."
+            },
+            "judgment": {
+              "answer": "KNIGHTS",
+              "about_news_date": false,
+              "event_dependent": false,
+              "recognizable": true,
+              "single_answer": true,
+              "factual_support": true,
+              "fair": true,
+              "fun": 2,
+              "approved": true,
+              "reason": "Factually correct, though the event is background information."
+            }
+          }
+        ]
+      },
+      "corpus": "74934cc1618676f8afe634c204a65bb35a434f7b6c413a47c34eec7d789b3a2e",
+      "puzzle": "4a7085404a1845f91a376ba5d1fc23076b3043a599f6707ec64e5610cc5f17e1",
+      "control": "88bbb0c00b55961f3b3bb3fadce8bf44e22d0d31d526fda589f65ca4faf7290a"
+    },
+    {
+      "day": "2027-01-02",
+      "actual": {
+        "scores": [
+          8,
+          8,
+          6
+        ],
+        "loss": 4,
+        "in_band": 1
+      },
+      "baseline": {
+        "scores": [
+          6,
+          6,
+          7
+        ],
+        "loss": 1,
+        "in_band": 2
+      },
+      "before": {
+        "version": 5,
+        "topics": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "open_slots": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "lessons": [
+          {
+            "id": "L1",
+            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
+            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
+            "added_round": "train-3"
+          },
+          {
+            "id": "L3",
+            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
+            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
+            "added_round": "train-4"
+          },
+          {
+            "id": "L4",
+            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
+            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
+            "added_round": "train-5"
+          }
+        ]
+      },
+      "after": {
+        "version": 5,
+        "topics": {
+          "sports": 3,
+          "entertainment": 3,
+          "current_affairs": 2
+        },
+        "open_slots": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "lessons": [
+          {
+            "id": "L1",
+            "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+            "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A).",
+            "added_round": "train-1"
+          },
+          {
+            "id": "L2",
+            "text": "Avoid relying on extremely recent or niche pop-culture events (like specific anime studio production credits or obscure mid-December sports results) that lack broad recognition or permanent historical context.",
+            "evidence": "Multiple personas failed on anime studio clues (8A, 7D) and specific alpine skiing results (1D) due to the high specificity and transient nature of the information.",
+            "added_round": "train-3"
+          },
+          {
+            "id": "L3",
+            "text": "Avoid using hyper-specific, transient sports statistics or niche player milestones that require real-time knowledge of a single match, as these are too difficult to solve without broad context.",
+            "evidence": "All personas struggled significantly with the clue regarding a specific Renegades batter's T20 century record, leading to multiple failed attempts and empty guesses.",
+            "added_round": "train-4"
+          },
+          {
+            "id": "L4",
+            "text": "Avoid referencing niche, localized professional wrestling tag team pairings or specific match rosters that lack broad cultural recognition.",
+            "evidence": "Multiple personas failed on the clue regarding the 'Bird' and 'Bomber Tatsuya' JTO tag team showdown (1A), as it required highly specific knowledge of a niche wrestling promotion.",
+            "added_round": "train-5"
+          }
+        ]
+      },
+      "diff": {},
+      "trace": {
+        "verified_candidates": 62,
+        "drafted": 48,
+        "approved": 62,
+        "rejected": 0,
+        "sample_rejected": []
+      },
+      "corpus": "b3777fcb29ac75fd1a89c465d2dec1f9af3bccee31ee0e927a80ec11b817b43a",
+      "puzzle": "e1b03243acf8f1324a123073ede77b3d5fcc8856d8ad00be8b769382ce8e4357",
+      "control": "82e6f66995511a9ea42f99ba8b8bb10431f95a2db06a22b02efd455583147029"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "key": "409e7e0227ce4ef17a99ce050420fba1754cc7757e1d32e925330b2aa0effb6e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7D",
+    "guess": "SAN",
+    "reason": "The California shooting at a gurdwara occurred in San Joaquin County, which fits the 3-letter pattern .A. and the context."
+  },
+  "usage": {
+    "promptTokenCount": 961,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1018,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 961
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

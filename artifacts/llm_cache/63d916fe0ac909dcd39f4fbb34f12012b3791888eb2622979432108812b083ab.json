@@ -1,0 +1,22 @@
+{
+  "key": "63d916fe0ac909dcd39f4fbb34f12012b3791888eb2622979432108812b083ab",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "HORRORCOL",
+    "reason": "The clue refers to an anime series about a spooky gatherer, which matches the 'Horror Collector' anime mentioned in the reading material. The pattern ..L.....R fits HORRORCOL."
+  },
+  "usage": {
+    "promptTokenCount": 1299,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1368,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1299
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

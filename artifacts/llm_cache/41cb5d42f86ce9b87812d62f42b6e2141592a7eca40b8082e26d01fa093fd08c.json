@@ -1,0 +1,22 @@
+{
+  "key": "41cb5d42f86ce9b87812d62f42b6e2141592a7eca40b8082e26d01fa093fd08c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "TALE",
+    "reason": "The reading material mentions 'A Tale of Two Cities Adaptation Premieres', and the clue asks for the first word of the classic literary title adapted for a new TV series premiere, which fits the 4-letter pattern .A.. (TALE)."
+  },
+  "usage": {
+    "promptTokenCount": 1330,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 1409,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1330
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

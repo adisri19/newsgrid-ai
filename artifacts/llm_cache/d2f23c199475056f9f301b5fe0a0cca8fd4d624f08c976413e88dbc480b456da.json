@@ -1,0 +1,189 @@
+{
+  "key": "d2f23c199475056f9f301b5fe0a0cca8fd4d624f08c976413e88dbc480b456da",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "WICKETS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "CALABRO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate sports news clue."
+      },
+      {
+        "answer": "SHIORI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate sports news clue."
+      },
+      {
+        "answer": "FUTABA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate sports news clue."
+      },
+      {
+        "answer": "DRUNK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit niche but factually supported."
+      },
+      {
+        "answer": "SLUGGERS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit niche but factually supported."
+      },
+      {
+        "answer": "BASARA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit niche but factually supported."
+      },
+      {
+        "answer": "UTAGE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit niche but factually supported."
+      },
+      {
+        "answer": "ROYAL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good use of 'yesterday' relative to the news date."
+      },
+      {
+        "answer": "COLLECTOR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment news clue."
+      },
+      {
+        "answer": "TETSUAKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment news clue."
+      },
+      {
+        "answer": "FANDANGO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment news clue."
+      },
+      {
+        "answer": "PALETTE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment news clue."
+      },
+      {
+        "answer": "INABA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment news clue."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1382,
+    "candidatesTokenCount": 1351,
+    "totalTokenCount": 2733,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1382
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

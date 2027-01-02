@@ -1,0 +1,22 @@
+{
+  "key": "01a828a0f0b2274dd5d567f249a14e06b949707a94522ac21fe142e98b8a6858",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material states that Joao Pedro led Chelsea to a 3-1 away victory on December 27, 2026, and the pattern for 3D is 5 letters ending in O."
+  },
+  "usage": {
+    "promptTokenCount": 857,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 930,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 857
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

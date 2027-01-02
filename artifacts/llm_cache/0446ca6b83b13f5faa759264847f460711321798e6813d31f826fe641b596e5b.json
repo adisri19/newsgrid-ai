@@ -1,0 +1,22 @@
+{
+  "key": "0446ca6b83b13f5faa759264847f460711321798e6813d31f826fe641b596e5b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "TORONTO",
+    "reason": "The reading material explicitly states that the Toronto Maple Leafs fired their coach after a 12-21-7 start."
+  },
+  "usage": {
+    "promptTokenCount": 970,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1024,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 970
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "edebd17235cbdc6979d586233a636653a49abe87f457010a29661662e05be01b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VENICE",
+    "reason": "The reading material explicitly mentions 'Venice Kiss' as a new Hallmark premiere, which fits the 6-letter pattern for the Italian city."
+  },
+  "usage": {
+    "promptTokenCount": 854,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 912,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 854
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -11,7 +11,7 @@ Configured in [`newsgrid/config.py`](../newsgrid/config.py) (`SUBMISSION_DATE = 
 | `dev` | `2026-12-03`, `2026-12-04`, `2026-12-06`, `2026-12-14`, `2026-12-16` | News parsing, clue, and judge development | Replaced thin weekdays (`2026-12-01` had 3 sports; `2026-12-02` had 2 sports; `2026-12-05` had 3 entertainment) so dev dates reach `>= 5` per topic. |
 | `eval` | Configured: `2026-12-10`, `2026-12-11`, `2026-12-17`, `2026-12-18` (evaluated on `2026-12-17`, `2026-12-18`) | Held-out comparison (`v0` vs. `v5`, never feeds back) | Replaced thin weekdays (`2026-12-08` had 1 sport; `2026-12-09` had 3 entertainment). Quota limited evaluation to `2026-12-17` (`6/8/21` pre-cap) and `2026-12-18` (`6/10/13`) at `2` repeats. |
 | `train` | `2026-12-19`, `2026-12-20`, `2026-12-21`, `2026-12-22`, `2026-12-23` | 5-round closed-loop calibration (`v0` → `v5`) | All 5 days verified `>= 5` per topic (`6/7/15`, `10/11/15`, `9/5/15`, `10/8/15`, `6/7/15`). |
-| `final` | `2026-12-26`, `2026-12-27`, `2027-01-02` | Frozen `v5` unseen final 3 puzzles (`final-1..3`, not yet run) | Replaced `2026-12-30` (`1` verified entertainment) and `2027-01-01` (`2` verified sports after URL collisions) with unused `2026-12-26` (`8/7/15` verified `<=15`) and `2026-12-27` (`5/9/15`). Added 4 January winter sports sources so `2027-01-02` reaches `5` verified sports, `3` entertainment, `6` current affairs (`wrestling=False`). |
+| `final` | `2026-12-26`, `2026-12-27`, `2027-01-02` | Frozen `v5` unseen final 3 puzzles (`final-1..3`, verified `PASS`) | Replaced `2026-12-30` (`1` verified entertainment) and `2027-01-01` (`2` verified sports after URL collisions) with unused `2026-12-26` (`8/7/15` verified `<=15`) and `2026-12-27` (`5/9/15`). Added 4 January winter sports sources so `2027-01-02` (snapshot fetched `2027-01-02T20:26Z`) reached `7` sports, `4` entertainment, `14` conflict-tagged current affairs (`wrestling=False`). |
 
 ## 2. Full Wikipedia Source Inventory (`_topic_pages_for_day` + Fallbacks)
 
@@ -84,7 +84,19 @@ From [`artifacts/eval/evaluation.json`](../artifacts/eval/evaluation.json):
 
 `final_no_lessons` ablation: not measured (omitted under the Gemini Free Tier `500` RPD cap).
 
-## 5. Stopped `v2` Experiment & Archived Starter Outputs
+## 5. Frozen Final Puzzles (`final-1..3`) & Mid-Run Fixes
+
+From [`artifacts/final/state.json`](../artifacts/final/state.json) (`final-1..3.json` all pass [`check_puzzle.py`](../check_puzzle.py)):
+
+| Puzzle | Date | Frozen `v5` `[S, E, CA]` | Loss | Initial `v0` Baseline `[S, E, CA]` | Baseline Loss | Notes |
+| --- | --- | --- | ---: | --- | ---: | --- |
+| `final-1` | `2026-12-26` | `[6, 7, 6]` | 1 | `[6, 7, 4]` | 2 | Includes `7A BATTLE` from wrestling fallback (`To_be_announced` URL) |
+| `final-2` | `2026-12-27` | `[7, 8, 7]` | 4 | `[6, 6, 7]` | 1 | Includes `7D SAN` partial county fragment |
+| `final-3` | `2027-01-02` | `[8, 8, 6]` | 4 | `[6, 6, 7]` | 1 | `2027-01-02T20:26Z` snapshot; `KHAMENEI` & `TEHRAN` from conflict news (`is_disaster=True`) |
+
+- **Mid-run fixes in `newsgrid/creator.py` during `final-3` (`2027-01-02`):** Initial `final-3` exhausted `build()` because all `14` `current_affairs` entries on `2027-01-02` were flagged `is_disaster=True` (so `_select_docs_for_topic` kept only `1` doc: `Donald_Trump`) and `propose_candidates` returned `21/21` candidates from `Donald_Trump` alone. Updating `_select_docs_for_topic` to keep `max(1, 3 - len(non_disaster))` disaster docs and adding a `< 3` distinct-URL supplemental extraction pass fixed `final-3` without altering `train-1..5`, `eval`, `final-1`, or `final-2` (all verified byte-identical via `NEWSGRID_OFFLINE=1`).
+
+## 6. Stopped `v2` Experiment & Archived Starter Outputs
 
 - **Experimental `v2-difficulty-control` branch (`a6b52e6`):** Added `inside_difficulty` (`1–3`), one-step `open_slots` / `inside_difficulty` controller, and directional (`harder` / `easier`) lessons. Stopped after 2 training rounds when the API hit `generativelanguage.googleapis.com/generate_content_free_tier_requests` (`limit: 500`): Round 1 (`2026-12-19`) scored `[6, 8, 7]` (loss 3 vs. baseline `[6, 8, 7]` loss 3, `open_slots` `1/1/0 → 0/1/0`, `L1` `harder`); Round 2 (`2026-12-20`) scored `[7, 7, 6]` (loss 2 vs. baseline `[8, 8, 8]` loss 6, `open_slots` `0/1/0 → 0/0/0`, `L2` `harder`). Sample size (`n=2`) is incomplete and proves nothing yet.
 - **Starter archive:** Pre-upgrade rule-based artifacts from the starter repository are preserved untouched under [`artifacts/archive_starter/`](../artifacts/archive_starter/).

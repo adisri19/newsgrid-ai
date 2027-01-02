@@ -1,0 +1,309 @@
+{
+  "key": "53c481f1493caee5b07137a84fff8831a8bb9f3907c15abd9c22f0d4b239df03",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "SWEDEN",
+        "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "level": "open",
+        "clue": "Scandinavian nation currently welcoming the world's top young ice athletes."
+      },
+      {
+        "answer": "HOCKEY",
+        "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "level": "open",
+        "clue": "Sport featured in the international tournament starting in Scandinavia this December."
+      },
+      {
+        "answer": "AOKI",
+        "source_url": "https://en.wikipedia.org/wiki/Shinya_Aoki",
+        "level": "open",
+        "clue": "Fighter who stepped into the ring to face T-Hawk at the latest Gleat event."
+      },
+      {
+        "answer": "LECCE",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "open",
+        "clue": "Italian football club that recently hired Antonio Calabro to lead the team."
+      },
+      {
+        "answer": "KIRYU",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "open",
+        "clue": "Wrestler who claimed the inaugural championship title after a chaotic ring scramble."
+      },
+      {
+        "answer": "PRINCESS",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "level": "open",
+        "clue": "Title of the new wrestling championship that just crowned its first-ever winner."
+      },
+      {
+        "answer": "SHINYA",
+        "source_url": "https://en.wikipedia.org/wiki/Shinya_Aoki",
+        "level": "open",
+        "clue": "First name of the athlete who challenged T-Hawk at the recent Gleat card."
+      },
+      {
+        "answer": "BATTLE",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "open",
+        "clue": "Type of wrestling match that saw Mahiro Kiryu emerge as the new champion."
+      },
+      {
+        "answer": "BATTLE",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "level": "inside",
+        "clue": "Multi-woman ring scramble format used to determine the first titleholder."
+      },
+      {
+        "answer": "ROYAL",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "level": "inside",
+        "clue": "Suffix of the match type that decided the new Unlimited titleholder."
+      },
+      {
+        "answer": "BENONI",
+        "source_url": "https://en.wikipedia.org/wiki/Benoni,_South_Africa",
+        "level": "inside",
+        "clue": "South African park where a cricket match ended in a five-wicket result."
+      },
+      {
+        "answer": "JUNIOR",
+        "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "level": "inside",
+        "clue": "Age-restricted category for the international ice tournament taking place in Sweden."
+      },
+      {
+        "answer": "NFL",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "level": "inside",
+        "clue": "League that moved two games to a Saturday doubleheader on the 26th."
+      },
+      {
+        "answer": "NETWORK",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "level": "inside",
+        "clue": "Broadcaster airing the Vikings and Colts games this Saturday."
+      },
+      {
+        "answer": "CHAMPION",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "level": "inside",
+        "clue": "The inaugural winner of the Unlimited title was crowned in this capacity."
+      },
+      {
+        "answer": "GLEAT",
+        "source_url": "https://en.wikipedia.org/wiki/Shinya_Aoki",
+        "level": "inside",
+        "clue": "Promotion that hosted its 35th version event featuring Aoki and T-Hawk."
+      },
+      {
+        "answer": "GIRLJUNK",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "level": "open",
+        "clue": "Title of the new collection featuring twenty of Doja Cat's previously unreleased tracks."
+      },
+      {
+        "answer": "MIXTAPE",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "level": "open",
+        "clue": "Format of the new Doja Cat release containing leaked songs from her career."
+      },
+      {
+        "answer": "STUDENT",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "level": "open",
+        "clue": "Academic group whose supposed flaws are the subject of a new anime series."
+      },
+      {
+        "answer": "COUNCIL",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "level": "open",
+        "clue": "School body mentioned in the title of the anime that aired its 12th episode."
+      },
+      {
+        "answer": "CLOVER",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Clover_season_2",
+        "level": "open",
+        "clue": "Magical plant namesake of the series currently airing its second season."
+      },
+      {
+        "answer": "ZOMBIE",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Looking_for_Zombies",
+        "level": "open",
+        "clue": "Undead creature that is the primary focus of the anime airing its 12th episode."
+      },
+      {
+        "answer": "VERMILION",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "level": "open",
+        "clue": "Bright red color describing the mask in the title of the new anime episode."
+      },
+      {
+        "answer": "MASK",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "level": "open",
+        "clue": "Face covering that gives the new anime its titular name."
+      },
+      {
+        "answer": "LEAKED",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "level": "inside",
+        "clue": "Status of the twenty songs included in Doja Cat's latest project."
+      },
+      {
+        "answer": "SONGS",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "level": "inside",
+        "clue": "The twenty musical tracks featured on the new Doja Cat release."
+      },
+      {
+        "answer": "PASSIONE",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "level": "inside",
+        "clue": "Studio responsible for producing the anime about the student council."
+      },
+      {
+        "answer": "NAOYUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "level": "inside",
+        "clue": "First name of the director for the anime series featuring the student council."
+      },
+      {
+        "answer": "PIERROT",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Clover_season_2",
+        "level": "inside",
+        "clue": "Studio behind the production of the Black Clover series."
+      },
+      {
+        "answer": "AYATAKA",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Clover_season_2",
+        "level": "inside",
+        "clue": "First name of the director overseeing the second season of Black Clover."
+      },
+      {
+        "answer": "COMET",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Looking_for_Zombies",
+        "level": "inside",
+        "clue": "Studio that animated the search for the undead."
+      },
+      {
+        "answer": "SHINYA",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Looking_for_Zombies",
+        "level": "inside",
+        "clue": "First name of the director who helmed the zombie-hunting anime."
+      },
+      {
+        "answer": "ISLAMABAD",
+        "source_url": "https://en.wikipedia.org/wiki/Pakistan",
+        "level": "open",
+        "clue": "Capital city where an international news bureau was recently shuttered."
+      },
+      {
+        "answer": "BOXING",
+        "source_url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "level": "open",
+        "clue": "Holiday observed on December 26th, though it rarely involves fisticuffs."
+      },
+      {
+        "answer": "BEIRUT",
+        "source_url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "level": "open",
+        "clue": "City where airport operations were disrupted by ongoing political protests."
+      },
+      {
+        "answer": "ALBERTA",
+        "source_url": "https://en.wikipedia.org/wiki/Alberta",
+        "level": "open",
+        "clue": "Canadian province set to host the 2027 world junior hockey tournament."
+      },
+      {
+        "answer": "HEZBOLLAH",
+        "source_url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "level": "open",
+        "clue": "Group whose supporters are causing flight cancellations and road blocks in Lebanon."
+      },
+      {
+        "answer": "STABBING",
+        "source_url": "https://en.wikipedia.org/wiki/Florida",
+        "level": "open",
+        "clue": "Violent act that claimed four lives in a St. Petersburg apartment."
+      },
+      {
+        "answer": "JUNIOR",
+        "source_url": "https://en.wikipedia.org/wiki/Alberta",
+        "level": "open",
+        "clue": "Age group for the hockey championship heading to Alberta in 2027."
+      },
+      {
+        "answer": "FLORIDA",
+        "source_url": "https://en.wikipedia.org/wiki/Florida",
+        "level": "inside",
+        "clue": "State where a tragic apartment incident resulted in multiple deaths."
+      },
+      {
+        "answer": "MINING",
+        "source_url": "https://en.wikipedia.org/wiki/Pakistan",
+        "level": "inside",
+        "clue": "Industry project in Balochistan that sparked the dispute leading to the news ban."
+      },
+      {
+        "answer": "WOMAN",
+        "source_url": "https://en.wikipedia.org/wiki/Florida",
+        "level": "inside",
+        "clue": "Adult victim among the four killed in the St. Petersburg apartment attack."
+      },
+      {
+        "answer": "FLIGHTS",
+        "source_url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "level": "inside",
+        "clue": "Over thirty of these were canceled at the Rafic Hariri International Airport."
+      },
+      {
+        "answer": "RUBBLE",
+        "source_url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "level": "inside",
+        "clue": "Debris from South Beirut used by protesters to block local roads."
+      },
+      {
+        "answer": "ISRAELI",
+        "source_url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "level": "inside",
+        "clue": "Nationality of the airstrikes that created the debris used in protests."
+      },
+      {
+        "answer": "HOCKEY",
+        "source_url": "https://en.wikipedia.org/wiki/Alberta",
+        "level": "inside",
+        "clue": "Sport that will bring international competition to Alberta in 2027."
+      },
+      {
+        "answer": "BAN",
+        "source_url": "https://en.wikipedia.org/wiki/Pakistan",
+        "level": "inside",
+        "clue": "Government action taken against the news outlet following a coverage dispute."
+      },
+      {
+        "answer": "ROADS",
+        "source_url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "level": "inside",
+        "clue": "Thoroughfares blocked by protesters using debris from airstrikes."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3936,
+    "candidatesTokenCount": 3334,
+    "totalTokenCount": 7270,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3936
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

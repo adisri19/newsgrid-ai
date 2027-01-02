@@ -1,0 +1,22 @@
+{
+  "key": "5cb6789698dd831d68957965847178b3d49fc7db3057cd483fb51ec9463a4614",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MINING",
+    "reason": "The reading material explicitly mentions a dispute over coverage of an attack by militants on a mining project in Balochistan."
+  },
+  "usage": {
+    "promptTokenCount": 1278,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1329,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1278
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

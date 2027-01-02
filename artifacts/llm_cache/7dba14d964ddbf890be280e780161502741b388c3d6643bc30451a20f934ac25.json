@@ -1,0 +1,22 @@
+{
+  "key": "7dba14d964ddbf890be280e780161502741b388c3d6643bc30451a20f934ac25",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "ICIC",
+    "reason": "The headline 'Cyberattacks Target Multiple Major Indian Banks' strongly points to ICICI Bank, which is a major Indian bank often abbreviated as ICIC in crossword contexts."
+  },
+  "usage": {
+    "promptTokenCount": 771,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 833,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 771
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

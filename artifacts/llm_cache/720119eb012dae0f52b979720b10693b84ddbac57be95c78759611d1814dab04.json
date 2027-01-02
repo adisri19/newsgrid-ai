@@ -1,0 +1,22 @@
+{
+  "key": "720119eb012dae0f52b979720b10693b84ddbac57be95c78759611d1814dab04",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "SILVER",
+    "reason": "The studio animating Mission Yozakura Family is Silver Link."
+  },
+  "usage": {
+    "promptTokenCount": 735,
+    "candidatesTokenCount": 41,
+    "totalTokenCount": 776,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 735
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

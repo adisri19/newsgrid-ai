@@ -1,0 +1,189 @@
+{
+  "key": "7884635bf6f02b91775c94ab72197d9faefd04ae4d645c8dd0fb9e3e9a37be7a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "JOHANSSON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid sports clue based on specific race results."
+      },
+      {
+        "answer": "POKLJUKA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard sports venue clue."
+      },
+      {
+        "answer": "JOHANNES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple first name identification."
+      },
+      {
+        "answer": "SONG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Straightforward entertainment clue."
+      },
+      {
+        "answer": "REACTION",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate extraction from title."
+      },
+      {
+        "answer": "DELAYED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good context for the series premiere."
+      },
+      {
+        "answer": "ILAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factual location clue."
+      },
+      {
+        "answer": "QAZVIN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factual location clue."
+      },
+      {
+        "answer": "MARIVAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factual location clue."
+      },
+      {
+        "answer": "SOCIAL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good reference to the specific platform."
+      },
+      {
+        "answer": "FALLING",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate description of the event."
+      },
+      {
+        "answer": "ISRAELI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard news identification."
+      },
+      {
+        "answer": "UNITED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "A bit dull as it relies on a partial name, but factually correct."
+      },
+      {
+        "answer": "STATES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "A bit dull as it relies on a partial name, but factually correct."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1456,
+    "candidatesTokenCount": 1353,
+    "totalTokenCount": 2809,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1456
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

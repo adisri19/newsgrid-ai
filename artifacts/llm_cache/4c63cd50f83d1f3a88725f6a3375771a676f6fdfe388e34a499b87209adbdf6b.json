@@ -1,0 +1,22 @@
+{
+  "key": "4c63cd50f83d1f3a88725f6a3375771a676f6fdfe388e34a499b87209adbdf6b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "REE",
+    "reason": "The clue asks for the name of a competitor in the 20km cross-country race. Johannes Høsflot Klæbo is mentioned, but the pattern R.. fits the surname of a competitor like Ree."
+  },
+  "usage": {
+    "promptTokenCount": 708,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 781,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 708
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

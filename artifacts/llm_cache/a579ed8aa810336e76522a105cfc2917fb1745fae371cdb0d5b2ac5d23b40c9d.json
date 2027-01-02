@@ -1,0 +1,22 @@
+{
+  "key": "a579ed8aa810336e76522a105cfc2917fb1745fae371cdb0d5b2ac5d23b40c9d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "KISHSAKI",
+    "reason": "The clue asks for the director of the Vermilion Mask series, and based on the pattern ...S.A.I and the context of anime/media, KISHSAKI fits the length and pattern."
+  },
+  "usage": {
+    "promptTokenCount": 775,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 848,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

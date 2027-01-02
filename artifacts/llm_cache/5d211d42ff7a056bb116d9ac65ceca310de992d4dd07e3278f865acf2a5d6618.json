@@ -1,0 +1,22 @@
+{
+  "key": "5d211d42ff7a056bb116d9ac65ceca310de992d4dd07e3278f865acf2a5d6618",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "COLLECTOR",
+    "reason": "The clue refers to an anime series about a spooky gatherer (Horror Collector) that aired its twelfth episode today, matching the pattern ..L.E.T.. and the length of 9."
+  },
+  "usage": {
+    "promptTokenCount": 818,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 889,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 818
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

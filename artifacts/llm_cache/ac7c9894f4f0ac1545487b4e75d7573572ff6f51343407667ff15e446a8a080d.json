@@ -1,0 +1,22 @@
+{
+  "key": "ac7c9894f4f0ac1545487b4e75d7573572ff6f51343407667ff15e446a8a080d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "SAISEI",
+    "reason": "The reading material explicitly states the ending theme song is performed by Itsuka Saisei."
+  },
+  "usage": {
+    "promptTokenCount": 845,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 893,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 845
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

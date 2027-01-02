@@ -1,0 +1,22 @@
+{
+  "key": "dd888908302a5d06b85b2d5a76f957d355007f7bd897098ae10accb09ea7be53",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "RASKOD",
+    "reason": "The Raskod project is the industry project in Balochistan that sparked the dispute leading to the news ban."
+  },
+  "usage": {
+    "promptTokenCount": 702,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 754,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 702
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "1885de6710e1deedd257571268b3f46d8222262948c9d6c98dec6923225759c7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material mentions João Pedro led Chelsea to a 3-1 away victory, and the clue asks for the first name of the player who led his team to a 3-1 away victory."
+  },
+  "usage": {
+    "promptTokenCount": 1250,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1320,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1250
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

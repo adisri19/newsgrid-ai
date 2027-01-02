@@ -1,0 +1,22 @@
+{
+  "key": "1163e2b616b4b363d7212cbea54a9dae41a1ce7e74fd25682f02dd1588b227ca",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "TALE",
+    "reason": "The reading material explicitly states that 'A Tale of Two Cities' adaptation premieres on BBC One on December 27."
+  },
+  "usage": {
+    "promptTokenCount": 1162,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1215,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1162
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

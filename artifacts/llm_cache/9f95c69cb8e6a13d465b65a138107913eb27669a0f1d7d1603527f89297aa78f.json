@@ -1,0 +1,22 @@
+{
+  "key": "9f95c69cb8e6a13d465b65a138107913eb27669a0f1d7d1603527f89297aa78f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "AXIS",
+    "reason": "The reading material explicitly mentions Axis Bank as one of the major Indian banks affected by recent cyberattacks."
+  },
+  "usage": {
+    "promptTokenCount": 1162,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1211,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1162
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "1e2ce7ea374844980830889dcb7ed533b9146a1fa73fe2215b1149f3363619a1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "NFL",
+    "reason": "The reading material explicitly states that the NFL scheduled a Saturday doubleheader for December 26."
+  },
+  "usage": {
+    "promptTokenCount": 1014,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1060,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1014
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "82c90d7db71205988fc656f3f7e9cb273360f67a8e8ec2892fcf4d7bacb927f9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material mentions 'João Pedro Leads Chelsea to Victory', and the pattern for 3D is 5 letters ending in O, which fits JOAO."
+  },
+  "usage": {
+    "promptTokenCount": 1170,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1231,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1170
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

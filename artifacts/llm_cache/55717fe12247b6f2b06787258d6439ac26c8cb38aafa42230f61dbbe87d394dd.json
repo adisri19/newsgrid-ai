@@ -1,0 +1,22 @@
+{
+  "key": "55717fe12247b6f2b06787258d6439ac26c8cb38aafa42230f61dbbe87d394dd",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "ROE",
+    "reason": "Andreas Fjorden is a cross-country skier, and ROE fits the pattern R.E for a 3-letter word."
+  },
+  "usage": {
+    "promptTokenCount": 1042,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1097,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1042
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

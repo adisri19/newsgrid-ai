@@ -1,0 +1,303 @@
+{
+  "key": "162842cf725fec9d03ae1fa6ae20d3ca7c21f773fc275cb96cae50b50aa8c8a3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "CHIEFS",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "level": "open",
+        "clue": "Kansas City team preparing for a Super Bowl rematch against the 49ers."
+      },
+      {
+        "answer": "REMATCH",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "level": "open",
+        "clue": "The 49ers and Kansas City are set for this repeat of their championship showdown."
+      },
+      {
+        "answer": "LEAFS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "open",
+        "clue": "Toronto hockey club that just fired Jim Hiller after a rough start."
+      },
+      {
+        "answer": "GALLANT",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "open",
+        "clue": "Gerard who was named interim coach for Toronto after Hiller's departure."
+      },
+      {
+        "answer": "CHELSEA",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "level": "open",
+        "clue": "London football club that secured a 3-1 victory led by João Pedro."
+      },
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "level": "open",
+        "clue": "Sport featured in a Pune match that ended with a seventeen run victory."
+      },
+      {
+        "answer": "MELBOURNE",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "open",
+        "clue": "City whose cricket team defeated the Sydney Thunder on December 27."
+      },
+      {
+        "answer": "RENEGADES",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "open",
+        "clue": "Cricket squad that claimed victory over Sydney Thunder at the Showground Stadium."
+      },
+      {
+        "answer": "PARAMOUNT",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "level": "inside",
+        "clue": "Streaming service that will host the upcoming 4:25 p.m. Super Bowl rematch broadcast."
+      },
+      {
+        "answer": "KANSAS",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "level": "inside",
+        "clue": "State whose city is sending its football team to face San Francisco at 4:25 p.m."
+      },
+      {
+        "answer": "TORONTO",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "City where the hockey team finished a dismal 12-21-7 record before a coaching change."
+      },
+      {
+        "answer": "PANTHERS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "Florida team previously coached by the man now leading the Maple Leafs."
+      },
+      {
+        "answer": "RANGERS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "New York hockey team on the resume of the newly appointed Maple Leafs coach."
+      },
+      {
+        "answer": "PEDRO",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "level": "inside",
+        "clue": "João who scored or starred in the 3-1 away win for Chelsea."
+      },
+      {
+        "answer": "PUNE",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "level": "inside",
+        "clue": "Location of the Maharashtra stadium that hosted the T20I 4285 match."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "level": "inside",
+        "clue": "Maharashtra venue where the T20I 4285 cricket match was decided by 17 runs."
+      },
+      {
+        "answer": "TALE",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "level": "open",
+        "clue": "First word of the classic literary title adapted for a new TV series premiere."
+      },
+      {
+        "answer": "CITIES",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "level": "open",
+        "clue": "Last word of the Dickens book title debuting on BBC One this December."
+      },
+      {
+        "answer": "SPACE",
+        "source_url": "https://en.wikipedia.org/wiki/Reborn_as_a_Space_Mercenary",
+        "level": "open",
+        "clue": "Setting for the mercenary anime series that just aired its thirteenth episode."
+      },
+      {
+        "answer": "AGATHA",
+        "source_url": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Tommy_%26_Tuppence",
+        "level": "open",
+        "clue": "Christie, the author whose mystery duo just got a new series adaptation."
+      },
+      {
+        "answer": "TOMMY",
+        "source_url": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Tommy_%26_Tuppence",
+        "level": "open",
+        "clue": "Male half of the mystery-solving pair in the new Christie-based series."
+      },
+      {
+        "answer": "TUPPENCE",
+        "source_url": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Tommy_%26_Tuppence",
+        "level": "open",
+        "clue": "Female partner of the sleuthing duo debuting on screen this December."
+      },
+      {
+        "answer": "CLEARING",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "level": "open",
+        "clue": "Action in the title of the isekai anime that concluded its run on December 27."
+      },
+      {
+        "answer": "BLUE",
+        "source_url": "https://en.wikipedia.org/wiki/Blue_Box_(manga)",
+        "level": "open",
+        "clue": "Color in the title of the anime series that finished its second season."
+      },
+      {
+        "answer": "BBC",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "level": "inside",
+        "clue": "UK network airing the final two episodes of the Dickens adaptation on December 28."
+      },
+      {
+        "answer": "STARSHIP",
+        "source_url": "https://en.wikipedia.org/wiki/Reborn_as_a_Space_Mercenary",
+        "level": "inside",
+        "clue": "Vessel piloted by the protagonist in the anime series from Studio A-Cat."
+      },
+      {
+        "answer": "HORNETS",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "level": "inside",
+        "clue": "Animation studio behind the series that ended its run on BS Asahi."
+      },
+      {
+        "answer": "ASAHI",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "level": "inside",
+        "clue": "Network that broadcast the final episode of the goddess-themed isekai series."
+      },
+      {
+        "answer": "CIRCUS",
+        "source_url": "https://en.wikipedia.org/wiki/Blue_Box_(manga)",
+        "level": "inside",
+        "clue": "Electric studio that produced the second season of the series ending December 27."
+      },
+      {
+        "answer": "SILVER",
+        "source_url": "https://en.wikipedia.org/wiki/Mission:_Yozakura_Family",
+        "level": "inside",
+        "clue": "Link studio responsible for animating the Yozakura family mission."
+      },
+      {
+        "answer": "SPIRIT",
+        "source_url": "https://en.wikipedia.org/wiki/Spirit_Circle",
+        "level": "inside",
+        "clue": "Word preceding 'Circle' in the title of the series that aired its eighteenth episode."
+      },
+      {
+        "answer": "TATSUO",
+        "source_url": "https://en.wikipedia.org/wiki/Spirit_Circle",
+        "level": "inside",
+        "clue": "Sato, the director of the series that aired its eighteenth installment on December 27."
+      },
+      {
+        "answer": "CHINA",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "level": "open",
+        "clue": "Country hosting the latest Lancang-Mekong Cooperation leaders' meeting."
+      },
+      {
+        "answer": "SERBIANS",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "level": "open",
+        "clue": "People who cast their ballots in a three-candidate presidential election."
+      },
+      {
+        "answer": "HASINA",
+        "source_url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "level": "open",
+        "clue": "Former prime minister facing a potential arrest warrant upon her return to Bangladesh."
+      },
+      {
+        "answer": "GURDWARA",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shootings_in_the_United_States",
+        "level": "open",
+        "clue": "Place of worship in California where a tragic shooting occurred."
+      },
+      {
+        "answer": "LANDSLIDE",
+        "source_url": "https://en.wikipedia.org/wiki/Landslide_victory",
+        "level": "open",
+        "clue": "Type of victory Radomir Saičić achieved in the Serbian presidential race."
+      },
+      {
+        "answer": "ARIMA",
+        "source_url": "https://en.wikipedia.org/wiki/Arima_Kinen",
+        "level": "open",
+        "clue": "Kinen, the horse race that just held its seventy-first running."
+      },
+      {
+        "answer": "MIYAZAKI",
+        "source_url": "https://en.wikipedia.org/wiki/Miyazaki_Prefecture",
+        "level": "open",
+        "clue": "Japanese prefecture that held a gubernatorial election on December 27."
+      },
+      {
+        "answer": "GUILIN",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "level": "inside",
+        "clue": "City where the 5th Lancang-Mekong Cooperation Leaders' Meeting occurred."
+      },
+      {
+        "answer": "ANWAR",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "inside",
+        "clue": "Ibrahim, the Malaysian prime minister whose cabinet retained its ministers."
+      },
+      {
+        "answer": "INDIA",
+        "source_url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "level": "inside",
+        "clue": "Country where the former Bangladeshi prime minister is currently in exile."
+      },
+      {
+        "answer": "AXIS",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "level": "inside",
+        "clue": "Bank among those targeted by cyberattacks between December 14 and 27."
+      },
+      {
+        "answer": "KOTAK",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "level": "inside",
+        "clue": "Mahindra bank that was one of nine Indian financial institutions hit by cyberattacks."
+      },
+      {
+        "answer": "SAN",
+        "source_url": "https://en.wikipedia.org/wiki/Gurdwara",
+        "level": "inside",
+        "clue": "Joaquin County, the site of the California shooting at a gurdwara."
+      },
+      {
+        "answer": "KING",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "inside",
+        "clue": "Ibrahim Iskandar, the royal whose directive kept ministers in the Malaysian cabinet."
+      },
+      {
+        "answer": "EXILE",
+        "source_url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "level": "inside",
+        "clue": "State of living abroad that Sheikh Hasina is currently in."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4363,
+    "candidatesTokenCount": 3485,
+    "totalTokenCount": 7848,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4363
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

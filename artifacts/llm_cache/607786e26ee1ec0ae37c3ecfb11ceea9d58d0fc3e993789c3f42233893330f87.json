@@ -1,0 +1,105 @@
+{
+  "key": "607786e26ee1ec0ae37c3ecfb11ceea9d58d0fc3e993789c3f42233893330f87",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CHIEFS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "supporting_sentence": "San Francisco 49ers — Kansas City Chiefs — CBS — Paramount+ — 34.2 — Late DH — Super Bowl LIV and Super Bowl LVIII rematch",
+        "level": "open"
+      },
+      {
+        "answer": "REMATCH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "supporting_sentence": "San Francisco 49ers — Kansas City Chiefs — CBS — Paramount+ — 34.2 — Late DH — Super Bowl LIV and Super Bowl LVIII rematch",
+        "level": "open"
+      },
+      {
+        "answer": "LEAFS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Toronto Maple Leafs — Jim Hiller — Gerard Gallant* — Hiller was fired on December 27, 2026, just three months into his first season with Toronto, after the Maple Leafs began the season 12–21–7.",
+        "level": "open"
+      },
+      {
+        "answer": "GALLANT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Toronto Maple Leafs — Jim Hiller — Gerard Gallant* — Hiller was fired on December 27, 2026, just three months into his first season with Toronto, after the Maple Leafs began the season 12–21–7.",
+        "level": "open"
+      },
+      {
+        "answer": "CHELSEA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "supporting_sentence": "João Pedro — Chelsea — 3–1 (A) — 27 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "VICTORY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "supporting_sentence": "João Pedro — Chelsea — 3–1 (A) — 27 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "supporting_sentence": "T20I 4285 — 27 December — Maharashtra Cricket Association Stadium, Pune — by 17 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MATCH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "supporting_sentence": "T20I 4285 — 27 December — Maharashtra Cricket Association Stadium, Pune — by 17 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MELBOURNE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "141 (19.1) — Melbourne Renegades — Sydney Thunder — Sydney Showground Stadium — 27 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "RENEGADES",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "141 (19.1) — Melbourne Renegades — Sydney Thunder — Sydney Showground Stadium — 27 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "SYDNEY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "141 (19.1) — Melbourne Renegades — Sydney Thunder — Sydney Showground Stadium — 27 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "THUNDER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "141 (19.1) — Melbourne Renegades — Sydney Thunder — Sydney Showground Stadium — 27 December 2026",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 580,
+    "candidatesTokenCount": 1225,
+    "totalTokenCount": 1805,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 580
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

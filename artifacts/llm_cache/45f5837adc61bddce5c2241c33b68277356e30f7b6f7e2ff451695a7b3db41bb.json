@@ -1,0 +1,22 @@
+{
+  "key": "45f5837adc61bddce5c2241c33b68277356e30f7b6f7e2ff451695a7b3db41bb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "WILD",
+    "reason": "The reality show title mentioned in the reading material is 'I'm a Celebrity...The Wild Frontier', and 'WILD' fits the pattern .I.. for a 4-letter word."
+  },
+  "usage": {
+    "promptTokenCount": 773,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 842,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 773
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

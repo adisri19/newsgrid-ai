@@ -1,0 +1,22 @@
+{
+  "key": "5a6298a5fbb2080b08aecf7d9cdeb8ef9feaf2cbe8eab9180ac66c7b29152a58",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "SWEDEN",
+    "reason": "The reading material explicitly states that Sweden hosts the 2026 World Junior Ice Hockey Championships, which matches the 6-letter pattern S....."
+  },
+  "usage": {
+    "promptTokenCount": 889,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 949,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 889
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

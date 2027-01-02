@@ -1,0 +1,168 @@
+{
+  "key": "13b8d72e7c8c0a8d9ab1f37417a0c001e5803abd491246e4ed103554cb8e565c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "IPSWICH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Rafael Benítez — 2 January 2027",
+        "level": "open"
+      },
+      {
+        "answer": "BENITEZ",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Rafael Benítez — 2 January 2027",
+        "level": "open"
+      },
+      {
+        "answer": "KRANJSKA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2016 — 16 — 2 January 2027 — Kranjska Gora (Podkoren 3 59%) — 481 — Léo Anguenot — Lucas Pinheiro Braathen",
+        "level": "open"
+      },
+      {
+        "answer": "GORA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2016 — 16 — 2 January 2027 — Kranjska Gora (Podkoren 3 59%) — 481 — Léo Anguenot — Lucas Pinheiro Braathen",
+        "level": "open"
+      },
+      {
+        "answer": "INNSBRUCK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+        "level": "open"
+      },
+      {
+        "answer": "MARUYAMA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+        "level": "open"
+      },
+      {
+        "answer": "POKLJUKA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/V%C3%ADt%C4%9Bzslav_Hornig",
+        "supporting_sentence": "2 — 2 January 2027 — Pokljuka (2)",
+        "level": "open"
+      },
+      {
+        "answer": "BIATHLON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/V%C3%ADt%C4%9Bzslav_Hornig",
+        "supporting_sentence": "2 — 2 January 2027 — Pokljuka (2)",
+        "level": "open"
+      },
+      {
+        "answer": "COMPETITION",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/V%C3%ADt%C4%9Bzslav_Hornig",
+        "supporting_sentence": "2 — 2 January 2027 — Pokljuka (2)",
+        "level": "open"
+      },
+      {
+        "answer": "GARY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Rafael Benítez — 2 January 2027",
+        "level": "inside"
+      },
+      {
+        "answer": "ONEIL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Rafael Benítez — 2 January 2027",
+        "level": "inside"
+      },
+      {
+        "answer": "PODKOREN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2016 — 16 — 2 January 2027 — Kranjska Gora (Podkoren 3 59%) — 481 — Léo Anguenot — Lucas Pinheiro Braathen",
+        "level": "inside"
+      },
+      {
+        "answer": "ANGUENOT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2016 — 16 — 2 January 2027 — Kranjska Gora (Podkoren 3 59%) — 481 — Léo Anguenot — Lucas Pinheiro Braathen",
+        "level": "inside"
+      },
+      {
+        "answer": "BRAATHEN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2016 — 16 — 2 January 2027 — Kranjska Gora (Podkoren 3 59%) — 481 — Léo Anguenot — Lucas Pinheiro Braathen",
+        "level": "inside"
+      },
+      {
+        "answer": "BERGISEL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+        "level": "inside"
+      },
+      {
+        "answer": "ZENG",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+        "level": "inside"
+      },
+      {
+        "answer": "PING",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+        "level": "inside"
+      },
+      {
+        "answer": "PREVC",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+        "level": "inside"
+      },
+      {
+        "answer": "KLAEBO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "supporting_sentence": "January 2027 — 20 km C MSS — Johannes Høsflot Klæbo — Andreas Fjorden Ree — Leo Johansson",
+        "level": "inside"
+      },
+      {
+        "answer": "REE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "supporting_sentence": "January 2027 — 20 km C MSS — Johannes Høsflot Klæbo — Andreas Fjorden Ree — Leo Johansson",
+        "level": "inside"
+      },
+      {
+        "answer": "JOHANSSON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "supporting_sentence": "January 2027 — 20 km C MSS — Johannes Høsflot Klæbo — Andreas Fjorden Ree — Leo Johansson",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 903,
+    "candidatesTokenCount": 2299,
+    "totalTokenCount": 3202,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 903
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

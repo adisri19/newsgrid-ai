@@ -1,0 +1,22 @@
+{
+  "key": "db7f030c006d35f27a6280c1d575e96cce96263402a136be5995d5026ac85e51",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "TALE",
+    "reason": "The headline 'A Tale of Two Cities Adaptation Premieres' directly corresponds to the Dickens adaptation clue."
+  },
+  "usage": {
+    "promptTokenCount": 1401,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1450,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1401
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

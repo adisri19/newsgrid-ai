@@ -1,0 +1,22 @@
+{
+  "key": "aaccf9bbc45772914df300869f09d4c62305dd419d0998c63cd50b2a1d4be981",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "SONGS",
+    "reason": "The clue refers to the twenty musical tracks on the new Doja Cat release, and 'SONGS' fits the pattern ..N.S."
+  },
+  "usage": {
+    "promptTokenCount": 928,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 986,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 928
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

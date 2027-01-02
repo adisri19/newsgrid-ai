@@ -1,0 +1,22 @@
+{
+  "key": "a291aeefc99cac48997ee67e7c065117b2e15cb762b5a87474c9e2eb90fb2d0a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "CHIEFS",
+    "reason": "The reading material explicitly mentions the Kansas City Chiefs as the team prepping for a Super Bowl LIV and LVIII rematch against San Francisco."
+  },
+  "usage": {
+    "promptTokenCount": 1010,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1066,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1010
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "ec6cb04060f00803d60c286f58e0c961ce5ada02559a6da5242639bf1830ccb0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "HORRORCOL",
+    "reason": "The clue refers to the anime 'I'm Looking For a Zombie' or 'Horror Collector'. Given the pattern ..L.E...R and the context of an anime series about a spooky gatherer, HORRORCOL fits the length and pattern."
+  },
+  "usage": {
+    "promptTokenCount": 1226,
+    "candidatesTokenCount": 82,
+    "totalTokenCount": 1308,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1226
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

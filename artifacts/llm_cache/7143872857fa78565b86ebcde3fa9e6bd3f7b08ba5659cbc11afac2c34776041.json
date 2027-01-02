@@ -1,0 +1,141 @@
+{
+  "key": "7143872857fa78565b86ebcde3fa9e6bd3f7b08ba5659cbc11afac2c34776041",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "SYDNEY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided news event."
+      },
+      {
+        "answer": "DRAGONS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct, though the event is background information rather than the news date event."
+      },
+      {
+        "answer": "JACKETS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct, though the event is background information."
+      },
+      {
+        "answer": "KNIGHTS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct, though the event is background information."
+      },
+      {
+        "answer": "THUNDER",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided news event."
+      },
+      {
+        "answer": "DIAMOND",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate reference to the anime series airing on the news date."
+      },
+      {
+        "answer": "HIDEAKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate reference to the director of the anime episode."
+      },
+      {
+        "answer": "HOTEL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate reference to the show airing on the news date."
+      },
+      {
+        "answer": "AMINO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate reference to the director of the episode."
+      },
+      {
+        "answer": "MGM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate reference to the network mentioned in the news item."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1220,
+    "candidatesTokenCount": 1017,
+    "totalTokenCount": 2237,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1220
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

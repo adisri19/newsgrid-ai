@@ -1,0 +1,22 @@
+{
+  "key": "e7fed81a54b8c98e76b8473d3df66a1ea0e364596bbb3ff48ecf25992664cfa6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "PODKOREN",
+    "reason": "Podkoren is the famous steep slope in Kranjska Gora used for World Cup alpine skiing events."
+  },
+  "usage": {
+    "promptTokenCount": 621,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 672,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 621
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

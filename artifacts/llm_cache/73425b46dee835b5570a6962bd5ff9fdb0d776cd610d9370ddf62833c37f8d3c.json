@@ -1,0 +1,22 @@
+{
+  "key": "73425b46dee835b5570a6962bd5ff9fdb0d776cd610d9370ddf62833c37f8d3c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "KIER",
+    "reason": "Kieran McKenna was the manager of Ipswich Town before being replaced by Rafael Benitez."
+  },
+  "usage": {
+    "promptTokenCount": 1042,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1088,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1042
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

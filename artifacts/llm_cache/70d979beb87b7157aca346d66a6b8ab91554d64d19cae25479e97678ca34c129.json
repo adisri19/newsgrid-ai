@@ -1,0 +1,22 @@
+{
+  "key": "70d979beb87b7157aca346d66a6b8ab91554d64d19cae25479e97678ca34c129",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "ANWAR",
+    "reason": "The clue refers to the Malaysian prime minister whose cabinet retained its ministers, and the reading material confirms Barisan Nasional ministers remain in the Malaysian cabinet, led by Anwar Ibrahim."
+  },
+  "usage": {
+    "promptTokenCount": 817,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 880,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 817
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

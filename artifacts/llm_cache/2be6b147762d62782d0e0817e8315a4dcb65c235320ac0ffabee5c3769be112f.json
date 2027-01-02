@@ -1,0 +1,22 @@
+{
+  "key": "2be6b147762d62782d0e0817e8315a4dcb65c235320ac0ffabee5c3769be112f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "AMINO",
+    "reason": "The reading material explicitly states that the December 27th episode of Hotel Inhumans was directed by Tetsurō Amino."
+  },
+  "usage": {
+    "promptTokenCount": 1048,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1102,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1048
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

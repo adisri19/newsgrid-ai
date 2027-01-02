@@ -1,0 +1,396 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#S#C##M##",
+    "#O#O##I#P",
+    "#NFL##N#A",
+    "#G#L##I#S",
+    "#SWEDEN#S",
+    "###C##G#I",
+    "BATTLE##O",
+    "###O####N",
+    "###RUBBLE"
+  ],
+  "words": [
+    {
+      "answer": "SONGS",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "Girljunk Mixtape was released on December 26, 2026, featuring 20 leaked and unreleased songs of hers that were made throughout her career.",
+      "is_disaster": false,
+      "avg_daily_views": 2908.1,
+      "source": {
+        "title": "Doja Cat releases new Girljunk Mixtape",
+        "url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "published_date": "2026-12-26"
+      },
+      "clue": "The twenty musical tracks featured on the new Doja Cat release.",
+      "judge": {
+        "answer": "SONGS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate entertainment news."
+      },
+      "row": 1,
+      "col": 2,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "COLLECTOR",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 26 — Horror Collector — 12 — Studio Palette — Yuki Inaba — Kyōfu Collector",
+      "is_disaster": false,
+      "avg_daily_views": 116.1,
+      "source": {
+        "title": "Horror Collector anime episode airs",
+        "url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "published_date": "2026-12-26"
+      },
+      "clue": "An anime series about a spooky gatherer aired its twelfth episode today.",
+      "judge": {
+        "answer": "COLLECTOR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment clue."
+      },
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "MINING",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
+      "is_disaster": false,
+      "avg_daily_views": 6553.0,
+      "source": {
+        "title": "Pakistan closes Al Jazeera office in Islamabad",
+        "url": "https://en.wikipedia.org/wiki/Pakistan",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Industry project in Balochistan that sparked the dispute leading to the news ban.",
+      "judge": {
+        "answer": "MINING",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate news."
+      },
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "PASSIONE",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 26 — Even the Student Council Has Its Holes! — 12 — Passione — Naoyuki Tatsuwa — Seitokai ni mo Ana wa Aru",
+      "is_disaster": false,
+      "avg_daily_views": 2483.8,
+      "source": {
+        "title": "Even the Student Council Has Its Holes airs",
+        "url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Studio responsible for producing the anime about the student council.",
+      "judge": {
+        "answer": "PASSIONE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate entertainment news."
+      },
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "NFL",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "On December 14, the NFL announced that two games have been moved into a doubleheader on Saturday, December 26: Cincinnati–Indianapolis at 4:30 p.m. ET and Washington–Minnesota at 8:00 p.m. ET, both on NFL Network.",
+      "is_disaster": false,
+      "avg_daily_views": 931.4,
+      "source": {
+        "title": "NFL schedules Saturday doubleheader for December 26",
+        "url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "published_date": "2026-12-26"
+      },
+      "clue": "League that moved two games to a Saturday doubleheader on the 26th.",
+      "judge": {
+        "answer": "NFL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "SWEDEN",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "26 December – 5 — Ice hockey — 2026 World Junior Ice Hockey Championships — International — Sweden",
+      "is_disaster": false,
+      "avg_daily_views": 1092.5,
+      "source": {
+        "title": "Sweden hosts 2026 World Junior Ice Hockey Championships",
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Scandinavian nation currently welcoming the world's top young ice athletes.",
+      "judge": {
+        "answer": "SWEDEN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid topical clue."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "BATTLE",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Unlimited Princess Championship Battle Royal — TBD — December 26 — Multi-woman battle royal to determine the inaugural Unlimited Princess Champion.",
+      "is_disaster": false,
+      "avg_daily_views": 240.6,
+      "source": {
+        "title": "Unlimited Princess Championship crowns inaugural winner",
+        "url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Multi-woman ring scramble format used to determine the first titleholder.",
+      "judge": {
+        "answer": "BATTLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate sports news."
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "RUBBLE",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes.",
+      "is_disaster": false,
+      "avg_daily_views": 2067.0,
+      "source": {
+        "title": "Beirut airport cancels flights amid Hezbollah protests",
+        "url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Debris from South Beirut used by protesters to block local roads.",
+      "judge": {
+        "answer": "RUBBLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate news."
+      },
+      "row": 9,
+      "col": 4,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "NFL"
+        },
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "7A",
+          "guess": "BATTLE"
+        },
+        {
+          "word": "1D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "2D",
+          "guess": "COLLECTOR"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLESHAS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "RUBBLE"
+        },
+        {
+          "word": "3D",
+          "guess": "REKOND"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "NFL"
+        },
+        {
+          "word": "1D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BATTLE"
+        },
+        {
+          "word": "2D",
+          "guess": "COLLECTOR"
+        },
+        {
+          "word": "4D",
+          "guess": "PASSIONE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "RUBBLE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "NFL"
+        },
+        {
+          "word": "8A",
+          "guess": "RUBBLE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "1D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "RUMBLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

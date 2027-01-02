@@ -1,0 +1,22 @@
+{
+  "key": "e345a5289a32360102269d8b356535c43b7a089b1057b7969a5450e08a0035be",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "TOWN",
+    "reason": "The reading material explicitly states 'Rafael Benítez Appointed New Ipswich Town Manager', and the pattern for 8A is 4 letters ending in N."
+  },
+  "usage": {
+    "promptTokenCount": 919,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 979,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 919
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

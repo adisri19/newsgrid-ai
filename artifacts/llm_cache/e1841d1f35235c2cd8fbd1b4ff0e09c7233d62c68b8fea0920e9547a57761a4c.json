@@ -1,0 +1,22 @@
+{
+  "key": "e1841d1f35235c2cd8fbd1b4ff0e09c7233d62c68b8fea0920e9547a57761a4c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "SONGS",
+    "reason": "The clue refers to the twenty musical tracks on the new Doja Cat release, which is titled Girljunk Mixtape. The pattern ..N.S fits SONGS."
+  },
+  "usage": {
+    "promptTokenCount": 1266,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1329,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1266
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

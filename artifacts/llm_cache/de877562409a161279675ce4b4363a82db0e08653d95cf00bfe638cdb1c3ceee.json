@@ -1,0 +1,105 @@
+{
+  "key": "de877562409a161279675ce4b4363a82db0e08653d95cf00bfe638cdb1c3ceee",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "JOHANSSON",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "inside",
+        "clue": "Swedish skier who finished behind Klæbo and Ree in the January 20 km mass start."
+      },
+      {
+        "answer": "POKLJUKA",
+        "source_url": "https://en.wikipedia.org/wiki/Pokljuka",
+        "level": "open",
+        "clue": "Slovenian plateau hosting the latest biathlon sprint competition."
+      },
+      {
+        "answer": "JOHANNES",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "open",
+        "clue": "First name of the cross-country skier who claimed victory in the latest event."
+      },
+      {
+        "answer": "SONG",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "RetBear performs the opening track for the new zombie anime."
+      },
+      {
+        "answer": "REACTION",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Title of the opening theme performed by RetBear for the new zombie series."
+      },
+      {
+        "answer": "DELAYED",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Status of the zombie anime that missed its original 2026 premiere window."
+      },
+      {
+        "answer": "ILAM",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Iranian city targeted alongside Mashhad and Qazvin in the latest joint airstrikes."
+      },
+      {
+        "answer": "QAZVIN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "City in Iran hit by recent aerial offensives, listed between Ilam and Marivan."
+      },
+      {
+        "answer": "MARIVAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Targeted Iranian location mentioned as the final city in the recent joint strike list."
+      },
+      {
+        "answer": "SOCIAL",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Platform where the former president posted claims about the death of Mojtaba Khamenei."
+      },
+      {
+        "answer": "FALLING",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "inside",
+        "clue": "Describes the debris that proved fatal for three Egyptians in Kuwait."
+      },
+      {
+        "answer": "ISRAELI",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "open",
+        "clue": "Nationality of the air force linked to the strike that killed Mojtaba Khamenei."
+      },
+      {
+        "answer": "UNITED",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "First half of the nation partnering with Israel in recent Iranian airstrikes."
+      },
+      {
+        "answer": "STATES",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Second half of the country involved in the recent military operation over Iran."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1305,
+    "candidatesTokenCount": 1100,
+    "totalTokenCount": 2405,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1305
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

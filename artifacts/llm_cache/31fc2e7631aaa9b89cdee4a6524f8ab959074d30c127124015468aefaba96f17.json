@@ -1,0 +1,22 @@
+{
+  "key": "31fc2e7631aaa9b89cdee4a6524f8ab959074d30c127124015468aefaba96f17",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "REKODIC",
+    "reason": "The clue refers to the Reko Diq mining project in Balochistan, which is a well-known industry project in the region."
+  },
+  "usage": {
+    "promptTokenCount": 810,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 868,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 810
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

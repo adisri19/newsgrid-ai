@@ -1,0 +1,412 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2027-01-02",
+  "grid": [
+    "##K###S#P",
+    "##H###A#O",
+    "ILAM#WILD",
+    "##M###S#K",
+    "#VENICE#O",
+    "##N###I#R",
+    "PREVC###E",
+    "##I##TOWN",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "KHAMENEI",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+      "is_disaster": true,
+      "avg_daily_views": 28507.9,
+      "source": {
+        "title": "Mojtaba Khamenei Reported Killed in Israeli Airstrike",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Surname of the target confirmed dead by the Israeli Prime Minister.",
+      "judge": {
+        "answer": "KHAMENEI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear news event."
+      },
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "SAISEI",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+      "is_disaster": false,
+      "avg_daily_views": 243.3,
+      "source": {
+        "title": "Zombie Anime Series Premieres Featuring Kazuya Fujishiro",
+        "url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Surname of the ending theme performer.",
+      "judge": {
+        "answer": "SAISEI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear artist identification."
+      },
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "PODKOREN",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "2016 — 16 — 2 January 2027 — Kranjska Gora (Podkoren 3 59%) — 481 — Léo Anguenot — Lucas Pinheiro Braathen",
+      "is_disaster": false,
+      "avg_daily_views": 647.3,
+      "source": {
+        "title": "Léo Anguenot Wins Alpine Skiing Event in Kranjska Gora",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Specific slope name in Kranjska Gora with a 59% grade.",
+      "judge": {
+        "answer": "PODKOREN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific detail."
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "ILAM",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+      "is_disaster": true,
+      "avg_daily_views": 25968.1,
+      "source": {
+        "title": "Israel and United States Launch Strikes Across Iran",
+        "url": "https://en.wikipedia.org/wiki/United_States",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Iranian city targeted alongside Mashhad and Qazvin in the latest joint airstrikes.",
+      "judge": {
+        "answer": "ILAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific and accurate."
+      },
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "WILD",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+      "is_disaster": false,
+      "avg_daily_views": 378.0,
+      "source": {
+        "title": "I'm a Celebrity The Wild Frontier Debuts",
+        "url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "published_date": "2027-01-02"
+      },
+      "clue": "The untamed adjective used in the title of the new reality show.",
+      "judge": {
+        "answer": "WILD",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple title clue."
+      },
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "VENICE",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+      "is_disaster": false,
+      "avg_daily_views": 815.1,
+      "source": {
+        "title": "Venice Kiss Premieres on Hallmark Channel",
+        "url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Italian city featured in the title of a new Hallmark Channel premiere.",
+      "judge": {
+        "answer": "VENICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear entertainment clue."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "PREVC",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "303 — 13 — 2 January 2027 — Innsbruck (Bergiselschanze HS128) — L 113 — Nozomi Maruyama — Zeng Ping — Nika Prevc",
+      "is_disaster": false,
+      "avg_daily_views": 551.3,
+      "source": {
+        "title": "Nozomi Maruyama Triumphs in Innsbruck Ski Jumping",
+        "url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Nika, a ski jumper who competed against Maruyama in Austria.",
+      "judge": {
+        "answer": "PREVC",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear athlete identification."
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "TOWN",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "Ipswich Town — Gary O'Neil",
+      "is_disaster": false,
+      "avg_daily_views": 949.0,
+      "source": {
+        "title": "Rafael Benítez Appointed New Ipswich Town Manager",
+        "url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Second half of the club name hiring Benítez to replace Gary O'Neil.",
+      "judge": {
+        "answer": "TOWN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple wordplay."
+      },
+      "row": 8,
+      "col": 6,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PODKOREN"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWN"
+        },
+        {
+          "word": "7A",
+          "guess": "PREVC"
+        },
+        {
+          "word": "4A",
+          "guess": "URMA"
+        },
+        {
+          "word": "5A",
+          "guess": "WILD"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "VENICE"
+        },
+        {
+          "word": "4A",
+          "guess": "URMA"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAMENEI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "VENICE"
+        },
+        {
+          "word": "2D",
+          "guess": "SAISEI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "WILD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "URMA"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWN"
+        },
+        {
+          "word": "1D",
+          "guess": "KHAMENEI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "PODKOREN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KHAMENEI"
+        },
+        {
+          "word": "4A",
+          "guess": "ILAM"
+        },
+        {
+          "word": "6A",
+          "guess": "VENICE"
+        },
+        {
+          "word": "5A",
+          "guess": "WILD"
+        },
+        {
+          "word": "7A",
+          "guess": "PREVC"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "PODKOREN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

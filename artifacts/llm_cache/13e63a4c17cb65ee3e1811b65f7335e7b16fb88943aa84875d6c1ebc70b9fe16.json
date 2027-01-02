@@ -1,0 +1,22 @@
+{
+  "key": "13e63a4c17cb65ee3e1811b65f7335e7b16fb88943aa84875d6c1ebc70b9fe16",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ISRAELI",
+    "reason": "The reading material states that Hezbollah supporters blocked roads with rubble from South Beirut caused by Israeli airstrikes."
+  },
+  "usage": {
+    "promptTokenCount": 1235,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1285,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1235
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

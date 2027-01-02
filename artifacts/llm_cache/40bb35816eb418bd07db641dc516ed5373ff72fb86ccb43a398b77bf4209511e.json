@@ -1,0 +1,22 @@
+{
+  "key": "40bb35816eb418bd07db641dc516ed5373ff72fb86ccb43a398b77bf4209511e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "KHAMENEI",
+    "reason": "The reading material explicitly states that Israeli Prime Minister Gadi Eisenkot confirmed Mojtaba Khamenei was killed in an Israeli airstrike."
+  },
+  "usage": {
+    "promptTokenCount": 1255,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1313,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1255
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

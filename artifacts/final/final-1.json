@@ -1,0 +1,392 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "###S##M##",
+    "#T#T##I##",
+    "#E#U##NFL",
+    "#T#D##I#E",
+    "#SWEDEN#A",
+    "#U#N##G#K",
+    "BATTLE##E",
+    "#K######D",
+    "#ISRAELI#"
+  ],
+  "words": [
+    {
+      "answer": "STUDENT",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 26 — Even the Student Council Has Its Holes! — 12 — Passione — Naoyuki Tatsuwa — Seitokai ni mo Ana wa Aru",
+      "is_disaster": false,
+      "avg_daily_views": 2483.8,
+      "source": {
+        "title": "Even the Student Council Has Its Holes airs",
+        "url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "published_date": "2026-12-26"
+      },
+      "clue": "First word of the anime title featuring a council that has holes.",
+      "judge": {
+        "answer": "STUDENT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 1,
+      "col": 4,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "MINING",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan.",
+      "is_disaster": false,
+      "avg_daily_views": 6553.0,
+      "source": {
+        "title": "Pakistan closes Al Jazeera office in Islamabad",
+        "url": "https://en.wikipedia.org/wiki/Pakistan",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Type of project in Balochistan that sparked the dispute leading to the media ban.",
+      "judge": {
+        "answer": "MINING",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 1,
+      "col": 7,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "TETSUAKI",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 26 — The Vermilion Mask (part 1) — 12 — 100studio — Tetsuaki Watanabe — Shuiro no Kamen",
+      "is_disaster": false,
+      "avg_daily_views": 340.5,
+      "source": {
+        "title": "The Vermilion Mask part one episode released",
+        "url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "published_date": "2026-12-26"
+      },
+      "clue": "The director credited for the first part of the Vermilion Mask series.",
+      "judge": {
+        "answer": "TETSUAKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate entertainment news clue."
+      },
+      "row": 2,
+      "col": 2,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "NFL",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "On December 14, the NFL announced that two games have been moved into a doubleheader on Saturday, December 26: Cincinnati–Indianapolis at 4:30 p.m. ET and Washington–Minnesota at 8:00 p.m. ET, both on NFL Network.",
+      "is_disaster": false,
+      "avg_daily_views": 931.4,
+      "source": {
+        "title": "NFL schedules Saturday doubleheader for December 26",
+        "url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Organization that moved two games to a Saturday doubleheader on December 26.",
+      "judge": {
+        "answer": "NFL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 7,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "LEAKED",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "Girljunk Mixtape was released on December 26, 2026, featuring 20 leaked and unreleased songs of hers that were made throughout her career.",
+      "is_disaster": false,
+      "avg_daily_views": 2908.1,
+      "source": {
+        "title": "Doja Cat releases new Girljunk Mixtape",
+        "url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Status of the twenty songs included in Doja Cat's new December 26 release.",
+      "judge": {
+        "answer": "LEAKED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "SWEDEN",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "26 December – 5 — Ice hockey — 2026 World Junior Ice Hockey Championships — International — Sweden",
+      "is_disaster": false,
+      "avg_daily_views": 1092.5,
+      "source": {
+        "title": "Sweden hosts 2026 World Junior Ice Hockey Championships",
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "published_date": "2026-12-26"
+      },
+      "clue": "European nation currently hosting the 2026 World Junior tournament.",
+      "judge": {
+        "answer": "SWEDEN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "BATTLE",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Unlimited Princess Championship Battle Royal — TBD — December 26 — Multi-woman battle royal to determine the inaugural Unlimited Princess Champion.",
+      "is_disaster": false,
+      "avg_daily_views": 240.6,
+      "source": {
+        "title": "Unlimited Princess Championship crowns inaugural winner",
+        "url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Multi-woman contest held on December 26 to decide a new championship belt holder.",
+      "judge": {
+        "answer": "BATTLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "ISRAELI",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes.",
+      "is_disaster": false,
+      "avg_daily_views": 2067.0,
+      "source": {
+        "title": "Beirut airport cancels flights amid Hezbollah protests",
+        "url": "https://en.wikipedia.org/wiki/Hezbollah",
+        "published_date": "2026-12-26"
+      },
+      "clue": "Nationality of the airstrikes that caused the rubble used in Beirut protests.",
+      "judge": {
+        "answer": "ISRAELI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 9,
+      "col": 2,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "NFL"
+        },
+        {
+          "word": "1D",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "7A",
+          "guess": "BATTLE"
+        },
+        {
+          "word": "5D",
+          "guess": "LISTED"
+        },
+        {
+          "word": "8A",
+          "guess": "ISRAELI"
+        },
+        {
+          "word": "5D",
+          "guess": "LISTED"
+        },
+        {
+          "word": "2D",
+          "guess": "MINING"
+        },
+        {
+          "word": "5D",
+          "guess": "LISTED"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "NFL"
+        },
+        {
+          "word": "1D",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "5D",
+          "guess": "LEAKED"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BATTLE"
+        },
+        {
+          "word": "8A",
+          "guess": "ISRAELI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "MINING"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "NFL"
+        },
+        {
+          "word": "1D",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "2D",
+          "guess": "MINING"
+        },
+        {
+          "word": "8A",
+          "guess": "ISRAELI"
+        },
+        {
+          "word": "7A",
+          "guess": "BATTLE"
+        },
+        {
+          "word": "5D",
+          "guess": "LISTED"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

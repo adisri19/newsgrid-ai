@@ -1,0 +1,22 @@
+{
+  "key": "bbb65a01379a10b3ce5f2e529ff89148a633572997f245720c4bc303bdb16535",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "TALE",
+    "reason": "The reading material mentions 'A Tale of Two Cities Adaptation Premieres', and the pattern for 2D is ...E, which fits TALE."
+  },
+  "usage": {
+    "promptTokenCount": 936,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 995,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 936
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

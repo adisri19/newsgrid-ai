@@ -1,0 +1,22 @@
+{
+  "key": "7c52e6ded771ae0f59646d123719ac0035c14a7ea1256c83cefd30aff94de3d2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "JOAO",
+    "reason": "The reading material states that Joao Pedro led Chelsea to a 3-1 away victory, and the pattern for 3D is 5 letters ending in O."
+  },
+  "usage": {
+    "promptTokenCount": 774,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 836,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 774
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

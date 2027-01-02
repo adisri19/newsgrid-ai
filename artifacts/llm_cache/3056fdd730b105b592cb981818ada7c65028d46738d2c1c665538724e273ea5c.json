@@ -1,0 +1,22 @@
+{
+  "key": "3056fdd730b105b592cb981818ada7c65028d46738d2c1c665538724e273ea5c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ARAKI",
+    "reason": "Tetsurō Araki is a well-known anime director, and the pattern A...O fits the name."
+  },
+  "usage": {
+    "promptTokenCount": 1214,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1267,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1214
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

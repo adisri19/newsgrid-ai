@@ -1,0 +1,22 @@
+{
+  "key": "1cd813b8f5ec504baf4de9550ef367d9fa893e9dcbb2ce09d299a1d8d8137346",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "TEHRAN",
+    "reason": "The reading material explicitly lists Tehran as one of the Iranian cities targeted in the airstrikes, fitting the 6-letter pattern .E.... and the context of the clue."
+  },
+  "usage": {
+    "promptTokenCount": 1160,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1225,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1160
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

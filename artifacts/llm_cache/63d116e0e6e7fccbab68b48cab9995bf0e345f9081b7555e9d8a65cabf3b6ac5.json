@@ -1,0 +1,22 @@
+{
+  "key": "63d116e0e6e7fccbab68b48cab9995bf0e345f9081b7555e9d8a65cabf3b6ac5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "KHAMENEI",
+    "reason": "The reading material explicitly states that Mojtaba Khamenei was reported killed in an Israeli airstrike, and the surname fits the 8-letter pattern K...E...I."
+  },
+  "usage": {
+    "promptTokenCount": 821,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 888,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 821
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

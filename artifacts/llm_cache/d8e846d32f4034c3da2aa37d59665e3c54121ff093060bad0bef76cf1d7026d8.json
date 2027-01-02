@@ -1,0 +1,105 @@
+{
+  "key": "d8e846d32f4034c3da2aa37d59665e3c54121ff093060bad0bef76cf1d7026d8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "KHAMENEI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "KILLED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAELI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "UNITED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "STATES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "STRIKES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "FALLING",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "SHRAPNEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "THREE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "KUWAIT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 343,
+    "candidatesTokenCount": 1052,
+    "totalTokenCount": 1395,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 343
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

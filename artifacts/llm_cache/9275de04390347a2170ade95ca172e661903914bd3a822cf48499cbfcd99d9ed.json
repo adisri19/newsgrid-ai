@@ -1,0 +1,22 @@
+{
+  "key": "9275de04390347a2170ade95ca172e661903914bd3a822cf48499cbfcd99d9ed",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "PANTHERS",
+    "reason": "Gerard Gallant, the new interim coach of the Maple Leafs, previously coached the Florida Panthers."
+  },
+  "usage": {
+    "promptTokenCount": 887,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 936,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 887
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

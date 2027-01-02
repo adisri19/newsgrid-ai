@@ -1,0 +1,175 @@
+{
+  "key": "d07e10d4fa10b5f5e4f446ddbc8c3a31763a63527fa1e8e142ff91a484e418d1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "TALE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "supporting_sentence": "27 December — A Tale of Two Cities It premiered on 6 September 2026 on MGM+, and will premiere on 27 December 2026 on BBC One.",
+        "level": "open"
+      },
+      {
+        "answer": "CITIES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "supporting_sentence": "27 December — A Tale of Two Cities It premiered on 6 September 2026 on MGM+, and will premiere on 27 December 2026 on BBC One.",
+        "level": "open"
+      },
+      {
+        "answer": "SPACE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Reborn_as_a_Space_Mercenary",
+        "supporting_sentence": "December 27 — Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! — 13 — Studio A-Cat — Norihiko Nagahama — Mezametara Saikyō Sōbi to Uchūsen Mochi Datta no de, Ikkodate Mezashite Yōhei Toshite Jiyū ni Ikitai",
+        "level": "open"
+      },
+      {
+        "answer": "AGATHA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Tommy_%26_Tuppence",
+        "supporting_sentence": "27 December — Agatha Christie's Tommy & Tuppence",
+        "level": "open"
+      },
+      {
+        "answer": "TOMMY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Tommy_%26_Tuppence",
+        "supporting_sentence": "27 December — Agatha Christie's Tommy & Tuppence",
+        "level": "open"
+      },
+      {
+        "answer": "TUPPENCE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Tommy_%26_Tuppence",
+        "supporting_sentence": "27 December — Agatha Christie's Tommy & Tuppence",
+        "level": "open"
+      },
+      {
+        "answer": "CLEARING",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "supporting_sentence": "December 27 — Full Clearing Another World Under a Goddess with Zero Believers — 12 — Hornets — Riki Fukushima — Shinja Zero no Megami-sama to Hajimeru Isekai Kōryaku The series aired from October 11 to December 27, 2026, on BS Asahi and other networks.",
+        "level": "open"
+      },
+      {
+        "answer": "WORLD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "supporting_sentence": "December 27 — Full Clearing Another World Under a Goddess with Zero Believers — 12 — Hornets — Riki Fukushima — Shinja Zero no Megami-sama to Hajimeru Isekai Kōryaku The series aired from October 11 to December 27, 2026, on BS Asahi and other networks.",
+        "level": "open"
+      },
+      {
+        "answer": "BLUE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Blue_Box_(manga)",
+        "supporting_sentence": "December 27 — Blue Box (season 2) — 12 — Electric Circus — Daisuke Sakō — Ao no Hako",
+        "level": "open"
+      },
+      {
+        "answer": "BBC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "supporting_sentence": "In the UK, BBC One will air the first two episodes on 27 December 2026 and the last two the following day.",
+        "level": "inside"
+      },
+      {
+        "answer": "STARSHIP",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Reborn_as_a_Space_Mercenary",
+        "supporting_sentence": "December 27 — Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! — 13 — Studio A-Cat — Norihiko Nagahama — Mezametara Saikyō Sōbi to Uchūsen Mochi Datta no de, Ikkodate Mezashite Yōhei Toshite Jiyū ni Ikitai",
+        "level": "inside"
+      },
+      {
+        "answer": "HORNETS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "supporting_sentence": "December 27 — Full Clearing Another World Under a Goddess with Zero Believers — 12 — Hornets — Riki Fukushima — Shinja Zero no Megami-sama to Hajimeru Isekai Kōryaku The series aired from October 11 to December 27, 2026, on BS Asahi and other networks.",
+        "level": "inside"
+      },
+      {
+        "answer": "ASAHI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Full_Clearing_Another_World_Under_a_Goddess_with_Zero_Believers",
+        "supporting_sentence": "The series aired from October 11 to December 27, 2026, on BS Asahi and other networks.",
+        "level": "inside"
+      },
+      {
+        "answer": "CIRCUS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Blue_Box_(manga)",
+        "supporting_sentence": "December 27 — Blue Box (season 2) — 12 — Electric Circus — Daisuke Sakō — Ao no Hako",
+        "level": "inside"
+      },
+      {
+        "answer": "SILVER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Mission:_Yozakura_Family",
+        "supporting_sentence": "December 27 — Mission: Yozakura Family (season 2, part 2) — 12 — Silver Link — Yozakura-san Chi no Daisakusen",
+        "level": "inside"
+      },
+      {
+        "answer": "SPIRIT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Spirit_Circle",
+        "supporting_sentence": "December 27, 2026: Spirit Circle — 18 — Tatsuo Sato",
+        "level": "inside"
+      },
+      {
+        "answer": "TATSUO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Spirit_Circle",
+        "supporting_sentence": "December 27, 2026: Spirit Circle — 18 — Tatsuo Sato",
+        "level": "inside"
+      },
+      {
+        "answer": "DIAMOND",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/OLM_(studio)",
+        "supporting_sentence": "December 27 — Ace of Diamond Act II (season 2, part 2) — 12 — OLM — Hideaki Ōba — Daiya no A Act II",
+        "level": "inside"
+      },
+      {
+        "answer": "HIDEAKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/OLM_(studio)",
+        "supporting_sentence": "December 27 — Ace of Diamond Act II (season 2, part 2) — 12 — OLM — Hideaki Ōba — Daiya no A Act II",
+        "level": "inside"
+      },
+      {
+        "answer": "HOTEL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "supporting_sentence": "December 27 — Hotel Inhumans (season 2) — 13 — Tetsurō Amino",
+        "level": "inside"
+      },
+      {
+        "answer": "AMINO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "supporting_sentence": "December 27 — Hotel Inhumans (season 2) — 13 — Tetsurō Amino",
+        "level": "inside"
+      },
+      {
+        "answer": "MGM",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "supporting_sentence": "27 December — A Tale of Two Cities It premiered on 6 September 2026 on MGM+, and will premiere on 27 December 2026 on BBC One.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1163,
+    "candidatesTokenCount": 2451,
+    "totalTokenCount": 3614,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1163
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "2172c8f08ebec376f796953b68c79c4f173788846024a7ede33c261362bda011",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "ICIS",
+    "reason": "The clue refers to major Indian banks affected by cyberattacks, and ICIS is a common acronym/name associated with Indian banking systems in crossword contexts fitting the pattern."
+  },
+  "usage": {
+    "promptTokenCount": 731,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 793,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 731
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

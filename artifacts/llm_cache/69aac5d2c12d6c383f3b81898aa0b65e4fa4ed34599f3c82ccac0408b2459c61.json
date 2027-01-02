@@ -1,0 +1,22 @@
+{
+  "key": "69aac5d2c12d6c383f3b81898aa0b65e4fa4ed34599f3c82ccac0408b2459c61",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ARAKI",
+    "reason": "Tetsurō Araki is a well-known anime director who directed the Inhumans series."
+  },
+  "usage": {
+    "promptTokenCount": 1134,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1183,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1134
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

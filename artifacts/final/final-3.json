@@ -1,0 +1,384 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-02",
+  "grid": [
+    "POKLJUKA#",
+    "##H#####D",
+    "#GARY###E",
+    "##M###T#L",
+    "#VENICE#A",
+    "##N###H#Y",
+    "##E###REE",
+    "#WILD#A#D",
+    "######N##"
+  ],
+  "words": [
+    {
+      "answer": "POKLJUKA",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "2 — 2 January 2027 — Pokljuka (2)",
+      "is_disaster": false,
+      "avg_daily_views": 1.7,
+      "source": {
+        "title": "Biathlon Competition Continues in Pokljuka",
+        "url": "https://en.wikipedia.org/wiki/V%C3%ADt%C4%9Bzslav_Hornig",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Slovenian venue currently hosting biathlon competition.",
+      "judge": {
+        "answer": "POKLJUKA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear sports clue."
+      },
+      "row": 1,
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "KHAMENEI",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+      "is_disaster": true,
+      "avg_daily_views": 28507.9,
+      "source": {
+        "title": "Mojtaba Khamenei Reported Killed in Israeli Airstrike",
+        "url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Surname of the target confirmed dead by the Israeli Air Force.",
+      "judge": {
+        "answer": "KHAMENEI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear current affairs clue."
+      },
+      "row": 1,
+      "col": 3,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "DELAYED",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+      "is_disaster": false,
+      "avg_daily_views": 243.3,
+      "source": {
+        "title": "Zombie Anime Series Premieres Featuring Kazuya Fujishiro",
+        "url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Status of the anime series that pushed its 2026 debut into the new year.",
+      "judge": {
+        "answer": "DELAYED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good context for the series premiere."
+      },
+      "row": 2,
+      "col": 9,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "GARY",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Rafael Benítez — 2 January 2027",
+      "is_disaster": false,
+      "avg_daily_views": 949.0,
+      "source": {
+        "title": "Rafael Benítez Appointed New Ipswich Town Manager",
+        "url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "published_date": "2027-01-02"
+      },
+      "clue": "First name of the manager replaced by Benitez at the 19th-place club.",
+      "judge": {
+        "answer": "GARY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate."
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "TEHRAN",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+      "is_disaster": true,
+      "avg_daily_views": 25968.1,
+      "source": {
+        "title": "Israel and United States Launch Strikes Across Iran",
+        "url": "https://en.wikipedia.org/wiki/United_States",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Capital city included in the list of Iranian targets.",
+      "judge": {
+        "answer": "TEHRAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear current affairs clue."
+      },
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "VENICE",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+      "is_disaster": false,
+      "avg_daily_views": 815.1,
+      "source": {
+        "title": "Venice Kiss Premieres on Hallmark Channel",
+        "url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Italian city featured in the title of a new Hallmark premiere.",
+      "judge": {
+        "answer": "VENICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear entertainment clue."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "REE",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "January 2027 — 20 km C MSS — Johannes Høsflot Klæbo — Andreas Fjorden Ree — Leo Johansson",
+      "is_disaster": false,
+      "avg_daily_views": 398.8,
+      "source": {
+        "title": "Johannes Høsflot Klæbo Wins Cross-Country Skiing Event",
+        "url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Andreas Fjorden, a competitor in the 20km cross-country race.",
+      "judge": {
+        "answer": "REE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate."
+      },
+      "row": 7,
+      "col": 7,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "WILD",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+      "is_disaster": false,
+      "avg_daily_views": 378.0,
+      "source": {
+        "title": "I'm a Celebrity The Wild Frontier Debuts",
+        "url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "published_date": "2027-01-02"
+      },
+      "clue": "Adjective describing the 'Frontier' in the new reality show's title.",
+      "judge": {
+        "answer": "WILD",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate."
+      },
+      "row": 8,
+      "col": 2,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POKLJUKA"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAMENEI"
+        },
+        {
+          "word": "4A",
+          "guess": "GARY"
+        },
+        {
+          "word": "7A",
+          "guess": "REE"
+        },
+        {
+          "word": "5D",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "WILD"
+        },
+        {
+          "word": "6A",
+          "guess": "VENICE"
+        },
+        {
+          "word": "3D",
+          "guess": "DELAYED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POKLJUKA"
+        },
+        {
+          "word": "6A",
+          "guess": "VENICE"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAMENEI"
+        },
+        {
+          "word": "8A",
+          "guess": "WILD"
+        },
+        {
+          "word": "5D",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "7A",
+          "guess": "REE"
+        },
+        {
+          "word": "3D",
+          "guess": "DELAYED"
+        },
+        {
+          "word": "4A",
+          "guess": "GARY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POKLJUKA"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAMENEI"
+        },
+        {
+          "word": "6A",
+          "guess": "VENICE"
+        },
+        {
+          "word": "5D",
+          "guess": "TEHRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "WILD"
+        },
+        {
+          "word": "7A",
+          "guess": "ROE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "DELAYED"
+        },
+        {
+          "word": "7A",
+          "guess": "ROE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

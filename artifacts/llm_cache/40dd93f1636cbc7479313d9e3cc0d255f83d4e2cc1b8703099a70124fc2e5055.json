@@ -1,0 +1,175 @@
+{
+  "key": "40dd93f1636cbc7479313d9e3cc0d255f83d4e2cc1b8703099a70124fc2e5055",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "SWEDEN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "supporting_sentence": "26 December – 5 — Ice hockey — 2026 World Junior Ice Hockey Championships — International — Sweden",
+        "level": "open"
+      },
+      {
+        "answer": "HOCKEY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "supporting_sentence": "26 December – 5 — Ice hockey — 2026 World Junior Ice Hockey Championships — International — Sweden",
+        "level": "open"
+      },
+      {
+        "answer": "SATURDAY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "supporting_sentence": "On December 14, the NFL announced that two games have been moved into a doubleheader on Saturday, December 26: Cincinnati–Indianapolis at 4:30 p.m. ET and Washington–Minnesota at 8:00 p.m. ET, both on NFL Network.",
+        "level": "open"
+      },
+      {
+        "answer": "BATTLE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "supporting_sentence": "Unlimited Princess Championship Battle Royal — TBD — December 26 — Multi-woman battle royal to determine the inaugural Unlimited Princess Champion.",
+        "level": "open"
+      },
+      {
+        "answer": "ROYAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "supporting_sentence": "Unlimited Princess Championship Battle Royal — TBD — December 26 — Multi-woman battle royal to determine the inaugural Unlimited Princess Champion.",
+        "level": "open"
+      },
+      {
+        "answer": "AOKI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Shinya_Aoki",
+        "supporting_sentence": "December 26 — Shinya Aoki and T-Hawk — Gleat Ver. 35",
+        "level": "open"
+      },
+      {
+        "answer": "BENONI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Benoni,_South_Africa",
+        "supporting_sentence": "WT20I 3106 — 26 December — Willowmoore Park, Benoni — by 5 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "LECCE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "supporting_sentence": "Lecce — Eusebio Di Francesco — Mutual consent — 20 December 2026 — 16th — Antonio Calabro — 26 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "KIRYU",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "supporting_sentence": "December 26 — Mahiro Kiryu — Year End Party 2026 — a battle royal by last eliminating Shiori Futaba to become the inaugural champion.",
+        "level": "open"
+      },
+      {
+        "answer": "JUNIOR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ice_hockey",
+        "supporting_sentence": "26 December – 5 — Ice hockey — 2026 World Junior Ice Hockey Championships — International — Sweden",
+        "level": "inside"
+      },
+      {
+        "answer": "NFL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "supporting_sentence": "On December 14, the NFL announced that two games have been moved into a doubleheader on Saturday, December 26: Cincinnati–Indianapolis at 4:30 p.m. ET and Washington–Minnesota at 8:00 p.m. ET, both on NFL Network.",
+        "level": "inside"
+      },
+      {
+        "answer": "NETWORK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+        "supporting_sentence": "On December 14, the NFL announced that two games have been moved into a doubleheader on Saturday, December 26: Cincinnati–Indianapolis at 4:30 p.m. ET and Washington–Minnesota at 8:00 p.m. ET, both on NFL Network.",
+        "level": "inside"
+      },
+      {
+        "answer": "CHAMPION",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/To_be_announced",
+        "supporting_sentence": "Unlimited Princess Championship Battle Royal — TBD — December 26 — Multi-woman battle royal to determine the inaugural Unlimited Princess Champion.",
+        "level": "inside"
+      },
+      {
+        "answer": "GLEAT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Shinya_Aoki",
+        "supporting_sentence": "December 26 — Shinya Aoki and T-Hawk — Gleat Ver. 35",
+        "level": "inside"
+      },
+      {
+        "answer": "WICKETS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Benoni,_South_Africa",
+        "supporting_sentence": "WT20I 3106 — 26 December — Willowmoore Park, Benoni — by 5 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "CALABRO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "supporting_sentence": "Lecce — Eusebio Di Francesco — Mutual consent — 20 December 2026 — 16th — Antonio Calabro — 26 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "SHIORI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "supporting_sentence": "December 26 — Mahiro Kiryu — Year End Party 2026 — a battle royal by last eliminating Shiori Futaba to become the inaugural champion.",
+        "level": "inside"
+      },
+      {
+        "answer": "FUTABA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "supporting_sentence": "December 26 — Mahiro Kiryu — Year End Party 2026 — a battle royal by last eliminating Shiori Futaba to become the inaugural champion.",
+        "level": "inside"
+      },
+      {
+        "answer": "DRUNK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "supporting_sentence": "December 26 — Drunk Sluggers — Basara 324 ~ Utage",
+        "level": "inside"
+      },
+      {
+        "answer": "SLUGGERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "supporting_sentence": "December 26 — Drunk Sluggers — Basara 324 ~ Utage",
+        "level": "inside"
+      },
+      {
+        "answer": "BASARA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "supporting_sentence": "December 26 — Drunk Sluggers — Basara 324 ~ Utage",
+        "level": "inside"
+      },
+      {
+        "answer": "UTAGE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "supporting_sentence": "December 26 — Drunk Sluggers — Basara 324 ~ Utage",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 973,
+    "candidatesTokenCount": 2136,
+    "totalTokenCount": 3109,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 973
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

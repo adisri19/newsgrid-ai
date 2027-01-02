@@ -1,0 +1,175 @@
+{
+  "key": "a78dd138ef9c895f1909e4e04c5eb4b654a415975a22e5e1d463767fe777b393",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "VENICE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "KISS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "HALLMARK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "open"
+      },
+      {
+        "answer": "CELEBRITY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+        "level": "open"
+      },
+      {
+        "answer": "FRONTIER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+        "level": "open"
+      },
+      {
+        "answer": "ZOMBIES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro — Zombie no Afureta Sekai de Ore Dake ga Osowarenai The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+        "level": "open"
+      },
+      {
+        "answer": "KAZUYA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro — Zombie no Afureta Sekai de Ore Dake ga Osowarenai The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+        "level": "open"
+      },
+      {
+        "answer": "HOLEY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "supporting_sentence": "2 January — Holey Moley — ITV1",
+        "level": "open"
+      },
+      {
+        "answer": "MOLEY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "supporting_sentence": "2 January — Holey Moley — ITV1",
+        "level": "open"
+      },
+      {
+        "answer": "CHANNEL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "supporting_sentence": "January 2 — Venice Kiss — Hallmark Channel",
+        "level": "inside"
+      },
+      {
+        "answer": "WILD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "supporting_sentence": "January 2, 2027: I'm a Celebrity...The Wild Frontier",
+        "level": "inside"
+      },
+      {
+        "answer": "FUJISHIRO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro — Zombie no Afureta Sekai de Ore Dake ga Osowarenai The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+        "level": "inside"
+      },
+      {
+        "answer": "ZOMBIE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "January 2 – present — In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked — Kazuya Fujishiro — Zombie no Afureta Sekai de Ore Dake ga Osowarenai The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+        "level": "inside"
+      },
+      {
+        "answer": "REAR",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+        "level": "inside"
+      },
+      {
+        "answer": "ITSUKA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+        "level": "inside"
+      },
+      {
+        "answer": "SAISEI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+        "level": "inside"
+      },
+      {
+        "answer": "ITV",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "supporting_sentence": "2 January — Holey Moley — ITV1",
+        "level": "inside"
+      },
+      {
+        "answer": "SERIES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+        "level": "inside"
+      },
+      {
+        "answer": "THEME",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+        "level": "inside"
+      },
+      {
+        "answer": "SONG",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+        "level": "inside"
+      },
+      {
+        "answer": "REACTION",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The opening theme song is \"No Reaction\", performed by RetBear, and the ending theme song is , performed by Itsuka Saisei.",
+        "level": "inside"
+      },
+      {
+        "answer": "DELAYED",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "supporting_sentence": "The series was originally scheduled for 2026, but was later delayed due to various circumstances, and eventually premiered on January 2, 2027, on AT-X.}}",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 687,
+    "candidatesTokenCount": 2562,
+    "totalTokenCount": 3249,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 687
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

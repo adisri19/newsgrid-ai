@@ -1,0 +1,22 @@
+{
+  "key": "e636368be340ca1c5f3b681b39b74567bb666b1665abd87b765602f1a3fd1a87",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "CHIEFS",
+    "reason": "The reading material explicitly mentions a Super Bowl rematch between the 49ers and the Chiefs."
+  },
+  "usage": {
+    "promptTokenCount": 1126,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1175,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1126
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

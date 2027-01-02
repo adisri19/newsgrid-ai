@@ -1,0 +1,22 @@
+{
+  "key": "6c37a456d4b7ea2e6d1b785195fffcbf5f4215397ea868ee7c0ec74d22114dff",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "KRIZN",
+    "reason": "Nika Kriznar is a prominent Slovenian ski jumper who competes against Nozomi Maruyama."
+  },
+  "usage": {
+    "promptTokenCount": 661,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 710,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 661
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

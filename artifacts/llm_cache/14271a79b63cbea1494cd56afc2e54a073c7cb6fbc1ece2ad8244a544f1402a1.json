@@ -1,0 +1,22 @@
+{
+  "key": "14271a79b63cbea1494cd56afc2e54a073c7cb6fbc1ece2ad8244a544f1402a1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "CBS",
+    "reason": "The reading material explicitly states that the 49ers vs Chiefs game on December 27th was broadcast on CBS."
+  },
+  "usage": {
+    "promptTokenCount": 897,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 950,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 897
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

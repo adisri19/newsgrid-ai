@@ -1,0 +1,22 @@
+{
+  "key": "b69383a3eabfac7533d95f16e3d044a0758483bc1d64103bf9905b0a064458c0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "ANWAR",
+    "reason": "The reading material mentions Barisan Nasional ministers remain in the Malaysian cabinet, and Ibrahim is the Malaysian prime minister, whose name is Anwar Ibrahim."
+  },
+  "usage": {
+    "promptTokenCount": 922,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 979,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 922
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

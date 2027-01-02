@@ -1,0 +1,22 @@
+{
+  "key": "d59a4ebca99260000574294cd2aa22f46f227c0f4ed22b27f72162fa4a347c98",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "R E K O N D",
+    "reason": "The Reko Diq project in Balochistan is a well-known mining project that has been the subject of significant legal and political disputes in Pakistan."
+  },
+  "usage": {
+    "promptTokenCount": 808,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 871,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 808
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

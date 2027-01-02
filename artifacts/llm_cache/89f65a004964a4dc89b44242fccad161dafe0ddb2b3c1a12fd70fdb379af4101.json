@@ -1,0 +1,105 @@
+{
+  "key": "89f65a004964a4dc89b44242fccad161dafe0ddb2b3c1a12fd70fdb379af4101",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "RAFAEL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "supporting_sentence": "Rafael Benítez — 2 January 2027",
+        "level": "open"
+      },
+      {
+        "answer": "TOWN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil",
+        "level": "open"
+      },
+      {
+        "answer": "POKLJUKA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pokljuka",
+        "supporting_sentence": "Pokljuka (4) — 10 km SPR",
+        "level": "open"
+      },
+      {
+        "answer": "SPRINT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pokljuka",
+        "supporting_sentence": "Biathlon Sprint Competition Held in Pokljuka",
+        "level": "open"
+      },
+      {
+        "answer": "SKIING",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "Léo Anguenot Wins Alpine Skiing Event in Kranjska Gora",
+        "level": "open"
+      },
+      {
+        "answer": "EVENT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "Léo Anguenot Wins Alpine Skiing Event in Kranjska Gora",
+        "level": "open"
+      },
+      {
+        "answer": "INNSBRUCK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "Innsbruck (Bergiselschanze HS128)",
+        "level": "open"
+      },
+      {
+        "answer": "JUMPING",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "supporting_sentence": "Nozomi Maruyama Triumphs in Innsbruck Ski Jumping",
+        "level": "open"
+      },
+      {
+        "answer": "JOHANNES",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "supporting_sentence": "Johannes Høsflot Klæbo — Andreas Fjorden Ree",
+        "level": "open"
+      },
+      {
+        "answer": "CROSS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "supporting_sentence": "Johannes Høsflot Klæbo Wins Cross-Country Skiing Event",
+        "level": "open"
+      },
+      {
+        "answer": "VICTORIOUS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Linn_Svahn",
+        "supporting_sentence": "Linn Svahn Victorious in Cross-Country Skiing Race",
+        "level": "open"
+      },
+      {
+        "answer": "RACE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Linn_Svahn",
+        "supporting_sentence": "Linn Svahn Victorious in Cross-Country Skiing Race",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 673,
+    "candidatesTokenCount": 974,
+    "totalTokenCount": 1647,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 673
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

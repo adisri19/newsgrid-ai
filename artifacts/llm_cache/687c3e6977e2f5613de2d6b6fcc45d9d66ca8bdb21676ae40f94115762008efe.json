@@ -1,0 +1,22 @@
+{
+  "key": "687c3e6977e2f5613de2d6b6fcc45d9d66ca8bdb21676ae40f94115762008efe",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "TORONTO",
+    "reason": "The reading material mentions the Maple Leafs fired their coach, and Toronto is the city where the Maple Leafs are based."
+  },
+  "usage": {
+    "promptTokenCount": 1208,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1260,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1208
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

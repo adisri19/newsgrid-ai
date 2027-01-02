@@ -1,0 +1,22 @@
+{
+  "key": "a12eaec48d21bdf72bdf6c651e2047229e75941d0dc65086eb7cd60405c6a24d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "BATTLE",
+    "reason": "The reading material explicitly mentions a 'Multi-woman battle royal' held on December 26 to determine the inaugural Unlimited Princess Champion, which fits the 6-letter pattern ...T.. and the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 941,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1013,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 941
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

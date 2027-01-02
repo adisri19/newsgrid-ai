@@ -1,0 +1,22 @@
+{
+  "key": "5bf863dfefe7aaa4a89891e3547396b6c48d4a270cffcf680cdb6676bae9bad1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ISRAELI",
+    "reason": "The reading material mentions an Israeli airstrike in the context of Beirut protests and rubble."
+  },
+  "usage": {
+    "promptTokenCount": 785,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 833,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 785
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

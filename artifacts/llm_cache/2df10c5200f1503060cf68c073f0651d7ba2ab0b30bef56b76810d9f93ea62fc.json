@@ -1,0 +1,22 @@
+{
+  "key": "2df10c5200f1503060cf68c073f0651d7ba2ab0b30bef56b76810d9f93ea62fc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "KRIZN",
+    "reason": "The clue asks for the name of a ski jumper who competed against Maruyama in Innsbruck. Searching for the event 'Nozomi Maruyama Triumphs in Innsbruck Ski Jumping' and related results, Nika Kriznar is a prominent ski jumper who competes in the same circuit."
+  },
+  "usage": {
+    "promptTokenCount": 619,
+    "candidatesTokenCount": 87,
+    "totalTokenCount": 706,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 619
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

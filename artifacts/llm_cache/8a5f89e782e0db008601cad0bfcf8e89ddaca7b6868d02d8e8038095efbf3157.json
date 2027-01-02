@@ -1,0 +1,309 @@
+{
+  "key": "8a5f89e782e0db008601cad0bfcf8e89ddaca7b6868d02d8e8038095efbf3157",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "IPSWICH",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "level": "open",
+        "clue": "English football club that just hired Rafael Benítez as their new manager."
+      },
+      {
+        "answer": "KRANJSKA",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "open",
+        "clue": "Slovenian location where Léo Anguenot recently claimed victory in an alpine skiing event."
+      },
+      {
+        "answer": "GORA",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "open",
+        "clue": "Mountainous suffix for the Slovenian site of Léo Anguenot's latest alpine skiing win."
+      },
+      {
+        "answer": "INNSBRUCK",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "level": "open",
+        "clue": "Austrian city where Nozomi Maruyama soared to victory in ski jumping."
+      },
+      {
+        "answer": "MARUYAMA",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "level": "open",
+        "clue": "Ski jumper who triumphed in Austria this week."
+      },
+      {
+        "answer": "POKLJUKA",
+        "source_url": "https://en.wikipedia.org/wiki/V%C3%ADt%C4%9Bzslav_Hornig",
+        "level": "open",
+        "clue": "Venue hosting the latest round of biathlon competition."
+      },
+      {
+        "answer": "RAFAEL",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "level": "open",
+        "clue": "First name of the manager newly appointed to lead Ipswich Town."
+      },
+      {
+        "answer": "TOWN",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "level": "open",
+        "clue": "Second half of the club name hiring Benítez to replace Gary O'Neil."
+      },
+      {
+        "answer": "GARY",
+        "source_url": "https://en.wikipedia.org/wiki/Rafael_Ben%C3%ADtez",
+        "level": "inside",
+        "clue": "First name of the manager who was in charge of Ipswich Town before December 20th."
+      },
+      {
+        "answer": "PODKOREN",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "Specific slope name in Kranjska Gora with a 59% grade."
+      },
+      {
+        "answer": "ANGUENOT",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "Winner of the alpine event who finished ahead of the 481-point mark."
+      },
+      {
+        "answer": "BRAATHEN",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "Skier who competed alongside the winner in the 2016-founded series event."
+      },
+      {
+        "answer": "ZENG",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "level": "inside",
+        "clue": "Ping's surname, a competitor in the Innsbruck ski jumping event."
+      },
+      {
+        "answer": "PING",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "level": "inside",
+        "clue": "Zeng's first name, who jumped at the Bergiselschanze."
+      },
+      {
+        "answer": "PREVC",
+        "source_url": "https://en.wikipedia.org/wiki/Innsbruck",
+        "level": "inside",
+        "clue": "Nika, a ski jumper who competed against Maruyama in Austria."
+      },
+      {
+        "answer": "REE",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "inside",
+        "clue": "Andreas Fjorden, a cross-country skier who raced the 20 km C MSS event."
+      },
+      {
+        "answer": "VENICE",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "level": "open",
+        "clue": "Italian city featured in the title of a new Hallmark Channel premiere."
+      },
+      {
+        "answer": "KISS",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "level": "open",
+        "clue": "Romantic action that completes the title of a new Hallmark movie."
+      },
+      {
+        "answer": "HALLMARK",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "level": "open",
+        "clue": "Network that premiered a new romantic film on January 2nd."
+      },
+      {
+        "answer": "CELEBRITY",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "level": "open",
+        "clue": "Reality show series that launched its Wild Frontier edition this week."
+      },
+      {
+        "answer": "FRONTIER",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "level": "open",
+        "clue": "The wild setting for the new reality show debut."
+      },
+      {
+        "answer": "KAZUYA",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "open",
+        "clue": "Fujishiro, the protagonist of the new zombie anime series."
+      },
+      {
+        "answer": "HOLEY",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "level": "open",
+        "clue": "First half of the title of the new ITV1 show."
+      },
+      {
+        "answer": "MOLEY",
+        "source_url": "https://en.wikipedia.org/wiki/ITV1",
+        "level": "open",
+        "clue": "Second half of the title of the new ITV1 show."
+      },
+      {
+        "answer": "ZOMBIES",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "The undead creatures that threaten the world in the new anime series."
+      },
+      {
+        "answer": "CHANNEL",
+        "source_url": "https://en.wikipedia.org/wiki/Hallmark_Channel",
+        "level": "inside",
+        "clue": "Television outlet that aired a romantic movie on January 2nd."
+      },
+      {
+        "answer": "WILD",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_a_Celebrity...The_Wild_Frontier",
+        "level": "inside",
+        "clue": "The untamed adjective used in the title of the new reality show."
+      },
+      {
+        "answer": "FUJISHIRO",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "The surname of the character who is immune to zombie attacks."
+      },
+      {
+        "answer": "ZOMBIE",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "The type of apocalypse featured in the anime that was delayed from 2026."
+      },
+      {
+        "answer": "ITSUKA",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "First name of the artist performing the ending theme song."
+      },
+      {
+        "answer": "SAISEI",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Surname of the ending theme performer."
+      },
+      {
+        "answer": "THEME",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Musical component of the anime performed by RetBear."
+      },
+      {
+        "answer": "ISRAEL",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Nation that partnered with the U.S. to launch strikes on Iran."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Country targeted by recent joint aerial offensives."
+      },
+      {
+        "answer": "STRIKES",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Military actions launched by the U.S. and Israel across Iran."
+      },
+      {
+        "answer": "SHRAPNEL",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "open",
+        "clue": "Debris from an explosion that caused fatalities in Kuwait."
+      },
+      {
+        "answer": "KUWAIT",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "open",
+        "clue": "Country where three Egyptians were killed by falling debris."
+      },
+      {
+        "answer": "THREE",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "open",
+        "clue": "Number of Egyptians killed in the Kuwaiti incident."
+      },
+      {
+        "answer": "EGYPTIANS",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "open",
+        "clue": "Nationality of the victims killed by falling shrapnel in Kuwait."
+      },
+      {
+        "answer": "KILLED",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "open",
+        "clue": "Status of Mojtaba Khamenei according to recent reports."
+      },
+      {
+        "answer": "TRUMP",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Former U.S. President who posted about the airstrike on Truth Social."
+      },
+      {
+        "answer": "KILLED",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "inside",
+        "clue": "Verb describing the fate of the victims in the Kuwait incident."
+      },
+      {
+        "answer": "MOJTABA",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "First name of the individual reported dead after an Israeli airstrike."
+      },
+      {
+        "answer": "KHAMENEI",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Surname of the target confirmed dead by the Israeli Prime Minister."
+      },
+      {
+        "answer": "GADI",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "First name of the Israeli Prime Minister who confirmed the airstrike result."
+      },
+      {
+        "answer": "EISENKOT",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Surname of the Israeli leader confirming the recent military success."
+      },
+      {
+        "answer": "MASHHAD",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "One of the Iranian cities hit by the recent aerial offensive."
+      },
+      {
+        "answer": "TEHRAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Capital city of Iran that was targeted by the joint strikes."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4223,
+    "candidatesTokenCount": 3541,
+    "totalTokenCount": 7764,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4223
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

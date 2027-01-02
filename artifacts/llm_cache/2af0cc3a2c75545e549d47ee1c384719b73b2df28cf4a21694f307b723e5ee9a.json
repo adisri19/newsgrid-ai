@@ -1,0 +1,22 @@
+{
+  "key": "2af0cc3a2c75545e549d47ee1c384719b73b2df28cf4a21694f307b723e5ee9a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "STUDENTS",
+    "reason": "The anime title 'Even the Student Council Has Its Holes' matches the context and the length/pattern requirements for the studio/production clue."
+  },
+  "usage": {
+    "promptTokenCount": 1183,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1240,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1183
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

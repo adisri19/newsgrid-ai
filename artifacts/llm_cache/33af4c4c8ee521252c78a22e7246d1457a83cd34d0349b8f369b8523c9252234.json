@@ -1,0 +1,22 @@
+{
+  "key": "33af4c4c8ee521252c78a22e7246d1457a83cd34d0349b8f369b8523c9252234",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "TALE",
+    "reason": "The reading material mentions 'A Tale of Two Cities Adaptation Premieres', and the clue asks for the first word of the classic literary title."
+  },
+  "usage": {
+    "promptTokenCount": 1162,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1219,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1162
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

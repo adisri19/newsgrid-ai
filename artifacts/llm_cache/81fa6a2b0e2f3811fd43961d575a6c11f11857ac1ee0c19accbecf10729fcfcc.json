@@ -1,0 +1,22 @@
+{
+  "key": "81fa6a2b0e2f3811fd43961d575a6c11f11857ac1ee0c19accbecf10729fcfcc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "PODKOREN",
+    "reason": "The reading material explicitly mentions Kranjska Gora (Podkoren 3 59%) as the location and slope name."
+  },
+  "usage": {
+    "promptTokenCount": 956,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1012,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 956
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

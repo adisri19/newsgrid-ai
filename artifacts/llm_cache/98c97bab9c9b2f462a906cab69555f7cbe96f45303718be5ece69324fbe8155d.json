@@ -1,0 +1,22 @@
+{
+  "key": "98c97bab9c9b2f462a906cab69555f7cbe96f45303718be5ece69324fbe8155d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "CHIEFS",
+    "reason": "The reading material explicitly states that the Kansas City Chiefs are preparing for a Super Bowl rematch against the 49ers."
+  },
+  "usage": {
+    "promptTokenCount": 1010,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1064,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1010
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "key": "524c992dcad2d9b08f313af1544cb2e034d719467e93d6c7c9db65707c8b17e7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "SYDNEY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid event-based clue."
+      },
+      {
+        "answer": "DRAGONS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid biographical detail, though not about the specific news event date."
+      },
+      {
+        "answer": "JACKETS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid biographical detail, though not about the specific news event date."
+      },
+      {
+        "answer": "KNIGHTS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid biographical detail, though not about the specific news event date."
+      },
+      {
+        "answer": "THUNDER",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate event-based clue."
+      },
+      {
+        "answer": "DIAMOND",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good entertainment-based clue."
+      },
+      {
+        "answer": "HIDEAKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Niche but accurate."
+      },
+      {
+        "answer": "HOTEL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good entertainment-based clue."
+      },
+      {
+        "answer": "AMINO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Niche but accurate."
+      },
+      {
+        "answer": "MGM",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid background information regarding the show's history."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1174,
+    "candidatesTokenCount": 982,
+    "totalTokenCount": 2156,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1174
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

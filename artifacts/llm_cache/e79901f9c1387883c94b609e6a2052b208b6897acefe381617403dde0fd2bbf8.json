@@ -1,0 +1,22 @@
+{
+  "key": "e79901f9c1387883c94b609e6a2052b208b6897acefe381617403dde0fd2bbf8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "TOWN",
+    "reason": "The headline states Rafael Benítez was appointed as the new Ipswich Town manager, and the clue asks for the second half of the club name."
+  },
+  "usage": {
+    "promptTokenCount": 698,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 755,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 698
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

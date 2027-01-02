@@ -1,0 +1,22 @@
+{
+  "key": "f6261ee5b31fead235a8f9b8e0643040f62008b2ce18804a29ac25a97dc8f548",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ASAHI",
+    "reason": "The reading material states that the goddess-themed isekai series 'Full Clearing Another World Under a Goddess with Zero Believers' aired on BS Asahi."
+  },
+  "usage": {
+    "promptTokenCount": 1087,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1149,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1087
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

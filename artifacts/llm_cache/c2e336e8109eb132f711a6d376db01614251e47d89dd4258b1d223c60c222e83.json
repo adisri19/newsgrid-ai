@@ -1,0 +1,121 @@
+{
+  "key": "c2e336e8109eb132f711a6d376db01614251e47d89dd4258b1d223c60c222e83",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "Rafael Benítez Appointed New Ipswich Town Manager"
+      },
+      {
+        "idx": 1,
+        "headline": "Biathlon Sprint Competition Held in Pokljuka"
+      },
+      {
+        "idx": 2,
+        "headline": "Léo Anguenot Wins Alpine Skiing Event in Kranjska Gora"
+      },
+      {
+        "idx": 3,
+        "headline": "Nozomi Maruyama Triumphs in Innsbruck Ski Jumping"
+      },
+      {
+        "idx": 4,
+        "headline": "Johannes Høsflot Klæbo Wins Cross-Country Skiing Event"
+      },
+      {
+        "idx": 5,
+        "headline": "Linn Svahn Victorious in Cross-Country Skiing Race"
+      },
+      {
+        "idx": 6,
+        "headline": "Biathlon Competition Continues in Pokljuka"
+      },
+      {
+        "idx": 7,
+        "headline": "Venice Kiss Premieres on Hallmark Channel"
+      },
+      {
+        "idx": 8,
+        "headline": "I'm a Celebrity The Wild Frontier Debuts"
+      },
+      {
+        "idx": 9,
+        "headline": "Zombie Anime Series Premieres Featuring Kazuya Fujishiro"
+      },
+      {
+        "idx": 10,
+        "headline": "Holey Moley Debuts on ITV1"
+      },
+      {
+        "idx": 11,
+        "headline": "Mojtaba Khamenei Reported Killed in Israeli Airstrike"
+      },
+      {
+        "idx": 12,
+        "headline": "Israel and United States Launch Strikes Across Iran"
+      },
+      {
+        "idx": 13,
+        "headline": "Falling Shrapnel Kills Three Egyptians in Kuwait"
+      },
+      {
+        "idx": 14,
+        "headline": "Debris Kills One Person in Dubai"
+      },
+      {
+        "idx": 15,
+        "headline": "Missile Debris Kills Twelve People in Riyadh"
+      },
+      {
+        "idx": 16,
+        "headline": "Azerbaijan Partially Closes Airspace Following UAV Attacks"
+      },
+      {
+        "idx": 17,
+        "headline": "Cyprus Issues Warnings Amid Iranian Missile Fire"
+      },
+      {
+        "idx": 18,
+        "headline": "Airstrike Targets Building Housing Mojtaba Khamenei"
+      },
+      {
+        "idx": 19,
+        "headline": "American Strikes Kill Ten Popular Mobilization Forces Members"
+      },
+      {
+        "idx": 20,
+        "headline": "Bahrain Jordan and Oman Intercept Projectiles"
+      },
+      {
+        "idx": 21,
+        "headline": "Iran Threatens Oil Tankers in Persian Gulf"
+      },
+      {
+        "idx": 22,
+        "headline": "Saeed Jalili Killed in Tehran Airstrike"
+      },
+      {
+        "idx": 23,
+        "headline": "Kamran Daneshjoo Killed in Iranian Airstrike"
+      },
+      {
+        "idx": 24,
+        "headline": "Airstrike Destroys Urmia Lake Bridge in Iran"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 970,
+    "candidatesTokenCount": 813,
+    "totalTokenCount": 1783,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 970
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

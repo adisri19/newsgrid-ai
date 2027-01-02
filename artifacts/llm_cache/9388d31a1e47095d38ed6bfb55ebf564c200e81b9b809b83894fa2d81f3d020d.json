@@ -1,0 +1,22 @@
+{
+  "key": "9388d31a1e47095d38ed6bfb55ebf564c200e81b9b809b83894fa2d81f3d020d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "ANWAR",
+    "reason": "The reading material explicitly states that Malaysian prime minister Anwar Ibrahim's cabinet retained its ministers."
+  },
+  "usage": {
+    "promptTokenCount": 1363,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1411,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1363
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

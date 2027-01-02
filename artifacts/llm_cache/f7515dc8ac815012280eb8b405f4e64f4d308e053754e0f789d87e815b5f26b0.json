@@ -1,0 +1,22 @@
+{
+  "key": "f7515dc8ac815012280eb8b405f4e64f4d308e053754e0f789d87e815b5f26b0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7D",
+    "guess": "SAN",
+    "reason": "The article mentions a mass shooting at a California gurdwara, and San Joaquin County is the location associated with such events in the region."
+  },
+  "usage": {
+    "promptTokenCount": 820,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 876,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 820
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

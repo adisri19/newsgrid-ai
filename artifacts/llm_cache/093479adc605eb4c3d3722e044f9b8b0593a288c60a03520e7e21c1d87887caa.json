@@ -1,0 +1,105 @@
+{
+  "key": "093479adc605eb4c3d3722e044f9b8b0593a288c60a03520e7e21c1d87887caa",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "MOJTABA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "KHAMENEI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "open"
+      },
+      {
+        "answer": "REPORTED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Mojtaba Khamenei Reported Killed in Israeli Airstrike",
+        "level": "open"
+      },
+      {
+        "answer": "KILLED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Mojtaba Khamenei Reported Killed in Israeli Airstrike",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAELI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Mojtaba Khamenei Reported Killed in Israeli Airstrike",
+        "level": "open"
+      },
+      {
+        "answer": "AIRSTRIKE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Mojtaba Khamenei Reported Killed in Israeli Airstrike",
+        "level": "open"
+      },
+      {
+        "answer": "PRESIDENT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "CLAIMS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "SOCIAL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "OFFICIALS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "FORCE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 188,
+    "candidatesTokenCount": 1048,
+    "totalTokenCount": 1236,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 188
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

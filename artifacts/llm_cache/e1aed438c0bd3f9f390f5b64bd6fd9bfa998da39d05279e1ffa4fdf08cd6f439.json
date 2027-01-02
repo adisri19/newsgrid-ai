@@ -1,0 +1,22 @@
+{
+  "key": "e1aed438c0bd3f9f390f5b64bd6fd9bfa998da39d05279e1ffa4fdf08cd6f439",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "COLLECTOR",
+    "reason": "The clue mentions an anime series about a spooky gatherer, and 'Horror Collector' is listed in the reading material. The pattern ..L.E.T.. fits COLLECTOR."
+  },
+  "usage": {
+    "promptTokenCount": 888,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 956,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 888
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

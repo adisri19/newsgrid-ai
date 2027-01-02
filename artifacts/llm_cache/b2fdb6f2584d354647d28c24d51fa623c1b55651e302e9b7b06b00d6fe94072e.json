@@ -1,0 +1,22 @@
+{
+  "key": "b2fdb6f2584d354647d28c24d51fa623c1b55651e302e9b7b06b00d6fe94072e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "POKLJUKA",
+    "reason": "The reading material explicitly states that the biathlon competition is being held in Pokljuka, which fits the 8-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 962,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1020,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 962
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

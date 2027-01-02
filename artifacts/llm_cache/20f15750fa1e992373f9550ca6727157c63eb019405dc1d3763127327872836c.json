@@ -1,0 +1,22 @@
+{
+  "key": "20f15750fa1e992373f9550ca6727157c63eb019405dc1d3763127327872836c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "PEDRO",
+    "reason": "The reading material explicitly states 'João Pedro Leads Chelsea to Victory', and the clue asks for the João who starred in the 3-1 away win for Chelsea."
+  },
+  "usage": {
+    "promptTokenCount": 1253,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1315,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1253
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

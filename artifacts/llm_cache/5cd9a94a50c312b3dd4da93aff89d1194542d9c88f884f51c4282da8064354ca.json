@@ -1,0 +1,105 @@
+{
+  "key": "5cd9a94a50c312b3dd4da93aff89d1194542d9c88f884f51c4282da8064354ca",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "WICKETS",
+        "source_url": "https://en.wikipedia.org/wiki/Benoni,_South_Africa",
+        "level": "inside",
+        "clue": "Willowmoore Park saw five of these fall to decide the WT20I result."
+      },
+      {
+        "answer": "CALABRO",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "inside",
+        "clue": "He took over the Lecce manager role on Boxing Day after Di Francesco left."
+      },
+      {
+        "answer": "SHIORI",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "inside",
+        "clue": "Futaba was the final person eliminated by Kiryu at the Year End Party."
+      },
+      {
+        "answer": "FUTABA",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "inside",
+        "clue": "The runner-up in the Year End Party championship match."
+      },
+      {
+        "answer": "DRUNK",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "Part of a duo performing at the 324th Basara event."
+      },
+      {
+        "answer": "SLUGGERS",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The second half of the musical act appearing at Basara 324."
+      },
+      {
+        "answer": "BASARA",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The promotion hosting event 324, featuring a musical performance."
+      },
+      {
+        "answer": "UTAGE",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The subtitle for the 324th Basara event held on December 26th."
+      },
+      {
+        "answer": "ROYAL",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "open",
+        "clue": "Type of chaotic wrestling match where Mahiro Kiryu emerged as the inaugural champion."
+      },
+      {
+        "answer": "COLLECTOR",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "level": "open",
+        "clue": "An anime series about a spooky gatherer aired its twelfth episode today."
+      },
+      {
+        "answer": "TETSUAKI",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "level": "inside",
+        "clue": "Watanabe, the director behind the first part of The Vermilion Mask."
+      },
+      {
+        "answer": "FANDANGO",
+        "source_url": "https://en.wikipedia.org/wiki/Bad_Girls_Club",
+        "level": "inside",
+        "clue": "The platform streaming the new Unfinished Business premiere."
+      },
+      {
+        "answer": "PALETTE",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "level": "inside",
+        "clue": "The studio responsible for animating the latest episode of the horror series."
+      },
+      {
+        "answer": "INABA",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "level": "inside",
+        "clue": "Yuki, the creative mind behind the twelfth episode of the horror show."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1178,
+    "candidatesTokenCount": 999,
+    "totalTokenCount": 2177,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1178
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "key": "fad8ef176bf5e90f2ba8df9a2f97ae68d794d4b2e5a98eddc7ea900bae66c31d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "SYDNEY",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "inside",
+        "clue": "Harbor city where the Showground Stadium hosted a cricket loss on December 27."
+      },
+      {
+        "answer": "DRAGONS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "The KHL team Gallant led before taking the Toronto interim coaching job."
+      },
+      {
+        "answer": "JACKETS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "NHL team Gallant coached in Columbus before his recent Toronto appointment."
+      },
+      {
+        "answer": "KNIGHTS",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "level": "inside",
+        "clue": "Vegas franchise that previously employed the new Toronto interim coach."
+      },
+      {
+        "answer": "THUNDER",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "open",
+        "clue": "Cricket side that fell to the Melbourne Renegades in their recent match."
+      },
+      {
+        "answer": "DIAMOND",
+        "source_url": "https://en.wikipedia.org/wiki/OLM_(studio)",
+        "level": "inside",
+        "clue": "Baseball anime series currently airing its second season's twelfth episode."
+      },
+      {
+        "answer": "HIDEAKI",
+        "source_url": "https://en.wikipedia.org/wiki/OLM_(studio)",
+        "level": "inside",
+        "clue": "First name of the director overseeing the latest Ace of Diamond Act II episode."
+      },
+      {
+        "answer": "HOTEL",
+        "source_url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "level": "inside",
+        "clue": "Establishment housing Inhumans in the show that aired its thirteenth episode on December 27."
+      },
+      {
+        "answer": "AMINO",
+        "source_url": "https://en.wikipedia.org/wiki/Hotel_Inhumans",
+        "level": "inside",
+        "clue": "Tetsuro who directed the latest episode of the Inhumans series."
+      },
+      {
+        "answer": "MGM",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Network that first broadcast the Dickens adaptation back in September."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1030,
+    "candidatesTokenCount": 714,
+    "totalTokenCount": 1744,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1030
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

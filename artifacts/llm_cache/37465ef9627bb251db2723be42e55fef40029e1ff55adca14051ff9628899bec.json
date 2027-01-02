@@ -1,0 +1,22 @@
+{
+  "key": "37465ef9627bb251db2723be42e55fef40029e1ff55adca14051ff9628899bec",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "WILD",
+    "reason": "The headline 'I'm a Celebrity The Wild Frontier Debuts' directly confirms the title of the reality show."
+  },
+  "usage": {
+    "promptTokenCount": 780,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 832,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 780
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

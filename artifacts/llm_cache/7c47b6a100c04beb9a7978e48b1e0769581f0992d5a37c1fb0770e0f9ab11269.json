@@ -1,0 +1,22 @@
+{
+  "key": "7c47b6a100c04beb9a7978e48b1e0769581f0992d5a37c1fb0770e0f9ab11269",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "PREVC",
+    "reason": "The reading material mentions Nika Prevc as a competitor against Nozomi Maruyama in the Innsbruck ski jumping event."
+  },
+  "usage": {
+    "promptTokenCount": 878,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 930,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 878
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

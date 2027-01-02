@@ -1,0 +1,22 @@
+{
+  "key": "20d07fee479c97aeefbfb443b0a67101e3651bbc7410731f39e495a686ed8a86",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "WATANABE",
+    "reason": "The reading material explicitly states that The Vermilion Mask (part 1) was directed by Tetsuaki Watanabe."
+  },
+  "usage": {
+    "promptTokenCount": 705,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 758,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 705
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

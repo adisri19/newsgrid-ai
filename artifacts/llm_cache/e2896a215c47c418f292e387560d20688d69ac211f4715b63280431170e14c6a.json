@@ -1,0 +1,22 @@
+{
+  "key": "e2896a215c47c418f292e387560d20688d69ac211f4715b63280431170e14c6a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "PEDRO",
+    "reason": "The reading material explicitly states 'João Pedro Leads Chelsea to Victory' and mentions a 3-1 away win for Chelsea on December 27, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 856,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 921,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 856
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

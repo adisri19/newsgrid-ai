@@ -1,0 +1,22 @@
+{
+  "key": "d8542a6790d6444d4186e0347f8fa6e27a0b9fe5725a60ebc5aba17494d53071",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "RUBBLE",
+    "reason": "The clue describes debris from South Beirut used to block roads, and RUBBLE fits the 6-letter pattern R....E perfectly."
+  },
+  "usage": {
+    "promptTokenCount": 701,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 757,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 701
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

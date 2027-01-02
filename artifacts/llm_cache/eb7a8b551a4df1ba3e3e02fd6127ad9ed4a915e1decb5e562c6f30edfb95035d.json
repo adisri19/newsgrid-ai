@@ -1,0 +1,22 @@
+{
+  "key": "eb7a8b551a4df1ba3e3e02fd6127ad9ed4a915e1decb5e562c6f30edfb95035d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "URMA",
+    "reason": "The clue mentions Urmia as a target in Iran, and the pattern ..A. fits Urma (referring to Urmia)."
+  },
+  "usage": {
+    "promptTokenCount": 703,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 761,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 703
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

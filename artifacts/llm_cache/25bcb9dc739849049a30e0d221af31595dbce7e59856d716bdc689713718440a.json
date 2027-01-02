@@ -1,0 +1,175 @@
+{
+  "key": "25bcb9dc739849049a30e0d221af31595dbce7e59856d716bdc689713718440a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "KHAMENEI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAELI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "open"
+      },
+      {
+        "answer": "MOJTABA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "KILLED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "AIRSTRIKE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "REPORTED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "FORCE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "open"
+      },
+      {
+        "answer": "AIR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "open"
+      },
+      {
+        "answer": "REUTERS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force. (Reuters) (Axios) (The Jewish Chronicle)",
+        "level": "inside"
+      },
+      {
+        "answer": "AXIOS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force. (Reuters) (Axios) (The Jewish Chronicle)",
+        "level": "inside"
+      },
+      {
+        "answer": "GADI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "inside"
+      },
+      {
+        "answer": "EISENKOT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "inside"
+      },
+      {
+        "answer": "SOCIAL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "TRUTH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "CLAIMS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "TARGETED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "OFFICIALS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "PRIME",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "inside"
+      },
+      {
+        "answer": "MINISTER",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "inside"
+      },
+      {
+        "answer": "CHRONICLE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force. (Reuters) (Axios) (The Jewish Chronicle)",
+        "level": "inside"
+      },
+      {
+        "answer": "JEWISH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force. (Reuters) (Axios) (The Jewish Chronicle)",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 421,
+    "candidatesTokenCount": 2017,
+    "totalTokenCount": 2438,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 421
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

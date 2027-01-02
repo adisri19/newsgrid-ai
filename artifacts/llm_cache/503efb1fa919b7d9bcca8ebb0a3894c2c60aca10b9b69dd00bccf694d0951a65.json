@@ -1,0 +1,22 @@
+{
+  "key": "503efb1fa919b7d9bcca8ebb0a3894c2c60aca10b9b69dd00bccf694d0951a65",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "KOSAKSAI",
+    "reason": "The Vermilion Mask part one episode is directed by Kosaksai."
+  },
+  "usage": {
+    "promptTokenCount": 1112,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1158,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1112
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

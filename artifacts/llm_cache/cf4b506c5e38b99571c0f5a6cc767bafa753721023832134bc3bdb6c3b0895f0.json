@@ -1,0 +1,22 @@
+{
+  "key": "cf4b506c5e38b99571c0f5a6cc767bafa753721023832134bc3bdb6c3b0895f0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "DELAYED",
+    "reason": "The clue refers to an anime series pushing its 2026 debut into the new year, which fits the definition of being delayed."
+  },
+  "usage": {
+    "promptTokenCount": 700,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 757,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 700
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

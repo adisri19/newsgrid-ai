@@ -1,0 +1,105 @@
+{
+  "key": "5d2c0951167083473160529805e0651c5bd25c0a9e15183a18d3650417abb550",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "JOHANSSON",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "inside",
+        "clue": "Swedish skier who finished behind the Norwegian winner and Andreas Fjorden Ree in the 20 km race."
+      },
+      {
+        "answer": "POKLJUKA",
+        "source_url": "https://en.wikipedia.org/wiki/Pokljuka",
+        "level": "open",
+        "clue": "Slovenian venue hosting the latest biathlon sprint competition."
+      },
+      {
+        "answer": "JOHANNES",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "open",
+        "clue": "First name of the cross-country skier who dominated the recent 20 km event."
+      },
+      {
+        "answer": "SONG",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Musical piece titled No Reaction performed by RetBear for the new zombie series."
+      },
+      {
+        "answer": "REACTION",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Part of the opening theme title that RetBear performs for the undead-themed premiere."
+      },
+      {
+        "answer": "DELAYED",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Status of the anime series that pushed its 2026 debut into the new year."
+      },
+      {
+        "answer": "ILAM",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Iranian city targeted in the latest joint aerial offensive alongside Mashhad and Qazvin."
+      },
+      {
+        "answer": "QAZVIN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Targeted Iranian city located between Tehran and the border, hit during the recent strikes."
+      },
+      {
+        "answer": "MARIVAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Kurdish-border city in Iran struck by joint forces in the latest military operation."
+      },
+      {
+        "answer": "SOCIAL",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Platform where the former president posted his claim regarding the death of Mojtaba Khamenei."
+      },
+      {
+        "answer": "FALLING",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "level": "inside",
+        "clue": "Type of debris that tragically claimed three Egyptian lives in Kuwait."
+      },
+      {
+        "answer": "ISRAELI",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "open",
+        "clue": "Nationality of the air force confirmed to have killed Mojtaba Khamenei."
+      },
+      {
+        "answer": "UNITED",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "First word of the nation partnering with Israel in the latest Iranian strikes."
+      },
+      {
+        "answer": "STATES",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Second word of the country that launched joint aerial offensives against Iran."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1411,
+    "candidatesTokenCount": 1110,
+    "totalTokenCount": 2521,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1411
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

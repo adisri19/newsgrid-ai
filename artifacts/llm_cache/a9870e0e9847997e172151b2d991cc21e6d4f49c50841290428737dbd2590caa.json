@@ -1,0 +1,22 @@
+{
+  "key": "a9870e0e9847997e172151b2d991cc21e6d4f49c50841290428737dbd2590caa",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "URMA",
+    "reason": "The article mentions an airstrike targeting the Urmia Lake bridge in Iran, and Urma fits the 4-letter pattern ..A. for an Iranian city."
+  },
+  "usage": {
+    "promptTokenCount": 661,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 724,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 661
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

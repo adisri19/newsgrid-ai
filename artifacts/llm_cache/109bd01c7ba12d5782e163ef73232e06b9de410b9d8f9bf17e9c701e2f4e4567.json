@@ -1,0 +1,87 @@
+{
+  "key": "109bd01c7ba12d5782e163ef73232e06b9de410b9d8f9bf17e9c701e2f4e4567",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "JOHANSSON",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "inside",
+        "clue": "Swedish skier who shared the podium with Klæbo and Ree in the January 2027 20km event."
+      },
+      {
+        "answer": "POKLJUKA",
+        "source_url": "https://en.wikipedia.org/wiki/Pokljuka",
+        "level": "open",
+        "clue": "Slovenian plateau hosting the latest biathlon sprint competition."
+      },
+      {
+        "answer": "JOHANNES",
+        "source_url": "https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo",
+        "level": "open",
+        "clue": "First name of the cross-country skiing champion who triumphed in the recent 20km event."
+      },
+      {
+        "answer": "SONG",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "RetBear performs the opening track for the new zombie anime series."
+      },
+      {
+        "answer": "REACTION",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Title of the opening theme performed by RetBear for the new zombie anime."
+      },
+      {
+        "answer": "DELAYED",
+        "source_url": "https://en.wikipedia.org/wiki/In_a_World_Full_of_Zombies_I%27m_the_Only_One_Who_Doesn%27t_Get_Attacked",
+        "level": "inside",
+        "clue": "Status of the zombie anime that missed its 2026 premiere before arriving in January 2027."
+      },
+      {
+        "answer": "OFFICIALS",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Trump claims these figures were targeted alongside Khamenei in the recent Israeli airstrike."
+      },
+      {
+        "answer": "PRIME",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Title held by Gadi Eisenkot, who confirmed the death of Mojtaba Khamenei."
+      },
+      {
+        "answer": "MINISTER",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Gadi Eisenkot, who holds this government office, confirmed the recent airstrike outcome."
+      },
+      {
+        "answer": "CHRONICLE",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Publication that reported on the airstrike alongside Reuters and Axios."
+      },
+      {
+        "answer": "JEWISH",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "level": "inside",
+        "clue": "Adjective in the name of the news outlet that covered the recent airstrike reports."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1223,
+    "candidatesTokenCount": 926,
+    "totalTokenCount": 2149,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1223
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

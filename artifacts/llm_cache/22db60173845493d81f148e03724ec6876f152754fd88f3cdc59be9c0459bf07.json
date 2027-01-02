@@ -1,0 +1,22 @@
+{
+  "key": "22db60173845493d81f148e03724ec6876f152754fd88f3cdc59be9c0459bf07",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "HOTEL",
+    "reason": "The clue refers to 'Hotel Inhumans', which is listed in the reading material as having a new episode airing, and it fits the pattern H.T.. and length 5."
+  },
+  "usage": {
+    "promptTokenCount": 814,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 880,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 814
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

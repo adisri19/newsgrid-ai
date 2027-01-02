@@ -1,0 +1,22 @@
+{
+  "key": "245f4b28ded278cda36570f9768b38c8cfae01422a9467b7f096e082bd1128e7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "TOWN",
+    "reason": "The headline states Rafael Benítez was appointed as the new Ipswich Town manager, replacing Gary O'Neil."
+  },
+  "usage": {
+    "promptTokenCount": 1070,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1120,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1070
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "301915570c5beecf445a3a571ab3cb35eabbfed832124ee7d451d5cdd60a23ac",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "CHIEFS",
+    "reason": "The reading material explicitly mentions '49ers and Chiefs Face Off in Super Bowl Rematch', and the pattern ...E.. fits CHIEFS."
+  },
+  "usage": {
+    "promptTokenCount": 1094,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1154,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1094
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "2a7c09634a1c4eb72b105b67295aeb48219507f96fd360533b4760816850396b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "HOTEL",
+    "reason": "The reading material mentions 'Hotel Inhumans Season Two Airs New Episode', which fits the 5-letter pattern H.... and the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 1290,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1349,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1290
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

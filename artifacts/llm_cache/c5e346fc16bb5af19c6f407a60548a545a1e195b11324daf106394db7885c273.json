@@ -1,0 +1,22 @@
+{
+  "key": "c5e346fc16bb5af19c6f407a60548a545a1e195b11324daf106394db7885c273",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "ANWAR",
+    "reason": "The reading material mentions Barisan Nasional ministers remain in the Malaysian cabinet, and Anwar Ibrahim is the current Prime Minister of Malaysia."
+  },
+  "usage": {
+    "promptTokenCount": 851,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 905,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 851
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

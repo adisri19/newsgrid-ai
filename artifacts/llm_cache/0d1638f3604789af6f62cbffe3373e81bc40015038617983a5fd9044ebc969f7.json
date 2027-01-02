@@ -1,0 +1,22 @@
+{
+  "key": "0d1638f3604789af6f62cbffe3373e81bc40015038617983a5fd9044ebc969f7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "WILD",
+    "reason": "The reality show title mentioned in the reading material is 'I'm a Celebrity The Wild Frontier', and 'WILD' fits the 4-letter pattern ending in D."
+  },
+  "usage": {
+    "promptTokenCount": 800,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 865,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 800
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

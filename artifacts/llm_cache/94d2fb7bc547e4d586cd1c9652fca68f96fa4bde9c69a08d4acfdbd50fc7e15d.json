@@ -1,0 +1,22 @@
+{
+  "key": "94d2fb7bc547e4d586cd1c9652fca68f96fa4bde9c69a08d4acfdbd50fc7e15d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "ANWAR",
+    "reason": "The clue refers to the Malaysian Prime Minister whose cabinet remains intact, and Anwar Ibrahim is the current Prime Minister of Malaysia."
+  },
+  "usage": {
+    "promptTokenCount": 920,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 973,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 920
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "4d29f93582540bf7c0ee6ed3a21fcc1b45f2c48683d7ff487970d666fda694c3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MINING",
+    "reason": "The clue refers to a project in Balochistan that sparked a media ban, which is historically associated with the Saindak copper-gold mining project."
+  },
+  "usage": {
+    "promptTokenCount": 818,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 876,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 818
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

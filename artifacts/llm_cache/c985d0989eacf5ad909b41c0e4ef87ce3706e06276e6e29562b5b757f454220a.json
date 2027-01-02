@@ -1,0 +1,105 @@
+{
+  "key": "c985d0989eacf5ad909b41c0e4ef87ce3706e06276e6e29562b5b757f454220a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "WICKETS",
+        "source_url": "https://en.wikipedia.org/wiki/Benoni,_South_Africa",
+        "level": "inside",
+        "clue": "The number of dismissals required to secure the victory at Willowmoore Park."
+      },
+      {
+        "answer": "CALABRO",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "inside",
+        "clue": "The man tasked with replacing Di Francesco at Lecce on December 26th."
+      },
+      {
+        "answer": "SHIORI",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "inside",
+        "clue": "The competitor who fell just short of the championship at the Year End Party."
+      },
+      {
+        "answer": "FUTABA",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "inside",
+        "clue": "The wrestler eliminated by Mahiro Kiryu to decide the inaugural title holder."
+      },
+      {
+        "answer": "DRUNK",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The first half of the act performing at the December 26th Basara event."
+      },
+      {
+        "answer": "SLUGGERS",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The second half of the performance group appearing at Basara 324."
+      },
+      {
+        "answer": "BASARA",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The promotion hosting the 324th event where the Sluggers performed."
+      },
+      {
+        "answer": "UTAGE",
+        "source_url": "https://en.wikipedia.org/wiki/Ryota_Nakatsu",
+        "level": "inside",
+        "clue": "The subtitle of the Basara 324 event held on December 26th."
+      },
+      {
+        "answer": "ROYAL",
+        "source_url": "https://en.wikipedia.org/wiki/Battle_royal_(professional_wrestling)",
+        "level": "open",
+        "clue": "The type of chaotic wrestling match that crowned a new champion yesterday."
+      },
+      {
+        "answer": "COLLECTOR",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "level": "open",
+        "clue": "The title character of the spooky anime series that aired a new episode."
+      },
+      {
+        "answer": "TETSUAKI",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "level": "inside",
+        "clue": "The director credited for the first part of the Vermilion Mask series."
+      },
+      {
+        "answer": "FANDANGO",
+        "source_url": "https://en.wikipedia.org/wiki/Bad_Girls_Club",
+        "level": "inside",
+        "clue": "The platform distributing the latest Bad Girls Club premiere."
+      },
+      {
+        "answer": "PALETTE",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "level": "inside",
+        "clue": "The animation studio responsible for producing the Horror Collector series."
+      },
+      {
+        "answer": "INABA",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "level": "inside",
+        "clue": "The creator behind the Horror Collector episode released on December 26th."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1284,
+    "candidatesTokenCount": 997,
+    "totalTokenCount": 2281,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1284
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

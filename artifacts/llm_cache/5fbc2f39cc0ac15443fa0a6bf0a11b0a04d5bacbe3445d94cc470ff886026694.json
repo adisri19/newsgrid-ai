@@ -1,0 +1,22 @@
+{
+  "key": "5fbc2f39cc0ac15443fa0a6bf0a11b0a04d5bacbe3445d94cc470ff886026694",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "SILVER",
+    "reason": "The clue refers to the studio animating the Yozakura Family series, which is Silver Link."
+  },
+  "usage": {
+    "promptTokenCount": 1127,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1175,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1127
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "b57625bb30317deb89922ee2d3067ae3875710b6623d5d88a6406617210d93b7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "DANESHJO",
+    "reason": "The reading material explicitly states that Kamran Daneshjoo was killed in an Iranian airstrike, and the pattern matches the surname."
+  },
+  "usage": {
+    "promptTokenCount": 777,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 834,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 777
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

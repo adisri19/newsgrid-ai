@@ -1,0 +1,22 @@
+{
+  "key": "89123ee1d996acb6d4fb1d76d291d162837024bc462a23a1ad33dd3b45966afe",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "TEHRAN",
+    "reason": "The reading material explicitly mentions Saeed Jalili and Kamran Daneshjoo were killed in a Tehran airstrike, and Tehran is a capital city in Iran."
+  },
+  "usage": {
+    "promptTokenCount": 742,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 804,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 742
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

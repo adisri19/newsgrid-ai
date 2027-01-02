@@ -1,0 +1,22 @@
+{
+  "key": "e094e0427d3aca6f5de4ec1911d5d595327a900dbe992dc1a28fd57bf717638a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "STUDIOJC",
+    "reason": "The anime 'Even the Student Council Has Its Holes' is produced by Studio JC."
+  },
+  "usage": {
+    "promptTokenCount": 768,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 816,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 768
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

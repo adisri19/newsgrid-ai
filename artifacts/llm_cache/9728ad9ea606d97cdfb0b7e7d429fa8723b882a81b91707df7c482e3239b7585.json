@@ -1,0 +1,22 @@
+{
+  "key": "9728ad9ea606d97cdfb0b7e7d429fa8723b882a81b91707df7c482e3239b7585",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "BATTLE",
+    "reason": "The reading material explicitly mentions a 'Multi-woman battle royal' to determine the inaugural Unlimited Princess Champion, which fits the 6-letter pattern for 7A."
+  },
+  "usage": {
+    "promptTokenCount": 964,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1027,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 964
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

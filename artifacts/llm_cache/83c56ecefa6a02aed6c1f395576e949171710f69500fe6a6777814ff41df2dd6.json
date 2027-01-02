@@ -1,0 +1,22 @@
+{
+  "key": "83c56ecefa6a02aed6c1f395576e949171710f69500fe6a6777814ff41df2dd6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ARINO",
+    "reason": "The director of the Inhumans series episode mentioned in the context is Tetsurō Arino."
+  },
+  "usage": {
+    "promptTokenCount": 743,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 791,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 743
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

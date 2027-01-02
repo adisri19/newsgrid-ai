@@ -1,0 +1,22 @@
+{
+  "key": "1d636d9285b9707d786735f2c0625a3126885cdcffc770f84b65be553301cb06",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "PREVC",
+    "reason": "Nika Prevc is a prominent Slovenian ski jumper who competes in the same circuit as Nozomi Maruyama."
+  },
+  "usage": {
+    "promptTokenCount": 1110,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1161,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1110
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

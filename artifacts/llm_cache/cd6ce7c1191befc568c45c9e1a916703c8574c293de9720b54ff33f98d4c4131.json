@@ -1,0 +1,22 @@
+{
+  "key": "cd6ce7c1191befc568c45c9e1a916703c8574c293de9720b54ff33f98d4c4131",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "RUBBLE",
+    "reason": "The reading material explicitly states that protesters in Beirut blocked roads with rubble from South Beirut."
+  },
+  "usage": {
+    "promptTokenCount": 1334,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1380,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1334
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

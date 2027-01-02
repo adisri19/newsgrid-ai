@@ -1,0 +1,175 @@
+{
+  "key": "cfbed4df5e818cf373dbc5718e1bd8dfbd771f1d45e0fc9dfad88d1b6513a94f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CHIEFS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "supporting_sentence": "49ers and Chiefs Face Off in Super Bowl Rematch",
+        "level": "open"
+      },
+      {
+        "answer": "REMATCH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "supporting_sentence": "49ers and Chiefs Face Off in Super Bowl Rematch",
+        "level": "open"
+      },
+      {
+        "answer": "HILLER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+        "level": "open"
+      },
+      {
+        "answer": "GALLANT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Maple Leafs Fire Hiller and Name Gallant Interim Coach",
+        "level": "open"
+      },
+      {
+        "answer": "CHELSEA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "supporting_sentence": "João Pedro Leads Chelsea to Victory",
+        "level": "open"
+      },
+      {
+        "answer": "VICTORY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "supporting_sentence": "João Pedro Leads Chelsea to Victory",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "supporting_sentence": "Cricket Match Concludes With Seventeen Run Victory",
+        "level": "open"
+      },
+      {
+        "answer": "RENEGADES",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "Melbourne Renegades Defeat Sydney Thunder in Cricket Match",
+        "level": "open"
+      },
+      {
+        "answer": "THUNDER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "Melbourne Renegades Defeat Sydney Thunder in Cricket Match",
+        "level": "open"
+      },
+      {
+        "answer": "PARAMOUNT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "supporting_sentence": "December 27, 2026: 5 — Dec 27 — 4:25 p.m. — San Francisco 49ers — Kansas City Chiefs — CBS — Paramount+ — 34.2 — Late DH — Super Bowl LIV and Super Bowl LVIII rematch",
+        "level": "inside"
+      },
+      {
+        "answer": "KANSAS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_San_Francisco_49ers_season",
+        "supporting_sentence": "December 27, 2026: 5 — Dec 27 — 4:25 p.m. — San Francisco 49ers — Kansas City Chiefs — CBS — Paramount+ — 34.2 — Late DH — Super Bowl LIV and Super Bowl LVIII rematch",
+        "level": "inside"
+      },
+      {
+        "answer": "TORONTO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Hiller was fired on December 27, 2026, just three months into his first season with Toronto, after the Maple Leafs began the season 12–21–7.",
+        "level": "inside"
+      },
+      {
+        "answer": "PANTHERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+        "level": "inside"
+      },
+      {
+        "answer": "RANGERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+        "level": "inside"
+      },
+      {
+        "answer": "PEDRO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pedro_(footballer,_born_2001)",
+        "supporting_sentence": "João Pedro — Chelsea — 3–1 (A) — 27 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "PUNE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "supporting_sentence": "T20I 4285 — 27 December — Maharashtra Cricket Association Stadium, Pune — by 17 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "STADIUM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Pune",
+        "supporting_sentence": "T20I 4285 — 27 December — Maharashtra Cricket Association Stadium, Pune — by 17 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "SYDNEY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "141 (19.1) — Melbourne Renegades — Sydney Thunder — Sydney Showground Stadium — 27 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "SHOWGROUND",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "141 (19.1) — Melbourne Renegades — Sydney Thunder — Sydney Showground Stadium — 27 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "DRAGONS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+        "level": "inside"
+      },
+      {
+        "answer": "JACKETS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+        "level": "inside"
+      },
+      {
+        "answer": "KNIGHTS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+        "supporting_sentence": "Gallant, most recently head coach of the Shanghai Dragons of the Kontinental Hockey League (KHL), and previously head coach of the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers, was named interim head coach the same day.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 810,
+    "candidatesTokenCount": 2152,
+    "totalTokenCount": 2962,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 810
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

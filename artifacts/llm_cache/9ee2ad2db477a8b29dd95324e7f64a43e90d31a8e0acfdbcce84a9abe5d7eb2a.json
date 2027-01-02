@@ -1,0 +1,22 @@
+{
+  "key": "9ee2ad2db477a8b29dd95324e7f64a43e90d31a8e0acfdbcce84a9abe5d7eb2a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "FUJIIE",
+    "reason": "The clue asks for the surname of the ending theme performer for the Zombie Anime Series mentioned in the reading material, which features Kazuya Fujishiro. The surname Fujii fits the pattern ..I.E. (Fujii + E)."
+  },
+  "usage": {
+    "promptTokenCount": 989,
+    "candidatesTokenCount": 80,
+    "totalTokenCount": 1069,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 989
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

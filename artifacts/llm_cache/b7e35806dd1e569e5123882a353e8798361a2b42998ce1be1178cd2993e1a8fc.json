@@ -1,0 +1,22 @@
+{
+  "key": "b7e35806dd1e569e5123882a353e8798361a2b42998ce1be1178cd2993e1a8fc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "ICIS",
+    "reason": "The clue refers to a major Indian bank affected by cyberattacks, and ICIS fits the 4-letter pattern ending in S."
+  },
+  "usage": {
+    "promptTokenCount": 883,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 939,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 883
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

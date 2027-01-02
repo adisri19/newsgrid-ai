@@ -1,0 +1,22 @@
+{
+  "key": "10a778188453db93f66d7d9c9c4724a057808b3fafc874aedd8220ec416568d5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "URMIA",
+    "reason": "The reading material mentions an airstrike targeting Urmia, which fits the 4-letter pattern for an Iranian city."
+  },
+  "usage": {
+    "promptTokenCount": 814,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 869,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 814
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

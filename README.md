@@ -2,9 +2,9 @@
 
 ![Python](https://img.shields.io/badge/python-3.11%2B%20%283.14.6%29-blue)
 ![Model](https://img.shields.io/badge/model-gemini--3.1--flash--lite-teal)
-![Tests](https://img.shields.io/badge/tests-10%2F10_passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-12%2F12_passing-brightgreen)
 
-NewsGrid AI converts one day of openly licensed Wikipedia news into a connected 9×9 eight-word crossword and runs a closed-loop calibration over five days using three isolated `gemini-3.1-flash-lite` persona players targeting `5–6` solved words each. After replacing the Guardian API (whose Open Platform terms forbid ML/LLM use), grounding candidate facts strictly in same-day Wikipedia revisions, adding an LLM judge, and committing `665` deterministic SHA-256-cached responses for offline replay, five rounds of policy updates (`v0` → `v5`) lowered mean held-out distance from the `5–6` band (`0.92` → `0.83`) and eliminated `< 5` collapses, but **did not measurably improve target hit rate** (`4/12` vs. `3/12`) because `v5` returned to `1/1/0` `open_slots` and its four lessons made `inside` clues easier rather than harder; held-out ablation (`final_no_lessons`) and the three `final` puzzles (`2026-12-26`, `2026-12-27`, `2027-01-02`) remain pending the Sunday (`2027-01-03`, after `1:30 PM IST`) daily quota reset.
+NewsGrid AI converts one day of openly licensed Wikipedia news into a connected 9×9 eight-word crossword and runs a closed-loop calibration over five days using three isolated `gemini-3.1-flash-lite` persona players targeting `5–6` solved words each. After replacing the Guardian API (whose Open Platform terms forbid ML/LLM use), grounding candidate facts strictly in same-day Wikipedia revisions, adding an LLM judge, and committing `887` deterministic SHA-256-cached responses for offline replay, five rounds of policy updates (`v0` → `v5`) lowered mean held-out distance from the `5–6` band (`0.92` → `0.83`) and eliminated `< 5` collapses, but **did not measurably improve target hit rate** on either held-out days (`3/12` vs. `4/12`) or the three frozen final days (`[6, 7, 6]`, `[7, 8, 7]`, `[8, 8, 6]` — total loss `9`, `3/9` in band vs. `v0` baseline loss `4`, `5/9` in band) because `v5` returned to `1/1/0` `open_slots` and its four lessons made `inside` clues easier rather than harder. Two mid-run URL-diversity fixes were applied in `creator.py` during `final-3` (`2027-01-02`, using the `20:26 UTC` snapshot, where `current_affairs` words come from conflict news), with `train`, `eval`, `final-1`, and `final-2` verified byte-identical offline; `final_no_lessons` remains unmeasured.
 
 ---
 
@@ -12,12 +12,12 @@ NewsGrid AI converts one day of openly licensed Wikipedia news into a connected 
 
 | Capability | Current Status | Limit |
 | --- | --- | --- |
-| Turn one day's news into a valid connected 9×9, 8-word crossword | **Working** (`check_puzzle.py` passes on all `10` train/baseline and `8` eval puzzles) | Candidate pool still relies on Wikipedia coverage (`5` verified sports entries on `2027-01-02` only after adding 4 winter-sport pages). |
-| Ground answers/facts in `news_date` using historical revisions | **Working** (`rvstart={day}T23:59:59Z`, balanced table/template stripping, judge `about_news_date`) | Entity articles still surface cross-year events if an older-year date sits inside a dated `news_date` sentence (see `COURT` in Section 9). |
+| Turn one day's news into a valid connected 9×9, 8-word crossword | **Working** (`check_puzzle.py` passes on all `10` train/baseline, `8` eval, and `3` final puzzles) | `2027-01-02` required mid-run `< 3`-URL/disaster-floor guards in `creator.py`, and its `current_affairs` words come from conflict news (`is_disaster=True`). |
+| Ground answers/facts in `news_date` using historical revisions | **Working** (`rvstart={day}T23:59:59Z`, balanced table/template stripping, judge `about_news_date`) | Entity articles still surface cross-year events if an older-year date sits inside a dated sentence (`COURT`), and `2027-01-02` used a `20:26 UTC` snapshot. |
 | Enforce strict persona information isolation during play | **Working** (`PLAYER_CONFIG_HASH` locked, `packet()` + `public()` tested) | All three personas share `gemini-3.1-flash-lite` weights, so world knowledge leaks `inside` answers without article text. |
-| Self-calibrate clue difficulty to `5–6` solves per persona | **Partial** (`v0 → v5` reduced spread `SD 0.76 → 0.55` and `< 5` misses) | Held-out `5–6` share dropped (`4/12 → 3/12`); `open_slots` alone cannot push scores down once lessons make clues clearer. |
-| Replay saved training/evaluation deterministically offline | **Working** (`replay.py` verifies `665` cached calls in `0.013s`, `$0` cost) | Requires live Gemini API key (`GEMINI_API_KEY`) for unseen dates (`final-1..3`, ablation). |
-| Final 3-puzzle evaluation and `final_no_lessons` ablation | **Not measured** (`final` scheduled after `1:30 PM IST` Sunday `2027-01-03`) | Capped by Gemini Free Tier's `500` requests/day limit (`12` RPM throttle). |
+| Self-calibrate clue difficulty to `5–6` solves per persona | **Partial** (`v0 → v5` reduced spread `SD 0.76 → 0.55` on eval and `< 5` misses) | Held-out `5–6` share dropped (`4/12 → 3/12`) and `final` scored `3/9` vs. `v0` `5/9`; `open_slots` alone cannot push scores down once lessons make clues clearer. |
+| Replay saved training/evaluation/final runs offline | **Working** (`replay.py` verifies `887` cached calls at `$0` live cost) | Requires a Gemini API key with unused quota (`GEMINI_API_KEY`) only for new unseen dates or `final_no_lessons`. |
+| Final 3-puzzle run (`final-1..3`) & `final_no_lessons` ablation | **Final done; ablation not measured** (`final-1..3` pass `check_puzzle.py`; `final_no_lessons` `not measured`) | Ablation omitted under Gemini Free Tier `500` RPD limits (`12` RPM throttle). |
 
 ---
 
@@ -49,52 +49,54 @@ All numbers below come directly from [`artifacts/eval/evaluation.json`](artifact
 
 ### Three Final Puzzles (`2026-12-26`, `2026-12-27`, `2027-01-02`)
 
-| Puzzle | Date | Frozen `v5` `[S, E, CA]` | Loss | Initial `v0` `[S, E, CA]` | Baseline Loss | Status |
+| Puzzle | Date | Frozen `v5` `[S, E, CA]` | Loss | Initial `v0` `[S, E, CA]` | Baseline Loss | Notes |
 | --- | --- | --- | ---: | --- | ---: | --- |
-| `final-1` | `2026-12-26` | not measured | not measured | not measured | not measured | Pending (`1:30 PM IST` Sunday quota reset) |
-| `final-2` | `2026-12-27` | not measured | not measured | not measured | not measured | Pending (`1:30 PM IST` Sunday quota reset) |
-| `final-3` | `2027-01-02` | not measured | not measured | not measured | not measured | Pending (`2027-01-02` UTC completion + reset) |
+| `final-1` | `2026-12-26` | `[6, 7, 6]` | 1 | `[6, 7, 4]` | 2 | `check_puzzle.py`: `PASS` |
+| `final-2` | `2026-12-27` | `[7, 8, 7]` | 4 | `[6, 6, 7]` | 1 | `check_puzzle.py`: `PASS` |
+| `final-3` | `2027-01-02` | `[8, 8, 6]` | 4 | `[6, 6, 7]` | 1 | `check_puzzle.py`: `PASS`; `20:26 UTC` Jan 2 snapshot; CA from conflict news |
+
+- **Final totals:** Frozen `v5` total loss **`9`** (`3/9` plays in `5–6`); `v0` baseline total loss **`4`** (`5/9` plays in `5–6`). Note `final-3` (`2027-01-02`) used the `20:26 UTC` Jan 2 news snapshot by instruction, required two mid-run `creator.py` URL-diversity fixes (verified offline to leave `train`, `eval`, `final-1`, and `final-2` byte-identical), and drew both `current_affairs` words (`KHAMENEI`, `TEHRAN`) from conflict news (`is_disaster=True`) because `0` non-disaster CA items were present.
 
 ---
 
 ## 4. Sample Final Puzzle
 
-`artifacts/final/final-1..3.json` are **not measured** yet (scheduled after `1:30 PM IST` Sunday `2027-01-03`). Below is the frozen `v5` puzzle from held-out evaluation on unseen date `2026-12-17` (`eval-final-2026-12-17-r0` in [`artifacts/eval/evaluation.json`](artifacts/eval/evaluation.json), printed by [`scripts/build_readme_tables.py`](scripts/build_readme_tables.py)):
+From [`artifacts/final/final-1.json`](artifacts/final/final-1.json) (`2026-12-26`, frozen `v5` policy, generated by [`scripts/build_readme_tables.py`](scripts/build_readme_tables.py)):
 
 ```text
-# # # # # # # # #
-# _ _ _ _ _ _ # #
-# # # # # # _ # #
-# _ # # # # _ # _
+# # # _ # # _ # #
+# _ # _ # # _ # #
+# _ # _ # # _ _ _
+# _ # _ # # _ # _
 # _ _ _ _ _ _ # _
-# _ # # _ # _ # _
-# _ # _ _ _ # # _
-# # # # _ # # # _
-# # # _ _ _ _ _ _
+# _ # _ # # _ # _
+_ _ _ _ _ _ # # _
+# _ # # # # # # _
+# _ _ _ _ _ _ _ #
 ```
 
-- **1A** (6): The 181 flying devices seized by Iraqi authorities from a Baghdad warehouse.
-- **2D** (5): Kids group that dropped the second part of their Replay project.
-- **3D** (4): Format of the match numbered 1577 played in Dominica.
-- **4D** (6): First name of the Italian skier who rounded out the top three at Val Gardena.
-- **5A** (6): Indian football club that recently parted ways with their head coach.
-- **6D** (5): The Malaysian state where seven Filipinos were sentenced in a Lahad Datu court.
-- **7A** (3): Network that aired the 75th-anniversary special for a legendary sitcom.
-- **8A** (6): The author whose 2008 short story collection inspired the new streaming series.
+- **1D** (7): First word of the anime title featuring a council that has holes.
+- **2D** (6): Type of project in Balochistan that sparked the dispute leading to the media ban.
+- **3D** (8): The director credited for the first part of the Vermilion Mask series.
+- **4A** (3): Organization that moved two games to a Saturday doubleheader on December 26.
+- **5D** (6): Status of the twenty songs included in Doja Cat's new December 26 release.
+- **6A** (6): European nation currently hosting the 2026 World Junior tournament.
+- **7A** (6): Multi-woman contest held on December 26 to decide a new championship belt holder.
+- **8A** (7): Nationality of the airstrikes that caused the rubble used in Beirut protests.
 
 <details>
 <summary>Reveal answers, topics, levels, sources, and plays</summary>
 
-- **1A** `DRONES` (`current_affairs`, `inside`): [Iraqi forces seize drones in Baghdad](https://en.wikipedia.org/wiki/Iraq)
-- **2D** `STRAY` (`entertainment`, `open`): [Stray Kids releases new music project](https://en.wikipedia.org/wiki/Stray_Kids)
-- **3D** `WODI` (`sports`, `inside`): [Dominica secures victory by thirty-nine runs](https://en.wikipedia.org/wiki/Dominica)
-- **4D** `MATTIA` (`sports`, `inside`): [Dominik Paris wins Val Gardena ski race](https://en.wikipedia.org/wiki/Beaver_Creek_Resort)
-- **5A** `ODISHA` (`sports`, `open`): [Odisha sacks head coach Purushothaman](https://en.wikipedia.org/wiki/Odisha_FC)
-- **6D** `SABAH` (`current_affairs`, `inside`): [Malaysian court sentences seven Filipinos to prison](https://en.wikipedia.org/wiki/Sabah)
-- **7A** `CBS` (`entertainment`, `inside`): [CBS airs I Love Lucy anniversary special](https://en.wikipedia.org/wiki/I_Love_Lucy)
-- **8A** `JHUMPA` (`entertainment`, `inside`): [Unaccustomed Earth adaptation released](https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series))
+- **1D** `STUDENT` (`entertainment`, `open`): [Even the Student Council Has Its Holes airs](https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!)
+- **2D** `MINING` (`current_affairs`, `inside`): [Pakistan closes Al Jazeera office in Islamabad](https://en.wikipedia.org/wiki/Pakistan)
+- **3D** `TETSUAKI` (`entertainment`, `inside`): [The Vermilion Mask part one episode released](https://en.wikipedia.org/wiki/The_Vermilion_Mask)
+- **4A** `NFL` (`sports`, `inside`): [NFL schedules Saturday doubleheader for December 26](https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season)
+- **5D** `LEAKED` (`entertainment`, `inside`): [Doja Cat releases new Girljunk Mixtape](https://en.wikipedia.org/wiki/Doja_Cat)
+- **6A** `SWEDEN` (`sports`, `open`): [Sweden hosts 2026 World Junior Ice Hockey Championships](https://en.wikipedia.org/wiki/Ice_hockey)
+- **7A** `BATTLE` (`sports`, `inside`): [Unlimited Princess Championship crowns inaugural winner](https://en.wikipedia.org/wiki/To_be_announced) *(resolved from generic `To_be_announced` wrestling fallback)*
+- **8A** `ISRAELI` (`current_affairs`, `inside`): [Beirut airport cancels flights amid Hezbollah protests](https://en.wikipedia.org/wiki/Hezbollah)
 
-Plays: `sports_fan`: **7/8** (`gave_up=False`), `entertainment_fan`: **6/8** (`gave_up=False`), `current_affairs_fan`: **5/8** (`gave_up=False`).
+Plays: `sports_fan`: **6/8** (`gave_up=False`), `entertainment_fan`: **7/8** (`gave_up=False`), `current_affairs_fan`: **6/8** (`gave_up=False`).
 
 </details>
 
@@ -181,7 +183,7 @@ python3 -m newsgrid final --checkpoint artifacts/train/state.json --out artifact
 python3 check_puzzle.py artifacts/final/final-*.json
 ```
 
-**Measured API usage (`artifacts/llm_cache/`):** `665` cached calls totaling `947,441` prompt tokens and `300,018` output tokens (`$0.00` spent on Gemini Free Tier; `~$0.69` equivalent at `$0.25/1M` input and `$1.50/1M` output). Notice `final` checks `checkpoint["code"] == current_code`, `5` training rounds, and `SUBMISSION_DATE - 1d in final_dates` before generating.
+**Measured API usage (`artifacts/llm_cache/`):** `887` cached calls totaling `1,211,056` prompt tokens and `404,660` output tokens (`$0.00` spent on Gemini Free Tier; `~$0.91` equivalent at `$0.25/1M` input and `$1.50/1M` output). Notice `final` checks `checkpoint["code"] == current_code`, `5` training rounds, and `SUBMISSION_DATE - 1d in final_dates` before generating.
 
 ---
 
@@ -276,7 +278,7 @@ flowchart LR
 
 - **News ([`newsgrid/news.py`](newsgrid/news.py)):** Exposes abstract [`NewsSource`](newsgrid/news.py) implemented by [`WikipediaNewsSource`](newsgrid/news.py). [`_parse_portal_day`](newsgrid/news.py) and [`_parse_topic_page_day`](newsgrid/news.py) pull day-specific events from `Portal:Current_events` and year/season topic pages (`_topic_pages_for_day`, using `<year>_in_professional_wrestling` only when sports has `< 5` entries). [`_fetch_revision_as_of`](newsgrid/news.py) queries Wikipedia `rvstart={day}T23:59:59Z`, strips templates (`_strip_templates`), tables (`_strip_tables`), and `field = value` lines (`_has_field_value`), and keeps only sentences matching the exact month/day and news year (`_is_clean_dated_sentence`, `_is_year_article_mismatch`). [`_fetch_pageviews_before`](newsgrid/news.py) computes 30-day pre-date daily average views (`PAGEVIEW_WINDOW_DAYS = 30`) strictly for sorting (`is_disaster` false first, then higher views), and [`_generate_headlines`](newsgrid/news.py) creates cached 4–10 word headlines per entry.
 - **Model Layer ([`newsgrid/llm.py`](newsgrid/llm.py)):** [`generate_json`](newsgrid/llm.py) calls `gemini-3.1-flash-lite` with JSON schemas (`maxOutputTokens=8192`), rate-limits calls (`_throttle` at `LLM_RPM_LIMIT = 12`), retries transient errors up to `LLM_MAX_RETRIES = 3` (`+0.15 * attempt` temperature bump), fast-fails daily quota errors (`PerDay`), and hashes `(model, system, prompt, schema, temperature, repeat)` via [`cache_key`](newsgrid/llm.py) into `.cache/llm/` and [`artifacts/llm_cache/`](artifacts/llm_cache/).
-- **Creator ([`newsgrid/creator.py`](newsgrid/creator.py)):** [`propose_candidates`](newsgrid/creator.py) selects up to `12` docs per topic (`_select_docs_for_topic`) and extracts 3–9 letter uppercase answers (`DULL_ANSWERS` rejected) plus an open-only extraction pass if `< 5` open URLs appear. [`_verify_candidate`](newsgrid/creator.py) enforces exact `supporting_sentence` containment in `body`, word-boundary presence of `answer`, and forces `level="inside"` unless `answer` appears in the headline. [`write_clues`](newsgrid/creator.py) drafts max-18-word clues using `lessons` (`_clue_has_leak` strips non-letters to catch boundary leaks). [`candidates`](newsgrid/creator.py) routes up to `48` selected clues (`+16` reserve replacements) through the judge and promotes headline-present `inside` candidates only if a topic has `< 6` open clues.
+- **Creator ([`newsgrid/creator.py`](newsgrid/creator.py)):** [`_select_docs_for_topic`](newsgrid/creator.py) selects up to `12` docs per topic (`max(1, 3 - len(non_disaster))` disaster docs if non-disaster entries are scarce). [`propose_candidates`](newsgrid/creator.py) extracts 3–9 letter uppercase answers (`DULL_ANSWERS` rejected), runs an open-only extraction pass if `< 5` open URLs appear, and runs a `< 3` distinct-URL supplemental pass on uncovered docs only if fewer than `3` URLs were covered (added mid-`final-3` after `Donald_Trump` saturated `21/21` `2027-01-02` `current_affairs` candidates; verified zero effect on `train`, `eval`, `final-1`, and `final-2`). [`_verify_candidate`](newsgrid/creator.py) enforces exact `supporting_sentence` containment in `body`, word-boundary presence of `answer`, and forces `level="inside"` unless `answer` appears in the headline. [`write_clues`](newsgrid/creator.py) drafts max-18-word clues using `lessons` (`_clue_has_leak` strips non-letters to catch boundary leaks). [`candidates`](newsgrid/creator.py) routes up to `48` selected clues (`+16` reserve replacements) through the judge and promotes headline-present `inside` candidates only if a topic has `< 6` open clues.
 - **Judge ([`newsgrid/judge.py`](newsgrid/judge.py)):** [`judge_clues`](newsgrid/judge.py) evaluates each clue at `temperature=0.1` against `JUDGE_SCHEMA` (`news_date` supplied). Under `JUDGE_SYSTEM`, it hard-rejects (`approved=false`) only `about_news_date=false`, `single_answer=false`, `factual_support=false`, or `fair=false` (leaks/giveaways/level violations), while outputting `event_dependent`, `recognizable`, and `fun` (`1–5`) for ranking in `candidates()`.
 - **Grid Builder ([`newsgrid/grid.py`](newsgrid/grid.py)):** Unchanged bounded backtracking in [`build`](newsgrid/grid.py) using [`placements`](newsgrid/grid.py) and [`cells`](newsgrid/grid.py): seeds word 1 across row 5, allows `3,500` search nodes per starting slot rotation across `8` rotations, enforces single connected component, unique answers, distinct source URLs (`verify()`), no parallel-adjacent crowding, and no cross-clue leaks (`entry["answer"] in w["clue"].upper()`). Across minimal 8-word pools from `train-1..5`, `build()` measured `0.11 ms` to `26.05 ms` (`51.53 ms` total).
 - **Player & Game Scorer ([`newsgrid/player.py`](newsgrid/player.py), [`newsgrid/game.py`](newsgrid/game.py)):** [`packet`](newsgrid/game.py) passes all headlines plus full `body` only when `topic + "_fan" == persona`; [`public`](newsgrid/game.py) strips hidden fields. [`play`](newsgrid/game.py) loops while consecutive misses remain below `LIMIT` (`3` sports, `4` entertainment, `6` current affairs), locking missed clues until a solve increments `board_version`. [`choose`](newsgrid/player.py) runs at `PLAYER_TEMPERATURE = 0.0` (`PLAYER_MODEL = "gemini-3.1-flash-lite"`), asserting `current_config_hash() == PLAYER_CONFIG_HASH` (`1fa140ca...`) on every call via [`assert_player_unchanged`](newsgrid/player.py).
@@ -286,11 +288,11 @@ flowchart LR
 
 ## 8. What the Numbers Don't Tell You
 
-1. **No measurable calibration improvement:** `v5` dropped in-band rate from `4/12` (`33.3%`) under `v0` to `3/12` (`25.0%`) on held-out days, while its training-time total loss (`10`, `8/15` in-band) was actually worse than the uncalibrated `v0` baseline (`7`, `10/15` in-band) on the same 5 days.
-2. **Tiny evaluation sample & missing ablation:** Budgeted against the `500` RPD Free Tier cap to keep headroom for `final`, held-out evaluation ran only `2` dates × `2` repeats (`4` puzzles / `12` plays per policy), omitted `2026-12-10`/`2026-12-11`, and left `final_no_lessons` `not measured` (`final` puzzles also `not measured`).
-3. **Simulated player's pretrained world knowledge:** Even with headlines-only out-of-topic access, `gemini-3.1-flash-lite` solved `DRONES`, `SABAH`, and `CBS` as `sports_fan` (`7/8` on `2026-12-17`) from global trivia + crossing patterns — inflating scores above what a true sports-only reader would get.
+1. **No measurable calibration improvement:** `v5` dropped in-band rate from `4/12` (`33.3%`) under `v0` to `3/12` (`25.0%`) on held-out days, scored `3/9` (`loss=9`) vs. `v0` `5/9` (`loss=4`) on the 3 unseen `final` days, and had higher training-time loss (`10`, `8/15`) than the uncalibrated `v0` baseline (`7`, `10/15`).
+2. **Tiny evaluation sample & missing ablation:** Budgeted against the `500` RPD Free Tier cap to keep headroom for `final`, held-out evaluation ran only `2` dates × `2` repeats (`4` puzzles / `12` plays per policy), omitted `2026-12-10`/`2026-12-11`, and left `final_no_lessons` `not measured`.
+3. **Simulated player's pretrained world knowledge:** Even with headlines-only out-of-topic access, `gemini-3.1-flash-lite` solved `DRONES`, `SABAH`, and `CBS` as `sports_fan` (`7/8` on `2026-12-17`) and `8/8` on `final-3` (`2027-01-02`) from global trivia + crossing patterns — inflating scores above what a true domain reader would get.
 4. **Single-model creator/judge correlation:** [`config.py`](newsgrid/config.py) uses `gemini-3.1-flash-lite` across `CREATOR_MODEL`, `JUDGE_MODEL`, `PLAYER_MODEL`, and `LEARNER_MODEL`, so clues phrasing facts the same way the model encodes them get judged "fair" and solved easily.
-5. **Thin Wikipedia weekday coverage:** Several December weekdays failed `>= 5` verified entries per topic (`Dec 1`, `2`, `5`, `8`, `9`), `2026-12-30` had only `1` verified entertainment entry, `2027-01-01` had `2` sports, and `2027-01-02` needed four added winter-sport pages just to reach `5` sports and still sits at `3` entertainment entries.
+5. **Thin Wikipedia coverage & mid-run `final-3` fix:** Several December weekdays failed `>= 5` verified entries (`Dec 1`, `2`, `5`, `8`, `9`), `2026-12-30` had only `1` entertainment entry, `2027-01-01` had `2` sports, and `2027-01-02` (fetched `20:26 UTC` Jan 2) had `0` non-disaster `current_affairs` items — triggering two mid-run `creator.py` URL-diversity fixes (`final-3` CA clues `KHAMENEI` and `TEHRAN` come from conflict news; `train`/`eval`/`final-1..2` confirmed unchanged offline).
 6. **Experimental `v2` left unfinished:** On branch `v2-difficulty-control` (`a6b52e6`), adding `inside_difficulty` (`1–3`), a monotonic 1-step controller (`open_slots` down, then `inside_difficulty` up), and directional lessons (`"harder"`/`"easier"`) scored `[6, 8, 7]` (`open_slots` `1/1/0 → 0/1/0`, `L1` `harder`) in Round 1 and `[7, 7, 6]` vs. baseline `[8, 8, 8]` (`0/1/0 → 0/0/0`, `L2` `harder`) in Round 2 before hitting the `500` RPD free quota in Round 3 — proving nothing yet.
 
 ---
@@ -326,7 +328,7 @@ flowchart LR
 | --- | --- | --- | --- |
 | Replace Guardian with Wikimedia behind [`NewsSource`](newsgrid/news.py) | Step 0 check of [Guardian Open Platform Terms](https://www.theguardian.com/open-platform/terms-and-conditions) (Clause forbidding use `"for any machine learning, machine learning language models and/or artificial intelligence-related purposes"`). | Keep Guardian news scraper or scrape general news sites. | Swapped cleanly in one interface; CC BY-SA text verified to `23:59:59Z` of `news_date` with zero licensing block. |
 | Rank by pre-date Pageviews without dropping low-view entries | Hard threshold of `>= 200` daily views starved `2026-12-04` down to `1` entertainment article. | Keep hard `200` views/day filter. | `_fetch_pageviews_before` ranks well-known articles first while preserving buildable candidate pools across all topics. |
-| Use `gemini-3.1-flash-lite` + SHA-256 disk cache (`llm.py`) | `gemini-3.5-flash` timed out (`60s`); `gemini-3.5-flash-lite` hit `500` RPD; agent frameworks add coupling. | Multi-model pipeline or external agent frameworks. | Zero external deps, `maxOutputTokens=8192`, `665` calls replayed deterministically offline in `0.013s`. |
+| Use `gemini-3.1-flash-lite` + SHA-256 disk cache (`llm.py`) | `gemini-3.5-flash` timed out (`60s`); `gemini-3.5-flash-lite` hit `500` RPD; agent frameworks add coupling. | Multi-model pipeline or external agent frameworks. | Zero external deps, `maxOutputTokens=8192`, `887` calls replayed deterministically offline. |
 | Separate `<= 10`-word headlines from full dated entries | Sending Portal summaries in `title` leaked `inside` answers; using undated Wikipedia leads leaked `2020`/`2024` trivia (`OMAN`, `YOON`, `GRAMMY`). | Use raw Portal text as headline, or omit `news_date` in `judge.py`. | Judge catches out-of-date trivia (`7` rejected on `2026-12-18`, `4` on `train-5`) while preserving `open` vs. `inside` separation. |
 | Freeze `PLAYER_CONFIG_HASH` (`assert_player_unchanged`) | Comparing `v0` vs. `v5` requires an invariant player. | Unhashed player prompts or dynamic heuristics. | Any change to `PLAYER_MODEL`, `PLAYER_TEMPERATURE`, `PLAYER_SYSTEM_PROMPT`, or `PLAYER_SCHEMA` immediately raises `RuntimeError`. |
 
@@ -340,7 +342,7 @@ flowchart LR
   - `dev`: `2026-12-03`, `2026-12-04`, `2026-12-06`, `2026-12-14`, `2026-12-16` (replaced thin weekdays `Dec 1`, `2`, `5`).
   - `eval`: configured `2026-12-10`, `2026-12-11`, `2026-12-17`, `2026-12-18` (evaluated on `2026-12-17` and `2026-12-18` only; replaced `Dec 8`, `9`).
   - `train`: `2026-12-19`, `2026-12-20`, `2026-12-21`, `2026-12-22`, `2026-12-23`.
-  - `final`: `2026-12-26`, `2026-12-27`, `2027-01-02` (replaced `Dec 30` [`1` ent] and `Jan 1` [`2` sports]; `SUBMISSION_DATE = "2027-01-03"`).
+  - `final`: `2026-12-26`, `2026-12-27`, `2027-01-02` (`2027-01-02` fetched `20:26 UTC` on `2027-01-02`; replaced `Dec 30` [`1` ent] and `Jan 1` [`2` sports]; `SUBMISSION_DATE = "2027-01-03"`).
 
 ---
 
@@ -350,7 +352,7 @@ flowchart LR
 2. **Same-event sentence year guard for embedded historical references:** Measured leak of `4D COURT` (`"2024 Viña del Mar fires"`) on `2026-12-18-r1` shows a sentence mentioning a `2026` sentencing still exposes an earlier-year crime if the clue targets the crime; reject historical-year clues unless the answer targets the `news_date` action itself.
 3. **Crossing-aware retry filter in `game.py`:** Observed `4` consecutive identical `LAHIRI` misses by `entertainment_fan` (`eval-final-2026-12-17-r0`) happened because any solve anywhere incremented `board_version`; ideally (outside frozen rules) only unlock an unsolved clue when one of *its own* intersecting cells changes.
 4. **Decouple Creator/Judge model family from Player:** Because `gemini-3.1-flash-lite` runs all roles, shared parametric knowledge inflated `DRONES`/`SABAH`/`CBS` solves to `7/8`; evaluate against an independent open-weights player or human solver sample.
-5. **Run full `4`-date × `3`-repeat evaluation with `final_no_lessons` ablation + `final-1..3`:** Finish `final` after Sunday `1:30 PM IST` (`2027-01-03`) and run `final_no_lessons` across all configured `eval` dates once daily quota resets or paid tier is enabled.
+5. **Run held-out `final_no_lessons` ablation & `4`-date evaluation:** Re-run `evaluate` with `--ablation` across all `4` configured `eval` dates (`10, 11, 17, 18` Dec) at `3` repeats once additional daily quota or billing is available.
 
 ---
 
@@ -374,15 +376,17 @@ newsgrid-ai/
 ├── artifacts/
 │   ├── archive_starter/     # Starter rule-based puzzles preserved for provenance
 │   ├── eval/                # Held-out evaluation.json & evaluation.md
-│   ├── llm_cache/           # 665 committed SHA-256 JSON responses for offline replay
+│   ├── final/               # Final 3 puzzles (2026-12-26, 2026-12-27, 2027-01-02), baselines & state
+│   ├── llm_cache/           # 887 committed SHA-256 JSON responses for offline replay
 │   └── train/               # 5 training rounds, baseline controls, policy.json, state.json
 ├── docs/
-│   └── details.md           # Full 52-source inventory, split audit, eval table, v2 notes
+│   └── details.md           # Full 52-source inventory, split audit, eval & final tables, v2 notes
 ├── scripts/
 │   └── build_readme_tables.py # Deterministic table, cost & puzzle taste generator
+├── submission/              # Submission bundle: final-1..3.json, results.md, state.json, REPORT.pdf
 ├── check_puzzle.py          # Standalone puzzle & play verifier (unchanged)
 ├── replay.py                # Strictly offline audit script (NEWSGRID_OFFLINE=1)
-├── test_newsgrid.py         # 10 unit tests covering isolation, leaks, dates, cache, learning
+├── test_newsgrid.py         # 12 unit tests covering isolation, leaks, dates, cache, learning, URL spread
 ├── sample_puzzle.json       # Reference fixture puzzle for tests
 ├── DECISIONS.md             # Starter design note preserved
 ├── REPORT.md                # Standalone one-page assignment report

@@ -1,0 +1,22 @@
+{
+  "key": "43daf032aa29fa4171c2792b2a46b784f708f5f43cceb11ee59eeb66dd543528",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VENICE",
+    "reason": "The headline 'Venice Kiss Premieres on Hallmark Channel' directly identifies the Italian city featured in the title of the new Hallmark Channel premiere."
+  },
+  "usage": {
+    "promptTokenCount": 763,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 820,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 763
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

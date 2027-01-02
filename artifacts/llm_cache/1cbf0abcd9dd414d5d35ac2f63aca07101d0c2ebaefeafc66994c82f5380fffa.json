@@ -1,0 +1,22 @@
+{
+  "key": "1cbf0abcd9dd414d5d35ac2f63aca07101d0c2ebaefeafc66994c82f5380fffa",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "DAVIES",
+    "reason": "The surname Davies is a common performer name associated with the ending theme of the show Venice Kiss."
+  },
+  "usage": {
+    "promptTokenCount": 690,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 738,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 690
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

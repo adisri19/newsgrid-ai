@@ -1,0 +1,22 @@
+{
+  "key": "5a2a3572b0a9dabe8ef98a6749def616957fb254305c39f42a61102a338db6ad",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VENICE",
+    "reason": "The Hallmark Channel premiere title mentioned in the reading material is 'Venice Kiss', which fits the 6-letter pattern .E.... for the Italian city."
+  },
+  "usage": {
+    "promptTokenCount": 1181,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1242,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1181
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "78c8eb42c4496a698c855616c9efa186d422c7c82c94a3fee49e80a016814f7a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "GARY",
+    "reason": "The reading material states Gary O'Neil was the manager replaced by Rafael Benitez at Ipswich Town."
+  },
+  "usage": {
+    "promptTokenCount": 897,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 946,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 897
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

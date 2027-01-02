@@ -9,7 +9,7 @@ from unittest.mock import patch
 
 from newsgrid.__main__ import verify
 from newsgrid.config import LIMIT, TOPICS
-from newsgrid.creator import INITIAL_POLICY, _clue_has_leak, _verify_candidate, distance
+from newsgrid.creator import INITIAL_POLICY, _clue_has_leak, _select_docs_for_topic, _verify_candidate, distance, propose_candidates
 from newsgrid.game import packet, play, public
 from newsgrid.grid import placements
 from newsgrid.judge import judge_clues
@@ -319,6 +319,93 @@ class Tests(unittest.TestCase):
             approved_w, rejected_w = judge_clues(mixed_items, news_date="2026-12-04")
         self.assertEqual([x["answer"] for x in approved_w], ["NICHE"])
         self.assertEqual([x["candidate"]["answer"] for x in rejected_w], ["FINALS"])
+
+    def test_select_docs_disaster_fallback_reaches_three(self):
+        dis_docs = [
+            {
+                "title": f"Conflict {i}",
+                "url": f"https://en.wikipedia.org/wiki/Dis{i}",
+                "published_date": "2027-01-02",
+                "topic": "current_affairs",
+                "is_disaster": True,
+                "avg_daily_views": float(100 - i),
+                "body": [f"Conflict sentence {i}."],
+            }
+            for i in range(5)
+        ]
+        # When non_disaster is empty, allow up to 3 disaster docs so 2+ distinct URLs remain reachable.
+        self.assertEqual(len(_select_docs_for_topic(dis_docs, "current_affairs")), 3)
+
+        # When 2 non-disaster docs exist (as on train-1 2026-12-19), keep at most 1 disaster doc (total 3).
+        mixed_2 = dis_docs + [
+            {"title": f"Pol {i}", "url": f"https://en.wikipedia.org/wiki/Pol{i}", "published_date": "2026-12-19", "topic": "current_affairs", "is_disaster": False, "avg_daily_views": 50.0, "body": ["Pol."]}
+            for i in range(2)
+        ]
+        picked_mixed = _select_docs_for_topic(mixed_2, "current_affairs")
+        self.assertEqual(len(picked_mixed), 3)
+        self.assertEqual(sum(1 for d in picked_mixed if d["is_disaster"]), 1)
+
+    def test_supplemental_url_spread_only_below_three_urls(self):
+        docs = [
+            {
+                "title": f"Team{i} wins match {i}",
+                "url": f"https://en.wikipedia.org/wiki/Doc{i}",
+                "published_date": "2027-01-02",
+                "topic": "sports",
+                "body": [f"Team{i} Alpha{i} Beta{i} Gamma{i} scored on January 2, 2027."],
+            }
+            for i in (1, 2, 3)
+        ]
+
+        # When initial extraction hits only 1 URL (< 3), supplemental pass queries ONLY uncovered docs (Doc2, Doc3).
+        prompts_seen = []
+
+        # Use strictly A-Z words present in body
+        docs[0]["body"] = ["Redteam won cleanly in London on January 2, 2027."]
+        docs[1]["body"] = ["Blueten scored twice in Paris on January 2, 2027."]
+        docs[2]["body"] = ["Greenday won gold in Oslo on January 2, 2027."]
+
+        def mock_calls(prompt, *args, **kwargs):
+            prompts_seen.append(prompt)
+            if "ONLY these uncovered" in prompt:
+                return {
+                    "candidates": [
+                        {"answer": "PARIS", "topic": "sports", "source_url": docs[1]["url"], "supporting_sentence": docs[1]["body"][0], "level": "inside"},
+                        {"answer": "OSLO", "topic": "sports", "source_url": docs[2]["url"], "supporting_sentence": docs[2]["body"][0], "level": "inside"},
+                    ]
+                }
+            return {
+                "candidates": [
+                    {"answer": "LONDON", "topic": "sports", "source_url": docs[0]["url"], "supporting_sentence": docs[0]["body"][0], "level": "inside"},
+                ]
+            }
+
+        with patch("newsgrid.creator.generate_json", side_effect=mock_calls):
+            out = propose_candidates(docs, repeat=0)
+        supp_prompts = [p for p in prompts_seen if "ONLY these uncovered" in p]
+        self.assertEqual(len(supp_prompts), 1)
+        self.assertNotIn(docs[0]["url"], supp_prompts[0])
+        self.assertIn(docs[1]["url"], supp_prompts[0])
+        # Uncovered URLs are placed ahead of Doc1 so candidates() spreads URLs.
+        self.assertEqual([c["answer"] for c in out], ["PARIS", "OSLO", "LONDON"])
+
+        # When >= 3 URLs are already covered, supplemental pass must NOT run.
+        prompts_3 = []
+
+        def mock_three_urls(prompt, *args, **kwargs):
+            prompts_3.append(prompt)
+            return {
+                "candidates": [
+                    {"answer": "LONDON", "topic": "sports", "source_url": docs[0]["url"], "supporting_sentence": docs[0]["body"][0], "level": "inside"},
+                    {"answer": "PARIS", "topic": "sports", "source_url": docs[1]["url"], "supporting_sentence": docs[1]["body"][0], "level": "inside"},
+                    {"answer": "OSLO", "topic": "sports", "source_url": docs[2]["url"], "supporting_sentence": docs[2]["body"][0], "level": "inside"},
+                ]
+            }
+
+        with patch("newsgrid.creator.generate_json", side_effect=mock_three_urls):
+            out3 = propose_candidates(docs, repeat=0)
+        self.assertEqual(len(out3), 3)
+        self.assertFalse(any("ONLY these uncovered" in p for p in prompts_3))
 
     def test_llm_offline_cache_replay(self):
         with tempfile.TemporaryDirectory() as tmp:

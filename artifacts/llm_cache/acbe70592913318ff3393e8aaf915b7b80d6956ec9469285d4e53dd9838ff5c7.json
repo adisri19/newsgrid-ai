@@ -1,0 +1,22 @@
+{
+  "key": "acbe70592913318ff3393e8aaf915b7b80d6956ec9469285d4e53dd9838ff5c7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "SWEDEN",
+    "reason": "The reading material explicitly states that Sweden is hosting the 2026 World Junior Ice Hockey Championships."
+  },
+  "usage": {
+    "promptTokenCount": 1047,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1097,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1047
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

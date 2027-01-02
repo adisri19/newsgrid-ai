@@ -1,0 +1,22 @@
+{
+  "key": "57dc19f5a8a1782f1713c586bfd10826bff48dbeb3ade1c0ebb3209a29210134",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "TORONTO",
+    "reason": "The reading material mentions the Maple Leafs fired their coach, and Toronto is the city associated with the Maple Leafs."
+  },
+  "usage": {
+    "promptTokenCount": 1008,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1059,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1008
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

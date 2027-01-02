@@ -1,0 +1,175 @@
+{
+  "key": "ae9900b41d88580a9bc097fc22406f51b0d9ecd70fe7b4d9717c5cc49d2aea1c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "IRAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "STRIKES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "open"
+      },
+      {
+        "answer": "SHRAPNEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "KUWAIT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "KILLED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "THREE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "EGYPTIANS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "open"
+      },
+      {
+        "answer": "MOJTABA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "KHAMENEI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "GADI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "inside"
+      },
+      {
+        "answer": "EISENKOT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "Additionally, Israeli Prime Minister Gadi Eisenkot confirms that Khamenei was killed by the Israeli Air Force.",
+        "level": "inside"
+      },
+      {
+        "answer": "MASHHAD",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "inside"
+      },
+      {
+        "answer": "TEHRAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "inside"
+      },
+      {
+        "answer": "ILAM",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "inside"
+      },
+      {
+        "answer": "QAZVIN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "inside"
+      },
+      {
+        "answer": "MARIVAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Israel and the United States resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan.",
+        "level": "inside"
+      },
+      {
+        "answer": "SOCIAL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "REUTERS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "AXIOS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+        "supporting_sentence": "U.S. President Donald Trump claims on Truth Social that Mojtaba Khamenei was killed in the airstrike that targeted several officials.",
+        "level": "inside"
+      },
+      {
+        "answer": "FALLING",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Egypt",
+        "supporting_sentence": "Three Egyptians are killed by falling shrapnel in Kuwait.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 576,
+    "candidatesTokenCount": 1950,
+    "totalTokenCount": 2526,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 576
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

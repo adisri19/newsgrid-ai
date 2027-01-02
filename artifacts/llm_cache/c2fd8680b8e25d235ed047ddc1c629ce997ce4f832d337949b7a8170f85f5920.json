@@ -1,0 +1,189 @@
+{
+  "key": "c2fd8680b8e25d235ed047ddc1c629ce997ce4f832d337949b7a8170f85f5920",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "JOHANSSON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate and well-supported."
+      },
+      {
+        "answer": "POKLJUKA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "JOHANNES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit generic but factually correct."
+      },
+      {
+        "answer": "SONG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": false,
+        "factual_support": true,
+        "fair": false,
+        "fun": 1,
+        "approved": false,
+        "reason": "Ambiguous; 'song' is a category, not a specific answer to the clue provided."
+      },
+      {
+        "answer": "REACTION",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good clue for an inside detail."
+      },
+      {
+        "answer": "DELAYED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate context regarding the premiere."
+      },
+      {
+        "answer": "ILAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific and accurate."
+      },
+      {
+        "answer": "QAZVIN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific and accurate."
+      },
+      {
+        "answer": "MARIVAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific and accurate."
+      },
+      {
+        "answer": "SOCIAL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate reference to Truth Social."
+      },
+      {
+        "answer": "FALLING",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate description of the event."
+      },
+      {
+        "answer": "ISRAELI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Straightforward."
+      },
+      {
+        "answer": "UNITED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard crossword fill."
+      },
+      {
+        "answer": "STATES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard crossword fill."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1446,
+    "candidatesTokenCount": 1340,
+    "totalTokenCount": 2786,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1446
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

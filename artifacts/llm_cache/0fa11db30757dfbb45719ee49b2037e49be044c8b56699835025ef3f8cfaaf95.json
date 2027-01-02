@@ -1,0 +1,22 @@
+{
+  "key": "0fa11db30757dfbb45719ee49b2037e49be044c8b56699835025ef3f8cfaaf95",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "REE",
+    "reason": "The reading material lists Andreas Fjorden Ree as a competitor in the 20km cross-country race, and the pattern for 7A is 3 letters."
+  },
+  "usage": {
+    "promptTokenCount": 853,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 915,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 853
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

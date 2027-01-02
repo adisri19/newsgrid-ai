@@ -1,0 +1,168 @@
+{
+  "key": "8862dc0742d7f71bd3150b774d34848a6158cfe31ec6206148c246a9dec7219e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "GIRLJUNK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "supporting_sentence": "Girljunk Mixtape was released on December 26, 2026, featuring 20 leaked and unreleased songs of hers that were made throughout her career.",
+        "level": "open"
+      },
+      {
+        "answer": "MIXTAPE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "supporting_sentence": "Girljunk Mixtape was released on December 26, 2026, featuring 20 leaked and unreleased songs of hers that were made throughout her career.",
+        "level": "open"
+      },
+      {
+        "answer": "STUDENT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "supporting_sentence": "December 26 — Even the Student Council Has Its Holes! — 12 — Passione — Naoyuki Tatsuwa — Seitokai ni mo Ana wa Aru",
+        "level": "open"
+      },
+      {
+        "answer": "COUNCIL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "supporting_sentence": "December 26 — Even the Student Council Has Its Holes! — 12 — Passione — Naoyuki Tatsuwa — Seitokai ni mo Ana wa Aru",
+        "level": "open"
+      },
+      {
+        "answer": "CLOVER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Clover_season_2",
+        "supporting_sentence": "December 26 — Black Clover (season 2) — 13 — Studio Pierrot — Ayataka Tanemura",
+        "level": "open"
+      },
+      {
+        "answer": "ZOMBIE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Looking_for_Zombies",
+        "supporting_sentence": "December 26 — #I'm Looking For a Zombie — 12 — Studio Comet — Shinya Une — #Zombie Sagashitemasu",
+        "level": "open"
+      },
+      {
+        "answer": "VERMILION",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "supporting_sentence": "December 26 — The Vermilion Mask (part 1) — 12 — 100studio — Tetsuaki Watanabe — Shuiro no Kamen",
+        "level": "open"
+      },
+      {
+        "answer": "MASK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "supporting_sentence": "December 26 — The Vermilion Mask (part 1) — 12 — 100studio — Tetsuaki Watanabe — Shuiro no Kamen",
+        "level": "open"
+      },
+      {
+        "answer": "COLLECTOR",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "supporting_sentence": "December 26 — Horror Collector — 12 — Studio Palette — Yuki Inaba — Kyōfu Collector",
+        "level": "open"
+      },
+      {
+        "answer": "LEAKED",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "supporting_sentence": "Girljunk Mixtape was released on December 26, 2026, featuring 20 leaked and unreleased songs of hers that were made throughout her career.",
+        "level": "inside"
+      },
+      {
+        "answer": "SONGS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Doja_Cat",
+        "supporting_sentence": "Girljunk Mixtape was released on December 26, 2026, featuring 20 leaked and unreleased songs of hers that were made throughout her career.",
+        "level": "inside"
+      },
+      {
+        "answer": "PASSIONE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "supporting_sentence": "December 26 — Even the Student Council Has Its Holes! — 12 — Passione — Naoyuki Tatsuwa — Seitokai ni mo Ana wa Aru",
+        "level": "inside"
+      },
+      {
+        "answer": "NAOYUKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_the_Student_Council_Has_Its_Holes!",
+        "supporting_sentence": "December 26 — Even the Student Council Has Its Holes! — 12 — Passione — Naoyuki Tatsuwa — Seitokai ni mo Ana wa Aru",
+        "level": "inside"
+      },
+      {
+        "answer": "PIERROT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Clover_season_2",
+        "supporting_sentence": "December 26 — Black Clover (season 2) — 13 — Studio Pierrot — Ayataka Tanemura",
+        "level": "inside"
+      },
+      {
+        "answer": "AYATAKA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Black_Clover_season_2",
+        "supporting_sentence": "December 26 — Black Clover (season 2) — 13 — Studio Pierrot — Ayataka Tanemura",
+        "level": "inside"
+      },
+      {
+        "answer": "COMET",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Looking_for_Zombies",
+        "supporting_sentence": "December 26 — #I'm Looking For a Zombie — 12 — Studio Comet — Shinya Une — #Zombie Sagashitemasu",
+        "level": "inside"
+      },
+      {
+        "answer": "SHINYA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Looking_for_Zombies",
+        "supporting_sentence": "December 26 — #I'm Looking For a Zombie — 12 — Studio Comet — Shinya Une — #Zombie Sagashitemasu",
+        "level": "inside"
+      },
+      {
+        "answer": "TETSUAKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Vermilion_Mask",
+        "supporting_sentence": "December 26 — The Vermilion Mask (part 1) — 12 — 100studio — Tetsuaki Watanabe — Shuiro no Kamen",
+        "level": "inside"
+      },
+      {
+        "answer": "FANDANGO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Bad_Girls_Club",
+        "supporting_sentence": "December 26 — Bad Girls Club: Unfinished Business — Fandango",
+        "level": "inside"
+      },
+      {
+        "answer": "PALETTE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "supporting_sentence": "December 26 — Horror Collector — 12 — Studio Palette — Yuki Inaba — Kyōfu Collector",
+        "level": "inside"
+      },
+      {
+        "answer": "INABA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Horror_Collector",
+        "supporting_sentence": "December 26 — Horror Collector — 12 — Studio Palette — Yuki Inaba — Kyōfu Collector",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 853,
+    "candidatesTokenCount": 2078,
+    "totalTokenCount": 2931,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 853
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "55c6866480954e0492ff454d0c5e6a7eaa72e7e47e753b8a80ab81e6ea0513d7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "CHIEFS",
+    "reason": "The reading material confirms the Kansas City Chiefs are the squad prepping for a Super Bowl rematch against San Francisco."
+  },
+  "usage": {
+    "promptTokenCount": 1333,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1384,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1333
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

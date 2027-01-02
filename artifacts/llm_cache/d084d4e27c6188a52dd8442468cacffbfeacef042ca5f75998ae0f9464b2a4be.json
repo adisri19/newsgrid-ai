@@ -1,0 +1,22 @@
+{
+  "key": "d084d4e27c6188a52dd8442468cacffbfeacef042ca5f75998ae0f9464b2a4be",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "TEHRAN",
+    "reason": "The reading material explicitly mentions Tehran as a target of an airstrike, and it fits the 6-letter pattern ...R.. with the R in the 4th position."
+  },
+  "usage": {
+    "promptTokenCount": 815,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 881,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 815
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

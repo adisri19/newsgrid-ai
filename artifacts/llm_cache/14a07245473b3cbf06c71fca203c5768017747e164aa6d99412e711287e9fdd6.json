@@ -1,0 +1,22 @@
+{
+  "key": "14a07245473b3cbf06c71fca203c5768017747e164aa6d99412e711287e9fdd6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "SAINDA",
+    "reason": "The news article mentions a mining project in Balochistan that led to the Al Jazeera office closure. The project is the Saindak Copper-Gold Project."
+  },
+  "usage": {
+    "promptTokenCount": 1147,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1207,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1147
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

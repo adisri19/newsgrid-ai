@@ -1,0 +1,22 @@
+{
+  "key": "b3e691b63c386c12f8db9ee995bea266d3de00a81a5e6d246e8f7bed580dca3a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VENICE",
+    "reason": "The reading material mentions 'Venice Kiss Premieres on Hallmark Channel', which fits the 6-letter pattern .E.... for the city."
+  },
+  "usage": {
+    "promptTokenCount": 1196,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1254,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1196
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "key": "f35e636d05959abcf3469c4938b0d21865d4f94e2220e7dc90edf6ca107d608d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "MALDIVES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Christmas",
+        "supporting_sentence": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following U.S. criticism.",
+        "level": "open"
+      },
+      {
+        "answer": "CHINA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "supporting_sentence": "The 5th Lancang–Mekong Cooperation Leaders' Meeting takes place in Guilin, China.",
+        "level": "open"
+      },
+      {
+        "answer": "SERBIANS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "supporting_sentence": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+        "level": "open"
+      },
+      {
+        "answer": "HAITI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Haiti",
+        "supporting_sentence": "The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
+        "level": "open"
+      },
+      {
+        "answer": "HASINA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "supporting_sentence": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India.",
+        "level": "open"
+      },
+      {
+        "answer": "GURDWARA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shootings_in_the_United_States",
+        "supporting_sentence": "One person is killed and five others are injured in a mass shooting at a gurdwara in San Joaquin County, California, United States, with the suspect being arrested.",
+        "level": "open"
+      },
+      {
+        "answer": "LANDSLIDE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Landslide_victory",
+        "supporting_sentence": "Student List candidate Radomir Saičić wins the election in a landslide victory with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
+        "level": "open"
+      },
+      {
+        "answer": "ARIMA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Arima_Kinen",
+        "supporting_sentence": "December 27 – 71st Arima Kinen",
+        "level": "open"
+      },
+      {
+        "answer": "MIYAZAKI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Miyazaki_Prefecture",
+        "supporting_sentence": "December 27 – The 2026 Miyazaki gubernatorial election is held.",
+        "level": "open"
+      },
+      {
+        "answer": "GUILIN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "supporting_sentence": "The 5th Lancang–Mekong Cooperation Leaders' Meeting takes place in Guilin, China.",
+        "level": "inside"
+      },
+      {
+        "answer": "DACIC",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "supporting_sentence": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+        "level": "inside"
+      },
+      {
+        "answer": "KARIC",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "supporting_sentence": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+        "level": "inside"
+      },
+      {
+        "answer": "ANWAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "supporting_sentence": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
+        "level": "inside"
+      },
+      {
+        "answer": "INDIA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "supporting_sentence": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India.",
+        "level": "inside"
+      },
+      {
+        "answer": "AXIS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "supporting_sentence": "14–27 December – A series of cyberattacks and security incidents affects at least nine Indian banks, including Axis Bank, Bank of Maharashtra, and Kotak Mahindra Bank, leading six lenders to temporarily suspend digital banking services and resulting in ₹92.54 crore in unauthorized transfers.",
+        "level": "inside"
+      },
+      {
+        "answer": "KOTAK",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "supporting_sentence": "14–27 December – A series of cyberattacks and security incidents affects at least nine Indian banks, including Axis Bank, Bank of Maharashtra, and Kotak Mahindra Bank, leading six lenders to temporarily suspend digital banking services and resulting in ₹92.54 crore in unauthorized transfers.",
+        "level": "inside"
+      },
+      {
+        "answer": "SAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gurdwara",
+        "supporting_sentence": "December 27 – A mass shooting at a gurdwara in San Joaquin County, California, leaves seven people injured.",
+        "level": "inside"
+      },
+      {
+        "answer": "JAPAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Miyazaki_Prefecture",
+        "supporting_sentence": "December 27 – The 2026 Miyazaki gubernatorial election is held.",
+        "level": "inside"
+      },
+      {
+        "answer": "KING",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "supporting_sentence": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support.",
+        "level": "inside"
+      },
+      {
+        "answer": "EXILE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Sheikh_Hasina",
+        "supporting_sentence": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India.",
+        "level": "inside"
+      },
+      {
+        "answer": "KOTAK",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "supporting_sentence": "14–27 December – A series of cyberattacks and security incidents affects at least nine Indian banks, including Axis Bank, Bank of Maharashtra, and Kotak Mahindra Bank, leading six lenders to temporarily suspend digital banking services and resulting in ₹92.54 crore in unauthorized transfers.",
+        "level": "inside"
+      },
+      {
+        "answer": "KOTAK",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_Bank",
+        "supporting_sentence": "14–27 December – A series of cyberattacks and security incidents affects at least nine Indian banks, including Axis Bank, Bank of Maharashtra, and Kotak Mahindra Bank, leading six lenders to temporarily suspend digital banking services and resulting in ₹92.54 crore in unauthorized transfers.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1358,
+    "candidatesTokenCount": 2236,
+    "totalTokenCount": 3594,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1358
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

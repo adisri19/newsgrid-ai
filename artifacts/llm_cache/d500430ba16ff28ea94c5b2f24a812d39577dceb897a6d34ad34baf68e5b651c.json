@@ -1,0 +1,22 @@
+{
+  "key": "d500430ba16ff28ea94c5b2f24a812d39577dceb897a6d34ad34baf68e5b651c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "STUDENT",
+    "reason": "The anime title 'Even the Student Council Has Its Holes' matches the pattern ....E.. and the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 978,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1030,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 978
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

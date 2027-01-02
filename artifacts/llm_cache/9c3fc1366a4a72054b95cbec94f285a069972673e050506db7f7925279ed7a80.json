@@ -1,0 +1,22 @@
+{
+  "key": "9c3fc1366a4a72054b95cbec94f285a069972673e050506db7f7925279ed7a80",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ASAHI",
+    "reason": "The clue refers to the network that broadcast the final episode of the goddess-themed isekai series, which is 'Full Clearing Another World'. Asahi Broadcasting Corporation (ABC) is a major Japanese network known for broadcasting such anime series."
+  },
+  "usage": {
+    "promptTokenCount": 1167,
+    "candidatesTokenCount": 78,
+    "totalTokenCount": 1245,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1167
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

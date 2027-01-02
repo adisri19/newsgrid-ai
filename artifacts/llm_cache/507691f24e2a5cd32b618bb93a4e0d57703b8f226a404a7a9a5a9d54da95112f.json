@@ -1,0 +1,22 @@
+{
+  "key": "507691f24e2a5cd32b618bb93a4e0d57703b8f226a404a7a9a5a9d54da95112f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MINING",
+    "reason": "The dispute in Balochistan regarding media bans and projects is historically associated with mining projects, and MINING fits the pattern ..N.N. (M-I-N-I-N-G)."
+  },
+  "usage": {
+    "promptTokenCount": 705,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 775,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 705
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

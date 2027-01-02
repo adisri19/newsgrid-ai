@@ -1,0 +1,22 @@
+{
+  "key": "117671cd42c4b156d1b3f36dc485bc7d24fc6c104d397646fb657e87c0f6b897",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VENICE",
+    "reason": "The Hallmark Channel premiere title is Venice Kiss, and the clue asks for an Italian city featured in the title, which is Venice."
+  },
+  "usage": {
+    "promptTokenCount": 879,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 934,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 879
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

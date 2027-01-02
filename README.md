@@ -111,14 +111,63 @@ git clone https://github.com/adisri19/newsgrid-ai.git
 cd newsgrid-ai
 python3 -m unittest -v
 python3 replay.py
-python3 scripts/build_readme_tables.py
+python3 check_puzzle.py artifacts/train/train-*.json
 ```
 
-Observed output from the fresh clone (`__FRESH_OUTPUT__` verified):
+Real output observed from a fresh clone (`Python 3.14.6`, zero `.env` or `.cache` present):
 
 ```text
-__FRESH_CLONE_OUTPUT__
+test_leak_across_word_boundaries (test_newsgrid.Tests.test_leak_across_word_boundaries) ... ok
+test_learn_in_range_and_nudges (test_newsgrid.Tests.test_learn_in_range_and_nudges) ... ok
+test_llm_offline_cache_replay (test_newsgrid.Tests.test_llm_offline_cache_replay) ... ok
+test_placement (test_newsgrid.Tests.test_placement) ... ok
+test_player_config_hash_asserted (test_newsgrid.Tests.test_player_config_hash_asserted) ... ok
+test_projection_and_isolation (test_newsgrid.Tests.test_projection_and_isolation) ... ok
+test_reject_oman_yoon_grammy_sentences (test_newsgrid.Tests.test_reject_oman_yoon_grammy_sentences) ... ok
+test_reset_and_retry_only_after_letter_change (test_newsgrid.Tests.test_reset_and_retry_only_after_letter_change) ... ok
+test_stops_and_empty_miss (test_newsgrid.Tests.test_stops_and_empty_miss) ... ok
+test_verify_candidate_full_sentence_and_answer_inside (test_newsgrid.Tests.test_verify_candidate_full_sentence_and_answer_inside) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
+train
+# Calibration results
+
+Scores follow sports, entertainment, current affairs. Loss sums distances to 5–6. Open counts open-level slots in that same order.
+
+|Date|Scores|Loss|Initial policy scores|Initial loss|Open before|Open after|Lessons|
+|---|---|---|---|---|---|---|---|
+|2026-12-19|[6, 6, 4]|1|[6, 6, 4]|1|1/1/0|2/1/0|1|
+|2026-12-20|[6, 5, 6]|0|[6, 8, 4]|3|2/1/0|2/1/0|1|
+|2026-12-21|[5, 5, 4]|1|[3, 5, 5]|2|2/1/0|2/2/0|2|
+|2026-12-22|[8, 8, 8]|6|[6, 6, 4]|1|2/2/0|2/1/0|3|
+|2026-12-23|[7, 6, 7]|2|[5, 6, 5]|0|2/1/0|1/1/0|4|
+
+Actual total loss 10, in band 8/15.
+
+Baseline total loss 7, in band 10/15.
+
+final: pending (scheduled after 2027-01-02 completes at 05:30 IST Sunday)
+eval
+# Held-out Evaluation
+
+Dates: 2026-12-17, 2026-12-18 (2 repeats per date, 4 puzzles per policy).
+
+| Policy | Share in 5-6 | Mean distance (spread) | Sports (mean +/- sd) | Entertainment (mean +/- sd) | Current affairs (mean +/- sd) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| initial | 4/12 (33.3%) | 0.92 +/- 0.76 | 6.25 +/- 1.48 | 7.00 +/- 1.23 | 6.25 +/- 0.83 |
+| final | 3/12 (25.0%) | 0.83 +/- 0.55 | 7.00 +/- 0.00 | 7.00 +/- 0.71 | 6.25 +/- 0.83 |
+
+PASS artifacts/train/train-1.json
+PASS artifacts/train/train-2.json
+PASS artifacts/train/train-3.json
+PASS artifacts/train/train-4.json
+PASS artifacts/train/train-5.json
 ```
+
+*(Also run `python3 scripts/build_readme_tables.py` to regenerate Markdown tables and cached token/cost metrics.)*
 
 ### Live Run (Requires `GEMINI_API_KEY`)
 

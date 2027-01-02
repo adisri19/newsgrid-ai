@@ -1,0 +1,22 @@
+{
+  "key": "f7e5b64d6b6e1d10d5617165f882641160013f50ae1e3fd5a28740f260a84cfc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1A",
+    "guess": "HIBIKI",
+    "reason": "The anime series Tougen Anki Nikko Kegon Falls arc is produced by Studio Hibiki."
+  },
+  "usage": {
+    "promptTokenCount": 671,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 720,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 671
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

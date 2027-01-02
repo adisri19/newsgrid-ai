@@ -1,0 +1,22 @@
+{
+  "key": "840c1fe7b71a566477bb415e550b3ee69c6048315f4383e10e035c147077d0a2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "PEACOCK",
+    "reason": "The reading material explicitly states that The Game Awards took place at the Peacock Theater in Los Angeles."
+  },
+  "usage": {
+    "promptTokenCount": 3286,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 3335,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3286
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

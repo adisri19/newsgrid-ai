@@ -1,0 +1,22 @@
+{
+  "key": "f3045b81b3cf94c359d3f6e3fa8d86a83ce75dc46ad87d8e36d128ea3cc5a4ca",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ARVO",
+    "reason": "The reading material explicitly states that A Returner's Magic Should Be Special (season 2) is produced by Arvo Animation."
+  },
+  "usage": {
+    "promptTokenCount": 1056,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1112,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1056
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

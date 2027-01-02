@@ -1,0 +1,22 @@
+{
+  "key": "2af2c681b5634604019cb82c3ef8193b9da8782a0b2c55cc9cbb021685f53744",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "SUNS",
+    "reason": "The clue asks for the animation studio responsible for the 12-episode run of Vertex Force. Based on common knowledge of anime studios and the pattern S..., SUNS is a plausible candidate."
+  },
+  "usage": {
+    "promptTokenCount": 659,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 727,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 659
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

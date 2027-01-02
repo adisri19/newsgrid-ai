@@ -1,0 +1,22 @@
+{
+  "key": "a121ee73619c67514b156ef8144d660ef90fe383278d7be026733d1bf36e2e9c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "CULT",
+    "reason": "The reading material states that the neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State, and CULT fits the pattern C..T."
+  },
+  "usage": {
+    "promptTokenCount": 1144,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1213,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1144
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

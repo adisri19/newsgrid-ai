@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-5",
+  "news_date": "2026-12-18",
+  "grid": [
+    "#########",
+    "###HUANG#",
+    "#####N###",
+    "###B#N###",
+    "##BAKER##",
+    "#I#V###H#",
+    "#CLUB##A#",
+    "#O#M###L#",
+    "##MARVEL#"
+  ],
+  "words": [
+    {
+      "answer": "HUANG",
+      "clue": "\u2026 20 hours a week, Jeffrey ___ steps away from caring for \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Doctors fear AI could hurt patients, but they\u2019re still training it",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+        "published_date": "2026-12-18"
+      },
+      "row": 2,
+      "col": 4,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "ANNE",
+      "clue": "Genevi\u00e8ve Bujold, star of ___ of the Thousand Days and \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Genevi\u00e8ve Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      },
+      "row": 2,
+      "col": 6,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "BAVUMA",
+      "clue": "\u2026 abject performance produced by Temba ___\u2019s Proteas across the opening two \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "A chocolate box of wickets: is this really the world\u2019s No 1 Test team? | Daniel Gallan",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
+        "published_date": "2026-12-18"
+      },
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "BAKER",
+      "clue": "\u2026 \u2018well and truly outplayed\u2019 by ___ and England",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "ICO",
+      "clue": "\u2026 hackers, the Information Commissioner\u2019s Office (___) said the number of reported \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+        "published_date": "2026-12-18"
+      },
+      "row": 6,
+      "col": 2,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "HALL",
+      "clue": "\u2026 Sunday 20 December at Barbican ___, London",
+      "topic": "entertainment",
+      "source": {
+        "title": "LSO/Gimeno/Wang review \u2013 Yuja Wang\u2019s virtuosity seems plugged into the mains",
+        "url": "https://www.theguardian.com/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review",
+        "published_date": "2026-12-18"
+      },
+      "row": 6,
+      "col": 8,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "CLUB",
+      "clue": "\u2026 to the much-loved Hillyfielders Football ___. Hillyfielders have 24 girls\u2019 and \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+        "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
+        "published_date": "2026-12-18"
+      },
+      "row": 7,
+      "col": 2,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "MARVEL",
+      "clue": "\u2026 demands a postgraduate degree in ___ studies. That audiences are so \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+        "published_date": "2026-12-18"
+      },
+      "row": 9,
+      "col": 3,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "2D",
+          "guess": "ANNE"
+        },
+        {
+          "word": "7A",
+          "guess": "CLUB"
+        },
+        {
+          "word": "4A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ANNE"
+        },
+        {
+          "word": "8A",
+          "guess": "MARVEL"
+        },
+        {
+          "word": "4A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "6D",
+          "guess": "HALL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "ICO"
+        },
+        {
+          "word": "2D",
+          "guess": "ANNE"
+        },
+        {
+          "word": "1A",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

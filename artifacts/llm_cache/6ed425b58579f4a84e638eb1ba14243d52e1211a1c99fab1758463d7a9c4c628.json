@@ -1,0 +1,22 @@
+{
+  "key": "6ed425b58579f4a84e638eb1ba14243d52e1211a1c99fab1758463d7a9c4c628",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MAGE",
+    "reason": "The clue refers to the 'Laid-Off Cheat-Granting Mage' anime, which fits the pattern M.G. and the length of 4."
+  },
+  "usage": {
+    "promptTokenCount": 1186,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1248,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1186
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

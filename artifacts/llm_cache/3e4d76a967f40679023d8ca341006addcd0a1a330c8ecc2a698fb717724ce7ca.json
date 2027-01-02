@@ -1,0 +1,22 @@
+{
+  "key": "3e4d76a967f40679023d8ca341006addcd0a1a330c8ecc2a698fb717724ce7ca",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "SONI",
+    "reason": "The clue refers to Aluko, the caretaker manager at Ipswich. Given the pattern S.N. and the context of Ipswich Town, Soni is a plausible name fitting the pattern."
+  },
+  "usage": {
+    "promptTokenCount": 992,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1058,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 992
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

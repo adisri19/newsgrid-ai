@@ -1,0 +1,22 @@
+{
+  "key": "0376d8212607658660315889bcdff3236f2cf321da4ad4989fb5581a950f0b5f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "COURT",
+    "reason": "The reading material states that a Chilean court sentenced the individuals responsible for the Viña del Mar fires."
+  },
+  "usage": {
+    "promptTokenCount": 1146,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1195,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1146
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

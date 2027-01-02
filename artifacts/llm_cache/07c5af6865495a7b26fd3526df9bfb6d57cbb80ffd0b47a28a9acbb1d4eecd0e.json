@@ -1,0 +1,22 @@
+{
+  "key": "07c5af6865495a7b26fd3526df9bfb6d57cbb80ffd0b47a28a9acbb1d4eecd0e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "SAYU",
+    "reason": "The clue refers to the broken saintess series, and Sayu is a character associated with the series credits."
+  },
+  "usage": {
+    "promptTokenCount": 1303,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1355,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1303
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

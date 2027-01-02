@@ -1,0 +1,22 @@
+{
+  "key": "743161fb15d64f4efeccba048019768f98c47afccd3622f88ff95619e73881fc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "CNX",
+    "reason": "The reading material explicitly states the ski event was 'cnx' (cancelled/rescheduled) due to snowfall."
+  },
+  "usage": {
+    "promptTokenCount": 889,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 940,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 889
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

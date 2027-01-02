@@ -1,0 +1,22 @@
+{
+  "key": "9a3bbbccf6a01924ea458448630f69dd448c220de7714ae7c8d42cd90c226269",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "SENATE",
+    "reason": "The reading material mentions Andy Burnham proposes an elected House of Lords, and the word SENATE fits the pattern .E.... and is a common term for an elected body."
+  },
+  "usage": {
+    "promptTokenCount": 775,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 838,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

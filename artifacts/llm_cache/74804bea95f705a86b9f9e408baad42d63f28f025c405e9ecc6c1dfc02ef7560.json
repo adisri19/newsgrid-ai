@@ -1,0 +1,22 @@
+{
+  "key": "74804bea95f705a86b9f9e408baad42d63f28f025c405e9ecc6c1dfc02ef7560",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "CHESS",
+    "reason": "The reading material explicitly states that Javokhir Sindarov recently claimed the world title in chess."
+  },
+  "usage": {
+    "promptTokenCount": 3426,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 3474,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3426
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

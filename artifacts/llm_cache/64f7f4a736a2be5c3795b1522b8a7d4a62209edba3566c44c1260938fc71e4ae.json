@@ -1,0 +1,22 @@
+{
+  "key": "64f7f4a736a2be5c3795b1522b8a7d4a62209edba3566c44c1260938fc71e4ae",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MILLERD",
+    "reason": "Brandon Miller is the Hornets guard mentioned in the reading material as facing Cooper Flagg, and the pattern matches the 7-letter requirement with the D in the 6th position."
+  },
+  "usage": {
+    "promptTokenCount": 1298,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1365,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1298
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

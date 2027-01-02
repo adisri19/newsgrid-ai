@@ -1,0 +1,22 @@
+{
+  "key": "6fbd1acd61a22c55df9ca7a67891afcc14db2c9e5caa133023389f5998b426dc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "POLICE",
+    "reason": "The clue describes the target of rocks and pyrotechnics in Tel Aviv, and the reading material confirms 43 police officers were injured during the unrest."
+  },
+  "usage": {
+    "promptTokenCount": 1330,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1390,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1330
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

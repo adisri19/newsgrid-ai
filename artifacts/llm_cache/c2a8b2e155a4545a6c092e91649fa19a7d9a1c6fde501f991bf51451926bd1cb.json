@@ -1,0 +1,117 @@
+{
+  "key": "c2a8b2e155a4545a6c092e91649fa19a7d9a1c6fde501f991bf51451926bd1cb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "RAST",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "level": "inside",
+        "clue": "Camille, who finished right behind the winner in the Courchevel slalom event."
+      },
+      {
+        "answer": "TRUPPE",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "level": "inside",
+        "clue": "Katharina, the skier who rounded out the top finishers in the Courchevel race."
+      },
+      {
+        "answer": "BBL",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "level": "inside",
+        "clue": "League where Fraser-McGurk set the record for the fastest century on December 22."
+      },
+      {
+        "answer": "NHL",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "level": "inside",
+        "clue": "League where Mark Scheifele reached his 1,000th career game milestone."
+      },
+      {
+        "answer": "SIXERS",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "inside",
+        "clue": "Sydney team that fell to the Renegades at the cricket ground on December 22."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "level": "inside",
+        "clue": "Niranjan Shah venue in Rajkot where a T20I match concluded with a five-wicket result."
+      },
+      {
+        "answer": "PEACOCK",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "inside",
+        "clue": "Streaming service airing the Kansas City and Los Angeles matchup on January 2."
+      },
+      {
+        "answer": "CHARGERS",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "inside",
+        "clue": "Los Angeles team moving to a Saturday night slot against Kansas City."
+      },
+      {
+        "answer": "NANCY",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "inside",
+        "clue": "Walton Laurie, the lead owner of the new Las Vegas basketball franchise."
+      },
+      {
+        "answer": "TEAM",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "open",
+        "clue": "The NBA just approved a new expansion group to bring this to Las Vegas."
+      },
+      {
+        "answer": "TEZUKA",
+        "source_url": "https://en.wikipedia.org/wiki/The_Salty_Koharu_Has_a_Soft_Spot_for_Me",
+        "level": "inside",
+        "clue": "Production studio responsible for the anime series featuring Sato-san."
+      },
+      {
+        "answer": "ARVO",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "inside",
+        "clue": "Animation house that finished the twelve-episode run of the psychic policeman show."
+      },
+      {
+        "answer": "YAMAMOTO",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "inside",
+        "clue": "Junichi, the director who helmed the psychic policeman series."
+      },
+      {
+        "answer": "MOLE",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Adrian, whose teenage diary entries hit BBC screens this December."
+      },
+      {
+        "answer": "CHRISTMAS",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "level": "inside",
+        "clue": "The festive schedule on BBC One that includes the new Adrian Mole adaptation."
+      },
+      {
+        "answer": "ISLAMIC",
+        "source_url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger",
+        "level": "inside",
+        "clue": "Type of extremism cited in reports regarding security crises in Northern Nigeria."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1744,
+    "candidatesTokenCount": 1215,
+    "totalTokenCount": 2959,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1744
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

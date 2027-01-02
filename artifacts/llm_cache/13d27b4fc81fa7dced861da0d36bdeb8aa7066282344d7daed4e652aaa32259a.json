@@ -1,0 +1,22 @@
+{
+  "key": "13d27b4fc81fa7dced861da0d36bdeb8aa7066282344d7daed4e652aaa32259a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LENI",
+    "reason": "Leni Robredo is the former Vice President of the Philippines who was often associated with the political climate involving Duterte, and the length fits the 4-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 708,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 771,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 708
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

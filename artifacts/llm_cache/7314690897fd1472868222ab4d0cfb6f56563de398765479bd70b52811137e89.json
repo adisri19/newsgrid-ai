@@ -1,0 +1,93 @@
+{
+  "key": "7314690897fd1472868222ab4d0cfb6f56563de398765479bd70b52811137e89",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Sport played at Mulpani where the victors won by a margin of nine wickets."
+      },
+      {
+        "answer": "DREAM",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "level": "open",
+        "clue": "New Netflix series title that suggests one is sleeping."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Streaming giant that launched a new series on December 18, 2026."
+      },
+      {
+        "answer": "FLG",
+        "source_url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+        "level": "inside",
+        "clue": "Record label credited for the December 2026 X Ambassadors single Incomplete."
+      },
+      {
+        "answer": "PBS",
+        "source_url": "https://en.wikipedia.org/wiki/Amanpour_%26_Company",
+        "level": "inside",
+        "clue": "Public broadcaster that has aired Amanpour & Company since 2018."
+      },
+      {
+        "answer": "STUDIO",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "level": "inside",
+        "clue": "Hibari is the name of the production house animating the new Tougen Anki arc."
+      },
+      {
+        "answer": "BONES",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "level": "inside",
+        "clue": "Sacred label that released the Werwulf soundtrack by Robin Carolan."
+      },
+      {
+        "answer": "MOSQUE",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "open",
+        "clue": "Religious site in Zirkuh County where a tragic shooting occurred."
+      },
+      {
+        "answer": "CULT",
+        "source_url": "https://en.wikipedia.org/wiki/Neo-Nazism",
+        "level": "inside",
+        "clue": "Extremist group labeled a foreign terrorist organization by the U.S. State Department."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Nation where a shooting in Zirkuh County left four people dead."
+      },
+      {
+        "answer": "COUNTY",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Zirkuh is the specific administrative district where the recent tragedy took place."
+      },
+      {
+        "answer": "ARRESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Fate of the perpetrator following the violent incident in Zirkuh."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1106,
+    "candidatesTokenCount": 866,
+    "totalTokenCount": 1972,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1106
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

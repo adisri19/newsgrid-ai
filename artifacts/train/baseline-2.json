@@ -1,129 +1,257 @@
 {
   "puzzle_id": "baseline-2",
-  "news_date": "2026-12-15",
+  "news_date": "2026-12-20",
   "grid": [
-    "#E#V#####",
-    "#LEIGH##T",
-    "#F#L####H",
-    "###L####A",
-    "#SEARLE#M",
-    "####O###E",
-    "####BETIS",
-    "####Y####",
-    "#BURNHAM#"
+    "##G######",
+    "##U#M#SRI",
+    "B#J#U#U##",
+    "R#A#L#R##",
+    "EUROPEAN#",
+    "S#A#A#T##",
+    "C#T#N####",
+    "I###IRAQ#",
+    "ALTA#####"
   ],
   "words": [
     {
-      "answer": "ELF",
-      "clue": "\u2026 make an action-movie version of ___. This year\u2019s The Man with \u2026",
-      "topic": "entertainment",
+      "answer": "GUJARAT",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "20 December – A fire breaks out at a furniture manufacturing unit in Surat, Gujarat, killing nine workers.",
+      "is_disaster": false,
+      "avg_daily_views": 1652.6,
       "source": {
-        "title": "Bah humbug! Why are there no great Christmas films any more?",
-        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
-        "published_date": "2026-12-15"
+        "title": "Surat furniture factory fire kills nine workers",
+        "url": "https://en.wikipedia.org/wiki/Gujarat",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Indian state where a furniture factory fire killed nine workers.",
+      "judge": {
+        "answer": "GUJARAT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable."
       },
       "row": 1,
-      "col": 2,
+      "col": 3,
       "direction": "down",
       "id": "1D"
     },
     {
-      "answer": "VILLA",
-      "clue": "\u2026 to feeling \u201cfrustrated\u201d by Aston ___\u2019s restrictions in the transfer market.",
+      "answer": "MULPANI",
       "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "ODI 5099 — 20 December — Mulpani International Cricket Ground, Mulpani — by 19 runs",
+      "is_disaster": false,
+      "avg_daily_views": 48.5,
       "source": {
-        "title": "Prince William claims Premier League financial rules are \u2018not fit for purpose\u2019",
-        "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
-        "published_date": "2026-12-15"
+        "title": "Mulpani hosts international cricket match victory",
+        "url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "published_date": "2026-12-20"
       },
-      "row": 1,
-      "col": 4,
+      "clue": "Nepal venue where an ODI match was won by 19 runs on December 20.",
+      "judge": {
+        "answer": "MULPANI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate sports clue."
+      },
+      "row": 2,
+      "col": 5,
       "direction": "down",
       "id": "2D"
     },
     {
-      "answer": "LEIGH",
-      "clue": "\u2026 the face. It was Mike ___\u2019s first contemporary movie for 14 \u2026",
-      "topic": "entertainment",
+      "answer": "SRI",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+      "is_disaster": false,
+      "avg_daily_views": 3154.0,
       "source": {
-        "title": "Best movies of 2026 in the US: No 4 \u2013 Tender Loving Care",
-        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
-        "published_date": "2026-12-15"
+        "title": "Jordan executes nine convicted terrorism offenders",
+        "url": "https://en.wikipedia.org/wiki/Jordan",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Lankan embassy site of a stabbing in Amman.",
+      "judge": {
+        "answer": "SRI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable."
       },
       "row": 2,
-      "col": 2,
+      "col": 7,
       "direction": "across",
       "id": "3A"
     },
     {
-      "answer": "THAMES",
-      "clue": "\u2026 least one that isn\u2019t called ___ Water \u2013 would be able \u2026",
-      "topic": "current_affairs",
+      "answer": "SURAT",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+      "is_disaster": false,
+      "avg_daily_views": 13331.4,
       "source": {
-        "title": "South East Water\u2019s funding flop makes it clear: Burnham must define \u2018public control\u2019 | Nils Pratley",
-        "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
-        "published_date": "2026-12-15"
+        "title": "Nine killed in Surat warehouse fire",
+        "url": "https://en.wikipedia.org/wiki/India",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Indian city where a warehouse fire tragically claimed nine lives.",
+      "judge": {
+        "answer": "SURAT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good current affairs clue."
       },
       "row": 2,
-      "col": 9,
+      "col": 7,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "BRESCIA",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
+      "is_disaster": false,
+      "avg_daily_views": 936.3,
+      "source": {
+        "title": "Three killed in Italian highway car collision",
+        "url": "https://en.wikipedia.org/wiki/Lombardy",
+        "published_date": "2026-12-20"
+      },
+      "clue": "City near where the fatal A4 highway accident occurred.",
+      "judge": {
+        "answer": "BRESCIA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable."
+      },
+      "row": 3,
+      "col": 1,
       "direction": "down",
       "id": "4D"
     },
     {
-      "answer": "SEARLE",
-      "clue": "Hunt stuns Clayton and ___ edges out Sykes on day \u2026",
+      "answer": "EUROPEAN",
       "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "3–20 December 2026 European Women's Handball Championship in , , , and The tournament is held from 3 to 20 December 2026.",
+      "is_disaster": false,
+      "avg_daily_views": 6696.3,
       "source": {
-        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
-        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
-        "published_date": "2026-12-15"
+        "title": "European Women's Handball Championship concludes across four nations",
+        "url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Continental women's tournament concludes across four nations this December.",
+      "judge": {
+        "answer": "EUROPEAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid clue for a major sporting event."
       },
       "row": 5,
-      "col": 2,
+      "col": 1,
       "direction": "across",
       "id": "5A"
     },
     {
-      "answer": "ROBYN",
-      "clue": "\u2026 of 2026: No 4 \u2013 ___: Sexistential",
+      "answer": "IRAQ",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+      "is_disaster": false,
+      "avg_daily_views": 6250.9,
       "source": {
-        "title": "The 50 best albums of 2026: No 4 \u2013 Robyn: Sexistential",
-        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
-        "published_date": "2026-12-15"
+        "title": "Iran bans Grand Theft Auto VI video game",
+        "url": "https://en.wikipedia.org/wiki/Iran",
+        "published_date": "2026-12-20"
       },
-      "row": 5,
-      "col": 5,
-      "direction": "down",
-      "id": "6D"
-    },
-    {
-      "answer": "BETIS",
-      "clue": "\u2026 del Rey games, while Real ___ eased past Zamora 3-0, other \u2026",
-      "topic": "sports",
-      "source": {
-        "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-        "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
-        "published_date": "2026-12-15"
+      "clue": "Neighboring nation that also prohibited the sale of Grand Theft Auto VI.",
+      "judge": {
+        "answer": "IRAQ",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable."
       },
-      "row": 7,
+      "row": 8,
       "col": 5,
       "direction": "across",
-      "id": "7A"
+      "id": "6A"
     },
     {
-      "answer": "BURNHAM",
-      "clue": "\u2026 the UK on Tuesday, giving ___ a ceremonial gavel.",
-      "topic": "current_affairs",
+      "answer": "ALTA",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "2011 — 11 — 20 December 2026 — Alta Badia (Gran Risa 69%) — 480 — Lucas Pinheiro Braathen — Loïc Meillard — Stefan Brennsteiner",
+      "is_disaster": false,
+      "avg_daily_views": 475.7,
       "source": {
-        "title": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
-        "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-        "published_date": "2026-12-15"
+        "title": "Lucas Pinheiro Braathen wins Alta Badia ski race",
+        "url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "published_date": "2026-12-20"
+      },
+      "clue": "Badia ski area where the Gran Risa slope saw a 69% grade.",
+      "judge": {
+        "answer": "ALTA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Acceptable."
       },
       "row": 9,
-      "col": 2,
+      "col": 1,
       "direction": "across",
-      "id": "8A"
+      "id": "7A"
     }
   ],
   "plays": [
@@ -132,108 +260,144 @@
       "attempts": [
         {
           "word": "2D",
-          "guess": "VILLA"
+          "guess": "MULPANI"
         },
         {
-          "word": "5A",
-          "guess": "SEARLE"
+          "word": "6A",
+          "guess": "IRAN"
         },
         {
           "word": "7A",
-          "guess": "BETIS"
+          "guess": "ALTA"
         },
         {
-          "word": "6D",
-          "guess": "ROBYN"
+          "word": "6A",
+          "guess": "IRAN"
         },
         {
           "word": "1D",
-          "guess": "THE"
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "3D",
+          "guess": "SURAT"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
         },
         {
           "word": "3A",
+          "guess": "SRI"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "4D",
           "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "EUROPEAN"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
         },
         {
           "word": "4D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "6A",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "3D",
+          "guess": "SURAT"
+        },
+        {
           "word": "1D",
-          "guess": "ELF"
-        },
-        {
-          "word": "3A",
-          "guess": "LEIGH"
-        },
-        {
-          "word": "5A",
-          "guess": "SEARLE"
-        },
-        {
-          "word": "6D",
-          "guess": "ROBYN"
+          "guess": "GUJARAT"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "MULPANI"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "BRESCIA"
         },
         {
           "word": "7A",
+          "guess": "ALTA"
+        },
+        {
+          "word": "5A",
           "guess": ""
         },
         {
-          "word": "8A",
-          "guess": ""
+          "word": "3A",
+          "guess": "SRI"
+        },
+        {
+          "word": "5A",
+          "guess": "EUROPEAN"
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "THAMES"
-        },
-        {
-          "word": "5A",
-          "guess": "SEARLE"
-        },
-        {
-          "word": "8A",
-          "guess": "BURNHAM"
-        },
-        {
-          "word": "6D",
-          "guess": "ROBYN"
+          "word": "3D",
+          "guess": "SURAT"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "GUJARAT"
+        },
+        {
+          "word": "3A",
+          "guess": "SRI"
         },
         {
           "word": "2D",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "6A",
+          "guess": "IRAN"
         },
         {
           "word": "7A",
+          "guess": "ALTA"
+        },
+        {
+          "word": "6A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "2D",
+          "guess": "KIRTIPU"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],

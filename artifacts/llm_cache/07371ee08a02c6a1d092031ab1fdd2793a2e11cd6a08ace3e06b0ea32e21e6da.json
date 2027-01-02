@@ -1,0 +1,22 @@
+{
+  "key": "07371ee08a02c6a1d092031ab1fdd2793a2e11cd6a08ace3e06b0ea32e21e6da",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "STRAY",
+    "reason": "The reading material explicitly states that Stray Kids released a new music project."
+  },
+  "usage": {
+    "promptTokenCount": 1487,
+    "candidatesTokenCount": 43,
+    "totalTokenCount": 1530,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1487
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

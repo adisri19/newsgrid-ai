@@ -1,0 +1,168 @@
+{
+  "key": "3163e14e52d0cd6c4eddf412318778e5c606125f41ee4e8c2445b88a5546f1c8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CHESS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+        "level": "open"
+      },
+      {
+        "answer": "WIN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+        "level": "open"
+      },
+      {
+        "answer": "GEORGES",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "10 December – Georges Lech, French footballer.",
+        "level": "open"
+      },
+      {
+        "answer": "LECH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "10 December – Georges Lech, French footballer.",
+        "level": "open"
+      },
+      {
+        "answer": "KIMBERLEY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "supporting_sentence": "[https://www.cricinfo.com/ci/engine/match/1525667.html T20I 4248] — 10 December — De Beers Diamond Oval, Kimberley — by 7 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "KIRTIPUR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "[https://www.cricinfo.com/ci/engine/match/1561110.html ODI 5081] — 10 December — — — Tribhuvan University International Cricket Ground, Kirtipur — by 64 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "[https://www.cricinfo.com/ci/engine/match/1561111.html ODI 5082] — 10 December — — — Mulpani International Cricket Ground, Mulpani — by 240 runs",
+        "level": "open"
+      },
+      {
+        "answer": "WINDSOR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "supporting_sentence": "[https://www.cricinfo.com/ci/engine/match/1564609.html WT20I 3102] — 10 December — Windsor Park, Dominica — by 3 runs",
+        "level": "open"
+      },
+      {
+        "answer": "NELSON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "supporting_sentence": "[https://www.cricinfo.com/ci/engine/match/1539521.html WT20I 3101] — 10 December — Saxton Oval, Nelson — by 64 runs (DLS)",
+        "level": "open"
+      },
+      {
+        "answer": "KING",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "The objective of the game is to checkmate (threaten with inescapable capture) the enemy king.",
+        "level": "inside"
+      },
+      {
+        "answer": "QUEEN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "The players, referred to as \"White\" and \"Black\", each control sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns, with each piece type having a different pattern of movement.",
+        "level": "inside"
+      },
+      {
+        "answer": "PAWNS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "The players, referred to as \"White\" and \"Black\", each control sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns, with each piece type having a different pattern of movement.",
+        "level": "inside"
+      },
+      {
+        "answer": "POLISH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "Lech was born in Billy-Montigny, France on 2 June 1945, and was of Polish descent.",
+        "level": "inside"
+      },
+      {
+        "answer": "SOCHAUX",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "Lech died in his sleep in Sochaux, during the night of 10 December 2026, aged 81.",
+        "level": "inside"
+      },
+      {
+        "answer": "KNIGHTS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "supporting_sentence": "It is currently used mostly for cricket matches and is the home venue of both the VKB Knights, in the Sunfoil Series, and Northern Cape (formerly Griqualand West), in the CSA Provincial Competitions.",
+        "level": "inside"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "The Tribhuvan University International Cricket Ground, also known as TU International Cricket Ground or TU Cricket Ground, is an international cricket ground in Kirtipur, Kathmandu, Nepal, within the premises of Tribhuvan University.",
+        "level": "inside"
+      },
+      {
+        "answer": "SHAH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "The ground will now be known as the Jayakumar Shah International Cricket Ground.",
+        "level": "inside"
+      },
+      {
+        "answer": "ROSEAU",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "supporting_sentence": "Windsor Park is a multi-purpose stadium in Roseau in Dominica.",
+        "level": "inside"
+      },
+      {
+        "answer": "STOKE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "supporting_sentence": "Saxton Oval, also known as Saxton Field, is a cricket ground in Saxton, Stoke, Nelson Region, New Zealand.",
+        "level": "inside"
+      },
+      {
+        "answer": "FIELD",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "supporting_sentence": "Saxton Oval, also known as Saxton Field, is a cricket ground in Saxton, Stoke, Nelson Region, New Zealand.",
+        "level": "inside"
+      },
+      {
+        "answer": "FIDE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "International chess competitions today are governed by FIDE (French: Fédération Internationale des Échecs, 'International Chess Federation').",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2250,
+    "candidatesTokenCount": 2095,
+    "totalTokenCount": 4345,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2250
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

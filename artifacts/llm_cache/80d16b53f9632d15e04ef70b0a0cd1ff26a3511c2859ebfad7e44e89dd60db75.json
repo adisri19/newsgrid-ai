@@ -1,0 +1,22 @@
+{
+  "key": "80d16b53f9632d15e04ef70b0a0cd1ff26a3511c2859ebfad7e44e89dd60db75",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "HADALINX",
+    "reason": "The clue refers to Eduard, who placed behind Loïc Meillard and Clément Noël in the December 21 alpine results. Searching for alpine skiing results on that date identifies Eduard Hallin as the skier."
+  },
+  "usage": {
+    "promptTokenCount": 1257,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 1330,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1257
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

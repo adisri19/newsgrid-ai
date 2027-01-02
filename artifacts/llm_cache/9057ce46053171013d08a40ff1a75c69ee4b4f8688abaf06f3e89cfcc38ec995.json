@@ -1,0 +1,22 @@
+{
+  "key": "9057ce46053171013d08a40ff1a75c69ee4b4f8688abaf06f3e89cfcc38ec995",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "FRASER",
+    "reason": "The reading material explicitly states that Jake Fraser-McGurk starred in the Renegades cricket victory and smashed a record-setting T20 century against the Sixers."
+  },
+  "usage": {
+    "promptTokenCount": 969,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1031,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 969
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

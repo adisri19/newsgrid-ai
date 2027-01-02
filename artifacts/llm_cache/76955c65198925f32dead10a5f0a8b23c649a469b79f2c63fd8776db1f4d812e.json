@@ -1,0 +1,22 @@
+{
+  "key": "76955c65198925f32dead10a5f0a8b23c649a469b79f2c63fd8776db1f4d812e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "SENEGAL",
+    "reason": "The reading material explicitly states that Senegal is preparing for the Africa Cup of Nations tournament, which fits the 7-letter pattern and the context of a West African nation."
+  },
+  "usage": {
+    "promptTokenCount": 834,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 898,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 834
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

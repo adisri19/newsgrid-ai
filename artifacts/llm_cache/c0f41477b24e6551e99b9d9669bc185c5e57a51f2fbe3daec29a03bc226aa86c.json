@@ -1,0 +1,22 @@
+{
+  "key": "c0f41477b24e6551e99b9d9669bc185c5e57a51f2fbe3daec29a03bc226aa86c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "ALTA",
+    "reason": "The reading material mentions 'Lucas Pinheiro Braathen wins Alta Badia ski race', and the clue refers to the Badia ski area."
+  },
+  "usage": {
+    "promptTokenCount": 1219,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1277,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1219
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

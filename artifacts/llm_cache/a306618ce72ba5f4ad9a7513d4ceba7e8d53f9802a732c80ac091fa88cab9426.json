@@ -1,0 +1,22 @@
+{
+  "key": "a306618ce72ba5f4ad9a7513d4ceba7e8d53f9802a732c80ac091fa88cab9426",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "SRI",
+    "reason": "The reading material mentions a stabbing at the Sri Lankan embassy in Amman, which fits the pattern S.I and the context of the embassy name."
+  },
+  "usage": {
+    "promptTokenCount": 1325,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1383,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1325
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

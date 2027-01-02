@@ -1,0 +1,22 @@
+{
+  "key": "ffff5a9cc0a722525d840dee50524858ccf881abbeb793325241dfb149ace78a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "MOLE",
+    "reason": "The reading material mentions 'Adrian Mole Diary Adaptation Airs on BBC', and the clue asks for Adrian, whose teenage diary entries hit BBC screens this December, fitting the 4-letter pattern ..L."
+  },
+  "usage": {
+    "promptTokenCount": 1305,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1375,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1305
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

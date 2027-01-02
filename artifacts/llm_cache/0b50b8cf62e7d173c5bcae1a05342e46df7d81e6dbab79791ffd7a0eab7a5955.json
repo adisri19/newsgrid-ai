@@ -1,0 +1,22 @@
+{
+  "key": "0b50b8cf62e7d173c5bcae1a05342e46df7d81e6dbab79791ffd7a0eab7a5955",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "CULT",
+    "reason": "The reading material states that the US designated the Maniac Murder Cult as a terrorist organization, and the pattern C... fits CULT."
+  },
+  "usage": {
+    "promptTokenCount": 966,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1022,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 966
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

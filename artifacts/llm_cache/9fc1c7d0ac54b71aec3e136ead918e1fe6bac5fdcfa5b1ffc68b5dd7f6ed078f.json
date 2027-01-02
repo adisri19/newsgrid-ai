@@ -1,0 +1,22 @@
+{
+  "key": "9fc1c7d0ac54b71aec3e136ead918e1fe6bac5fdcfa5b1ffc68b5dd7f6ed078f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3D",
+    "guess": "STRAY",
+    "reason": "The reading material explicitly mentions 'Stray Kids' as a K-pop group that released a new project, and the pattern ..R.. fits STRAY."
+  },
+  "usage": {
+    "promptTokenCount": 969,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1030,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 969
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

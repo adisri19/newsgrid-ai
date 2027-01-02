@@ -1,0 +1,22 @@
+{
+  "key": "0bc31f8428031b45679d3bfe0d3cf547e61fc5c2e04e5e91a59900fa2199f477",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "SRI",
+    "reason": "The reading material confirms that the stabbing occurred at the Sri Lankan embassy in Amman."
+  },
+  "usage": {
+    "promptTokenCount": 1334,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 1379,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1334
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

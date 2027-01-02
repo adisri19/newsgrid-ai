@@ -1,0 +1,22 @@
+{
+  "key": "2a0bfa408edad56c9b325fab69bbc2de538f906f5e635fd454647cd16c32f599",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The 2008 collection Unaccustomed Earth was written by Jhumpa Lahiri, and the pattern .H...A fits LAHIRI."
+  },
+  "usage": {
+    "promptTokenCount": 658,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 719,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 658
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

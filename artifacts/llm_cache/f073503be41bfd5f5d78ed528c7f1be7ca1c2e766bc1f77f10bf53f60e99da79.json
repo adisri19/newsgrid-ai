@@ -1,0 +1,161 @@
+{
+  "key": "f073503be41bfd5f5d78ed528c7f1be7ca1c2e766bc1f77f10bf53f60e99da79",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "EUROPEAN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "supporting_sentence": "3–20 December 2026 European Women's Handball Championship in , , , and The tournament is held from 3 to 20 December 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "HANDBALL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "supporting_sentence": "3–20 December 2026 European Women's Handball Championship in , , , and The tournament is held from 3 to 20 December 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "DOMINICA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1582 — 20 December — Windsor Park, Dominica — by 46 runs",
+        "level": "open"
+      },
+      {
+        "answer": "LUCAS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2011 — 11 — 20 December 2026 — Alta Badia (Gran Risa 69%) — 480 — Lucas Pinheiro Braathen — Loïc Meillard — Stefan Brennsteiner",
+        "level": "open"
+      },
+      {
+        "answer": "PERTH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Perth_Stadium",
+        "supporting_sentence": "130 (18.4) — Hobart Hurricanes — Perth Scorchers — Perth Stadium — 20 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "LECCE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "supporting_sentence": "Lecce — Eusebio Di Francesco — Mutual consent — 20 December 2026 — 16th — Antonio Calabro — 26 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "KIRTIPUR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5098 — 20 December — Tribhuvan University International Cricket Ground, Kirtipur — 21 runs",
+        "level": "open"
+      },
+      {
+        "answer": "IPSWICH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Sone_Aluko",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Sone Aluko (caretaker) — 20 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "DAMBULLA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1581 — 20 December — Rangiri Dambulla International Stadium, Dambulla — by 51 runs",
+        "level": "open"
+      },
+      {
+        "answer": "TEAM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "supporting_sentence": "The All-Star Team and awards were announced on 20 December 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "WINDSOR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1582 — 20 December — Windsor Park, Dominica — by 46 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "ALTA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2011 — 11 — 20 December 2026 — Alta Badia (Gran Risa 69%) — 480 — Lucas Pinheiro Braathen — Loïc Meillard — Stefan Brennsteiner",
+        "level": "inside"
+      },
+      {
+        "answer": "BADIA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "supporting_sentence": "2011 — 11 — 20 December 2026 — Alta Badia (Gran Risa 69%) — 480 — Lucas Pinheiro Braathen — Loïc Meillard — Stefan Brennsteiner",
+        "level": "inside"
+      },
+      {
+        "answer": "HOBART",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Perth_Stadium",
+        "supporting_sentence": "130 (18.4) — Hobart Hurricanes — Perth Scorchers — Perth Stadium — 20 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "ANTONIO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "supporting_sentence": "Lecce — Eusebio Di Francesco — Mutual consent — 20 December 2026 — 16th — Antonio Calabro — 26 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "ODI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5098 — 20 December — Tribhuvan University International Cricket Ground, Kirtipur — 21 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "SONE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Sone_Aluko",
+        "supporting_sentence": "Ipswich Town — Gary O'Neil — 20 December 2026 — 19th — Sone Aluko (caretaker) — 20 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "RANGIRI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1581 — 20 December — Rangiri Dambulla International Stadium, Dambulla — by 51 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5099 — 20 December — Mulpani International Cricket Ground, Mulpani — by 19 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "GROUND",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5099 — 20 December — Mulpani International Cricket Ground, Mulpani — by 19 runs",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1168,
+    "candidatesTokenCount": 2059,
+    "totalTokenCount": 3227,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1168
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

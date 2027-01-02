@@ -1,0 +1,22 @@
+{
+  "key": "0323bc4345a332cf3465d63d796e761eeb72da45ab518ac5b6d36b74e81b95de",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "RUTO",
+    "reason": "The reading material explicitly states that Kenyan president William Ruto signed amendments to the country's anti-doping law."
+  },
+  "usage": {
+    "promptTokenCount": 1379,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1431,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1379
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "key": "1ff5c1644effbd27f5eadeb2d24e3f0cacd64833c1e47bd943f4aee0094d18c0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 101,
+  "response": {
+    "clues": [
+      {
+        "answer": "MATTIA",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "Italian skier who finished behind Paris and Odermatt on the Saslong course."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Location of the university ground where Nepal secured a fifty-two run victory."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Cricket ground hosting the match where the margin of victory was forty-seven runs."
+      },
+      {
+        "answer": "ODI",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Format of the 5093rd international cricket match played in Nepal."
+      },
+      {
+        "answer": "CASSE",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "Surname of the Italian athlete who completed the podium alongside Paris and Odermatt."
+      },
+      {
+        "answer": "SAINTESS",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "open",
+        "clue": "Title character whose vengeful journey concluded with a season two finale."
+      },
+      {
+        "answer": "SHINJI",
+        "source_url": "https://en.wikipedia.org/wiki/Reincarnated_as_a_Sword",
+        "level": "inside",
+        "clue": "Ishihira, the director behind the second season of the sword-reincarnation series."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "inside",
+        "clue": "Streaming platform that premiered the new adaptation on December 17."
+      },
+      {
+        "answer": "SAYA",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "inside",
+        "clue": "Fukase, the voice behind the broken protagonist in the season finale."
+      },
+      {
+        "answer": "GIBRALTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "open",
+        "clue": "British territory that just swore in its first female chief minister."
+      },
+      {
+        "answer": "FABIAN",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "inside",
+        "clue": "Picardo, the predecessor who resigned to make way for the new chief minister."
+      },
+      {
+        "answer": "CHOLERA",
+        "source_url": "https://en.wikipedia.org/wiki/Mozambique",
+        "level": "inside",
+        "clue": "Waterborne illness that sent roughly 150 people to hospitals in Mozambique."
+      },
+      {
+        "answer": "SABAH",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "level": "inside",
+        "clue": "Malaysian state where a court sentenced seven foreigners to fifteen years."
+      },
+      {
+        "answer": "PRISON",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "level": "inside",
+        "clue": "Destination for the seven individuals convicted of firearms and immigration offenses in Lahad Datu."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1321,
+    "candidatesTokenCount": 1025,
+    "totalTokenCount": 2346,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1321
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

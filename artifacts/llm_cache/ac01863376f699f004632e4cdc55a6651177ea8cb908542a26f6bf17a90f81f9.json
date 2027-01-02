@@ -1,0 +1,22 @@
+{
+  "key": "ac01863376f699f004632e4cdc55a6651177ea8cb908542a26f6bf17a90f81f9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "WODI",
+    "reason": "The reading material explicitly mentions WODI 1585 at Bay Oval ending in a five-wicket victory, matching the pattern .O.. and length 4."
+  },
+  "usage": {
+    "promptTokenCount": 847,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 910,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 847
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

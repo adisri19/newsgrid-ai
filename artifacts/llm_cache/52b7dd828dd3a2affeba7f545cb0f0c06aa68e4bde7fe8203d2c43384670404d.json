@@ -1,0 +1,22 @@
+{
+  "key": "52b7dd828dd3a2affeba7f545cb0f0c06aa68e4bde7fe8203d2c43384670404d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "ROVIO",
+    "reason": "Rovio Entertainment is the company behind the Angry Birds franchise, and the pattern R..I. fits ROVIO."
+  },
+  "usage": {
+    "promptTokenCount": 1109,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1164,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1109
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

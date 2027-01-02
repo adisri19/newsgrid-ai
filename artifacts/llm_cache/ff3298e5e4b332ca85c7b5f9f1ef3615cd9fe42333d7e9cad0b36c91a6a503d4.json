@@ -1,0 +1,22 @@
+{
+  "key": "ff3298e5e4b332ca85c7b5f9f1ef3615cd9fe42333d7e9cad0b36c91a6a503d4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "BASIN",
+    "reason": "The reading material explicitly states 'New Zealand Women Secure Victory at Basin Reserve', and the pattern matches the 5-letter length."
+  },
+  "usage": {
+    "promptTokenCount": 1256,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1311,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1256
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

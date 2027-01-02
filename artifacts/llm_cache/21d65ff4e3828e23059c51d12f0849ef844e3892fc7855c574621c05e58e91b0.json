@@ -1,0 +1,22 @@
+{
+  "key": "21d65ff4e3828e23059c51d12f0849ef844e3892fc7855c574621c05e58e91b0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ORCA",
+    "reason": "The animation studio behind the second season of A Returner's Magic Should Be Special is Studio Orca."
+  },
+  "usage": {
+    "promptTokenCount": 700,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 751,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 700
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

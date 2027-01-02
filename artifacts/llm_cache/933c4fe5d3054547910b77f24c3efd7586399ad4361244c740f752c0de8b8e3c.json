@@ -1,0 +1,22 @@
+{
+  "key": "933c4fe5d3054547910b77f24c3efd7586399ad4361244c740f752c0de8b8e3c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "HIBARI",
+    "reason": "The reading material explicitly states 'December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari', which matches the 6-letter pattern .I.... and the clue."
+  },
+  "usage": {
+    "promptTokenCount": 1027,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 1102,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1027
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "2527848c0da2b5c2cd0087bc91bffc12e4d1abceac76d029ba367316beac7c74",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "EUROPEAN",
+    "reason": "The clue refers to the European Women's Handball Championship, which matches the pattern .U....A. and the length of 8."
+  },
+  "usage": {
+    "promptTokenCount": 1178,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1236,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1178
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

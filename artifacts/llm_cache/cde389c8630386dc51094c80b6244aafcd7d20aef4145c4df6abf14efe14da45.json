@@ -1,0 +1,22 @@
+{
+  "key": "cde389c8630386dc51094c80b6244aafcd7d20aef4145c4df6abf14efe14da45",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "SABAH",
+    "reason": "The clue refers to a Malaysian state where seven Filipinos were sentenced for firearm offenses, which corresponds to the state of Sabah."
+  },
+  "usage": {
+    "promptTokenCount": 696,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 750,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 696
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

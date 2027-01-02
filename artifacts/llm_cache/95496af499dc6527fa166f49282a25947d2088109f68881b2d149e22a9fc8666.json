@@ -1,0 +1,22 @@
+{
+  "key": "95496af499dc6527fa166f49282a25947d2088109f68881b2d149e22a9fc8666",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "HELLO",
+    "reason": "The reading material explicitly states 'Hello I am a Witch anime series concludes', which matches the 5-letter pattern H.... and the clue about the anime title featuring a potion-making protagonist."
+  },
+  "usage": {
+    "promptTokenCount": 1457,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1524,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1457
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

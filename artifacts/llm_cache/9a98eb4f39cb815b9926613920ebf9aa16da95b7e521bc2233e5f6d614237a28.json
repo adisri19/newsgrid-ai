@@ -1,0 +1,22 @@
+{
+  "key": "9a98eb4f39cb815b9926613920ebf9aa16da95b7e521bc2233e5f6d614237a28",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "ALIMI",
+    "reason": "The reading material explicitly mentions Yemeni president Rashad al-Alimi confirming Saudi funding for his government, which fits the 5-letter pattern ..I.."
+  },
+  "usage": {
+    "promptTokenCount": 1275,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1335,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1275
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

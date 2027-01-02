@@ -1,0 +1,22 @@
+{
+  "key": "8d406c49f133981b435f491042777440a165da03b933efc96550ea1968e88f63",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "TEST",
+    "reason": "The clue refers to the 1579 international match won by South Africa in Newlands, which is a Test match."
+  },
+  "usage": {
+    "promptTokenCount": 1178,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1232,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1178
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

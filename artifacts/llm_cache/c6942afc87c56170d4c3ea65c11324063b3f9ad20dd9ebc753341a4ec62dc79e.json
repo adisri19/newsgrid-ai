@@ -1,0 +1,22 @@
+{
+  "key": "c6942afc87c56170d4c3ea65c11324063b3f9ad20dd9ebc753341a4ec62dc79e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "ROUBAIX",
+    "reason": "Georges Lech was a French footballer who passed away in the town of Roubaix."
+  },
+  "usage": {
+    "promptTokenCount": 4404,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 4452,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4404
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

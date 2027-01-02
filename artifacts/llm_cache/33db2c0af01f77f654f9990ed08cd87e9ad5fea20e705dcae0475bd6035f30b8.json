@@ -1,0 +1,137 @@
+{
+  "key": "33db2c0af01f77f654f9990ed08cd87e9ad5fea20e705dcae0475bd6035f30b8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "Vancouver Whitecaps Win First Major League Soccer Championship"
+      },
+      {
+        "idx": 1,
+        "headline": "New Zealand Women Secure Victory at Basin Reserve"
+      },
+      {
+        "idx": 2,
+        "headline": "Nepal Wins Cricket Match at Tribhuvan University Ground"
+      },
+      {
+        "idx": 3,
+        "headline": "Sri Lanka Women Match Ends Without Result"
+      },
+      {
+        "idx": 4,
+        "headline": "Nepal Wins Cricket Match at Mulpani International Ground"
+      },
+      {
+        "idx": 5,
+        "headline": "Lauren Macuga Wins St. Moritz Alpine Skiing Event"
+      },
+      {
+        "idx": 6,
+        "headline": "Frisco King Premieres on Paramount Plus"
+      },
+      {
+        "idx": 7,
+        "headline": "The Apothecary Diaries Season Three Part One Premieres"
+      },
+      {
+        "idx": 8,
+        "headline": "South Arcade Releases Welcome Two the Real World"
+      },
+      {
+        "idx": 9,
+        "headline": "Tougen Anki Nikko Kegon Falls Arc Premieres"
+      },
+      {
+        "idx": 10,
+        "headline": "Gary Gulman Grandiloquent Special Debuts on HBO"
+      },
+      {
+        "idx": 11,
+        "headline": "Robin Carolan Releases Werwulf Soundtrack"
+      },
+      {
+        "idx": 12,
+        "headline": "Welsh and Shedar Anime Series Premieres"
+      },
+      {
+        "idx": 13,
+        "headline": "Living the Dream Debuts on Netflix"
+      },
+      {
+        "idx": 14,
+        "headline": "X Ambassadors Release New Single Incomplete"
+      },
+      {
+        "idx": 15,
+        "headline": "Amanpour and Company Continues Broadcast on PBS"
+      },
+      {
+        "idx": 16,
+        "headline": "Luigi Mangione Sentenced for UnitedHealthcare CEO Murder"
+      },
+      {
+        "idx": 17,
+        "headline": "China Reports First MERS Cases in Eleven Years"
+      },
+      {
+        "idx": 18,
+        "headline": "UN Security Council Begins Caretaker Secretary General Selection"
+      },
+      {
+        "idx": 19,
+        "headline": "Chilean Court Sentences Firefighters for Deadly Arson"
+      },
+      {
+        "idx": 20,
+        "headline": "Soldier Convicted of Wire Fraud Over Polymarket Bets"
+      },
+      {
+        "idx": 21,
+        "headline": "US Designates Maniac Murder Cult Terrorist Organization"
+      },
+      {
+        "idx": 22,
+        "headline": "Mass Shooting Near Iranian Mosque Kills Four"
+      },
+      {
+        "idx": 23,
+        "headline": "Houthis Attack Power Station in Saudi Arabia"
+      },
+      {
+        "idx": 24,
+        "headline": "UN Security Council Approves Lebanon Peacekeeper Withdrawal"
+      },
+      {
+        "idx": 25,
+        "headline": "Migrant Boat Sinks Off Coast of Lampedusa"
+      },
+      {
+        "idx": 26,
+        "headline": "Peru Mudslide Death Toll Rises to Twenty One"
+      },
+      {
+        "idx": 27,
+        "headline": "India Coal Mine Explosion Death Toll Reaches Forty Two"
+      },
+      {
+        "idx": 28,
+        "headline": "Drones Attack Merchant Ships in Black Sea"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1166,
+    "candidatesTokenCount": 910,
+    "totalTokenCount": 2076,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1166
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

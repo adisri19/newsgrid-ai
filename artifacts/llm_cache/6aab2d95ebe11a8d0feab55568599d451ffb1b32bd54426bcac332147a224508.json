@@ -1,0 +1,22 @@
+{
+  "key": "6aab2d95ebe11a8d0feab55568599d451ffb1b32bd54426bcac332147a224508",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MILLERN",
+    "reason": "The reading material explicitly mentions Brandon Miller faces Cooper Flagg in an NBA matchup, and the pattern matches MILLER plus an N."
+  },
+  "usage": {
+    "promptTokenCount": 751,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 805,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 751
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

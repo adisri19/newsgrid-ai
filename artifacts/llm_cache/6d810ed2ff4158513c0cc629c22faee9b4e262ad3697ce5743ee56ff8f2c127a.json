@@ -1,0 +1,22 @@
+{
+  "key": "6d810ed2ff4158513c0cc629c22faee9b4e262ad3697ce5743ee56ff8f2c127a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "SURAT",
+    "reason": "The reading material explicitly states that nine people were killed in a warehouse fire in Surat, India."
+  },
+  "usage": {
+    "promptTokenCount": 1145,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1193,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1145
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "284c40932becad98a0daff95e4827b59c79763929b45649997b90d957cbbb5d2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "WODI",
+    "reason": "The reading material explicitly mentions 'WODI Match Concludes with Five Wicket Victory', which matches the 4-letter pattern .O.. and the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 1261,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1323,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1261
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

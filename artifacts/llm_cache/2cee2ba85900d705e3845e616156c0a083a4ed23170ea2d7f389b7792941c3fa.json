@@ -1,0 +1,22 @@
+{
+  "key": "2cee2ba85900d705e3845e616156c0a083a4ed23170ea2d7f389b7792941c3fa",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VANCOUVER",
+    "reason": "The reading material explicitly states that the Vancouver Whitecaps won their first Major League Soccer championship in Vancouver."
+  },
+  "usage": {
+    "promptTokenCount": 929,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 978,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 929
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

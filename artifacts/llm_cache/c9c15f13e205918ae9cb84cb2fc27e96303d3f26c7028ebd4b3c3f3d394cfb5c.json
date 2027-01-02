@@ -1,0 +1,22 @@
+{
+  "key": "c9c15f13e205918ae9cb84cb2fc27e96303d3f26c7028ebd4b3c3f3d394cfb5c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "SENATE",
+    "reason": "The reading material mentions Andy Burnham proposes an elected House of Lords, and SENATE is a common replacement term for an upper house."
+  },
+  "usage": {
+    "promptTokenCount": 731,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 786,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 731
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

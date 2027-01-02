@@ -1,0 +1,22 @@
+{
+  "key": "ecaab2902a27483f29807aeb487f05f91913977dc0c3d5c52c9c9ef7723b1eaf",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "IDF",
+    "reason": "The reading material explicitly states that Lieberman claimed the strike would endanger IDF soldiers."
+  },
+  "usage": {
+    "promptTokenCount": 1442,
+    "candidatesTokenCount": 43,
+    "totalTokenCount": 1485,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1442
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

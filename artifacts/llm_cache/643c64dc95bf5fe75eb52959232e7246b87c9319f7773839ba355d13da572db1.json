@@ -1,0 +1,22 @@
+{
+  "key": "643c64dc95bf5fe75eb52959232e7246b87c9319f7773839ba355d13da572db1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "STRAY",
+    "reason": "The reading material explicitly mentions 'Stray Kids releases new music project', and the pattern S..A. fits 'STRAY'."
+  },
+  "usage": {
+    "promptTokenCount": 737,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 792,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 737
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "key": "4faa232e23e9951517aa8369e37fcea5950cd60502f8bc1bb2766c43dd6c28e4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "JORDAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+        "level": "open"
+      },
+      {
+        "answer": "SURAT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "supporting_sentence": "20 December – A fire breaks out at a furniture manufacturing unit in Surat, Gujarat, killing nine workers.",
+        "level": "open"
+      },
+      {
+        "answer": "BANKS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "supporting_sentence": "At least 17 Bangladeshi banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million (US$10,400).",
+        "level": "open"
+      },
+      {
+        "answer": "SENATE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "supporting_sentence": "December 20 – The US Senate fails to advance the annual National Defense Authorization Act, ending a 65-year streak of Congress passing the defense policy bill amid a dispute over restricting US operations in the 2026 Iran war.",
+        "level": "open"
+      },
+      {
+        "answer": "SAGA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saga_Prefecture",
+        "supporting_sentence": "December 20 – The 2026 Saga gubernatorial election is held.",
+        "level": "open"
+      },
+      {
+        "answer": "HOME",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Department_of_Home_Affairs_(Australia)",
+        "supporting_sentence": "20 December — A cyberattack is carried out on the Department of Home Affairs.",
+        "level": "open"
+      },
+      {
+        "answer": "AFFAIRS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Department_of_Home_Affairs_(Australia)",
+        "supporting_sentence": "20 December — A cyberattack is carried out on the Department of Home Affairs.",
+        "level": "open"
+      },
+      {
+        "answer": "FIRE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "supporting_sentence": "20 December – A fire breaks out at a furniture manufacturing unit in Surat, Gujarat, killing nine workers.",
+        "level": "open"
+      },
+      {
+        "answer": "GUJARAT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "supporting_sentence": "20 December – A fire breaks out at a furniture manufacturing unit in Surat, Gujarat, killing nine workers.",
+        "level": "open"
+      },
+      {
+        "answer": "AMMAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+        "level": "inside"
+      },
+      {
+        "answer": "SRI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+        "level": "inside"
+      },
+      {
+        "answer": "KARAK",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "supporting_sentence": "Jordan executes nine prisoners convicted of terrorism offenses, including the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed fourteen.",
+        "level": "inside"
+      },
+      {
+        "answer": "UNIT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "supporting_sentence": "20 December – A fire breaks out at a furniture manufacturing unit in Surat, Gujarat, killing nine workers.",
+        "level": "inside"
+      },
+      {
+        "answer": "CIRT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "supporting_sentence": "BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+        "level": "inside"
+      },
+      {
+        "answer": "CENTRE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "supporting_sentence": "BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+        "level": "inside"
+      },
+      {
+        "answer": "IRAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "supporting_sentence": "December 20 – The US Senate fails to advance the annual National Defense Authorization Act, ending a 65-year streak of Congress passing the defense policy bill amid a dispute over restricting US operations in the 2026 Iran war.",
+        "level": "inside"
+      },
+      {
+        "answer": "WAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "supporting_sentence": "December 20 – The US Senate fails to advance the annual National Defense Authorization Act, ending a 65-year streak of Congress passing the defense policy bill amid a dispute over restricting US operations in the 2026 Iran war.",
+        "level": "inside"
+      },
+      {
+        "answer": "JAPAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saga_Prefecture",
+        "supporting_sentence": "December 20 – The 2026 Saga gubernatorial election is held.",
+        "level": "inside"
+      },
+      {
+        "answer": "ELECTION",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saga_Prefecture",
+        "supporting_sentence": "December 20 – The 2026 Saga gubernatorial election is held.",
+        "level": "inside"
+      },
+      {
+        "answer": "DATA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "supporting_sentence": "BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+        "level": "inside"
+      },
+      {
+        "answer": "STREAK",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "supporting_sentence": "December 20 – The US Senate fails to advance the annual National Defense Authorization Act, ending a 65-year streak of Congress passing the defense policy bill amid a dispute over restricting US operations in the 2026 Iran war.",
+        "level": "inside"
+      },
+      {
+        "answer": "AGENTS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "supporting_sentence": "BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 850,
+    "candidatesTokenCount": 2217,
+    "totalTokenCount": 3067,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 850
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

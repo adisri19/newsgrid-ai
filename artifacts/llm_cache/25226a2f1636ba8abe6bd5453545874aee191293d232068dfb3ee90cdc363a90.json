@@ -1,0 +1,22 @@
+{
+  "key": "25226a2f1636ba8abe6bd5453545874aee191293d232068dfb3ee90cdc363a90",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "CRICKET",
+    "reason": "The reading material explicitly states that Nepal won a cricket match at Mulpani International Ground by nine wickets."
+  },
+  "usage": {
+    "promptTokenCount": 894,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 944,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 894
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "efc1b1cf39e862b067cb19f675e1e72d31deaccb8f57a2ebe1bc7a146a2340c9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "ISLAMIC",
+    "reason": "The clue refers to extremism in Northern Nigeria, and ISLAMIC fits the pattern I...M.. and the context of regional security crises often associated with groups like Boko Haram."
+  },
+  "usage": {
+    "promptTokenCount": 1148,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1213,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1148
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

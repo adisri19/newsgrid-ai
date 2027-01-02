@@ -1,0 +1,22 @@
+{
+  "key": "1fa5a5d8b35649924e07209607101bccd83c780b04c670ab5de2d574d15c3a69",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "HBO",
+    "reason": "The reading material explicitly states 'Gary Gulman: Grandiloquent — HBO', confirming the network airing the special is HBO."
+  },
+  "usage": {
+    "promptTokenCount": 1107,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1160,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1107
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

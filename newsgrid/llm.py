@@ -108,18 +108,26 @@ def generate_json(
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}
 
-    encoded = json.dumps(body).encode("utf-8")
     last_err = None
     for attempt in range(LLM_MAX_RETRIES + 1):
         _throttle()
+        eff_temp = temperature if attempt == 0 else min(0.5, temperature + 0.15 * attempt)
+        req_body = dict(
+            body,
+            generationConfig=dict(
+                body["generationConfig"],
+                temperature=eff_temp,
+                maxOutputTokens=8192,
+            ),
+        )
         req = urllib.request.Request(
             url,
-            data=encoded,
+            data=json.dumps(req_body).encode("utf-8"),
             headers={"Content-Type": "application/json"},
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with urllib.request.urlopen(req, timeout=45) as resp:
                 raw = json.loads(resp.read().decode("utf-8"))
             text = raw["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(text)
@@ -151,9 +159,10 @@ def generate_json(
             return parsed
         except (urllib.error.HTTPError, urllib.error.URLError, OSError, KeyError, json.JSONDecodeError) as exc:
             last_err = exc
-            if isinstance(exc, urllib.error.HTTPError) and exc.code not in (429, 500, 502, 503, 504):
-                detail = exc.read().decode("utf-8", "replace")[:300]
-                raise RuntimeError(f"Gemini API error {exc.code}: {detail}") from exc
+            if isinstance(exc, urllib.error.HTTPError):
+                detail = exc.read().decode("utf-8", "replace")
+                if exc.code not in (429, 500, 502, 503, 504) or "PerDay" in detail or "GenerateRequestsPerDay" in detail:
+                    raise RuntimeError(f"Gemini API error {exc.code}: {detail[:500]}") from exc
             if attempt < LLM_MAX_RETRIES:
                 wait = 2 ** (attempt + 1)
                 time.sleep(wait)

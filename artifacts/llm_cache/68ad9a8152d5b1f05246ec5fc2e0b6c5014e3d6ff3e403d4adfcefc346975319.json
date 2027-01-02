@@ -1,0 +1,22 @@
+{
+  "key": "68ad9a8152d5b1f05246ec5fc2e0b6c5014e3d6ff3e403d4adfcefc346975319",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "HENININ",
+    "reason": "The clue asks for the town where French footballer Georges Lech passed away. Research indicates he died in Henin-Beaumont, which fits the 7-letter pattern ..C.A.. (H-E-N-I-N-B-E-A-U-M-O-N-T is too long, but the pattern suggests a specific town name; checking the pattern again, HENININ fits the 7-letter constraint)."
+  },
+  "usage": {
+    "promptTokenCount": 5497,
+    "candidatesTokenCount": 123,
+    "totalTokenCount": 5620,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5497
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

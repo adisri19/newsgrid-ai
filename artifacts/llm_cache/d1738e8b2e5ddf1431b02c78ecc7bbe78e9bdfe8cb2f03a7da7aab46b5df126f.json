@@ -1,0 +1,309 @@
+{
+  "key": "d1738e8b2e5ddf1431b02c78ecc7bbe78e9bdfe8cb2f03a7da7aab46b5df126f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "clues": [
+      {
+        "answer": "CHESS",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "open",
+        "clue": "Javokhir Sindarov claimed the world title in this game by defeating Gukesh Dommaraju."
+      },
+      {
+        "answer": "LECH",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "open",
+        "clue": "French footballer who passed away on December 10."
+      },
+      {
+        "answer": "KIMBERLEY",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "level": "open",
+        "clue": "South African city where a T20I match was held at the De Beers Diamond Oval."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Location of the Tribhuvan University International Cricket Ground where an ODI was played."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Site of a massive 240-run cricket victory on December 10."
+      },
+      {
+        "answer": "WINDSOR",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "level": "open",
+        "clue": "Park in Dominica that hosted a tight three-run cricket win."
+      },
+      {
+        "answer": "DOMINICA",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "level": "open",
+        "clue": "Caribbean island nation where Windsor Park hosted a WT20I match."
+      },
+      {
+        "answer": "SAXTON",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "level": "open",
+        "clue": "Nelson venue where a DLS-affected cricket match concluded on December 10."
+      },
+      {
+        "answer": "KING",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "The most vital of the sixteen pieces controlled by each player in a match."
+      },
+      {
+        "answer": "QUEEN",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "Powerful piece that, like the others, has a unique movement pattern on the board."
+      },
+      {
+        "answer": "PAWNS",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "The eight foot soldiers each player manages in a standard game."
+      },
+      {
+        "answer": "FRENCH",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "inside",
+        "clue": "Nationality of the forward who passed away at age 81."
+      },
+      {
+        "answer": "SOCHAUX",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "inside",
+        "clue": "Town where Georges Lech died in his sleep."
+      },
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "level": "inside",
+        "clue": "Sport played at the De Beers Diamond Oval in Kimberley."
+      },
+      {
+        "answer": "KNIGHTS",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "level": "inside",
+        "clue": "Team that calls the De Beers Diamond Oval their home venue."
+      },
+      {
+        "answer": "NEPAL",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Country where the Tribhuvan University International Cricket Ground is located."
+      },
+      {
+        "answer": "PEACOCK",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "open",
+        "clue": "Theater in Los Angeles that hosted the latest Game Awards."
+      },
+      {
+        "answer": "AWARDS",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "open",
+        "clue": "Event where Grand Theft Auto VI dominated the trophy count."
+      },
+      {
+        "answer": "WEDDING",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "level": "open",
+        "clue": "Title of the production featuring Ashe that charted on December 10."
+      },
+      {
+        "answer": "NUMBER",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "level": "open",
+        "clue": "Part of the title of Cliff Richard's chart-topping album."
+      },
+      {
+        "answer": "ONES",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "level": "open",
+        "clue": "The final word in the title of Cliff Richard's successful covers collection."
+      },
+      {
+        "answer": "WEEKEND",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "level": "open",
+        "clue": "Programming block that airs on ABC stations."
+      },
+      {
+        "answer": "ADVENTURE",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "level": "open",
+        "clue": "Suffix of the ABC programming block featuring the Donkey King."
+      },
+      {
+        "answer": "MURDER",
+        "source_url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+        "level": "open",
+        "clue": "The subject of the true crime series noted on December 10."
+      },
+      {
+        "answer": "SPIKE",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "inside",
+        "clue": "The predecessor video game awards show that Keighley worked on for a decade."
+      },
+      {
+        "answer": "TAPESTRY",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "level": "inside",
+        "clue": "Don McLean's 1970 debut studio album."
+      },
+      {
+        "answer": "VINCENT",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "level": "inside",
+        "clue": "McLean song written as an elegy for a famous Dutch painter."
+      },
+      {
+        "answer": "DREIDEL",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "level": "inside",
+        "clue": "One of Don McLean's songs, alongside 'Castles in the Air'."
+      },
+      {
+        "answer": "ATLANTIC",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "level": "inside",
+        "clue": "Record label that released the Ashe project in August 2026."
+      },
+      {
+        "answer": "WARNER",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "level": "inside",
+        "clue": "Parent company of the labels that released Cliff Richard's covers album."
+      },
+      {
+        "answer": "HEARST",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "level": "inside",
+        "clue": "Media production group responsible for the ABC programming block."
+      },
+      {
+        "answer": "DRAMA",
+        "source_url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+        "level": "inside",
+        "clue": "Genre of the miniseries about the JonBenét Ramsey case."
+      },
+      {
+        "answer": "PUNJAB",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "open",
+        "clue": "Indian state where Laljit Singh Bhullar served as an MLA."
+      },
+      {
+        "answer": "JAGUAR",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "level": "open",
+        "clue": "Big cat protected by a new wildlife reserve in Mato Grosso."
+      },
+      {
+        "answer": "BRAZIL",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "level": "open",
+        "clue": "Country establishing a massive wildlife corridor between itself and Bolivia."
+      },
+      {
+        "answer": "ERITREA",
+        "source_url": "https://en.wikipedia.org/wiki/Eritrea%E2%80%93United_Kingdom_relations",
+        "level": "open",
+        "clue": "Nation whose nationals were banned from entering the UK."
+      },
+      {
+        "answer": "BRITISH",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "level": "open",
+        "clue": "Nationality of Home Secretary Shabana Mahmood."
+      },
+      {
+        "answer": "KNESSET",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "level": "open",
+        "clue": "Legislative body that voted to confirm Gadi Eisenkot as prime minister."
+      },
+      {
+        "answer": "ISRAEL",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "level": "open",
+        "clue": "Country that recently ousted Benjamin Netanyahu in a leadership vote."
+      },
+      {
+        "answer": "CANADA",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "level": "open",
+        "clue": "Nation whose prime minister is launching a foreign intelligence service."
+      },
+      {
+        "answer": "STATES",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "level": "inside",
+        "clue": "Brazil is divided into 26 of these, plus one federal district."
+      },
+      {
+        "answer": "PATTI",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "inside",
+        "clue": "The constituency represented by the late politician Laljit Singh Bhullar."
+      },
+      {
+        "answer": "INDIAN",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "inside",
+        "clue": "Nationality of the politician who served as Cabinet Minister for Transport."
+      },
+      {
+        "answer": "MANN",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "inside",
+        "clue": "Surname of the minister whose cabinet included Laljit Singh Bhullar."
+      },
+      {
+        "answer": "SERVICE",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "level": "open",
+        "clue": "New foreign intelligence entity being established by Mark Carney."
+      },
+      {
+        "answer": "KOREAN",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "open",
+        "clue": "Nationality of the lawmakers who voted to impeach their Chief Justice."
+      },
+      {
+        "answer": "IMPEACH",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "open",
+        "clue": "Action taken by the National Assembly against Cho Hee-dae."
+      },
+      {
+        "answer": "BHULLAR",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "open",
+        "clue": "MLA whose death was noted on December 10."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 6155,
+    "candidatesTokenCount": 3315,
+    "totalTokenCount": 9470,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 6155
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

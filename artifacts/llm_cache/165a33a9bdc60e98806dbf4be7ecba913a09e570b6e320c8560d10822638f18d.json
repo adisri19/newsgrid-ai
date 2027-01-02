@@ -1,0 +1,22 @@
+{
+  "key": "165a33a9bdc60e98806dbf4be7ecba913a09e570b6e320c8560d10822638f18d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "LUCAS",
+    "reason": "The reading material explicitly states that Lucas Pinheiro Braathen won the Alta Badia ski race."
+  },
+  "usage": {
+    "promptTokenCount": 1289,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1339,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1289
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "460ef711c5459ea3457cad41b9bed723d0df5570aea8bd3e0cb6e4591d1a529f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "CRICKET",
+    "reason": "The clue explicitly mentions Nepal secured a dominant nine-wicket victory in a cricket match, and the pattern C.I.... fits CRICKET."
+  },
+  "usage": {
+    "promptTokenCount": 889,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 946,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 889
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

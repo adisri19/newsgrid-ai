@@ -1,0 +1,22 @@
+{
+  "key": "a05cb131bb27e298ec7281f46eb3607b82ef33bde7e7711675bc53ffe46ab3d0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "SENATE",
+    "reason": "The clue refers to the upper house of the Canadian parliament, which is the Senate. The pattern .E.A.. matches SENATE."
+  },
+  "usage": {
+    "promptTokenCount": 3246,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 3303,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3246
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

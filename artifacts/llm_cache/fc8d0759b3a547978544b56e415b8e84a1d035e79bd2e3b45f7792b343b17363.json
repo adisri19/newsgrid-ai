@@ -1,0 +1,22 @@
+{
+  "key": "fc8d0759b3a547978544b56e415b8e84a1d035e79bd2e3b45f7792b343b17363",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "AFP",
+    "reason": "The news outlet AFP is frequently cited in the provided reading material and fits the 3-letter pattern for the report on Iran banning a video game."
+  },
+  "usage": {
+    "promptTokenCount": 1179,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1237,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1179
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

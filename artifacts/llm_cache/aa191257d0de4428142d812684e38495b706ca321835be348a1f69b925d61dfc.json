@@ -1,0 +1,22 @@
+{
+  "key": "aa191257d0de4428142d812684e38495b706ca321835be348a1f69b925d61dfc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "GOGGIA",
+    "reason": "Sofia Goggia is a prominent Italian skier who frequently competes in St. Moritz and fits the pattern .O.... and length 6."
+  },
+  "usage": {
+    "promptTokenCount": 1024,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1082,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1024
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

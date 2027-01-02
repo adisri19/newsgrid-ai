@@ -1,0 +1,22 @@
+{
+  "key": "d8121b3393030421f32a9b2963bbdc27a5a9c94f4709fd844f14331b9ad32890",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "HEARST",
+    "reason": "The reading material explicitly states that 'Weekend Adventure' is produced by Hearst Media Production Group."
+  },
+  "usage": {
+    "promptTokenCount": 4582,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 4630,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4582
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

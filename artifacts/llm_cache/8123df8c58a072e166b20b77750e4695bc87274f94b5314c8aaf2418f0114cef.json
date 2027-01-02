@@ -1,0 +1,22 @@
+{
+  "key": "8123df8c58a072e166b20b77750e4695bc87274f94b5314c8aaf2418f0114cef",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "SENEGAL",
+    "reason": "The reading material explicitly states that Senegal is preparing for the Africa Cup of Nations tournament, which matches the 7-letter length requirement for 5D."
+  },
+  "usage": {
+    "promptTokenCount": 1379,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1440,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1379
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

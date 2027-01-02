@@ -1,0 +1,22 @@
+{
+  "key": "885f21c1a72fd444d15b8e5ea361c4fa753b70db0c90a9942d7bde14f539a643",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "BOX",
+    "reason": "The headline 'North American Box Office Revenue Surpasses Milestone' directly relates to the $10 billion milestone mentioned in the clue."
+  },
+  "usage": {
+    "promptTokenCount": 1195,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1249,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1195
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "2c5fe1a1d840077a5e3307933cb9e7a7bc1f5c202342190e11f78f384ef577cc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "TEST",
+    "reason": "The match played in Dominica is a test match, and the pattern .O.. fits TEST."
+  },
+  "usage": {
+    "promptTokenCount": 811,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 859,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 811
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

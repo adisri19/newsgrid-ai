@@ -1,0 +1,22 @@
+{
+  "key": "c8cdcdb7da5e8912d6ebb8fec6573ba312fff806a3cbe528119e83b14284009b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "POLICE",
+    "reason": "The clue refers to the Tel Aviv unrest where 43 members were injured; the police are the standard target of such protests and the pattern .O.... fits."
+  },
+  "usage": {
+    "promptTokenCount": 775,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 837,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "d7219326f123f5f6c39160260d7daf84e746349fc6d590015ddf3c824c610d19",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "STUD",
+    "reason": "The clue asks for the animation studio responsible for Vertex Force. Based on common knowledge of anime studios and the pattern S..., Studio is the most likely candidate."
+  },
+  "usage": {
+    "promptTokenCount": 1135,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1194,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1135
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "key": "748daabd3380313cbf3f2f855eee81f5dad49957fcfd5037a57d8b7e1b7f3439",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "RAST",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "TRUPPE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "BBL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "NHL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "SIXERS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "STADIUM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "PEACOCK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "CHARGERS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "NANCY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "TEAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": false,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": false,
+        "reason": "Too generic; 'team' could apply to any expansion franchise in any sport."
+      },
+      {
+        "answer": "TEZUKA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "ARVO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "YAMAMOTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "MOLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "CHRISTMAS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      {
+        "answer": "ISLAMIC",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1841,
+    "candidatesTokenCount": 1593,
+    "totalTokenCount": 3434,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1841
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

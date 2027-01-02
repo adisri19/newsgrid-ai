@@ -1,0 +1,303 @@
+{
+  "key": "ec21651863a70de9669a06a90a54a76d41f2a8fc99ac122144f556055a1bb614",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "BRANDON",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Hornets guard facing off against the young phenom Cooper Flagg in a recent NBA showdown."
+      },
+      {
+        "answer": "MILLER",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Charlotte's basketball talent who recently took on Cooper Flagg in a high-profile NBA game."
+      },
+      {
+        "answer": "COOPER",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Young basketball star who recently squared off against Brandon Miller in an NBA matchup."
+      },
+      {
+        "answer": "SENEGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "open",
+        "clue": "West African nation currently gearing up for the upcoming continental football tournament."
+      },
+      {
+        "answer": "ADELAIDE",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "level": "open",
+        "clue": "Australian city that recently hosted a successful cricket test match for the home team."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Nepal city where the national cricket team recently dominated in a massive victory."
+      },
+      {
+        "answer": "MEILLARD",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "level": "open",
+        "clue": "Alpine skier who recently topped the results in a competitive winter sports event."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Cricket venue where Hong Kong secured a commanding win in a recent ODI match."
+      },
+      {
+        "answer": "HORNETS",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "inside",
+        "clue": "The NBA franchise that employs Brandon Miller, who played against Cooper Flagg this December."
+      },
+      {
+        "answer": "DALLAS",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "inside",
+        "clue": "The Mavericks' home city, where Cooper Flagg played during his December matchup against Brandon Miller."
+      },
+      {
+        "answer": "FOOTBALL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "inside",
+        "clue": "The sport in which Senegal is preparing to compete for a continental trophy this season."
+      },
+      {
+        "answer": "WANDERERS",
+        "source_url": "https://en.wikipedia.org/wiki/Johannesburg",
+        "level": "inside",
+        "clue": "The stadium in Johannesburg that hosted South Africa's 218-run cricket test victory."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "level": "inside",
+        "clue": "The specific cricket ground in South Australia where the home team won by 77 runs."
+      },
+      {
+        "answer": "MAUNGANUI",
+        "source_url": "https://en.wikipedia.org/wiki/Duckworth%E2%80%93Lewis%E2%80%93Stern_method",
+        "level": "inside",
+        "clue": "New Zealand coastal town where a women's cricket match was decided by the DLS method."
+      },
+      {
+        "answer": "HALLBERG",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "level": "inside",
+        "clue": "Eduard, who finished behind Loïc Meillard and Clément Noël in the December skiing results."
+      },
+      {
+        "answer": "WITCH",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "open",
+        "clue": "Magical title character of an anime series that just finished its twelve-episode run."
+      },
+      {
+        "answer": "HELLO",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "open",
+        "clue": "Opening word of an anime title about a spellcaster and her requested love concoction."
+      },
+      {
+        "answer": "GOBLIN",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "open",
+        "clue": "Creature form of the protagonist in a recently concluded anime series."
+      },
+      {
+        "answer": "REBORN",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "open",
+        "clue": "State of the main character in the series about a creature asking, \"So what's wrong?\""
+      },
+      {
+        "answer": "MIKE",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "level": "open",
+        "clue": "Artist whose eponymous series concluded with a final episode this December."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Genre descriptor for the \"Raising Project\" anime series that just ended its restart."
+      },
+      {
+        "answer": "PROJECT",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "The latter half of the title for a girl-raising anime series that recently wrapped."
+      },
+      {
+        "answer": "RESTART",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Subtitle of the girl-raising anime series that completed its run this December."
+      },
+      {
+        "answer": "POTION",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "The love-inducing liquid that the witch was asked to brew in the recently finished series."
+      },
+      {
+        "answer": "LOVE",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "The type of potion requested by the witch's crush in the anime that ended this December."
+      },
+      {
+        "answer": "CRUSH",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "The person who asked the witch for a favor in the anime series that just concluded."
+      },
+      {
+        "answer": "FRIEND",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "The title character of the anime series produced by Quad that just finished airing."
+      },
+      {
+        "answer": "QUAD",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "The animation studio responsible for the series \"My Girlfriend's Friend\" which ended this December."
+      },
+      {
+        "answer": "TAKASHI",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "Andō, the director of the recently completed anime series \"My Girlfriend's Friend.\""
+      },
+      {
+        "answer": "BAKKKA",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "inside",
+        "clue": "The animation studio behind the \"Reborn as a Goblin\" series that concluded this December."
+      },
+      {
+        "answer": "WORSE",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "level": "inside",
+        "clue": "The second half of the phrase \"Hang in There, It Gets...\" from the Mike series."
+      },
+      {
+        "answer": "MARCOS",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Philippine president who recently nominated a new vice president to replace the convicted Sara Duterte."
+      },
+      {
+        "answer": "SOTTO",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Tito, the Senate president pro tempore nominated by the Philippine president for vice president."
+      },
+      {
+        "answer": "ANWAR",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "open",
+        "clue": "Malaysian leader whose unity government lost the support of the Barisan Nasional coalition."
+      },
+      {
+        "answer": "IBRAHIM",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "open",
+        "clue": "Surname of the Malaysian Prime Minister currently facing a political crisis after coalition withdrawals."
+      },
+      {
+        "answer": "ICELAND",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "open",
+        "clue": "North Atlantic island nation where police were forced to shoot two polar bears."
+      },
+      {
+        "answer": "STARSHIP",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "level": "open",
+        "clue": "SpaceX vehicle that successfully completed a flight and booster recovery mission."
+      },
+      {
+        "answer": "GENDRON",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "level": "open",
+        "clue": "Payton, the white supremacist recently convicted of federal hate crimes."
+      },
+      {
+        "answer": "HAFTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "open",
+        "clue": "Libyan commander who recently transferred his leadership powers to his son."
+      },
+      {
+        "answer": "SARA",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "inside",
+        "clue": "Duterte, the former Philippine official removed from office following an impeachment conviction."
+      },
+      {
+        "answer": "ZAHID",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "inside",
+        "clue": "Ahmad Hamidi, the BN leader whose potential removal sparked the Malaysian government's support withdrawal."
+      },
+      {
+        "answer": "BEARS",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "inside",
+        "clue": "Arctic animals that were shot by authorities after an hours-long search in Iceland."
+      },
+      {
+        "answer": "SKAGI",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "inside",
+        "clue": "Peninsula where the non-native animals were first spotted before being shot in Iceland."
+      },
+      {
+        "answer": "TEXAS",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "level": "inside",
+        "clue": "State where the Boca Chica spaceport is located, site of the recent SpaceX launch."
+      },
+      {
+        "answer": "BUFFALO",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "level": "inside",
+        "clue": "New York city where the 2022 shooting occurred, leading to the perpetrator's recent conviction."
+      },
+      {
+        "answer": "LIBYAN",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "inside",
+        "clue": "Nationality of the National Army commander who handed power to his son, Saddam."
+      },
+      {
+        "answer": "SADDAM",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "inside",
+        "clue": "The son of Khalifa who recently received leadership powers within the Libyan National Army."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4096,
+    "candidatesTokenCount": 3562,
+    "totalTokenCount": 7658,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4096
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

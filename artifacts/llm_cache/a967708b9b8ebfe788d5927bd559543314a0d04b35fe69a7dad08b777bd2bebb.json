@@ -1,0 +1,63 @@
+{
+  "key": "a967708b9b8ebfe788d5927bd559543314a0d04b35fe69a7dad08b777bd2bebb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "GIRL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Magical protagonist whose anime series just wrapped up its Restart season."
+      },
+      {
+        "answer": "HIROYUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "inside",
+        "clue": "First name of the director who helmed the latest Restart project."
+      },
+      {
+        "answer": "HASHIMOTO",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "inside",
+        "clue": "Director of the Restart series that finished its twelve-episode run."
+      },
+      {
+        "answer": "YOUNG",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "open",
+        "clue": "Former councillor sentenced to life this December for horrific sexual crimes."
+      },
+      {
+        "answer": "SAINI",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "inside",
+        "clue": "Judge who condemned the councillor for plumbing the depths of online depravity."
+      },
+      {
+        "answer": "JOANNE",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "inside",
+        "clue": "Wife of the convicted councillor who was drugged and exploited by her husband."
+      },
+      {
+        "answer": "TREATY",
+        "source_url": "https://en.wikipedia.org/wiki/Statewide_Treaty_Act_2025",
+        "level": "inside",
+        "clue": "Legislation from 2025 that thousands gathered to defend outside the Victorian Parliament."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 816,
+    "candidatesTokenCount": 508,
+    "totalTokenCount": 1324,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 816
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

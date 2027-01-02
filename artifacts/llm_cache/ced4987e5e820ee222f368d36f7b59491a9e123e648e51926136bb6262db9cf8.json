@@ -1,0 +1,22 @@
+{
+  "key": "ced4987e5e820ee222f368d36f7b59491a9e123e648e51926136bb6262db9cf8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "SAYO",
+    "reason": "The surname Fukase is associated with the character Sayo in the Broken Saintess series."
+  },
+  "usage": {
+    "promptTokenCount": 654,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 702,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 654
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

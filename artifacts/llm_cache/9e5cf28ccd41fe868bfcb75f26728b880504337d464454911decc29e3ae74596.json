@@ -1,0 +1,168 @@
+{
+  "key": "9e5cf28ccd41fe868bfcb75f26728b880504337d464454911decc29e3ae74596",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "ARA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+        "level": "open"
+      },
+      {
+        "answer": "HIRO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+        "level": "open"
+      },
+      {
+        "answer": "JTO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+        "level": "open"
+      },
+      {
+        "answer": "PACO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "supporting_sentence": "2013 — 13 — 23 December 2026 — Madonna di Campiglio (Canalone Miramonti 60%) — 566 — Paco Rassat — Lucas Pinheiro Braathen — Tanguy Nef",
+        "level": "open"
+      },
+      {
+        "answer": "RASSAT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "supporting_sentence": "2013 — 13 — 23 December 2026 — Madonna di Campiglio (Canalone Miramonti 60%) — 566 — Paco Rassat — Lucas Pinheiro Braathen — Tanguy Nef",
+        "level": "open"
+      },
+      {
+        "answer": "RUSSELL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "supporting_sentence": "23 December – Russell Hoult, English footballer",
+        "level": "open"
+      },
+      {
+        "answer": "HOULT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "supporting_sentence": "23 December – Russell Hoult, English footballer",
+        "level": "open"
+      },
+      {
+        "answer": "RYUYA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "supporting_sentence": "December 23 — Ryuya Takekura — JTO Final Show of the Year",
+        "level": "open"
+      },
+      {
+        "answer": "TAKEKURA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "supporting_sentence": "December 23 — Ryuya Takekura — JTO Final Show of the Year",
+        "level": "open"
+      },
+      {
+        "answer": "BOMBER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+        "level": "inside"
+      },
+      {
+        "answer": "TATSUYA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+        "level": "inside"
+      },
+      {
+        "answer": "JEWEL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+        "level": "inside"
+      },
+      {
+        "answer": "THUNDER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
+        "level": "inside"
+      },
+      {
+        "answer": "STRIKERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
+        "level": "inside"
+      },
+      {
+        "answer": "OVAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "supporting_sentence": "9/133 (20.0) — Sydney Thunder — Adelaide Strikers — Adelaide Oval — 23 December 2025",
+        "level": "inside"
+      },
+      {
+        "answer": "WICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "supporting_sentence": "WODI 1585 — 23 December — Bay Oval, Mount Maunganui — by 5 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "BAY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "supporting_sentence": "WODI 1585 — 23 December — Bay Oval, Mount Maunganui — by 5 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "LUCAS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "supporting_sentence": "2013 — 13 — 23 December 2026 — Madonna di Campiglio (Canalone Miramonti 60%) — 566 — Paco Rassat — Lucas Pinheiro Braathen — Tanguy Nef",
+        "level": "inside"
+      },
+      {
+        "answer": "BRAATHEN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "supporting_sentence": "2013 — 13 — 23 December 2026 — Madonna di Campiglio (Canalone Miramonti 60%) — 566 — Paco Rassat — Lucas Pinheiro Braathen — Tanguy Nef",
+        "level": "inside"
+      },
+      {
+        "answer": "TANGUY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "supporting_sentence": "2013 — 13 — 23 December 2026 — Madonna di Campiglio (Canalone Miramonti 60%) — 566 — Paco Rassat — Lucas Pinheiro Braathen — Tanguy Nef",
+        "level": "inside"
+      },
+      {
+        "answer": "ENGLISH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "supporting_sentence": "23 December – Russell Hoult, English footballer",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 770,
+    "candidatesTokenCount": 2077,
+    "totalTokenCount": 2847,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 770
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

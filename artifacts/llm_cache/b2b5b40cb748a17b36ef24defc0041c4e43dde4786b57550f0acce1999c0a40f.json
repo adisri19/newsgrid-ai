@@ -1,0 +1,105 @@
+{
+  "key": "b2b5b40cb748a17b36ef24defc0041c4e43dde4786b57550f0acce1999c0a40f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "JAGUAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "supporting_sentence": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+        "level": "open"
+      },
+      {
+        "answer": "BRAZIL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "supporting_sentence": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+        "level": "open"
+      },
+      {
+        "answer": "ERITREA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Eritrea%E2%80%93United_Kingdom_relations",
+        "supporting_sentence": "Eritrea–United Kingdom relations are bilateral relations between Eritrea and the United Kingdom.",
+        "level": "open"
+      },
+      {
+        "answer": "BRITISH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "supporting_sentence": "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
+        "level": "open"
+      },
+      {
+        "answer": "KNESSET",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "supporting_sentence": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "supporting_sentence": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+        "level": "open"
+      },
+      {
+        "answer": "CANADA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "supporting_sentence": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+        "level": "open"
+      },
+      {
+        "answer": "SERVICE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "supporting_sentence": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+        "level": "open"
+      },
+      {
+        "answer": "KOREAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
+        "level": "open"
+      },
+      {
+        "answer": "IMPEACH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
+        "level": "open"
+      },
+      {
+        "answer": "PUNJAB",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "10 December – Laljit Singh Bhullar, Punjab MLA (since 2022).",
+        "level": "open"
+      },
+      {
+        "answer": "DECEMBER",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "10 December – Laljit Singh Bhullar, Punjab MLA (since 2022).",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2743,
+    "candidatesTokenCount": 1304,
+    "totalTokenCount": 4047,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2743
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

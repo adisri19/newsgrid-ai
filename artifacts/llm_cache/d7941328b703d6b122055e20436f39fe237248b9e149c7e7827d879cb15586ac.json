@@ -1,0 +1,22 @@
+{
+  "key": "d7941328b703d6b122055e20436f39fe237248b9e149c7e7827d879cb15586ac",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "ROVIO",
+    "reason": "Rovio Entertainment is the company that created the Angry Birds franchise and is involved in the production of the films."
+  },
+  "usage": {
+    "promptTokenCount": 656,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 709,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 656
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

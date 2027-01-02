@@ -1,0 +1,22 @@
+{
+  "key": "d033bb5683e6819c63a40cf98bdcfa5fa50de8074711b112d1398139ca1dfa0e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "SARA",
+    "reason": "The reading material explicitly states that Sara Duterte was removed from office after being convicted by impeachment."
+  },
+  "usage": {
+    "promptTokenCount": 1416,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1464,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1416
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "########K",
+    "######R#I",
+    "#####SEEM",
+    "###G##V#M",
+    "##DARTS#I",
+    "#D#B####C",
+    "#S#L#RICH",
+    "WATER####",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "KIMMICH",
+      "clue": "\u2026 wanted to speak to Joshua ___\u201d, and that the midfielder and \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Police called after masked man invades Bayern Munich\u2019s training ground",
+        "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+        "published_date": "2026-12-17"
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "REVS",
+      "clue": "\u2026 events \u2013 Turner and his ___ will seek their first MLS \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Decisions were made\u2019: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+        "published_date": "2026-12-17"
+      },
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "SEEM",
+      "clue": "\u2026 2 \u2013 Olivia Rodrigo: You ___ Pretty Sad for a Girl \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 2 \u2013 Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
+        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
+        "published_date": "2026-12-17"
+      },
+      "row": 3,
+      "col": 6,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "GABLE",
+      "clue": "\u2026 dad would be honoured\u2019: Clark ___\u2019s son defends licensing his father\u2019s \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I think my dad would be honoured\u2019: Clark Gable\u2019s son defends licensing his father\u2019s likeness for an AI-generated \u2018microdrama\u2019",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "published_date": "2026-12-17"
+      },
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "DARTS",
+      "clue": "\u2026 Price crashes out of World ___ in shock defeat to Raymond \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+        "published_date": "2026-12-17"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "DSA",
+      "clue": "\u2026 the EU\u2019s Digital Services Act (___), nearly four times higher than \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app",
+        "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+        "published_date": "2026-12-17"
+      },
+      "row": 6,
+      "col": 2,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "RICH",
+      "clue": "\u2026 Hunt. In the humorist Simon ___, he has found a screenwriter \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 2 \u2013 Artificial",
+        "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
+        "published_date": "2026-12-17"
+      },
+      "row": 7,
+      "col": 6,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "WATER",
+      "clue": "Thames ___ deliberately underinvested for years causing \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
+        "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat",
+        "published_date": "2026-12-17"
+      },
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "1D",
+          "guess": "KIMMICH"
+        },
+        {
+          "word": "5A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "REVS"
+        },
+        {
+          "word": "3A",
+          "guess": "SEEM"
+        },
+        {
+          "word": "8A",
+          "guess": "WATER"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "5A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "7A",
+          "guess": "RICH"
+        },
+        {
+          "word": "3A",
+          "guess": "SEEM"
+        },
+        {
+          "word": "8A",
+          "guess": "WATER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "6D",
+          "guess": "DSA"
+        },
+        {
+          "word": "5A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "3A",
+          "guess": "SEEM"
+        },
+        {
+          "word": "8A",
+          "guess": "WATER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

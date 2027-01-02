@@ -1,0 +1,279 @@
+{
+  "key": "86f37711adff75fa6489ba4a243dde2e37ee1268b65195daa9d37ad231041ae2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "ARA",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "open",
+        "clue": "Wrestler sharing a tag team ring with Hiro Iijima in the year-end JTO event."
+      },
+      {
+        "answer": "HIRO",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "open",
+        "clue": "Iijima who wrestled alongside Ara in the JTO final show of the year."
+      },
+      {
+        "answer": "JTO",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "open",
+        "clue": "Wrestling promotion that hosted a three-way tag match for its final show."
+      },
+      {
+        "answer": "PACO",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "open",
+        "clue": "Rassat who conquered the slalom course at Madonna di Campiglio."
+      },
+      {
+        "answer": "RASSAT",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "open",
+        "clue": "Slalom victor at the Canalone Miramonti slope."
+      },
+      {
+        "answer": "RUSSELL",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "level": "open",
+        "clue": "English footballer who sadly passed away on December 23."
+      },
+      {
+        "answer": "HOULT",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "level": "open",
+        "clue": "Surname of the English footballer whose death was noted this December."
+      },
+      {
+        "answer": "RYUYA",
+        "source_url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "level": "open",
+        "clue": "Takekura who made an appearance at the JTO final show."
+      },
+      {
+        "answer": "BOMBER",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "inside",
+        "clue": "Tatsuya who competed against Ara and Hiro in a three-way tag team match."
+      },
+      {
+        "answer": "TATSUYA",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "inside",
+        "clue": "Wrestler paired with Bomber in the JTO year-end three-way tag match."
+      },
+      {
+        "answer": "JEWEL",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "inside",
+        "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown."
+      },
+      {
+        "answer": "THUNDER",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "inside",
+        "clue": "Cricket side that finished at 9/133 against the Strikers."
+      },
+      {
+        "answer": "STRIKERS",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "inside",
+        "clue": "Adelaide-based team that faced Sydney's cricket squad."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "inside",
+        "clue": "Venue where Sydney and Adelaide played their December 23 cricket match."
+      },
+      {
+        "answer": "BAY",
+        "source_url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "level": "inside",
+        "clue": "Location in Mount Maunganui where a WODI match ended with a five-wicket result."
+      },
+      {
+        "answer": "LUCAS",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "inside",
+        "clue": "Pinheiro Braathen, who competed in the Madonna di Campiglio slalom event."
+      },
+      {
+        "answer": "ROVIO",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "level": "inside",
+        "clue": "Entertainment company behind the third Angry Birds film released by Paramount."
+      },
+      {
+        "answer": "TOKYO",
+        "source_url": "https://en.wikipedia.org/wiki/The_World%27s_Strongest_Witch",
+        "level": "inside",
+        "clue": "MX network that aired the final episode of The World's Strongest Witch."
+      },
+      {
+        "answer": "SONY",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Music label that released Man with a Mission's latest work."
+      },
+      {
+        "answer": "ARVO",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "level": "inside",
+        "clue": "Animation studio behind the second season of a special returner's magic show."
+      },
+      {
+        "answer": "HULU",
+        "source_url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "level": "inside",
+        "clue": "Streaming platform that aired the second season of Twisted-Wonderland."
+      },
+      {
+        "answer": "SILVER",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "level": "inside",
+        "clue": "Link studio that produced the second season of Sasaki and Peeps."
+      },
+      {
+        "answer": "LINK",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "level": "inside",
+        "clue": "Silver studio that animated the conclusion of Sasaki and Peeps' second season."
+      },
+      {
+        "answer": "CENTURY",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Media label co-releasing The Circus with Sony."
+      },
+      {
+        "answer": "MEDIA",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Century partner in the distribution of The Circus."
+      },
+      {
+        "answer": "MISSION",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Band that released The Circus in late December."
+      },
+      {
+        "answer": "ANIMATION",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "level": "inside",
+        "clue": "Arvo studio type that wrapped up a fantasy series season."
+      },
+      {
+        "answer": "TRUMP",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "US President who announced a trade truce extension with China."
+      },
+      {
+        "answer": "CHINA",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Nation agreeing to a six-month trade truce with the United States."
+      },
+      {
+        "answer": "SOTTO",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Senator confirmed as the new Vice President of the Philippines."
+      },
+      {
+        "answer": "SAUDI",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "open",
+        "clue": "Arabia that provided millions in funding to the Yemeni government."
+      },
+      {
+        "answer": "ARABIA",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "open",
+        "clue": "Saudi kingdom providing economic aid to Yemen."
+      },
+      {
+        "answer": "ATIKU",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "open",
+        "clue": "Abubakar whose presidential nomination was invalidated by a court."
+      },
+      {
+        "answer": "CHILE",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "open",
+        "clue": "Country ordering the Los Bronces mine to remain closed."
+      },
+      {
+        "answer": "KENYA",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "open",
+        "clue": "Nation declared free of Ebola after 42 days."
+      },
+      {
+        "answer": "GUYANA",
+        "source_url": "https://en.wikipedia.org/wiki/Guyana",
+        "level": "inside",
+        "clue": "Home country of the UN's new two-month caretaker Secretary-General."
+      },
+      {
+        "answer": "BUSAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Agreement under which the US and China extended their trade truce."
+      },
+      {
+        "answer": "SARA",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "inside",
+        "clue": "Duterte, the impeached official replaced by Tito Sotto."
+      },
+      {
+        "answer": "POLLARD",
+        "source_url": "https://en.wikipedia.org/wiki/Guyana",
+        "level": "inside",
+        "clue": "Catherine who began a short-term role as UN Secretary-General."
+      },
+      {
+        "answer": "YEMEN",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "inside",
+        "clue": "Nation receiving millions in aid from Saudi Arabia for economic stability."
+      },
+      {
+        "answer": "ALIMI",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "inside",
+        "clue": "Rashad, the president who confirmed the Saudi funding."
+      },
+      {
+        "answer": "ABUBAKAR",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "inside",
+        "clue": "Atiku, the former VP whose 2027 nomination faced a legal setback."
+      },
+      {
+        "answer": "MAPOCHO",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "inside",
+        "clue": "River tributary contaminated by acidic solution from the Los Bronces mine."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3708,
+    "candidatesTokenCount": 2939,
+    "totalTokenCount": 6647,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3708
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

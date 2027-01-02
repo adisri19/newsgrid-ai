@@ -1,0 +1,309 @@
+{
+  "key": "331d2b07db6915e0f078d8109ae2fe4d9c3cdcb25ceff57502e4bde7e58becf0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "VANCOUVER",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "open",
+        "clue": "City where the Whitecaps finally claimed their first major league title."
+      },
+      {
+        "answer": "SOCCER",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "open",
+        "clue": "The sport in which the Whitecaps just secured a historic championship win."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Nepal celebrated a nine-wicket victory at this international ground."
+      },
+      {
+        "answer": "MACUGA",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "level": "open",
+        "clue": "Alpine skier who conquered the slopes in St. Moritz."
+      },
+      {
+        "answer": "MORITZ",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "level": "open",
+        "clue": "Swiss resort town where a new alpine skiing champion was crowned."
+      },
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Sport in which Nepal secured a win at the university grounds."
+      },
+      {
+        "answer": "LAUREN",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "level": "open",
+        "clue": "First name of the skier who took the top spot in St. Moritz."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Town hosting the university ground where Nepal won by eight runs."
+      },
+      {
+        "answer": "DAMBULLA",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "inside",
+        "clue": "Sri Lankan city where the women's match sadly ended with no result."
+      },
+      {
+        "answer": "GOGGIA",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "level": "inside",
+        "clue": "Italian skier who finished behind the winner in the St. Moritz event."
+      },
+      {
+        "answer": "FOOTBALL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "inside",
+        "clue": "The discipline in which the Whitecaps defeated the Revolution one to nil."
+      },
+      {
+        "answer": "CANADA",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "inside",
+        "clue": "Country where the Whitecaps hoisted their first major trophy at BC Place."
+      },
+      {
+        "answer": "BASIN",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "level": "inside",
+        "clue": "Wellington reserve where New Zealand women secured an eight-wicket victory."
+      },
+      {
+        "answer": "RESERVE",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "level": "inside",
+        "clue": "Wellington location where New Zealand women won their cricket match."
+      },
+      {
+        "answer": "RANGIRI",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "inside",
+        "clue": "First half of the Dambulla stadium name where the match was abandoned."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "inside",
+        "clue": "Dambulla facility where the women's match saw no result."
+      },
+      {
+        "answer": "FRISCO",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "level": "open",
+        "clue": "First name of the titular character in the new Paramount Plus series."
+      },
+      {
+        "answer": "KING",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "level": "open",
+        "clue": "Last name of the character debuting today on streaming."
+      },
+      {
+        "answer": "SOUTH",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "level": "open",
+        "clue": "First word of the band that released their new album today."
+      },
+      {
+        "answer": "ARCADE",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "level": "open",
+        "clue": "Second word of the group behind the release of Welcome 2 the Real World."
+      },
+      {
+        "answer": "TOUGEN",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "level": "open",
+        "clue": "First word of the anime title featuring the Nikko Kegon Falls arc."
+      },
+      {
+        "answer": "ANKI",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "level": "open",
+        "clue": "Second word of the anime title that premiered its new arc today."
+      },
+      {
+        "answer": "GARY",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "level": "open",
+        "clue": "Comedian whose Grandiloquent special just arrived on HBO."
+      },
+      {
+        "answer": "GULMAN",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "level": "open",
+        "clue": "Surname of the comic who released his latest special today."
+      },
+      {
+        "answer": "PARAMOUNT",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "level": "inside",
+        "clue": "Streaming platform that exclusively hosts the new series starting today."
+      },
+      {
+        "answer": "ANIME",
+        "source_url": "https://en.wikipedia.org/wiki/The_Apothecary_Diaries_(TV_series)",
+        "level": "inside",
+        "clue": "Genre of the show that concluded its third season run today."
+      },
+      {
+        "answer": "ATLANTIC",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "level": "inside",
+        "clue": "Record label associated with the new South Arcade release."
+      },
+      {
+        "answer": "HIBARI",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "level": "inside",
+        "clue": "Studio responsible for the production of the new Tougen Anki arc."
+      },
+      {
+        "answer": "HBO",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "level": "inside",
+        "clue": "Network airing the new Grandiloquent comedy special."
+      },
+      {
+        "answer": "MUSIC",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "level": "inside",
+        "clue": "Industry sector of the company releasing the Werwulf soundtrack today."
+      },
+      {
+        "answer": "WELSH",
+        "source_url": "https://en.wikipedia.org/wiki/Welsh_%26_Shedar",
+        "level": "inside",
+        "clue": "First half of the duo starring in the new anime series."
+      },
+      {
+        "answer": "SHEDAR",
+        "source_url": "https://en.wikipedia.org/wiki/Welsh_%26_Shedar",
+        "level": "inside",
+        "clue": "Second half of the duo in the new Aoki Densho series."
+      },
+      {
+        "answer": "LUIGI",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "First name of the man sentenced for the UnitedHealthcare CEO killing."
+      },
+      {
+        "answer": "MURDER",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Crime for which the UnitedHealthcare executive's killer was just sentenced."
+      },
+      {
+        "answer": "CHINA",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "level": "open",
+        "clue": "Nation reporting its first MERS cases in over a decade."
+      },
+      {
+        "answer": "MERS",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "level": "open",
+        "clue": "Respiratory virus that has reappeared in a major Asian country."
+      },
+      {
+        "answer": "CHILEAN",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "open",
+        "clue": "Nationality of the court that sentenced firefighters for arson."
+      },
+      {
+        "answer": "ARSON",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "open",
+        "clue": "Deadly crime committed by firefighters near Vina del Mar."
+      },
+      {
+        "answer": "SOLDIER",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "level": "open",
+        "clue": "Military rank of the man convicted for Polymarket betting fraud."
+      },
+      {
+        "answer": "MANIAC",
+        "source_url": "https://en.wikipedia.org/wiki/Neo-Nazism",
+        "level": "open",
+        "clue": "First word of the neo-Nazi murder cult now labeled a terrorist group."
+      },
+      {
+        "answer": "PRISON",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Where the convicted killer will spend the next thirty-five-plus years."
+      },
+      {
+        "answer": "DEATH",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "level": "inside",
+        "clue": "Tragic outcome of one of the newly reported MERS cases."
+      },
+      {
+        "answer": "COUNCIL",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations",
+        "level": "inside",
+        "clue": "UN body currently deadlocked over selecting a caretaker secretary general."
+      },
+      {
+        "answer": "DEADLOCK",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations",
+        "level": "inside",
+        "clue": "Reason the UN is searching for a caretaker leader."
+      },
+      {
+        "answer": "COURT",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "inside",
+        "clue": "Judicial body that handed out lengthy sentences to the arsonist firefighters."
+      },
+      {
+        "answer": "JURY",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "level": "inside",
+        "clue": "Group in Manhattan that convicted the soldier of wire fraud."
+      },
+      {
+        "answer": "FRAUD",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "level": "inside",
+        "clue": "Crime involving Polymarket bets that landed a soldier in trouble."
+      },
+      {
+        "answer": "MADURO",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "level": "inside",
+        "clue": "Venezuelan leader whose ousting was the subject of illegal bets."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3883,
+    "candidatesTokenCount": 3202,
+    "totalTokenCount": 7085,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3883
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "767b54bfaa831e721cbc3fe55af093e9e983e6942195e2e092b975eacc4e97e3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "8A",
+    "guess": "SARA",
+    "reason": "The clue mentions the season finale of the broken protagonist, and the reading material mentions Philippine Senate removing Sara Duterte from office, which fits the pattern .A.. and the context of a political figure often appearing in crosswords."
+  },
+  "usage": {
+    "promptTokenCount": 693,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 766,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 693
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

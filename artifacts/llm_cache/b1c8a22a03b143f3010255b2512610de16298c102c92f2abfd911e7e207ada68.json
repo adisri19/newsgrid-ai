@@ -1,0 +1,309 @@
+{
+  "key": "b1c8a22a03b143f3010255b2512610de16298c102c92f2abfd911e7e207ada68",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "ODISHA",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "level": "open",
+        "clue": "Indian football club that just parted ways with their head coach."
+      },
+      {
+        "answer": "DOMINIK",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "open",
+        "clue": "Italian skier who claimed victory at the Val Gardena race."
+      },
+      {
+        "answer": "PARIS",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "open",
+        "clue": "Winner of the Val Gardena ski event held this December."
+      },
+      {
+        "answer": "RUNS",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "open",
+        "clue": "Margin of victory for the team playing in Dominica."
+      },
+      {
+        "answer": "MOHUN",
+        "source_url": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant",
+        "level": "open",
+        "clue": "First part of the club name that just hired a new manager."
+      },
+      {
+        "answer": "BAGAN",
+        "source_url": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant",
+        "level": "open",
+        "clue": "Second part of the football team that recently appointed a new coach."
+      },
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Sport in which Nepal secured a fifty-two point margin win."
+      },
+      {
+        "answer": "WINDSOR",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "inside",
+        "clue": "Name of the park where the WODI match took place."
+      },
+      {
+        "answer": "PARK",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "inside",
+        "clue": "Venue in Dominica where the recent WODI match was held."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Location of the Tribhuvan University International Ground."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Site of the ODI match where Nepal won by forty-seven."
+      },
+      {
+        "answer": "WODI",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "inside",
+        "clue": "Format of the match played in Dominica numbered 1577."
+      },
+      {
+        "answer": "DOMINICA",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "inside",
+        "clue": "Island nation that hosted WODI 1577."
+      },
+      {
+        "answer": "SACKED",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "level": "inside",
+        "clue": "Fate of T. G. Purushothaman on December 17."
+      },
+      {
+        "answer": "BIBIANO",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "level": "inside",
+        "clue": "First name of the man replacing the Odisha coach."
+      },
+      {
+        "answer": "FERNANDES",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "level": "inside",
+        "clue": "Last name of the new Odisha coach."
+      },
+      {
+        "answer": "STRAY",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "level": "open",
+        "clue": "Group that just released the second part of their music project."
+      },
+      {
+        "answer": "KIDS",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "level": "open",
+        "clue": "Second word of the band that dropped new music this December."
+      },
+      {
+        "answer": "LANCE",
+        "source_url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+        "level": "open",
+        "clue": "Actor who passed away at eighty-six."
+      },
+      {
+        "answer": "LUCY",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+        "level": "open",
+        "clue": "Classic sitcom featured in a 75th-anniversary special."
+      },
+      {
+        "answer": "TED",
+        "source_url": "https://en.wikipedia.org/wiki/Ted:_The_Animated_Series",
+        "level": "open",
+        "clue": "Talking bear whose animated series just hit Peacock."
+      },
+      {
+        "answer": "KURUMI",
+        "source_url": "https://en.wikipedia.org/wiki/FX_Fighter_Kurumi-chan",
+        "level": "open",
+        "clue": "Anime fighter whose series concluded this December."
+      },
+      {
+        "answer": "SWORD",
+        "source_url": "https://en.wikipedia.org/wiki/Reincarnated_as_a_Sword",
+        "level": "open",
+        "clue": "Object that a protagonist was reincarnated as in the show ending this month."
+      },
+      {
+        "answer": "EARTH",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "open",
+        "clue": "Jhumpa Lahiri collection adapted for Netflix this December."
+      },
+      {
+        "answer": "REPLAY",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "level": "inside",
+        "clue": "Title of the project part released by Stray Kids."
+      },
+      {
+        "answer": "JYP",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "level": "inside",
+        "clue": "Entertainment label behind the new Stray Kids release."
+      },
+      {
+        "answer": "ACTOR",
+        "source_url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+        "level": "inside",
+        "clue": "Profession of the man who voiced Andrei Rublev in IGPX."
+      },
+      {
+        "answer": "IGPX",
+        "source_url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+        "level": "inside",
+        "clue": "Show where Henriksen provided the English dub voice for Andrei Rublev."
+      },
+      {
+        "answer": "CBS",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+        "level": "inside",
+        "clue": "Network that aired the 75th-anniversary special."
+      },
+      {
+        "answer": "PEACOCK",
+        "source_url": "https://en.wikipedia.org/wiki/Ted:_The_Animated_Series",
+        "level": "inside",
+        "clue": "Streaming service hosting the new animated series."
+      },
+      {
+        "answer": "YUKI",
+        "source_url": "https://en.wikipedia.org/wiki/FX_Fighter_Kurumi-chan",
+        "level": "inside",
+        "clue": "First name of the director of the Kurumi-chan anime."
+      },
+      {
+        "answer": "SHINJI",
+        "source_url": "https://en.wikipedia.org/wiki/Reincarnated_as_a_Sword",
+        "level": "inside",
+        "clue": "First name of the director of the sword reincarnation anime."
+      },
+      {
+        "answer": "CUBAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Nationality of leaders seeking help to exit their nation."
+      },
+      {
+        "answer": "POUNDLAND",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "level": "open",
+        "clue": "British retail chain saved from closure by a new owner."
+      },
+      {
+        "answer": "BURNHAM",
+        "source_url": "https://en.wikipedia.org/wiki/Andy_Burnham",
+        "level": "open",
+        "clue": "Prime Minister who wants to elect the House of Lords."
+      },
+      {
+        "answer": "CONGRESS",
+        "source_url": "https://en.wikipedia.org/wiki/President_of_the_United_States",
+        "level": "open",
+        "clue": "Legislative body that overrode a presidential veto."
+      },
+      {
+        "answer": "IRANIAN",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "open",
+        "clue": "Nationality of the two men jailed for spying in London."
+      },
+      {
+        "answer": "ASIANA",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "open",
+        "clue": "Airline that merged with Korean Air."
+      },
+      {
+        "answer": "NIGERIA",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "open",
+        "clue": "Country currently dealing with a national power grid collapse."
+      },
+      {
+        "answer": "BAGHDAD",
+        "source_url": "https://en.wikipedia.org/wiki/Iraq",
+        "level": "open",
+        "clue": "City where Iraqi forces seized a warehouse full of drones."
+      },
+      {
+        "answer": "BLOCKADE",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Economic pressure cited by Cuban leaders as a reason to leave."
+      },
+      {
+        "answer": "IRELAND",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "level": "inside",
+        "clue": "Neighboring country where Poundland stores were also saved."
+      },
+      {
+        "answer": "SENATE",
+        "source_url": "https://en.wikipedia.org/wiki/Andy_Burnham",
+        "level": "inside",
+        "clue": "Elected body proposed to replace the House of Lords."
+      },
+      {
+        "answer": "TRUMP",
+        "source_url": "https://en.wikipedia.org/wiki/President_of_the_United_States",
+        "level": "inside",
+        "clue": "President whose veto of the Epstein Files Act was overturned."
+      },
+      {
+        "answer": "LONDON",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "inside",
+        "clue": "City where the Iranian spies targeted journalists."
+      },
+      {
+        "answer": "KOREAN",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "inside",
+        "clue": "Airline that absorbed Asiana after its final flight."
+      },
+      {
+        "answer": "CHOLERA",
+        "source_url": "https://en.wikipedia.org/wiki/Mozambique",
+        "level": "inside",
+        "clue": "Health crisis causing hospitalizations in Mozambique."
+      },
+      {
+        "answer": "DUTERTE",
+        "source_url": "https://en.wikipedia.org/wiki/Sara_Duterte",
+        "level": "inside",
+        "clue": "Vice president removed from office by the Philippine Senate."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3963,
+    "candidatesTokenCount": 3165,
+    "totalTokenCount": 7128,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3963
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

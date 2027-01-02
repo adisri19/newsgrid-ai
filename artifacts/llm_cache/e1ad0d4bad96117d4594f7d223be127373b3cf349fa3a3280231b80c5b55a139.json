@@ -1,0 +1,22 @@
+{
+  "key": "e1ad0d4bad96117d4594f7d223be127373b3cf349fa3a3280231b80c5b55a139",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "IRAN",
+    "reason": "The reading material mentions a mass shooting in Zirkuh County, which is located in Iran, and the pattern .R.N fits IRAN."
+  },
+  "usage": {
+    "promptTokenCount": 825,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 884,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 825
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

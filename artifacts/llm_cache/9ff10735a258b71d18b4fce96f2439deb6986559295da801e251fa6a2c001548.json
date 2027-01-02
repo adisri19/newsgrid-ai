@@ -1,0 +1,22 @@
+{
+  "key": "9ff10735a258b71d18b4fce96f2439deb6986559295da801e251fa6a2c001548",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "IRELAND",
+    "reason": "The article states that Poundland stores were saved from closure in the United Kingdom and Ireland."
+  },
+  "usage": {
+    "promptTokenCount": 1488,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1536,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1488
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

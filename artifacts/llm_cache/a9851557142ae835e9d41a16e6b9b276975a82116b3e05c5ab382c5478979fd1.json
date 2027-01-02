@@ -1,0 +1,175 @@
+{
+  "key": "a9851557142ae835e9d41a16e6b9b276975a82116b3e05c5ab382c5478979fd1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "FRISCO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "supporting_sentence": "December 18 — Frisco King — Paramount+ The series started to stream exclusively on Paramount+ on December 18, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "KING",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "supporting_sentence": "December 18 — Frisco King — Paramount+ The series started to stream exclusively on Paramount+ on December 18, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "SEASON",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Apothecary_Diaries_(TV_series)",
+        "supporting_sentence": "On the second anniversary of the anime's premiere, it was announced to be a third season that aired from October 2 to December 18, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "SOUTH",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "supporting_sentence": "December 18, 2026: South Arcade — Welcome 2 the Real World — BKM Artists, Atlantic",
+        "level": "open"
+      },
+      {
+        "answer": "ARCADE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "supporting_sentence": "December 18, 2026: South Arcade — Welcome 2 the Real World — BKM Artists, Atlantic",
+        "level": "open"
+      },
+      {
+        "answer": "TOUGEN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "supporting_sentence": "December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari — Ato Nonaka — Tougen Anki: Nikkō Kegon no Taki Hen",
+        "level": "open"
+      },
+      {
+        "answer": "ANKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "supporting_sentence": "December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari — Ato Nonaka — Tougen Anki: Nikkō Kegon no Taki Hen",
+        "level": "open"
+      },
+      {
+        "answer": "GARY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "supporting_sentence": "December 18, 2026: Gary Gulman: Grandiloquent — HBO",
+        "level": "open"
+      },
+      {
+        "answer": "GULMAN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "supporting_sentence": "December 18, 2026: Gary Gulman: Grandiloquent — HBO",
+        "level": "open"
+      },
+      {
+        "answer": "PARAMOUNT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "supporting_sentence": "The series started to stream exclusively on Paramount+ on December 18, 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "STREAM",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "supporting_sentence": "The series started to stream exclusively on Paramount+ on December 18, 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "ANIME",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Apothecary_Diaries_(TV_series)",
+        "supporting_sentence": "On the second anniversary of the anime's premiere, it was announced to be a third season that aired from October 2 to December 18, 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "ATLANTIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "supporting_sentence": "December 18, 2026: South Arcade — Welcome 2 the Real World — BKM Artists, Atlantic",
+        "level": "inside"
+      },
+      {
+        "answer": "STUDIO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "supporting_sentence": "December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari — Ato Nonaka — Tougen Anki: Nikkō Kegon no Taki Hen",
+        "level": "inside"
+      },
+      {
+        "answer": "HIBARI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "supporting_sentence": "December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari — Ato Nonaka — Tougen Anki: Nikkō Kegon no Taki Hen",
+        "level": "inside"
+      },
+      {
+        "answer": "HBO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "supporting_sentence": "December 18, 2026: Gary Gulman: Grandiloquent — HBO",
+        "level": "inside"
+      },
+      {
+        "answer": "MUSIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "supporting_sentence": "December 18 — Robin Carolan — Werwulf — Back Lot Music, Sacred Bones",
+        "level": "inside"
+      },
+      {
+        "answer": "BONES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "supporting_sentence": "December 18 — Robin Carolan — Werwulf — Back Lot Music, Sacred Bones",
+        "level": "inside"
+      },
+      {
+        "answer": "NETFLIX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "supporting_sentence": "Living the Dream scheduled to premiere on Netflix on 18 December 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "SINGLE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+        "supporting_sentence": "December 18, 2026: X Ambassadors — Incomplete — FLG",
+        "level": "inside"
+      },
+      {
+        "answer": "PBS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Amanpour_%26_Company",
+        "supporting_sentence": "December 18 — Amanpour & Company — PBS — 2018",
+        "level": "inside"
+      },
+      {
+        "answer": "COMPANY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Amanpour_%26_Company",
+        "supporting_sentence": "December 18 — Amanpour & Company — PBS — 2018",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1128,
+    "candidatesTokenCount": 2032,
+    "totalTokenCount": 3160,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1128
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

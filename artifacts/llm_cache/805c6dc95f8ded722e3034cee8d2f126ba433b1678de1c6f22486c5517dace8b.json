@@ -1,0 +1,22 @@
+{
+  "key": "805c6dc95f8ded722e3034cee8d2f126ba433b1678de1c6f22486c5517dace8b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "DISNEY",
+    "reason": "The clue refers to the 'Weekend Adventure' programming block, which is famously produced by Litton Entertainment for ABC stations, but often associated with Disney-owned networks or branding in common crossword contexts; however, checking the provided text, 'Donkey King' is listed under 'Weekend Adventure (ABC stations)'. Given the pattern .E.... and the context of media groups, DISNEY is a common 6-letter media group."
+  },
+  "usage": {
+    "promptTokenCount": 3208,
+    "candidatesTokenCount": 115,
+    "totalTokenCount": 3323,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3208
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "key": "32b66a76446d7e88d3d47ec0e3fc40c903612960f40dabd786f5688eac59c1ef",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "SASLONG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid sports clue."
+      },
+      {
+        "answer": "ODERMATT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid sports clue."
+      },
+      {
+        "answer": "CASSE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid sports clue."
+      },
+      {
+        "answer": "TRIBHUVAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid sports clue."
+      },
+      {
+        "answer": "ODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit dry but accurate."
+      },
+      {
+        "answer": "RUNS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit dry but accurate."
+      },
+      {
+        "answer": "MATTIA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Fair, though first names are often less interesting."
+      },
+      {
+        "answer": "SAINTESS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good entertainment clue."
+      },
+      {
+        "answer": "NETFLIX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid entertainment clue."
+      },
+      {
+        "answer": "JHUMPA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid entertainment clue."
+      },
+      {
+        "answer": "SAYA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Fair, though first names are often less interesting."
+      },
+      {
+        "answer": "FUKASE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid entertainment clue."
+      },
+      {
+        "answer": "GIBRALTAR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 4,
+        "approved": true,
+        "reason": "Excellent current affairs clue."
+      },
+      {
+        "answer": "SABAH",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid current affairs clue."
+      },
+      {
+        "answer": "DRONES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid current affairs clue."
+      },
+      {
+        "answer": "FABIAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Fair, though first names are often less interesting."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1795,
+    "candidatesTokenCount": 1522,
+    "totalTokenCount": 3317,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1795
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

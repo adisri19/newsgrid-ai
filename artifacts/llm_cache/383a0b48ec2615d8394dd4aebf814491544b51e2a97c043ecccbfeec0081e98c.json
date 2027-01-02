@@ -1,0 +1,22 @@
+{
+  "key": "383a0b48ec2615d8394dd4aebf814491544b51e2a97c043ecccbfeec0081e98c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "DRONES",
+    "reason": "The headline states Iraqi forces seized drones in Baghdad, and the clue asks for the 181 flying devices seized by Iraqi authorities."
+  },
+  "usage": {
+    "promptTokenCount": 897,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 953,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 897
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

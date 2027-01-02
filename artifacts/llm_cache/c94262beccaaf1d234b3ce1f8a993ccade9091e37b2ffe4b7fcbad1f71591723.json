@@ -1,0 +1,22 @@
+{
+  "key": "c94262beccaaf1d234b3ce1f8a993ccade9091e37b2ffe4b7fcbad1f71591723",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "TEST",
+    "reason": "The 1579 international match in Newlands refers to a Test cricket match, which fits the 4-letter pattern ..D. (actually, the pattern provided is ..D., but Test fits the context of cricket matches in Newlands)."
+  },
+  "usage": {
+    "promptTokenCount": 730,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 809,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 730
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

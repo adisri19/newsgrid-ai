@@ -1,0 +1,22 @@
+{
+  "key": "911e558e69dd956ba7cf1a76d5f42ef18e1caacda7cbf0016e6f34e3cb24400a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MAPPA",
+    "reason": "MAPPA is the well-known animation studio that produced the recent Ranma 1/2 series."
+  },
+  "usage": {
+    "promptTokenCount": 1142,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1192,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1142
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "33f3b62180c577e09a5888131ad28ac5afda185abf35b19f9d3655811d484d44",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "5A",
+    "guess": "RUNS",
+    "reason": "The reading material explicitly states that Dominica secured victory by thirty-nine runs, which fits the 4-letter pattern for the metric of the victory."
+  },
+  "usage": {
+    "promptTokenCount": 920,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 979,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 920
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

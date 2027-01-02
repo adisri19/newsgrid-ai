@@ -1,0 +1,22 @@
+{
+  "key": "8856804a4b3e200d0f7efe5398c3f108d511873e6c0e04d648a1bc7346d8e32b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "EBOLA",
+    "reason": "The reading material explicitly states that Kenya declared the country Ebola-free after forty-two days without new infections."
+  },
+  "usage": {
+    "promptTokenCount": 1376,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1427,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1376
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

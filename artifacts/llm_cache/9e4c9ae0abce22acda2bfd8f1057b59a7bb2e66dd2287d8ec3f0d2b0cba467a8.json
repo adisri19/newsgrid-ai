@@ -1,0 +1,22 @@
+{
+  "key": "9e4c9ae0abce22acda2bfd8f1057b59a7bb2e66dd2287d8ec3f0d2b0cba467a8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "RENNA",
+    "reason": "The reading material mentions 'Ara and Hiro Iijima Compete in JTO Tag Match'. Renna is a known wrestler who teams with Hiro Iijima (Bomber Tatsuya) in JTO."
+  },
+  "usage": {
+    "promptTokenCount": 1111,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1181,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1111
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

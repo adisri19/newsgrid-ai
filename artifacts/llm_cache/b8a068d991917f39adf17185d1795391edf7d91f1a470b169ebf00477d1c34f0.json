@@ -1,0 +1,22 @@
+{
+  "key": "b8a068d991917f39adf17185d1795391edf7d91f1a470b169ebf00477d1c34f0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "ZAHID",
+    "reason": "The reading material explicitly identifies the BN leader whose potential removal sparked a government crisis as Ahmad Zahid Hamidi."
+  },
+  "usage": {
+    "promptTokenCount": 1497,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1549,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1497
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

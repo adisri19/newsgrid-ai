@@ -1,0 +1,22 @@
+{
+  "key": "294d9e67cf2bbe055d0ec35c721209817e05b901fb0419df9fa40504b8bfb384",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "SONE",
+    "reason": "The reading material explicitly states that Sone Aluko is the caretaker manager for Ipswich Town."
+  },
+  "usage": {
+    "promptTokenCount": 1162,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1210,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1162
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

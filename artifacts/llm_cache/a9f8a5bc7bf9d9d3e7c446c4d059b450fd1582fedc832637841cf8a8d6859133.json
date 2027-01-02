@@ -1,0 +1,137 @@
+{
+  "key": "a9f8a5bc7bf9d9d3e7c446c4d059b450fd1582fedc832637841cf8a8d6859133",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "Brandon Miller faces Cooper Flagg in NBA matchup"
+      },
+      {
+        "idx": 1,
+        "headline": "Senegal prepares for Africa Cup of Nations tournament"
+      },
+      {
+        "idx": 2,
+        "headline": "South Africa wins cricket test match in Johannesburg"
+      },
+      {
+        "idx": 3,
+        "headline": "Australia secures cricket test victory in Adelaide"
+      },
+      {
+        "idx": 4,
+        "headline": "New Zealand wins women's cricket match via DLS"
+      },
+      {
+        "idx": 5,
+        "headline": "Nepal dominates cricket match in Kirtipur victory"
+      },
+      {
+        "idx": 6,
+        "headline": "Loïc Meillard leads alpine skiing competition results"
+      },
+      {
+        "idx": 7,
+        "headline": "Hong Kong wins cricket match in Mulpani"
+      },
+      {
+        "idx": 8,
+        "headline": "Athletes compete in Cross Internacional de Venta de Baños"
+      },
+      {
+        "idx": 9,
+        "headline": "Hello I am a Witch anime series concludes"
+      },
+      {
+        "idx": 10,
+        "headline": "My Girlfriend's Friend anime series finishes run"
+      },
+      {
+        "idx": 11,
+        "headline": "So What's Wrong with Getting Reborn as a Goblin concludes"
+      },
+      {
+        "idx": 12,
+        "headline": "Mike series concludes with final episode"
+      },
+      {
+        "idx": 13,
+        "headline": "Magical Girl Raising Project Restart anime series ends"
+      },
+      {
+        "idx": 14,
+        "headline": "Bongbong Marcos nominates Tito Sotto as vice president"
+      },
+      {
+        "idx": 15,
+        "headline": "Barisan Nasional withdraws support for Anwar Ibrahim government"
+      },
+      {
+        "idx": 16,
+        "headline": "Iceland police shoot two polar bears dead"
+      },
+      {
+        "idx": 17,
+        "headline": "SpaceX Starship completes successful flight and booster recovery"
+      },
+      {
+        "idx": 18,
+        "headline": "Payton Gendron convicted of federal hate crimes"
+      },
+      {
+        "idx": 19,
+        "headline": "Khalifa Haftar transfers leadership to son Saddam"
+      },
+      {
+        "idx": 20,
+        "headline": "Philip Young sentenced to life for sexual offences"
+      },
+      {
+        "idx": 21,
+        "headline": "Protesters gather against Victorian State Parliament repeal plan"
+      },
+      {
+        "idx": 22,
+        "headline": "Bus crash in Delhi kills eight people"
+      },
+      {
+        "idx": 23,
+        "headline": "Israeli authorities order demolition of Palestinian homes"
+      },
+      {
+        "idx": 24,
+        "headline": "Floods in West Sumatra kill five people"
+      },
+      {
+        "idx": 25,
+        "headline": "Bus collision in Sharjah leaves twelve dead"
+      },
+      {
+        "idx": 26,
+        "headline": "Landslides in Kinshasa kill twenty people"
+      },
+      {
+        "idx": 27,
+        "headline": "Gunmen kill thirty civilians in Burkina Faso attack"
+      },
+      {
+        "idx": 28,
+        "headline": "Floods in San Vicente kill nineteen people"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1318,
+    "candidatesTokenCount": 899,
+    "totalTokenCount": 2217,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1318
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "key": "060d5cc1e4ab0283bbeb9da6518f42c8c57709e63eb1e6337ec9b3d308aa1d8b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "CAPE",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "open",
+        "clue": "South African cricket venue where the home side recently secured a dominant victory."
+      },
+      {
+        "answer": "TOWN",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "open",
+        "clue": "South African city that hosted a dominant cricket win for the home team."
+      },
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "open",
+        "clue": "Sport in which South Africa recently celebrated a dominant win in the Mother City."
+      },
+      {
+        "answer": "CONNOR",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "open",
+        "clue": "Oilers star who recently reached a milestone 1,300th career point."
+      },
+      {
+        "answer": "POINT",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "open",
+        "clue": "Unit of measurement for the milestone McDavid just reached in his NHL career."
+      },
+      {
+        "answer": "SAALBACH",
+        "source_url": "https://en.wikipedia.org/wiki/Val_Gardena",
+        "level": "open",
+        "clue": "Austrian ski venue that had its event pushed back to February."
+      },
+      {
+        "answer": "ELCHE",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "open",
+        "clue": "Spanish club that just hired Eduardo Coudet to manage the team."
+      },
+      {
+        "answer": "COUDET",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "open",
+        "clue": "New manager appointed to lead Elche."
+      },
+      {
+        "answer": "WODI",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "inside",
+        "clue": "Format of the 1579 international match won by South Africa in Newlands."
+      },
+      {
+        "answer": "NEWLANDS",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "level": "inside",
+        "clue": "Cricket ground where South Africa secured a 130-run victory."
+      },
+      {
+        "answer": "OILERS",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "inside",
+        "clue": "Edmonton team whose forward just hit the 1,300-point mark."
+      },
+      {
+        "answer": "EDMONTON",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "inside",
+        "clue": "City whose NHL forward became the 40th player to reach 1,300 points."
+      },
+      {
+        "answer": "NHL",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "level": "inside",
+        "clue": "League where McDavid reached his 1,300th career contribution."
+      },
+      {
+        "answer": "MODI",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "level": "inside",
+        "clue": "Stadium namesake in Ahmedabad where India won by nine wickets."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "level": "inside",
+        "clue": "Venue in Ahmedabad where India claimed a decisive cricket victory."
+      },
+      {
+        "answer": "NARENDRA",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "level": "inside",
+        "clue": "First name of the Ahmedabad venue hosting India's nine-wicket win."
+      },
+      {
+        "answer": "MADRID",
+        "source_url": "https://en.wikipedia.org/wiki/Madrid",
+        "level": "open",
+        "clue": "Spanish capital currently hosting the 32nd annual Forqué Awards."
+      },
+      {
+        "answer": "ROMELIA",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "level": "open",
+        "clue": "War Chronicle series that just wrapped up its first season."
+      },
+      {
+        "answer": "MAGIC",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "level": "open",
+        "clue": "Repo Man anime series that just aired its final episode."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "level": "open",
+        "clue": "Explorer anime series that recently completed its season."
+      },
+      {
+        "answer": "EXPLORER",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "level": "open",
+        "clue": "Magical anime series that finished its season run."
+      },
+      {
+        "answer": "SAINT",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "open",
+        "clue": "Secret series that just concluded its season."
+      },
+      {
+        "answer": "VERTEX",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "open",
+        "clue": "Force anime series that finished its run."
+      },
+      {
+        "answer": "FORCE",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "open",
+        "clue": "Vertex anime series that just finished its run."
+      },
+      {
+        "answer": "EGEDA",
+        "source_url": "https://en.wikipedia.org/wiki/Madrid",
+        "level": "inside",
+        "clue": "Organization behind the 32nd Forqué Awards held in Spain."
+      },
+      {
+        "answer": "ATRA",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "level": "inside",
+        "clue": "Production studio for the Romelia War Chronicle."
+      },
+      {
+        "answer": "FAIRY",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "level": "inside",
+        "clue": "Cute support creature in the Magic Repo Man series."
+      },
+      {
+        "answer": "FOX",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "level": "inside",
+        "clue": "White studio that produced the Magical Explorer anime."
+      },
+      {
+        "answer": "FELIX",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "inside",
+        "clue": "Film studio behind the A Tale of the Secret Saint anime."
+      },
+      {
+        "answer": "FILM",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "inside",
+        "clue": "Suffix of the studio that animated A Tale of the Secret Saint."
+      },
+      {
+        "answer": "TOMOE",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "level": "inside",
+        "clue": "Makino, the director of A Tale of the Secret Saint."
+      },
+      {
+        "answer": "HITOSHI",
+        "source_url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
+        "level": "inside",
+        "clue": "Nanba, the director of Please Excuse My Younger Brothers."
+      },
+      {
+        "answer": "BURNHAM",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Politician demanding an end to briefings against the King."
+      },
+      {
+        "answer": "CHARLES",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Monarch whose palace is currently embroiled in political briefing drama."
+      },
+      {
+        "answer": "PROTESTS",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "open",
+        "clue": "Widespread cost-of-living demonstrations leading to hundreds of arrests in France."
+      },
+      {
+        "answer": "PROTESTS",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Violent demonstrations against the new Israeli government."
+      },
+      {
+        "answer": "AGAINST",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Preposition describing the stance of the violent Israeli demonstrators."
+      },
+      {
+        "answer": "AGAINST",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Preposition describing the nature of the briefings targeting the King."
+      },
+      {
+        "answer": "KING",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "open",
+        "clue": "Royal figure whose palace is being defended by Burnham."
+      },
+      {
+        "answer": "DURING",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Preposition indicating when the violent clashes occurred in Israel."
+      },
+      {
+        "answer": "PALACE",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "Buckingham residence criticized for its intervention in Lords reform."
+      },
+      {
+        "answer": "LORDS",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "House whose abolition plans triggered the royal briefing controversy."
+      },
+      {
+        "answer": "KEMI",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "Badenoch, the Conservative leader calling for a leak inquiry."
+      },
+      {
+        "answer": "LYON",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "French city where riots occurred alongside Paris."
+      },
+      {
+        "answer": "PARIS",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "Capital city where 73,000 people protested cost-of-living issues."
+      },
+      {
+        "answer": "RIOTS",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "Violent disturbances involving 73,000 people across French cities."
+      },
+      {
+        "answer": "ISRAEL",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Country where 43 police officers were injured in recent clashes."
+      },
+      {
+        "answer": "ROCKS",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Projectiles thrown by protesters at police in Tel Aviv."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4291,
+    "candidatesTokenCount": 3175,
+    "totalTokenCount": 7466,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4291
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "key": "7d96769cbc80bf0fe4050ba36d3868869803254d9a0315b33bfc3c5765729fe3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "FRISCO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "supporting_sentence": "December 18 — Frisco King — Paramount+ The series started to stream exclusively on Paramount+ on December 18, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "KING",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Frisco_King",
+        "supporting_sentence": "December 18 — Frisco King — Paramount+ The series started to stream exclusively on Paramount+ on December 18, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "SEASON",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Apothecary_Diaries_(TV_series)",
+        "supporting_sentence": "December 18 — The Apothecary Diaries (season 3, part 1) — 12 — OLM — Akinori Fudesaka — Kusuriya no Hitorigoto On the second anniversary of the anime's premiere, it was announced to be a third season that aired from October 2 to December 18, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "WORLD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Atlantic_Records",
+        "supporting_sentence": "December 18, 2026: South Arcade — Welcome 2 the Real World — BKM Artists, Atlantic",
+        "level": "open"
+      },
+      {
+        "answer": "TOUGEN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "supporting_sentence": "December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari — Ato Nonaka — Tougen Anki: Nikkō Kegon no Taki Hen",
+        "level": "open"
+      },
+      {
+        "answer": "ANKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "supporting_sentence": "December 18 — Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari — Ato Nonaka — Tougen Anki: Nikkō Kegon no Taki Hen",
+        "level": "open"
+      },
+      {
+        "answer": "GARY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Gary_Gulman",
+        "supporting_sentence": "December 18, 2026: Gary Gulman: Grandiloquent — HBO",
+        "level": "open"
+      },
+      {
+        "answer": "WERWULF",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "supporting_sentence": "December 18 — Robin Carolan — Werwulf — Back Lot Music, Sacred Bones",
+        "level": "open"
+      },
+      {
+        "answer": "WELSH",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Welsh_%26_Shedar",
+        "supporting_sentence": "December 18 — Welsh & Shedar — 12 — Studio Massket — Naoki Horiuchi — Aoki Denshō Welsh & Shedar",
+        "level": "open"
+      },
+      {
+        "answer": "SHEDAR",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Welsh_%26_Shedar",
+        "supporting_sentence": "December 18 — Welsh & Shedar — 12 — Studio Massket — Naoki Horiuchi — Aoki Denshō Welsh & Shedar",
+        "level": "open"
+      },
+      {
+        "answer": "DREAM",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "supporting_sentence": "18 December — Living the Dream — Netflix Living the Dream scheduled to premiere on Netflix on 18 December 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "INCOMPLETE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+        "supporting_sentence": "December 18, 2026: X Ambassadors — Incomplete — FLG",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 898,
+    "candidatesTokenCount": 1202,
+    "totalTokenCount": 2100,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 898
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

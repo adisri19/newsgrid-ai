@@ -1,0 +1,22 @@
+{
+  "key": "93f997a9e2408152ca85da80f3e9ca2e953def6c777f6a9b4ae86a70c369536b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MAUNGANUI",
+    "reason": "The reading material explicitly states the women's cricket match was held at Bay Oval, Mount Maunganui, which fits the 9-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 977,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1039,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 977
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "f77c740d69145bb603d967198f2975fbbaa258b2dec8f865ed2d21e0a768a0b5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "SOUTH",
+    "reason": "The reading material explicitly states 'South Arcade Releases Welcome Two the Real World', and the pattern S.... matches SOUTH."
+  },
+  "usage": {
+    "promptTokenCount": 1002,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1053,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1002
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

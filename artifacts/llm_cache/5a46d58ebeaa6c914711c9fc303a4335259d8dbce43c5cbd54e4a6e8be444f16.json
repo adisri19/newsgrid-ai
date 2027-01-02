@@ -1,0 +1,22 @@
+{
+  "key": "5a46d58ebeaa6c914711c9fc303a4335259d8dbce43c5cbd54e4a6e8be444f16",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "EUROHAND",
+    "reason": "The clue refers to the European Women's Handball Championship, which fits the pattern E.R.P.A. (E-U-R-O-H-A-N-D) and the context of a continental women's tournament."
+  },
+  "usage": {
+    "promptTokenCount": 961,
+    "candidatesTokenCount": 81,
+    "totalTokenCount": 1042,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 961
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

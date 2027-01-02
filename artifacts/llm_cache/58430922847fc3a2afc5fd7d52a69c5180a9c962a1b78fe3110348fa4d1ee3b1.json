@@ -1,0 +1,22 @@
+{
+  "key": "58430922847fc3a2afc5fd7d52a69c5180a9c962a1b78fe3110348fa4d1ee3b1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "BOO",
+    "reason": "The headline 'North American Box Office Revenue Surpasses Milestone' refers to the box office, and 'BOO' is a common abbreviation for box office, fitting the 3-letter pattern .O. where the middle letter is O."
+  },
+  "usage": {
+    "promptTokenCount": 1233,
+    "candidatesTokenCount": 77,
+    "totalTokenCount": 1310,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1233
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

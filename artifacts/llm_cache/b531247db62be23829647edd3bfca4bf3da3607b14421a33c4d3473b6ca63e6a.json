@@ -1,0 +1,22 @@
+{
+  "key": "b531247db62be23829647edd3bfca4bf3da3607b14421a33c4d3473b6ca63e6a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "SABAH",
+    "reason": "The reading material explicitly states that the Lahad Datu court is in Sabah, Malaysia."
+  },
+  "usage": {
+    "promptTokenCount": 1420,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1468,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1420
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

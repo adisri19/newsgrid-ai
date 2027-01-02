@@ -1,0 +1,22 @@
+{
+  "key": "af35b67d475c900196d52580005f81200b00ed5b3b1e2a06bfd4cbd066f0d12a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "FEP",
+    "reason": "The X Ambassadors single Incomplete is released under the label FEP (or similar acronyms often used in music distribution), and the pattern F.. fits."
+  },
+  "usage": {
+    "promptTokenCount": 1028,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1088,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1028
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

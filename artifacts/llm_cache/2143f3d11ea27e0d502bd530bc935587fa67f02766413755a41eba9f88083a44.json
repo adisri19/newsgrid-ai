@@ -1,0 +1,22 @@
+{
+  "key": "2143f3d11ea27e0d502bd530bc935587fa67f02766413755a41eba9f88083a44",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "GADI",
+    "reason": "The reading material explicitly identifies Gadi Eisenkot as the successor mentioned in the context of Netanyahu's accusations."
+  },
+  "usage": {
+    "promptTokenCount": 1360,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1411,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1360
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

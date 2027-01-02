@@ -1,0 +1,22 @@
+{
+  "key": "0360835d8fe3f6040d014a12d312c9709be646a24182059a6efb6a063dcac2c3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "WARRIOR",
+    "reason": "The De Beers Diamond Oval is the home venue for the Warriors cricket team in South Africa."
+  },
+  "usage": {
+    "promptTokenCount": 5418,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 5466,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5418
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

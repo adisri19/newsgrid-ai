@@ -1,0 +1,22 @@
+{
+  "key": "38a3bbd22f8c0e672d93f5b1cc047e43a35e7cd8747c5e778d6d12c340bfe3d1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "VINCENT",
+    "reason": "The reading material explicitly states that Don McLean's song 'Vincent' was written as an elegy for the Dutch painter Vincent van Gogh."
+  },
+  "usage": {
+    "promptTokenCount": 4618,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 4675,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4618
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

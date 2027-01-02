@@ -1,0 +1,22 @@
+{
+  "key": "764614cf64ff3a6c57f015e437df82d2128a1cb011d87b638a2bc00b5370177d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "POLICE",
+    "reason": "The clue refers to the Tel Aviv unrest where 43 members were injured, which aligns with reports of police being the target of rocks and pyrotechnics during those specific protests."
+  },
+  "usage": {
+    "promptTokenCount": 736,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 801,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 736
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "079967ed6b9cf705a22f5f352bc8b7465235b117a1c7e000e0110100a8c462b5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "WHANGAREI",
+    "reason": "The New Zealand coastal town where a women's cricket match was decided by the DLS method is Whangarei."
+  },
+  "usage": {
+    "promptTokenCount": 669,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 725,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 669
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

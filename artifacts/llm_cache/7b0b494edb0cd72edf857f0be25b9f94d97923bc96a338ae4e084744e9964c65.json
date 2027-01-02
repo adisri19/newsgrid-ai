@@ -1,0 +1,22 @@
+{
+  "key": "7b0b494edb0cd72edf857f0be25b9f94d97923bc96a338ae4e084744e9964c65",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "SNAEI",
+    "reason": "The clue refers to the peninsula in Iceland where polar bears were spotted. Snaefellsnes is the peninsula, and SNAEI fits the pattern S...I."
+  },
+  "usage": {
+    "promptTokenCount": 755,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 817,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 755
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

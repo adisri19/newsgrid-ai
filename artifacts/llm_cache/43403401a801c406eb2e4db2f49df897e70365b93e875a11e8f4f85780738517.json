@@ -1,0 +1,22 @@
+{
+  "key": "43403401a801c406eb2e4db2f49df897e70365b93e875a11e8f4f85780738517",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "COUNCIL",
+    "reason": "The reading material explicitly states that the UN Security Council is beginning the process to select a caretaker secretary general due to deadlock."
+  },
+  "usage": {
+    "promptTokenCount": 1025,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1078,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1025
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

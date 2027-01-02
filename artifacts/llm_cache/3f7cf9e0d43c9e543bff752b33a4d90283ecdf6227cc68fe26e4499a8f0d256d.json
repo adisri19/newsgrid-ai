@@ -1,0 +1,22 @@
+{
+  "key": "3f7cf9e0d43c9e543bff752b33a4d90283ecdf6227cc68fe26e4499a8f0d256d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "LARRY",
+    "reason": "Walton Laurie is a common misspelling or variation of Larry Walton, the primary owner associated with the Las Vegas expansion franchise."
+  },
+  "usage": {
+    "promptTokenCount": 1286,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1340,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1286
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

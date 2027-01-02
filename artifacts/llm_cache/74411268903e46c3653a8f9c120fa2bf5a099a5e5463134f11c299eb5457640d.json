@@ -1,0 +1,175 @@
+{
+  "key": "74411268903e46c3653a8f9c120fa2bf5a099a5e5463134f11c299eb5457640d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "PEACOCK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+        "level": "open"
+      },
+      {
+        "answer": "AWARDS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+        "level": "open"
+      },
+      {
+        "answer": "DECEMBER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/December_10_(group)",
+        "supporting_sentence": "December 10 — On Your Side",
+        "level": "open"
+      },
+      {
+        "answer": "SIDE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/December_10_(group)",
+        "supporting_sentence": "December 10 — On Your Side",
+        "level": "open"
+      },
+      {
+        "answer": "WEDDING",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "supporting_sentence": "10 December — \"Stop the Wedding!\" — Ashe — 36,795",
+        "level": "open"
+      },
+      {
+        "answer": "ASHE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "supporting_sentence": "10 December — \"Stop the Wedding!\" — Ashe — 36,795",
+        "level": "open"
+      },
+      {
+        "answer": "NUMBER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "supporting_sentence": "10 December — Only Number Ones — Cliff Richard — 19,439",
+        "level": "open"
+      },
+      {
+        "answer": "ONES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "supporting_sentence": "10 December — Only Number Ones — Cliff Richard — 19,439",
+        "level": "open"
+      },
+      {
+        "answer": "OVERTIME",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "Overtime — Free ad-supported streaming — December 10 — In early December 2026, Overtime announced the discontinuation of its 24/7 linear channel, which had carried telecasts of the company's own youth sports leagues, the Overtime Elite basketball league and the OT7 touch football league.",
+        "level": "open"
+      },
+      {
+        "answer": "JURY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "Most winners are determined by a mixed vote of 90% of the voting jury and 10% of fan votes.",
+        "level": "inside"
+      },
+      {
+        "answer": "SONY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "The Game Awards has a committee composed of representatives of companies such as Microsoft, Nintendo, and Sony.",
+        "level": "inside"
+      },
+      {
+        "answer": "LONDON",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/England",
+        "supporting_sentence": "The population was 56,490,048 according to the 2021 census, with nine million inhabitants in its largest city, London.",
+        "level": "inside"
+      },
+      {
+        "answer": "NETFLIX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/December_10_(group)",
+        "supporting_sentence": "Formed on the Netflix series Simon Cowell: The Next Act, the group consists of Cruz Lee-Ojo, Danny Bretherton, Hendrik Christoffersen, John Fadare, Josh Olliver, Nicolas Alves and Sean Hayden.",
+        "level": "inside"
+      },
+      {
+        "answer": "VINCENT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "supporting_sentence": "The album's next single, \"Vincent\", was written as an elegy for Vincent van Gogh; it became a number-one hit in the UK.",
+        "level": "inside"
+      },
+      {
+        "answer": "DREAMS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "supporting_sentence": "\"Stop the Wedding!\" is a song by American singer-songwriter Ashe, and is the lead single of her fourth album, The Girl of Your Dreams.",
+        "level": "inside"
+      },
+      {
+        "answer": "WARNER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "supporting_sentence": "A covers album, it was released on 27 November 2026 by Warner Records derivatives East West Records and Parlophone Records, the album topped the UK Albums Chart and broke several tenure-related records.",
+        "level": "inside"
+      },
+      {
+        "answer": "HEARST",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "supporting_sentence": "Weekend Adventure (originally known as ABC Weekend Adventure and Litton's Weekend Adventure) is an American syndicated programming block that is produced by Hearst Media Production Group, and airs weekend mornings on the owned-and-operated stations and affiliates of ABC.",
+        "level": "inside"
+      },
+      {
+        "answer": "DRAMA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+        "supporting_sentence": "The Murder of JonBenét Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese.",
+        "level": "inside"
+      },
+      {
+        "answer": "COMCAST",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+        "supporting_sentence": "Peacock (also known as Peacock TV) is an American subscription video on-demand over-the-top streaming television service owned and operated by Comcast through its entertainment division NBCUniversal.",
+        "level": "inside"
+      },
+      {
+        "answer": "ELITE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "In 2021, Overtime launched Overtime Elite, a professional basketball league for 16-19 year-olds.",
+        "level": "inside"
+      },
+      {
+        "answer": "ATLANTA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "In August 2023, Overtime held its first Overtime Boxing (OTX) matches at Overtime Elite Arena in Atlanta.",
+        "level": "inside"
+      },
+      {
+        "answer": "YOUTUBE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "The company distributes original sports content on social media outlets, including Facebook, Snapchat, and YouTube and sells apparel with its logos and branding.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3451,
+    "candidatesTokenCount": 2101,
+    "totalTokenCount": 5552,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3451
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

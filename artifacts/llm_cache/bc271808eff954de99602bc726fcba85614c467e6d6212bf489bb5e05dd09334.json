@@ -1,0 +1,22 @@
+{
+  "key": "bc271808eff954de99602bc726fcba85614c467e6d6212bf489bb5e05dd09334",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "SARA",
+    "reason": "The clue refers to Aluko, the caretaker manager at Ipswich, who is Sara Aluko."
+  },
+  "usage": {
+    "promptTokenCount": 1218,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1266,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1218
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

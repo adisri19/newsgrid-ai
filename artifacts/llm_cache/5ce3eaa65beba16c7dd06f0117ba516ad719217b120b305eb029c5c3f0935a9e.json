@@ -1,0 +1,81 @@
+{
+  "key": "5ce3eaa65beba16c7dd06f0117ba516ad719217b120b305eb029c5c3f0935a9e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 101,
+  "response": {
+    "clues": [
+      {
+        "answer": "BONES",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "level": "inside",
+        "clue": "Sacred record label that released Robin Carolan's latest cinematic score."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Streaming platform that premiered a new series on the eighteenth of December, 2026."
+      },
+      {
+        "answer": "PBS",
+        "source_url": "https://en.wikipedia.org/wiki/Amanpour_%26_Company",
+        "level": "inside",
+        "clue": "Public broadcaster that has aired Amanpour's nightly program since 2018."
+      },
+      {
+        "answer": "WERWULF",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "level": "open",
+        "clue": "Robin Carolan's new soundtrack title, sounding like a howling nocturnal creature."
+      },
+      {
+        "answer": "WELSH",
+        "source_url": "https://en.wikipedia.org/wiki/Welsh_%26_Shedar",
+        "level": "open",
+        "clue": "First half of the title for the new Studio Massket anime series."
+      },
+      {
+        "answer": "SHEDAR",
+        "source_url": "https://en.wikipedia.org/wiki/Welsh_%26_Shedar",
+        "level": "open",
+        "clue": "The second name in the title of Naoki Horiuchi's new animated show."
+      },
+      {
+        "answer": "DREAM",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "level": "open",
+        "clue": "What characters are supposedly doing in the title of the new streaming debut."
+      },
+      {
+        "answer": "MOSQUE",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "open",
+        "clue": "Site of a tragic Zirkuh County attack that left four dead."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Country where a Zirkuh County tragedy occurred this week."
+      },
+      {
+        "answer": "ARRESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Status of the perpetrator following the Zirkuh County shooting."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 868,
+    "candidatesTokenCount": 737,
+    "totalTokenCount": 1605,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 868
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "key": "68d02b00f9fc0ddb3cb451d05a1015fdadd2ef73c33f5eb099a993f6a82eac33",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "BURNHAM",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "open"
+      },
+      {
+        "answer": "AGAINST",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "open"
+      },
+      {
+        "answer": "KING",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "open"
+      },
+      {
+        "answer": "CHARLES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "open"
+      },
+      {
+        "answer": "FRANCE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "open"
+      },
+      {
+        "answer": "PROTESTS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "open"
+      },
+      {
+        "answer": "VIOLENT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "CLASHES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "DURING",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "GOVERNMENT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "ARRESTS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "open"
+      },
+      {
+        "answer": "AMID",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 420,
+    "candidatesTokenCount": 1457,
+    "totalTokenCount": 1877,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 420
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

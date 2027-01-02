@@ -1,0 +1,22 @@
+{
+  "key": "abd6e6a7c7abcd56a22673a9435352fc824bf65b3a3771fc93eeb75f7c2d1410",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "FRISCO",
+    "reason": "The reading material explicitly states that 'Frisco King Premieres on Paramount Plus', and the clue asks for the first name of the titular character in the new Paramount Plus series, which fits the 6-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 1142,
+    "candidatesTokenCount": 74,
+    "totalTokenCount": 1216,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1142
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

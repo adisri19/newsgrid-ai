@@ -1,0 +1,303 @@
+{
+  "key": "d6b3f3abd667a90d543d119caaaee00fd263614fcc2d073d7f9cd6531ecba553",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "BRANDON",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Hornets player who faces off against Cooper Flagg in a late December NBA matchup."
+      },
+      {
+        "answer": "MILLER",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Charlotte forward who squares up against rookie sensation Cooper Flagg this week."
+      },
+      {
+        "answer": "COOPER",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "open",
+        "clue": "Mavericks star whose December matchup against Brandon Miller is a highlight of the NBA week."
+      },
+      {
+        "answer": "SENEGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "open",
+        "clue": "West African nation currently gearing up for the 2025 continental football tournament."
+      },
+      {
+        "answer": "ADELAIDE",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "level": "open",
+        "clue": "Australian city that hosted a winning 77-run test cricket performance this December."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Nepal venue where a cricket team secured a dominant 210-run victory on December 21."
+      },
+      {
+        "answer": "MEILLARD",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "level": "open",
+        "clue": "Alpine skier who topped the December 21, 2026, competition results."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Cricket ground where Hong Kong claimed a 96-run win on the winter solstice."
+      },
+      {
+        "answer": "HORNETS",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "inside",
+        "clue": "Charlotte team whose roster includes Brandon Miller, the opponent for this week's Mavericks game."
+      },
+      {
+        "answer": "DALLAS",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "level": "inside",
+        "clue": "Mavericks city where Cooper Flagg plays, currently preparing for a December duel against Charlotte."
+      },
+      {
+        "answer": "FOOTBALL",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "level": "inside",
+        "clue": "Sport that sees Senegal preparing for its 2025 continental tournament."
+      },
+      {
+        "answer": "WANDERERS",
+        "source_url": "https://en.wikipedia.org/wiki/Johannesburg",
+        "level": "inside",
+        "clue": "Stadium in Johannesburg where South Africa won a test match by 218 runs."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "level": "inside",
+        "clue": "Adelaide venue where Australia secured a 77-run test cricket victory."
+      },
+      {
+        "answer": "MAUNGANUI",
+        "source_url": "https://en.wikipedia.org/wiki/Duckworth%E2%80%93Lewis%E2%80%93Stern_method",
+        "level": "inside",
+        "clue": "Mount location of the Bay Oval where New Zealand won via the DLS method."
+      },
+      {
+        "answer": "HALLBERG",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "level": "inside",
+        "clue": "Eduard who placed behind Loïc Meillard and Clément Noël in the December 21 alpine results."
+      },
+      {
+        "answer": "WITCH",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "open",
+        "clue": "Magical title character of the anime series that aired its final episode on December 21."
+      },
+      {
+        "answer": "HELLO",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "open",
+        "clue": "First word of the anime title featuring a potion-making protagonist that ended this December."
+      },
+      {
+        "answer": "GOBLIN",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "open",
+        "clue": "Creature in the title of the anime series that wrapped up its run on December 21."
+      },
+      {
+        "answer": "REBORN",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "open",
+        "clue": "State of the main character in the series that concluded its 12-episode run this December."
+      },
+      {
+        "answer": "MIKE",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "level": "open",
+        "clue": "Series that finished its run on December 21 with an episode titled 'Hang in There'."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Genre descriptor in the title of the 'Restart' anime series that ended on December 21."
+      },
+      {
+        "answer": "PROJECT",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Last word of the series title that finished its 'Restart' season this December."
+      },
+      {
+        "answer": "RESTART",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "Subtitle of the anime series that concluded its run on December 21."
+      },
+      {
+        "answer": "POTION",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "Brew requested by a crush in the title of the Diomedéa-produced anime that ended this December."
+      },
+      {
+        "answer": "LOVE",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "Emotion associated with the brew requested in the title of the 12-episode series ending December 21."
+      },
+      {
+        "answer": "CRUSH",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "level": "inside",
+        "clue": "Person who asks for a potion in the title of the anime series that wrapped up this December."
+      },
+      {
+        "answer": "FRIEND",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "Title subject of the Quad-produced anime series that finished its 12-episode run on December 21."
+      },
+      {
+        "answer": "QUAD",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "Studio that produced the anime series 'My Girlfriend's Friend' which ended this December."
+      },
+      {
+        "answer": "TAKASHI",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "level": "inside",
+        "clue": "Andō, the director of the anime series 'My Girlfriend's Friend' that concluded on December 21."
+      },
+      {
+        "answer": "BAKKKA",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "level": "inside",
+        "clue": "Studio behind the anime series about a reborn goblin that finished its run this December."
+      },
+      {
+        "answer": "WORSE",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "level": "inside",
+        "clue": "Word following 'Gets' in the final episode title of the series that ended on December 21."
+      },
+      {
+        "answer": "MARCOS",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "President who nominated a new vice president to replace the convicted Sara Duterte."
+      },
+      {
+        "answer": "SOTTO",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Senate president pro tempore nominated by Bongbong Marcos for the vice presidency."
+      },
+      {
+        "answer": "ANWAR",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "open",
+        "clue": "Prime Minister whose unity government lost the support of Barisan Nasional."
+      },
+      {
+        "answer": "IBRAHIM",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "open",
+        "clue": "Leader of the Malaysian government facing a cabinet resignation crisis this week."
+      },
+      {
+        "answer": "ICELAND",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "open",
+        "clue": "Country where police shot two non-native predators after an hours-long search."
+      },
+      {
+        "answer": "STARSHIP",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "level": "open",
+        "clue": "SpaceX vehicle that successfully completed Flight 16 and a booster recovery this week."
+      },
+      {
+        "answer": "GENDRON",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "level": "open",
+        "clue": "Payton, the white supremacist convicted of federal hate crimes for a 2022 shooting."
+      },
+      {
+        "answer": "HAFTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "open",
+        "clue": "Libyan commander who recently transferred his leadership powers to his son."
+      },
+      {
+        "answer": "SARA",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "inside",
+        "clue": "Duterte, the former vice president removed from office after an impeachment conviction."
+      },
+      {
+        "answer": "ZAHID",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "level": "inside",
+        "clue": "Hamidi, the BN leader whose potential removal as Deputy PM sparked a government crisis."
+      },
+      {
+        "answer": "BEARS",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "inside",
+        "clue": "Animals shot in Iceland after arriving on an ice floe from Greenland."
+      },
+      {
+        "answer": "SKAGI",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "level": "inside",
+        "clue": "Peninsula in Iceland where the two polar bears were first spotted."
+      },
+      {
+        "answer": "TEXAS",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "level": "inside",
+        "clue": "State where the Boca Chica spaceport is located, site of the recent Starship launch."
+      },
+      {
+        "answer": "BUFFALO",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "level": "inside",
+        "clue": "New York city where the 2022 shooting occurred, leading to the recent conviction of Payton Gendron."
+      },
+      {
+        "answer": "LIBYAN",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "inside",
+        "clue": "Nationality of the National Army commander who handed power to his son, Saddam."
+      },
+      {
+        "answer": "SADDAM",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "level": "inside",
+        "clue": "Son of Khalifa Haftar who recently assumed leadership powers in the Libyan National Army."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4106,
+    "candidatesTokenCount": 3607,
+    "totalTokenCount": 7713,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4106
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "c79bbe9834a9f07a88d87e51e755b4570164c3010f9c6b9e4cdd525105b6f88b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "HBO",
+    "reason": "The reading material explicitly states that Gary Gulman: Grandiloquent debuted on HBO on December 18, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 1109,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1165,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1109
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

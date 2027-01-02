@@ -1,0 +1,22 @@
+{
+  "key": "0a126fa56d875a354d6be58b9b2cdbf99cf0ce9941de6602d7e45b526928f78a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "MOLE",
+    "reason": "The reading material explicitly mentions 'The Secret Diary of Adrian Mole, Aged 13¾' airing on BBC, and the pattern ..L. fits MOLE."
+  },
+  "usage": {
+    "promptTokenCount": 1089,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1151,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1089
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

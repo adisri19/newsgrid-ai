@@ -1,0 +1,22 @@
+{
+  "key": "efbf0390a079deccb0d96c9b38ec868a6cc1795f02e019b60b250541ace52a5a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "ALEXEI",
+    "reason": "The character voiced by Lance Henriksen in the anime IGPX is named Alexei."
+  },
+  "usage": {
+    "promptTokenCount": 1263,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1309,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1263
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

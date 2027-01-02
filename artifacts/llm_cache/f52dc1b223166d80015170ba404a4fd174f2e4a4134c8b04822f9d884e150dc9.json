@@ -1,0 +1,22 @@
+{
+  "key": "f52dc1b223166d80015170ba404a4fd174f2e4a4134c8b04822f9d884e150dc9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6D",
+    "guess": "JURY",
+    "reason": "The reading material states that a jury in the Manhattan federal court convicted a soldier of wire fraud."
+  },
+  "usage": {
+    "promptTokenCount": 1060,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1108,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1060
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "key": "4d0bdb7138160089f324262d8b8658d4ad5edc4c9548d7b1fcbb4a5886ed8137",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 101,
+  "response": {
+    "clues": [
+      {
+        "answer": "MATTIA",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "First name of the skier who finished behind Paris and Odermatt in the Val Gardena race."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Location of the university ground where Nepal secured a fifty-two run victory."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Cricket ground hosting the match where Nepal won by exactly forty-seven runs."
+      },
+      {
+        "answer": "ODI",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Format of the 5093rd match played at the Tribhuvan University ground."
+      },
+      {
+        "answer": "CASSE",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "Surname of the racer who rounded out the top three at Val Gardena."
+      },
+      {
+        "answer": "SAINTESS",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "open",
+        "clue": "Title character whose broken story concludes its second season."
+      },
+      {
+        "answer": "SHINJI",
+        "source_url": "https://en.wikipedia.org/wiki/Reincarnated_as_a_Sword",
+        "level": "inside",
+        "clue": "First name of the director behind the second season of the sword reincarnation series."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "inside",
+        "clue": "Streaming platform that premiered the adaptation of Unaccustomed Earth on December 17."
+      },
+      {
+        "answer": "SAYA",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "inside",
+        "clue": "Surname Fukase belongs to this individual credited in the broken saintess series."
+      },
+      {
+        "answer": "GIBRALTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "open",
+        "clue": "British territory that just swore in its first female chief minister."
+      },
+      {
+        "answer": "FABIAN",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "inside",
+        "clue": "First name of the outgoing chief minister who resigned before Arias-Vasquez took office."
+      },
+      {
+        "answer": "CHOLERA",
+        "source_url": "https://en.wikipedia.org/wiki/Mozambique",
+        "level": "inside",
+        "clue": "Waterborne illness responsible for hospitalizing 150 people in Mozambique."
+      },
+      {
+        "answer": "SABAH",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "level": "inside",
+        "clue": "Malaysian state where seven Filipinos were sentenced in a Lahad Datu court."
+      },
+      {
+        "answer": "PRISON",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "level": "inside",
+        "clue": "Destination for the seven Filipinos sentenced to fifteen years for immigration and firearm offenses."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1427,
+    "candidatesTokenCount": 1028,
+    "totalTokenCount": 2455,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1427
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

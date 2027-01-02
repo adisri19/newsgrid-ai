@@ -1,0 +1,22 @@
+{
+  "key": "d1aeeb27571f90b949345ca02c9f3ffd7b7e94471ddeda2f872cb7e58b3868d1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7D",
+    "guess": "QUAD",
+    "reason": "The reading material explicitly states that the anime series 'My Girlfriend's Friend' was produced by the studio Quad."
+  },
+  "usage": {
+    "promptTokenCount": 915,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 966,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 915
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

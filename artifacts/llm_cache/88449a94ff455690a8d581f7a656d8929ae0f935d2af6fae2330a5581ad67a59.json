@@ -1,0 +1,22 @@
+{
+  "key": "88449a94ff455690a8d581f7a656d8929ae0f935d2af6fae2330a5581ad67a59",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "MATTIA",
+    "reason": "The reading material mentions Mattia Casse as the third-place finisher at the Val Gardena ski race, fitting the 6-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 816,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 875,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 816
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "debc4c80b752310d33821cbde837cf9a6ea19cbc7cb34be9b42e81a32bc311a4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "COUNCIL",
+    "reason": "The headline 'UN Security Council Begins Caretaker Secretary General Selection' directly matches the clue about the UN body deadlocked over selecting a new caretaker leader."
+  },
+  "usage": {
+    "promptTokenCount": 708,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 767,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 708
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

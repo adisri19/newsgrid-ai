@@ -1,0 +1,22 @@
+{
+  "key": "31307e0a4a1beafbf8d4e623df44dc0f57aca7cac884d689f3393f88b575e1ea",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "TEST",
+    "reason": "The match numbered 1577 in Dominica refers to a Test cricket match, which fits the 4-letter pattern .O.. as T-E-S-T."
+  },
+  "usage": {
+    "promptTokenCount": 772,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 837,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 772
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "0dd0b1ed043b925749c73978408b3d0e699471fdba3a4005bd91acfad2877e45",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "ALIMI",
+    "reason": "Rashad al-Alimi is the President of the Presidential Leadership Council of Yemen, which receives funding from Saudi Arabia."
+  },
+  "usage": {
+    "promptTokenCount": 861,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 914,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 861
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

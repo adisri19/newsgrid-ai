@@ -1,0 +1,22 @@
+{
+  "key": "6cbfc744f44a169da230bc7ec603abb4c7540109fa78afdcd7fe95e4f67f4079",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "FRASER",
+    "reason": "Jake Fraser-McGurk is the Renegades player who smashed a record-setting T20 century against the Sixers, fitting the 6-letter pattern ending in R."
+  },
+  "usage": {
+    "promptTokenCount": 1291,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1356,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1291
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

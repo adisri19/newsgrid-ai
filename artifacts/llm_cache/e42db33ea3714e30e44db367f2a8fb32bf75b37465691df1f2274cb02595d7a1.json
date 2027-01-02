@@ -1,0 +1,137 @@
+{
+  "key": "e42db33ea3714e30e44db367f2a8fb32bf75b37465691df1f2274cb02595d7a1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "Dominica secures victory by thirty-nine runs"
+      },
+      {
+        "idx": 1,
+        "headline": "Mohun Bagan appoints new head coach"
+      },
+      {
+        "idx": 2,
+        "headline": "Odisha sacks head coach Purushothaman"
+      },
+      {
+        "idx": 3,
+        "headline": "Dominik Paris wins Val Gardena ski race"
+      },
+      {
+        "idx": 4,
+        "headline": "Nepal wins cricket match by fifty-two runs"
+      },
+      {
+        "idx": 5,
+        "headline": "Nepal wins cricket match by forty-seven runs"
+      },
+      {
+        "idx": 6,
+        "headline": "Stray Kids releases new music project"
+      },
+      {
+        "idx": 7,
+        "headline": "Actor Lance Henriksen dies at age eighty-six"
+      },
+      {
+        "idx": 8,
+        "headline": "CBS airs I Love Lucy anniversary special"
+      },
+      {
+        "idx": 9,
+        "headline": "Peacock premieres Ted animated series"
+      },
+      {
+        "idx": 10,
+        "headline": "FX Fighter Kurumi-chan anime season concludes"
+      },
+      {
+        "idx": 11,
+        "headline": "Reincarnated as a Sword season two ends"
+      },
+      {
+        "idx": 12,
+        "headline": "Unaccustomed Earth adaptation released"
+      },
+      {
+        "idx": 13,
+        "headline": "Broken Saintess season two finale airs"
+      },
+      {
+        "idx": 14,
+        "headline": "Cuban leaders seek help to leave country"
+      },
+      {
+        "idx": 15,
+        "headline": "Poundland rescued from closure by new owner"
+      },
+      {
+        "idx": 16,
+        "headline": "Andy Burnham proposes elected House of Lords"
+      },
+      {
+        "idx": 17,
+        "headline": "Congress overrides Trump veto on Epstein files"
+      },
+      {
+        "idx": 18,
+        "headline": "Two Iranian men sentenced for spying"
+      },
+      {
+        "idx": 19,
+        "headline": "Asiana Airlines merges with Korean Air"
+      },
+      {
+        "idx": 20,
+        "headline": "Nigeria suffers nationwide power grid failure"
+      },
+      {
+        "idx": 21,
+        "headline": "Iraqi forces seize drones in Baghdad"
+      },
+      {
+        "idx": 22,
+        "headline": "Gemma Arias-Vasquez becomes Gibraltar chief minister"
+      },
+      {
+        "idx": 23,
+        "headline": "Cholera outbreak hospitalizes many in Mozambique"
+      },
+      {
+        "idx": 24,
+        "headline": "Philippine Senate removes Sara Duterte from office"
+      },
+      {
+        "idx": 25,
+        "headline": "Malaysian court sentences seven Filipinos to prison"
+      },
+      {
+        "idx": 26,
+        "headline": "Malian military rescues abducted Chinese workers"
+      },
+      {
+        "idx": 27,
+        "headline": "Taiz residents protest against government failure"
+      },
+      {
+        "idx": 28,
+        "headline": "Landslide kills nineteen people in Peru"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1305,
+    "candidatesTokenCount": 867,
+    "totalTokenCount": 2172,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1305
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

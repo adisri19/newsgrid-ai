@@ -1,0 +1,22 @@
+{
+  "key": "e42826e3100b23e998c1547174b63865aee4868783d41216ea4e2b6c192cd610",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "TOKYO",
+    "reason": "The reading material mentions a commuter train derailment on the Tokyo Oshiage Line, and Tokyo is a 5-letter capital city."
+  },
+  "usage": {
+    "promptTokenCount": 805,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 862,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 805
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

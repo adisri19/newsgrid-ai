@@ -1,0 +1,175 @@
+{
+  "key": "4279cca2e7f9482d8cfbbf1535107904af3d27d272e175a3ea43d105a1e253a8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "IRAN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+        "level": "open"
+      },
+      {
+        "answer": "IRAQ",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+        "level": "open"
+      },
+      {
+        "answer": "MAPPA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+        "level": "open"
+      },
+      {
+        "answer": "AOASHI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "supporting_sentence": "December 20 — Aoashi (season 2) — 12 — TMS Entertainment — Kazuki Yokoyama",
+        "level": "open"
+      },
+      {
+        "answer": "LIDEN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "supporting_sentence": "December 20 — Uncle's Obsession with Cute Things — 12 — Liden Films — Tomoe Makino — Ojisan wa Kawaii Mono ga Osuki",
+        "level": "open"
+      },
+      {
+        "answer": "RANMA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+        "level": "open"
+      },
+      {
+        "answer": "SURAT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "supporting_sentence": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+        "level": "open"
+      },
+      {
+        "answer": "INDIA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "supporting_sentence": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+        "level": "open"
+      },
+      {
+        "answer": "ITALY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "supporting_sentence": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
+        "level": "open"
+      },
+      {
+        "answer": "SEIYA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Dating_a_Dark_Summoner",
+        "supporting_sentence": "December 20 — I'm Dating a Dark Summoner — 12 — AtoriE — Seiya Miyajima — Dark Summoner to Dekiteiru",
+        "level": "inside"
+      },
+      {
+        "answer": "BRESCIA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "supporting_sentence": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
+        "level": "inside"
+      },
+      {
+        "answer": "UDA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+        "level": "inside"
+      },
+      {
+        "answer": "TMS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "supporting_sentence": "December 20 — Aoashi (season 2) — 12 — TMS Entertainment — Kazuki Yokoyama",
+        "level": "inside"
+      },
+      {
+        "answer": "KAZUKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "supporting_sentence": "December 20 — Aoashi (season 2) — 12 — TMS Entertainment — Kazuki Yokoyama",
+        "level": "inside"
+      },
+      {
+        "answer": "PIERROT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "supporting_sentence": "December 20 — Magical Sisters LuluttoLilly (part 2) — 12 — Studio Pierrot — Shintarō Dōge — Mahō no Shimai LuluttoLilly",
+        "level": "inside"
+      },
+      {
+        "answer": "POLYGON",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "supporting_sentence": "December 20 — Tank Chair — 12 — Polygon Pictures — Sensha Isu: Tanku Chair",
+        "level": "inside"
+      },
+      {
+        "answer": "TOMOE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "supporting_sentence": "December 20 — Uncle's Obsession with Cute Things — 12 — Liden Films — Tomoe Makino — Ojisan wa Kawaii Mono ga Osuki",
+        "level": "inside"
+      },
+      {
+        "answer": "MAKINO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "supporting_sentence": "December 20 — Uncle's Obsession with Cute Things — 12 — Liden Films — Tomoe Makino — Ojisan wa Kawaii Mono ga Osuki",
+        "level": "inside"
+      },
+      {
+        "answer": "JUMONDOU",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "supporting_sentence": "December 20 — Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé — 12 — Jumondou — Nobuaki Nakanishi — Yowaki MAX Reijō nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "level": "inside"
+      },
+      {
+        "answer": "NOBUAKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "supporting_sentence": "December 20 — Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé — 12 — Jumondou — Nobuaki Nakanishi — Yowaki MAX Reijō nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "level": "inside"
+      },
+      {
+        "answer": "GUJARAT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "supporting_sentence": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+        "level": "inside"
+      },
+      {
+        "answer": "CNN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so. (CNN)",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1222,
+    "candidatesTokenCount": 2211,
+    "totalTokenCount": 3433,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1222
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

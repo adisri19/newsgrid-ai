@@ -1,0 +1,22 @@
+{
+  "key": "2467226f91e426edc4211315e869f52b1cfa6826735f6dea16e9b61f49910544",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MAGI",
+    "reason": "The clue refers to a fantasy anime protagonist who finished his second lease on life, which matches the anime 'Laid-Off Cheat-Granting Mage' mentioned in the reading material."
+  },
+  "usage": {
+    "promptTokenCount": 1222,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1288,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1222
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "8aedff13870a3ce8424f114f4fed5f60b8bf06f7d7ad2b91f1221931bf128675",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "RYANN",
+    "reason": "The clue refers to the primary owner of the new Las Vegas NBA franchise, which is Ryan Smith."
+  },
+  "usage": {
+    "promptTokenCount": 852,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 901,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 852
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

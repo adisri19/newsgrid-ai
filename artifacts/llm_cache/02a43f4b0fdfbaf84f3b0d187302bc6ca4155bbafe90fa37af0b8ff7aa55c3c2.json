@@ -1,0 +1,22 @@
+{
+  "key": "02a43f4b0fdfbaf84f3b0d187302bc6ca4155bbafe90fa37af0b8ff7aa55c3c2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "FRASER",
+    "reason": "The reading material explicitly mentions Jake Fraser-McGurk as the player who starred in the Renegades victory against the Sixers, and the pattern ..G.R. fits FRASER."
+  },
+  "usage": {
+    "promptTokenCount": 898,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 964,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 898
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

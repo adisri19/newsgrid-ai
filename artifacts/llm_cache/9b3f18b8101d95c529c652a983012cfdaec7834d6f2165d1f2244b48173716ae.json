@@ -1,0 +1,22 @@
+{
+  "key": "9b3f18b8101d95c529c652a983012cfdaec7834d6f2165d1f2244b48173716ae",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "VINCENT",
+    "reason": "The Don McLean song 'Vincent' is a famous elegy written for the Dutch painter Vincent van Gogh."
+  },
+  "usage": {
+    "promptTokenCount": 5382,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 5432,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5382
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

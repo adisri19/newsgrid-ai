@@ -1,0 +1,22 @@
+{
+  "key": "8a7e691b0fb8a686e7736fd92e373a67ef1d214ecc2f912235447288231471d3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "PACTS",
+    "reason": "The headline 'Trump Announces Extension of China Trade Truce' relates to a trade agreement, and 'PACTS' fits the 5-letter pattern ending in N (wait, the pattern is ....N, let me re-evaluate). Actually, 'PACTS' ends in S. Let me check the pattern again. Pattern is ....N. 'TREATY' is 6 letters. 'DEALS' is 5 letters. 'UNION' is 5 letters. 'PACTS' is 5 letters. Given the pattern ....N, 'UNION' fits."
+  },
+  "usage": {
+    "promptTokenCount": 903,
+    "candidatesTokenCount": 146,
+    "totalTokenCount": 1049,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 903
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

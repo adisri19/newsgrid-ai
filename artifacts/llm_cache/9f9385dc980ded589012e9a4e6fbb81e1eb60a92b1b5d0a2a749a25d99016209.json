@@ -1,0 +1,22 @@
+{
+  "key": "9f9385dc980ded589012e9a4e6fbb81e1eb60a92b1b5d0a2a749a25d99016209",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "ALTA",
+    "reason": "The reading material explicitly mentions 'Alta Badia' as the location of the ski race with the Gran Risa slope."
+  },
+  "usage": {
+    "promptTokenCount": 1092,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1145,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "key": "aa0f7abb68badcba51041dcb03be4a26abf6bf704da9237ec6a9a622b4bf7939",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "add": [
+      {
+        "text": "Ensure clues for niche proper nouns like animation studios or specific sports records include a clear, accessible hint or cross-reference to avoid ambiguity.",
+        "evidence": "Multiple personas failed on clues for 'White studio' (2A) and 'Vertex Force' studio (5D), as well as the specific Oilers milestone (7A)."
+      }
+    ],
+    "remove_ids": [],
+    "reason": "The current_affairs_fan underperformed (4 solves) due to difficulty with niche entertainment and sports clues, while others struggled with specific proper noun identification."
+  },
+  "usage": {
+    "promptTokenCount": 2756,
+    "candidatesTokenCount": 138,
+    "totalTokenCount": 2894,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2756
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

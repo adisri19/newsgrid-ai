@@ -1,96 +1,192 @@
 {
   "puzzle_id": "baseline-3",
-  "news_date": "2026-12-16",
+  "news_date": "2026-12-21",
   "grid": [
-    "##S#WILDE",
-    "##U#O####",
-    "##P#RATHI",
-    "##E#L###N",
-    "##RYDER#D",
-    "######O#E",
-    "######O#X",
-    "##SWEET##",
-    "#########"
+    "WORSE###M",
+    "A##K####A",
+    "N##A##Z#U",
+    "D##G##A#N",
+    "E#WITCH#G",
+    "R#####I#A",
+    "E#BRANDON",
+    "R#######U",
+    "S#TAKASHI"
   ],
   "words": [
     {
-      "answer": "SUPER",
-      "clue": "\u2026 lucrative deals in the Pakistan ___ League, there was plenty of \u2026",
-      "topic": "sports",
+      "answer": "WORSE",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 21 — Mike — Hang in There, It Gets Worse — 10k Global",
+      "is_disaster": false,
+      "avg_daily_views": 207.4,
       "source": {
-        "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
-        "published_date": "2026-12-16"
+        "title": "Mike series concludes with final episode",
+        "url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "published_date": "2026-12-21"
+      },
+      "clue": "The second half of the phrase \"Hang in There, It Gets...\" from the Mike series.",
+      "judge": {
+        "answer": "WORSE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid entertainment clue."
       },
       "row": 1,
-      "col": 3,
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "WANDERERS",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "Test 2652 — 17–21 December — Wanderers Stadium, Johannesburg — by 218 runs",
+      "is_disaster": false,
+      "avg_daily_views": 1631.7,
+      "source": {
+        "title": "South Africa wins cricket test match in Johannesburg",
+        "url": "https://en.wikipedia.org/wiki/Johannesburg",
+        "published_date": "2026-12-21"
+      },
+      "clue": "The stadium in Johannesburg that hosted South Africa's 218-run cricket test victory.",
+      "judge": {
+        "answer": "WANDERERS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid sports clue."
+      },
+      "row": 1,
+      "col": 1,
       "direction": "down",
       "id": "1D"
     },
     {
-      "answer": "WILDE",
-      "clue": "\u2026 feel, at times, appropriately suffocating, ___\u2019s direction and her genuine appreciation \u2026",
-      "topic": "entertainment",
+      "answer": "SKAGI",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "The bears, which are not native to Iceland, were first spotted on the Skagi peninsula and are believed to have reached the country on an ice floe that broke off from Greenland.",
+      "is_disaster": false,
+      "avg_daily_views": 3770.3,
       "source": {
-        "title": "Best movies of 2026 in the US: No 3 \u2013 The Invite",
-        "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
-        "published_date": "2026-12-16"
+        "title": "Iceland police shoot two polar bears dead",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "published_date": "2026-12-21"
+      },
+      "clue": "Peninsula where the non-native animals were first spotted before being shot in Iceland.",
+      "judge": {
+        "answer": "SKAGI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid current affairs clue."
       },
       "row": 1,
-      "col": 5,
-      "direction": "across",
-      "id": "2A"
-    },
-    {
-      "answer": "WORLD",
-      "clue": "\u2026 Welcome to the Cumbia Keyboardist ___ Cup, the craziest contest in \u2026",
-      "topic": "entertainment",
-      "source": {
-        "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
-        "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
-        "published_date": "2026-12-16"
-      },
-      "row": 1,
-      "col": 5,
+      "col": 4,
       "direction": "down",
       "id": "2D"
     },
     {
-      "answer": "RATHI",
-      "clue": "\u2026 backing to chief executive Nikhil ___, who is facing pressure to \u2026",
-      "topic": "current_affairs",
+      "answer": "MAUNGANUI",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "WODI 1583 — 21 December — Bay Oval, Mount Maunganui — by 7 wickets (DLS)",
+      "is_disaster": false,
+      "avg_daily_views": 145.2,
       "source": {
-        "title": "FCA chair backs chief executive after shock cancellation of \u00a39.1bn compensation scheme",
-        "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
-        "published_date": "2026-12-16"
+        "title": "New Zealand wins women's cricket match via DLS",
+        "url": "https://en.wikipedia.org/wiki/Duckworth%E2%80%93Lewis%E2%80%93Stern_method",
+        "published_date": "2026-12-21"
       },
-      "row": 3,
-      "col": 5,
-      "direction": "across",
-      "id": "3A"
+      "clue": "New Zealand coastal town where a women's cricket match was decided by the DLS method.",
+      "judge": {
+        "answer": "MAUNGANUI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid sports clue."
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "3D"
     },
     {
-      "answer": "INDEX",
-      "clue": "\u2026 Home \u200cBuilders/Wells Fargo Housing Market ___ released on Wednesday showed builder \u2026",
+      "answer": "ZAHID",
       "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.",
+      "is_disaster": false,
+      "avg_daily_views": 5461.8,
       "source": {
-        "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
-        "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-        "published_date": "2026-12-16"
+        "title": "Barisan Nasional withdraws support for Anwar Ibrahim government",
+        "url": "https://en.wikipedia.org/wiki/Malaysia",
+        "published_date": "2026-12-21"
+      },
+      "clue": "Ahmad Hamidi, the BN leader whose potential removal sparked the Malaysian government's support withdrawal.",
+      "judge": {
+        "answer": "ZAHID",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid current affairs clue."
       },
       "row": 3,
-      "col": 9,
+      "col": 7,
       "direction": "down",
       "id": "4D"
     },
     {
-      "answer": "RYDER",
-      "clue": "\u2026 McIlroy to help design 2031 ___ Cup course at Camiral",
-      "topic": "sports",
+      "answer": "WITCH",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 21 — Hello, I am a Witch, and My Crush Wants Me to Make a Love Potion! — 12 — Diomedéa — Keizō Kusakawa — Dōmo, Suki na Hito ni Horegusuri o Iraisareta Majo desu",
+      "is_disaster": false,
+      "avg_daily_views": 1501.3,
       "source": {
-        "title": "\u2018Create real drama\u2019: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
-        "published_date": "2026-12-16"
+        "title": "Hello I am a Witch anime series concludes",
+        "url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "published_date": "2026-12-21"
+      },
+      "clue": "Magical title character of an anime series that just finished its twelve-episode run.",
+      "judge": {
+        "answer": "WITCH",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid entertainment clue."
       },
       "row": 5,
       "col": 3,
@@ -98,29 +194,61 @@
       "id": "5A"
     },
     {
-      "answer": "ROOT",
-      "clue": "\u2026 he\u2019s missed the nuances,\u201d Joe ___ said. \u201cYou can tell how \u2026",
+      "answer": "BRANDON",
       "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "December 21–27 — Brandon Miller (Charlotte Hornets) — Cooper Flagg (Dallas Mavericks)",
+      "is_disaster": false,
+      "avg_daily_views": 3451.5,
       "source": {
-        "title": "Peak South Africa pose daunting test for Fleming\u2019s red-ball coaching bow with England",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
-        "published_date": "2026-12-16"
+        "title": "Brandon Miller faces Cooper Flagg in NBA matchup",
+        "url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "published_date": "2026-12-21"
       },
-      "row": 5,
-      "col": 7,
-      "direction": "down",
-      "id": "6D"
+      "clue": "Hornets guard facing off against the young phenom Cooper Flagg in a recent NBA showdown.",
+      "judge": {
+        "answer": "BRANDON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid sports clue."
+      },
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "id": "6A"
     },
     {
-      "answer": "SWEET",
-      "clue": "\u2026 a cover of their song ___ Disposition was used on footage \u2026",
+      "answer": "TAKASHI",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 21 — My Girlfriend's Friend — 12 — Quad — Takashi Andō — Kanojo no Tomodachi",
+      "is_disaster": false,
+      "avg_daily_views": 398.4,
       "source": {
-        "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-        "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-        "published_date": "2026-12-16"
+        "title": "My Girlfriend's Friend anime series finishes run",
+        "url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "published_date": "2026-12-21"
       },
-      "row": 8,
+      "clue": "Andō, the director of the recently completed anime series \"My Girlfriend's Friend.\"",
+      "judge": {
+        "answer": "TAKASHI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid entertainment clue."
+      },
+      "row": 9,
       "col": 3,
       "direction": "across",
       "id": "7A"
@@ -131,114 +259,134 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "ROOT"
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "MAUNGANUI"
         },
         {
           "word": "1D",
-          "guess": "SUPER"
+          "guess": "WANDERERS"
+        },
+        {
+          "word": "6A",
+          "guess": "MILLERN"
+        },
+        {
+          "word": "1A",
+          "guess": "WORSE"
+        },
+        {
+          "word": "6A",
+          "guess": "MILLERN"
         },
         {
           "word": "2D",
-          "guess": "WORLD"
+          "guess": "SNAEF"
         },
         {
           "word": "5A",
-          "guess": "RYDER"
-        },
-        {
-          "word": "2A",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "guess": "HELLO"
         }
       ],
       "gave_up": true,
-      "words_solved": 4
+      "words_solved": 3
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2A",
-          "guess": "WILDE"
+          "word": "5A",
+          "guess": "WITCH"
         },
         {
-          "word": "2D",
-          "guess": "WORLD"
+          "word": "1A",
+          "guess": "WORSE"
         },
         {
           "word": "7A",
-          "guess": "SWEET"
-        },
-        {
-          "word": "5A",
-          "guess": "RYDER"
+          "guess": "TAKASHI"
         },
         {
           "word": "1D",
+          "guess": "WANDERERS"
+        },
+        {
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
+          "word": "2D",
+          "guess": "SNAEI"
         },
         {
           "word": "4D",
+          "guess": "ZAHID"
+        },
+        {
+          "word": "2D",
+          "guess": "SNAEI"
+        },
+        {
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "3D",
+          "guess": "WHANGAREI"
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "INDEX"
-        },
-        {
           "word": "2D",
-          "guess": "WORLD"
+          "guess": "SKAGI"
         },
         {
-          "word": "3A",
-          "guess": "RATHI"
+          "word": "4D",
+          "guess": "ZAHID"
         },
         {
           "word": "5A",
-          "guess": "RYDER"
+          "guess": "WITCH"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "WANDERERS"
         },
         {
-          "word": "2A",
-          "guess": ""
+          "word": "1A",
+          "guess": "WORSE"
         },
         {
-          "word": "6D",
+          "word": "6A",
           "guess": ""
         },
         {
           "word": "7A",
           "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "WHANGAREI"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
     }
   ]
 }

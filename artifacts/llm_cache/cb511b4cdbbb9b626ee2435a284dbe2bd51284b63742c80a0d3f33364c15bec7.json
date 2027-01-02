@@ -1,0 +1,22 @@
+{
+  "key": "cb511b4cdbbb9b626ee2435a284dbe2bd51284b63742c80a0d3f33364c15bec7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "YOBE",
+    "reason": "The reading material states that nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, to escape religious extremism, which fits the 4-letter pattern ending in E."
+  },
+  "usage": {
+    "promptTokenCount": 1321,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1393,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1321
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

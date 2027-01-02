@@ -1,0 +1,22 @@
+{
+  "key": "d54dac2401cf9ccc5aa6c00ee7442db86664f3cce35b1ce98f3d25f9c7975b75",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1A",
+    "guess": "HIBARI",
+    "reason": "The reading material explicitly states 'Tougen Anki: Nikko Kegon Falls Arc — 12 — Studio Hibari', which matches the pattern H.B... and the length of 6."
+  },
+  "usage": {
+    "promptTokenCount": 1041,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1111,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1041
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

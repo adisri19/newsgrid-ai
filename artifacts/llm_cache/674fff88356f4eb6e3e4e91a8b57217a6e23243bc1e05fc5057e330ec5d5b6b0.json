@@ -1,0 +1,22 @@
+{
+  "key": "674fff88356f4eb6e3e4e91a8b57217a6e23243bc1e05fc5057e330ec5d5b6b0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1A",
+    "guess": "STREAM",
+    "reason": "The headline 'Frisco King Premieres on Paramount Plus' implies that the series is being accessed via a streaming service, and 'STREAM' fits the 6-letter pattern S....."
+  },
+  "usage": {
+    "promptTokenCount": 668,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 734,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 668
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

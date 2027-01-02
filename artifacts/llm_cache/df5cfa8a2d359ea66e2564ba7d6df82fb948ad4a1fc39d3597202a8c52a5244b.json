@@ -1,0 +1,22 @@
+{
+  "key": "df5cfa8a2d359ea66e2564ba7d6df82fb948ad4a1fc39d3597202a8c52a5244b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "CRICKET",
+    "reason": "The reading material mentions Nepal winning a cricket match at the Tribhuvan University Ground, and the pattern ..I..E fits CRICKET."
+  },
+  "usage": {
+    "promptTokenCount": 1107,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1164,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1107
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

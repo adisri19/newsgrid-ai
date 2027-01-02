@@ -1,0 +1,22 @@
+{
+  "key": "d67987b34dc11c316a23663e1673d8788b4c36a430af666d4c91de5ab7937b90",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "ODISHA",
+    "reason": "The reading material explicitly states 'Odisha sacks head coach Purushothaman', which fits the 6-letter pattern O..... and the clue about an Indian football club parting ways with their head coach."
+  },
+  "usage": {
+    "promptTokenCount": 890,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 961,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 890
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

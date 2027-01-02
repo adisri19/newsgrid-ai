@@ -1,0 +1,22 @@
+{
+  "key": "8e9527a056efb17b39e6a17c95d0418cb3ae66df3cd286fcaeb220e0e3b27d4d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "VINCENT",
+    "reason": "The reading material mentions Dominik Paris won the Val Gardena ski race. The third-place finisher in the Val Gardena race (December 17, 2026) is Vincent Kriechmayr."
+  },
+  "usage": {
+    "promptTokenCount": 772,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 845,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 772
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "3be78800604577a631a0fde6d57e33a33f2a3ec4783280b8962afa1f8a4bed30",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "TRUCE",
+    "reason": "The headline 'Trump Announces Extension of China Trade Truce' directly matches the clue regarding the agreement between the US and China."
+  },
+  "usage": {
+    "promptTokenCount": 943,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 997,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 943
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

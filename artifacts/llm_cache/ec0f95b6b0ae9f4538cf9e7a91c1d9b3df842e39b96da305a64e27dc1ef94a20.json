@@ -1,0 +1,117 @@
+{
+  "key": "ec0f95b6b0ae9f4538cf9e7a91c1d9b3df842e39b96da305a64e27dc1ef94a20",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "NELSON",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "level": "open",
+        "clue": "New Zealand city hosting the WT20I cricket match on December 10."
+      },
+      {
+        "answer": "ROSEAU",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "level": "inside",
+        "clue": "Dominican capital where Windsor Park hosted a cricket match on December 10."
+      },
+      {
+        "answer": "STOKE",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "level": "inside",
+        "clue": "New Zealand suburb where the Saxton cricket ground is located."
+      },
+      {
+        "answer": "FIELD",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "level": "inside",
+        "clue": "Alternative name for the cricket ground in Saxton, New Zealand."
+      },
+      {
+        "answer": "FIDE",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "Global body governing the championship match Sindarov won today."
+      },
+      {
+        "answer": "DRAMA",
+        "source_url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+        "level": "inside",
+        "clue": "Genre of the miniseries about the Ramsey case mentioned on December 10."
+      },
+      {
+        "answer": "COMCAST",
+        "source_url": "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+        "level": "inside",
+        "clue": "Parent corporation that operates the Peacock streaming service."
+      },
+      {
+        "answer": "ELITE",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "inside",
+        "clue": "Professional basketball league for teens launched by Overtime in 2021."
+      },
+      {
+        "answer": "ATLANTA",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "inside",
+        "clue": "City where the Overtime boxing matches were first held."
+      },
+      {
+        "answer": "YOUTUBE",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "inside",
+        "clue": "Social media platform used by Overtime to distribute sports content."
+      },
+      {
+        "answer": "JOSEON",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "inside",
+        "clue": "Korean dynasty that preceded the modern era and maintained isolationism."
+      },
+      {
+        "answer": "PATTI",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "inside",
+        "clue": "Punjab constituency represented by the late Laljit Singh Bhullar."
+      },
+      {
+        "answer": "MANN",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "inside",
+        "clue": "Chief minister whose cabinet Bhullar served in as a transport minister."
+      },
+      {
+        "answer": "SUICIDE",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "inside",
+        "clue": "Tragic manner in which the former MLA died while incarcerated."
+      },
+      {
+        "answer": "CANADA",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "level": "open",
+        "clue": "Nation whose leader announced the creation of a new foreign intelligence service."
+      },
+      {
+        "answer": "SERVICE",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "level": "open",
+        "clue": "Type of new foreign intelligence agency Mark Carney is establishing."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2288,
+    "candidatesTokenCount": 1107,
+    "totalTokenCount": 3395,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2288
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

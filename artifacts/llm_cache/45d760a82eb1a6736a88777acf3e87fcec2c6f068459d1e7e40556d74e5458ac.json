@@ -1,0 +1,22 @@
+{
+  "key": "45d760a82eb1a6736a88777acf3e87fcec2c6f068459d1e7e40556d74e5458ac",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "ISLAMIC",
+    "reason": "The reading material explicitly mentions 'Islamic extremism in Northern Nigeria' in the context of the security crisis."
+  },
+  "usage": {
+    "promptTokenCount": 1164,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1214,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1164
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

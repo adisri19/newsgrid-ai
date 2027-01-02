@@ -1,0 +1,22 @@
+{
+  "key": "be84e5b728ad62b7f3af27bbf064ecc231f812cabfbc217770c47d8ea564cf47",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "5A",
+    "guess": "WERWULF",
+    "reason": "The reading material explicitly mentions Robin Carolan released the Werwulf soundtrack, which fits the 7-letter pattern .E..... and the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 781,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 842,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 781
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

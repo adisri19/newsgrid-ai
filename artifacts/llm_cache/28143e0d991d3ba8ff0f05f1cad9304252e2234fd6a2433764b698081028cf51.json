@@ -1,0 +1,22 @@
+{
+  "key": "28143e0d991d3ba8ff0f05f1cad9304252e2234fd6a2433764b698081028cf51",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "SOCHAUX",
+    "reason": "The reading material states that Georges Lech died in Sochaux on 10 December 2026, and the word length for 6A is 7 letters."
+  },
+  "usage": {
+    "promptTokenCount": 3392,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 3458,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3392
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "a6bd5907ed6d6110e4aa33ecc58e0279866b7fc8aca20574b93b6b77f28f7447",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "5A",
+    "guess": "ODISHA",
+    "reason": "The reading material explicitly states that Odisha sacked head coach Purushothaman, and the pattern O....A matches the length and letters."
+  },
+  "usage": {
+    "promptTokenCount": 979,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1036,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 979
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

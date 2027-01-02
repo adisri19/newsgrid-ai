@@ -1,0 +1,22 @@
+{
+  "key": "0f2f915c7b99fddd10220b94ec0f93b6ee527871a8d141577bd055afad0f3e26",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "CNN",
+    "reason": "The reading material explicitly states that CNN reported on Iran banning the American video game Grand Theft Auto VI."
+  },
+  "usage": {
+    "promptTokenCount": 1104,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1152,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1104
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

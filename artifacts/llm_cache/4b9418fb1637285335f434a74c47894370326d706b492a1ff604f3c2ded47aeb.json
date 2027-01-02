@@ -1,0 +1,22 @@
+{
+  "key": "4b9418fb1637285335f434a74c47894370326d706b492a1ff604f3c2ded47aeb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "PATTI",
+    "reason": "Laljit Singh Bhullar was the MLA for the Patti constituency in Punjab."
+  },
+  "usage": {
+    "promptTokenCount": 5637,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 5682,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5637
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

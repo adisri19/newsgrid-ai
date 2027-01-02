@@ -1,0 +1,22 @@
+{
+  "key": "af4b2c3bb1e8c96fc4bfa894a5291a57e2c7f5ad0a881415efdf004384a964d4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "GOGGIA",
+    "reason": "The reading material states that Sofia Goggia finished behind Cornelia Hütter in the St. Moritz alpine skiing event on December 18, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 896,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 960,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 896
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

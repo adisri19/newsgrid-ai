@@ -1,0 +1,141 @@
+{
+  "key": "f40f78156d4e073232a93f153baba7c5f1558aa5b1d893b6314a553f0e1900d5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 101,
+  "response": {
+    "judgments": [
+      {
+        "answer": "BONES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid clue linking the label to the specific release."
+      },
+      {
+        "answer": "NETFLIX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Straightforward and accurate."
+      },
+      {
+        "answer": "PBS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "General knowledge clue, not specific to the news date."
+      },
+      {
+        "answer": "WERWULF",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good open clue for a specific release."
+      },
+      {
+        "answer": "WELSH",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate description of the title structure."
+      },
+      {
+        "answer": "SHEDAR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate description of the title structure."
+      },
+      {
+        "answer": "DREAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple word-part clue."
+      },
+      {
+        "answer": "MOSQUE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Relevant and accurate to the news event."
+      },
+      {
+        "answer": "IRAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "ARRESTED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Clear and accurate."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1003,
+    "candidatesTokenCount": 968,
+    "totalTokenCount": 1971,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1003
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

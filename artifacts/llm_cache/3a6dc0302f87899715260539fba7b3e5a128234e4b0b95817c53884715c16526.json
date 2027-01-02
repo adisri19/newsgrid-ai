@@ -1,0 +1,22 @@
+{
+  "key": "3a6dc0302f87899715260539fba7b3e5a128234e4b0b95817c53884715c16526",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "BOO",
+    "reason": "The clue refers to the North American Box Office revenue milestone mentioned in the reading material, and BOO is a common abbreviation for Box Office."
+  },
+  "usage": {
+    "promptTokenCount": 1269,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1326,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1269
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

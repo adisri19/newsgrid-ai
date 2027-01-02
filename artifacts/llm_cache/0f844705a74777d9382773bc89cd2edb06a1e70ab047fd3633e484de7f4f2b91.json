@@ -1,0 +1,22 @@
+{
+  "key": "0f844705a74777d9382773bc89cd2edb06a1e70ab047fd3633e484de7f4f2b91",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "USA",
+    "reason": "The clue refers to the embassy name targeted in Amman, which is the US Embassy."
+  },
+  "usage": {
+    "promptTokenCount": 954,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 999,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 954
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

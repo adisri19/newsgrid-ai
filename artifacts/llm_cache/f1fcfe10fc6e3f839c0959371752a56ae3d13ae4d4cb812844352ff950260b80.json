@@ -1,0 +1,22 @@
+{
+  "key": "f1fcfe10fc6e3f839c0959371752a56ae3d13ae4d4cb812844352ff950260b80",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "8A",
+    "guess": "SAIN",
+    "reason": "The clue refers to the Broken Saintess season two finale, and the pattern .A.. fits SAIN (as in Saintess)."
+  },
+  "usage": {
+    "promptTokenCount": 652,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 708,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 652
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

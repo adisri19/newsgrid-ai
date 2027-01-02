@@ -1,0 +1,22 @@
+{
+  "key": "8270861f49498f228f9b6bdde65f7c468358574a85425507941c794780fb47d7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "EXENBERGER",
+    "reason": "Eduard Exenberger is the alpine skier who placed behind Loïc Meillard and Clément Noël in the December 21 results."
+  },
+  "usage": {
+    "promptTokenCount": 670,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 728,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 670
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

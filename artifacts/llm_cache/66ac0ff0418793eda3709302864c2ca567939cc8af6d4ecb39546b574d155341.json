@@ -1,0 +1,22 @@
+{
+  "key": "66ac0ff0418793eda3709302864c2ca567939cc8af6d4ecb39546b574d155341",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "VANCOUVER",
+    "reason": "The headline states 'Vancouver Whitecaps Win First Major League Soccer Championship', and the pattern ...CO.... fits VANCOUVER."
+  },
+  "usage": {
+    "promptTokenCount": 1061,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1114,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1061
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

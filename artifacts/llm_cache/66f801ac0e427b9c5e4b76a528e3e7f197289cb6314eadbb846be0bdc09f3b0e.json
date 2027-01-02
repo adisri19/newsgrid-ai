@@ -1,0 +1,22 @@
+{
+  "key": "66f801ac0e427b9c5e4b76a528e3e7f197289cb6314eadbb846be0bdc09f3b0e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "OMAN",
+    "reason": "The WODI cricket match mentioned in the context took place in Oman, and the pattern O... fits the 4-letter length."
+  },
+  "usage": {
+    "promptTokenCount": 1211,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1267,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1211
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

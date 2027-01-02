@@ -1,0 +1,22 @@
+{
+  "key": "658a04f14c3e39b719b55101a5933e44b9918924574ab46caccf184687ed3fd4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "SOCCER",
+    "reason": "The Vancouver Whitecaps are a Major League Soccer team, and the clue asks for a 6-letter sport starting with SO."
+  },
+  "usage": {
+    "promptTokenCount": 1030,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1086,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1030
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

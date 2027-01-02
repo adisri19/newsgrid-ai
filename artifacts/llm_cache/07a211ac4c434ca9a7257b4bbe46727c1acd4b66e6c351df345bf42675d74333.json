@@ -1,0 +1,22 @@
+{
+  "key": "07a211ac4c434ca9a7257b4bbe46727c1acd4b66e6c351df345bf42675d74333",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4A",
+    "guess": "COUNCIL",
+    "reason": "The reading material explicitly mentions 'UN Security Council Begins Caretaker Secretary General Selection', which fits the clue and the pattern."
+  },
+  "usage": {
+    "promptTokenCount": 962,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1015,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 962
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

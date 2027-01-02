@@ -1,0 +1,22 @@
+{
+  "key": "30edcf5441b54ddebaa6f56a614752474184f23b931ab28702b484a0f1102894",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6D",
+    "guess": "JURY",
+    "reason": "The headline 'Soldier Convicted of Wire Fraud Over Polymarket Bets' implies a legal process where a jury would be the group that convicted the soldier."
+  },
+  "usage": {
+    "promptTokenCount": 742,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 802,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 742
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "01c0343d680c896f6d99053e11a89ca37f4b543e1dc8735bb4a8fb54196e8e4e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "RAMUNE",
+    "reason": "The anime series mentioned in the reading material is 'Chitose Is in the Ramune Bottle', which fits the 6-letter pattern ...U.. and the clue about a soda bottle."
+  },
+  "usage": {
+    "promptTokenCount": 1341,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1409,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1341
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

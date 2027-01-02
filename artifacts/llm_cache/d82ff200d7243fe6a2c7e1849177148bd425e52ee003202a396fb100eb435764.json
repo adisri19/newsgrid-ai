@@ -1,0 +1,22 @@
+{
+  "key": "d82ff200d7243fe6a2c7e1849177148bd425e52ee003202a396fb100eb435764",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "FRISCO",
+    "reason": "The headline 'Frisco King Premieres on Paramount Plus' directly matches the clue for the title character of the new series."
+  },
+  "usage": {
+    "promptTokenCount": 708,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 763,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 708
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

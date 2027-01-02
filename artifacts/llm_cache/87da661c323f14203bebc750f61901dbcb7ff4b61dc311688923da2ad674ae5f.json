@@ -1,0 +1,22 @@
+{
+  "key": "87da661c323f14203bebc750f61901dbcb7ff4b61dc311688923da2ad674ae5f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MULPANI",
+    "reason": "The reading material explicitly states that Mulpani hosted an international cricket match victory on December 20, matching the pattern and length."
+  },
+  "usage": {
+    "promptTokenCount": 1079,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1136,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1079
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

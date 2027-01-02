@@ -1,0 +1,22 @@
+{
+  "key": "43aa79bfebe7c19a689978b6dc5095a7bdd68c240d66fcb4520bff81b6b8a950",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "AFP",
+    "reason": "The reading material mentions 'AFP via L'Orient Today' in the context of the Iran car bombing, and AFP is a common news outlet that reports on international news like the Iran video game ban."
+  },
+  "usage": {
+    "promptTokenCount": 1217,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1285,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1217
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

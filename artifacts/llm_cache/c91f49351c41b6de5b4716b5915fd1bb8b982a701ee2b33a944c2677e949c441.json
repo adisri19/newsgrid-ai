@@ -1,0 +1,22 @@
+{
+  "key": "c91f49351c41b6de5b4716b5915fd1bb8b982a701ee2b33a944c2677e949c441",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "BOMBER",
+    "reason": "The reading material explicitly mentions Bomber Tatsuya as a participant in the three-way tag team match at the JTO finale."
+  },
+  "usage": {
+    "promptTokenCount": 818,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 874,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 818
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "b140b0afba74e46c8d003ba1018b1f9c0794510890ad2f8aa3c23a8b92746dee",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "BRESCIA",
+    "reason": "The reading material states that the A4 highway accident occurred near Brescia, Italy, which fits the 7-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 1037,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1092,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1037
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "91d65bb83e2fedf3c7dfa975ee577d0c08bbc77689a3ec75f78b17f30f9514e2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "YOBE",
+    "reason": "Yobe is a Nigerian state that has historically received refugees and nomads fleeing conflict and extremism in the region, fitting the pattern Y..E."
+  },
+  "usage": {
+    "promptTokenCount": 1260,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1318,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1260
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

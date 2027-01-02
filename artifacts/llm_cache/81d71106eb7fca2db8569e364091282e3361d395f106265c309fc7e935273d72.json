@@ -1,0 +1,22 @@
+{
+  "key": "81d71106eb7fca2db8569e364091282e3361d395f106265c309fc7e935273d72",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "CBS",
+    "reason": "The reading material explicitly states that CBS aired the I Love Lucy anniversary special."
+  },
+  "usage": {
+    "promptTokenCount": 1528,
+    "candidatesTokenCount": 43,
+    "totalTokenCount": 1571,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1528
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

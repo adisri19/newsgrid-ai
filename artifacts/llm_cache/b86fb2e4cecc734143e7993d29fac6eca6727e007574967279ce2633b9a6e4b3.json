@@ -1,0 +1,22 @@
+{
+  "key": "b86fb2e4cecc734143e7993d29fac6eca6727e007574967279ce2633b9a6e4b3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "SABAH",
+    "reason": "The Malaysian state where seven Filipinos were sentenced in a Lahad Datu court is Sabah, which fits the pattern S.B.. and the length of 5."
+  },
+  "usage": {
+    "promptTokenCount": 698,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 761,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 698
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

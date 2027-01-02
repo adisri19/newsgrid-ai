@@ -1,0 +1,22 @@
+{
+  "key": "f3b8bc6d10b96b6d4b6dc68bcb4199a514e29014b47613b12b1a6aed75752acf",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "SAYA",
+    "reason": "The reading material explicitly credits Saya Fukase for the broken saintess series."
+  },
+  "usage": {
+    "promptTokenCount": 930,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 974,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 930
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

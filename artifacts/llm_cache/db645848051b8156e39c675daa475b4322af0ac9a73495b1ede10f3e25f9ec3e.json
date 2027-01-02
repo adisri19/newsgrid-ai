@@ -1,0 +1,22 @@
+{
+  "key": "db645848051b8156e39c675daa475b4322af0ac9a73495b1ede10f3e25f9ec3e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "USA",
+    "reason": "The embassy targeted in Amman is the US Embassy, and the pattern S.. fits USA."
+  },
+  "usage": {
+    "promptTokenCount": 982,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1028,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 982
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

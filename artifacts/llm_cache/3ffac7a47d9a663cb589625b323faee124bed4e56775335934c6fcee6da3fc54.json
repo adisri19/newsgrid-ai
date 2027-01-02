@@ -1,0 +1,22 @@
+{
+  "key": "3ffac7a47d9a663cb589625b323faee124bed4e56775335934c6fcee6da3fc54",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "5A",
+    "guess": "WERWULF",
+    "reason": "The reading material explicitly states 'Robin Carolan Releases Werwulf Soundtrack', and 'Werwulf' fits the 7-letter pattern .E..... (W-E-R-W-U-L-F) and sounds like 'werewolf' (a howling nocturnal creature)."
+  },
+  "usage": {
+    "promptTokenCount": 954,
+    "candidatesTokenCount": 89,
+    "totalTokenCount": 1043,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 954
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

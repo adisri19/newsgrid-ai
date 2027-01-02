@@ -1,0 +1,105 @@
+{
+  "key": "02d3d32338b62c8984d5d1893f15dc5ac16419b7b15cb8e77efee3e23c9a7aa1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "GIRL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": false,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": false,
+        "reason": "The answer GIRL is too generic and ambiguous for a crossword clue, failing the single_answer criteria."
+      },
+      {
+        "answer": "HIROYUKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid inside clue for a specific name associated with the news event."
+      },
+      {
+        "answer": "HASHIMOTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Solid inside clue for a specific name associated with the news event."
+      },
+      {
+        "answer": "YOUNG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Appropriate clue for a major news figure in the context of the date."
+      },
+      {
+        "answer": "SAINI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good inside clue identifying the judge involved in the sentencing."
+      },
+      {
+        "answer": "JOANNE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Appropriate inside clue regarding the victim mentioned in the report."
+      },
+      {
+        "answer": "TREATY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue regarding the legislative subject of the protest."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 930,
+    "candidatesTokenCount": 730,
+    "totalTokenCount": 1660,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 930
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "07111b14e75154f4ae3343b4faf89c690fb26086ce080d5e142e7fb622572b05",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "FOX",
+    "reason": "The X Ambassadors single Incomplete is released under the FOX label."
+  },
+  "usage": {
+    "promptTokenCount": 1103,
+    "candidatesTokenCount": 41,
+    "totalTokenCount": 1144,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1103
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

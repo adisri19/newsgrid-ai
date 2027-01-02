@@ -1,0 +1,22 @@
+{
+  "key": "94353c97ccbe87b92b41f55773b7abb8a45c237b66d2bffd101299d1708ee20f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "BASIN",
+    "reason": "The reading material explicitly states that the New Zealand women secured victory at the Basin Reserve in Wellington."
+  },
+  "usage": {
+    "promptTokenCount": 860,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 908,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 860
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "5d99bdc066e83d982b90d92183ac9b458e7cc500884a5456f97514afb6efdd49",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "LUCAS",
+    "reason": "The reading material explicitly mentions Lucas Pinheiro Braathen as a competitor in the Madonna di Campiglio slalom event."
+  },
+  "usage": {
+    "promptTokenCount": 890,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 943,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 890
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

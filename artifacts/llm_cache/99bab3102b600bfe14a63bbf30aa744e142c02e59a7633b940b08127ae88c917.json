@@ -1,0 +1,22 @@
+{
+  "key": "99bab3102b600bfe14a63bbf30aa744e142c02e59a7633b940b08127ae88c917",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MCDAVID",
+    "reason": "The reading material explicitly states that Connor McDavid reached his 1,300th career point, and the pattern fits the name."
+  },
+  "usage": {
+    "promptTokenCount": 933,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 992,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 933
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "2eed4e470e35768671be3c94e12a85c37cb8dc711633a89ab27d3d56171acc8c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "CASSE",
+    "reason": "The reading material explicitly states that Mattia Casse finished behind Dominik Paris and Marco Odermatt in the Val Gardena ski race."
+  },
+  "usage": {
+    "promptTokenCount": 735,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 791,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 735
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

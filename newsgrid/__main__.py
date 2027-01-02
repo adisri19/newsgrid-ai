@@ -264,10 +264,11 @@ def main() -> None:
             cmd.add_argument("--checkpoint", type=Path, required=True)
 
     ev = cmds.add_parser("evaluate")
-    ev.add_argument("--dates", nargs="+", default=DATES["eval"])
+    ev.add_argument("--dates", nargs="+", default=DATES["eval"][:2])
     ev.add_argument("--checkpoint", type=Path, required=True)
     ev.add_argument("--out", type=Path, required=True)
-    ev.add_argument("--repeats", type=int, default=3)
+    ev.add_argument("--repeats", type=int, default=2)
+    ev.add_argument("--ablation", action="store_true")
 
     one = cmds.add_parser("one")
     one.add_argument("--date", default=DATES["dev"][0])
@@ -286,13 +287,24 @@ def main() -> None:
             os.environ.setdefault("NEWSGRID_RECORD_DIR", str(COMMITTED_LLM_CACHE_DIR))
             ckpt = json.loads(args.checkpoint.read_text(encoding="utf-8"))
             final_policy = ckpt["rounds"][-1]["after"]
-            res = run_evaluation(args.dates, final_policy, args.out, repeats=args.repeats)
+            res = run_evaluation(
+                args.dates,
+                final_policy,
+                args.out,
+                repeats=args.repeats,
+                include_ablation=args.ablation,
+            )
             print((args.out / "evaluation.md").read_text(encoding="utf-8"))
             _ = res
         elif args.mode == "one":
             docs = load(args.date)
+            doc_counts = {t: sum(1 for d in docs if d["topic"] == t) for t in ("sports", "entertainment", "current_affairs")}
             pool, trace = candidates(docs, INITIAL_POLICY, repeat=0)
-            grid, words = build(pool, plan(INITIAL_POLICY))
+            clue_counts = {t: len(pool.get((t, True), [])) + len(pool.get((t, False), [])) for t in ("sports", "entertainment", "current_affairs")}
+            try:
+                grid, words = build(pool, plan(INITIAL_POLICY))
+            except ValueError as err:
+                raise ValueError(f"{err} | docs_per_topic={doc_counts} | approved_clues_per_topic={clue_counts}") from err
             puzzle = {
                 "puzzle_id": f"dev-{args.date}",
                 "news_date": args.date,

@@ -1,0 +1,22 @@
+{
+  "key": "60f0a6b543063fe875950b8b4ed1ca004ce3959512773d41ccc6991e3d372dc1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "TROYCA",
+    "reason": "The anime series Tougen Anki Nikko Kegon Falls arc is produced by the studio Troyca."
+  },
+  "usage": {
+    "promptTokenCount": 668,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 719,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 668
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "key": "d8be1c15d8c34df9894b3a98fcdb11fff0fdf485d110cbd00b13be3ca343208f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "SASLONG",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "The steep Val Gardena slope that Dominik Paris conquered with a 56.9 percent grade."
+      },
+      {
+        "answer": "ODERMATT",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "The Swiss skier who finished behind Dominik Paris in the December 2026 Val Gardena race."
+      },
+      {
+        "answer": "CASSE",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "The Italian skier who joined Paris and Odermatt on the Val Gardena podium."
+      },
+      {
+        "answer": "TRIBHUVAN",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "The Kirtipur university ground that hosted the ODI match Nepal won by fifty-two runs."
+      },
+      {
+        "answer": "ODI",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "The format of match number 5093 played in Kirtipur on December 17."
+      },
+      {
+        "answer": "RUNS",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "The margin of victory for Nepal in the 47-point match at Mulpani."
+      },
+      {
+        "answer": "MATTIA",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "First name of the Italian skier who rounded out the top three at Val Gardena."
+      },
+      {
+        "answer": "SAINTESS",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "open",
+        "clue": "The title character whose anime season two just reached its dramatic conclusion."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "inside",
+        "clue": "The streaming giant that premiered the adaptation of Lahiri's collection on December 17."
+      },
+      {
+        "answer": "JHUMPA",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "inside",
+        "clue": "The author whose 2008 short story collection inspired the new streaming series."
+      },
+      {
+        "answer": "SAYA",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "inside",
+        "clue": "The surname of the creator behind the broken character whose season finale aired December 17."
+      },
+      {
+        "answer": "FUKASE",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "inside",
+        "clue": "The creator of the series featuring a broken character, ending its second season this December."
+      },
+      {
+        "answer": "GIBRALTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "open",
+        "clue": "The British territory that just appointed its first female chief minister."
+      },
+      {
+        "answer": "SABAH",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "level": "inside",
+        "clue": "The Malaysian state where seven Filipinos were sentenced in a Lahad Datu court."
+      },
+      {
+        "answer": "DRONES",
+        "source_url": "https://en.wikipedia.org/wiki/Iraq",
+        "level": "inside",
+        "clue": "The 181 flying devices seized by Iraqi authorities from a Baghdad warehouse."
+      },
+      {
+        "answer": "FABIAN",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "inside",
+        "clue": "The outgoing chief minister whose resignation paved the way for Arias-Vasquez."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1669,
+    "candidatesTokenCount": 1215,
+    "totalTokenCount": 2884,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1669
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

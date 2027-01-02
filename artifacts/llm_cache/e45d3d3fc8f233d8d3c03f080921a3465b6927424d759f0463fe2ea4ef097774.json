@@ -1,0 +1,22 @@
+{
+  "key": "e45d3d3fc8f233d8d3c03f080921a3465b6927424d759f0463fe2ea4ef097774",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "TBD",
+    "reason": "The reading material mentions the Saalbach ski event was rescheduled for February, which is commonly abbreviated as TBD (To Be Determined) or TBC."
+  },
+  "usage": {
+    "promptTokenCount": 766,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 825,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 766
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

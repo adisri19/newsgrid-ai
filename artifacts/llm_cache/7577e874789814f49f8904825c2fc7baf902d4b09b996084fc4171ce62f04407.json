@@ -1,0 +1,22 @@
+{
+  "key": "7577e874789814f49f8904825c2fc7baf902d4b09b996084fc4171ce62f04407",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "CASSE",
+    "reason": "The reading material mentions Mattia Casse finished behind Dominik Paris and Marco Odermatt on the Saslong course."
+  },
+  "usage": {
+    "promptTokenCount": 815,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 867,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 815
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

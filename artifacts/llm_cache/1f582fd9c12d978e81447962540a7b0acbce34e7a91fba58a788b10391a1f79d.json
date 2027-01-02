@@ -1,0 +1,22 @@
+{
+  "key": "1f582fd9c12d978e81447962540a7b0acbce34e7a91fba58a788b10391a1f79d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "MAOMAO",
+    "reason": "The series The Apothecary Diaries features the character Maomao, and the pattern ..I... fits the name if the I is the third letter."
+  },
+  "usage": {
+    "promptTokenCount": 709,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 769,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 709
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

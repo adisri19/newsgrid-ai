@@ -1,0 +1,22 @@
+{
+  "key": "eeec4ffb565deb02ac9177f7322ebbd2b84e620ce4c265908aeebdfa36a2827e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "MADURO",
+    "reason": "The clue refers to the Venezuelan leader whose ousting was the subject of illegal bets made by a soldier, which is a well-known news story involving Nicolas Maduro."
+  },
+  "usage": {
+    "promptTokenCount": 880,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 942,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 880
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

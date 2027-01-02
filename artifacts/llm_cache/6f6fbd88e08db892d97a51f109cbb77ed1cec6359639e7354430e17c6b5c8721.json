@@ -1,0 +1,22 @@
+{
+  "key": "6f6fbd88e08db892d97a51f109cbb77ed1cec6359639e7354430e17c6b5c8721",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "BRANDON",
+    "reason": "The reading material explicitly states that Brandon Miller (Charlotte Hornets) faces Cooper Flagg in a late December NBA matchup, and the pattern B..N... fits BRANDON."
+  },
+  "usage": {
+    "promptTokenCount": 929,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 992,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 929
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

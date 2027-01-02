@@ -1,0 +1,22 @@
+{
+  "key": "77eb2230539a791fdbeadd4ea6c50d25253a18dc8ad2d1b4699a1bc04bee9b3e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "BAKKKA",
+    "reason": "The reading material explicitly states that the anime series 'So What's Wrong with Getting Reborn as a Goblin?' concluded on December 21 and was produced by the studio Bakkka."
+  },
+  "usage": {
+    "promptTokenCount": 874,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 943,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 874
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

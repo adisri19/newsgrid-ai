@@ -1,0 +1,22 @@
+{
+  "key": "56fcd95cbb15a1eb0cff7ab3d5117077cc07e84db0e72fc33a3339538c2cfa0c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7D",
+    "guess": "TEZUKA",
+    "reason": "The anime series 'My Girlfriend's Friend' (Kanojo mo Kanojo) was produced by Tezuka Productions."
+  },
+  "usage": {
+    "promptTokenCount": 1211,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 1266,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1211
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

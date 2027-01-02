@@ -1,0 +1,22 @@
+{
+  "key": "9ea9f0a2724b9b295f27c8d2387b60e44132636fdf91a33d64d374a3003d10e1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "IRAN",
+    "reason": "The reading material mentions a mass shooting near an Iranian mosque that killed four people, matching the clue about a shooting in Zirkuh County."
+  },
+  "usage": {
+    "promptTokenCount": 991,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1048,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 991
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

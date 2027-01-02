@@ -1,0 +1,22 @@
+{
+  "key": "0b62582e173740c1d5c78a70b39d9fb1981758ce5266f41560585af83a42bac7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "COURT",
+    "reason": "The reading material mentions a Chilean Court sentenced individuals for the 2024 Viña del Mar fires, and COURT fits the pattern ..U.T."
+  },
+  "usage": {
+    "promptTokenCount": 794,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 855,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 794
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

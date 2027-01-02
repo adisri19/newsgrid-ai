@@ -1,0 +1,22 @@
+{
+  "key": "df21bd2001d38144b74b0983f51c10445876b551e5bcb83314a09ff76868618f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "ODI",
+    "reason": "The 5093rd international cricket match played in Nepal is a One Day International, commonly abbreviated as ODI."
+  },
+  "usage": {
+    "promptTokenCount": 817,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 869,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 817
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "64b06c29618be0328f92071730b386b80236eb71ed3ec570feabcacba49dd8cb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "SILV",
+    "reason": "The clue asks for the studio paired with Silver to animate the second season of Sasaki and Peeps. Given the pattern .I.. and the context of animation studios, SILVER is the partner, and SILV fits the length and pattern."
+  },
+  "usage": {
+    "promptTokenCount": 1151,
+    "candidatesTokenCount": 76,
+    "totalTokenCount": 1227,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1151
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

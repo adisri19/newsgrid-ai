@@ -1,0 +1,105 @@
+{
+  "key": "642385410fbf6a327ee8dda9b311f8f8e09a86bc11e1154eaf7a8e24f1b0ff4a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "NINE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "supporting_sentence": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India.",
+        "level": "open"
+      },
+      {
+        "answer": "IRAN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "supporting_sentence": "The Iranian Computer and Video Games Foundation announces that Iran has banned the sale of the American video game Grand Theft Auto VI in the country, joining Iraq in doing so.",
+        "level": "open"
+      },
+      {
+        "answer": "DARK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Dating_a_Dark_Summoner",
+        "supporting_sentence": "December 20 — I'm Dating a Dark Summoner — 12 — AtoriE — Seiya Miyajima — Dark Summoner to Dekiteiru",
+        "level": "open"
+      },
+      {
+        "answer": "THREE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "supporting_sentence": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy.",
+        "level": "open"
+      },
+      {
+        "answer": "RANMA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "supporting_sentence": "December 20 — Ranma ½ (season 3) — 12 — MAPPA — Kōnosuke Uda",
+        "level": "open"
+      },
+      {
+        "answer": "ROAD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/KwaZulu-Natal",
+        "supporting_sentence": "Nine people are killed when a SUV collides with a truck on N2 in uPhongolo Local Municipality, KwaZulu-Natal, South Africa.",
+        "level": "open"
+      },
+      {
+        "answer": "TIMID",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "supporting_sentence": "December 20 — Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé — 12 — Jumondou — Nobuaki Nakanishi — Yowaki MAX Reijō nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "level": "open"
+      },
+      {
+        "answer": "SOCCER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "supporting_sentence": "December 20 — Aoashi (season 2) — 12 — TMS Entertainment — Kazuki Yokoyama",
+        "level": "open"
+      },
+      {
+        "answer": "MAGICAL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "supporting_sentence": "December 20 — Magical Sisters LuluttoLilly (part 2) — 12 — Studio Pierrot — Shintarō Dōge — Mahō no Shimai LuluttoLilly",
+        "level": "open"
+      },
+      {
+        "answer": "TANK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "supporting_sentence": "December 20 — Tank Chair — 12 — Polygon Pictures — Sensha Isu: Tanku Chair",
+        "level": "open"
+      },
+      {
+        "answer": "UNCLE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "supporting_sentence": "December 20 — Uncle's Obsession with Cute Things — 12 — Liden Films — Tomoe Makino — Ojisan wa Kawaii Mono ga Osuki",
+        "level": "open"
+      },
+      {
+        "answer": "CUTE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "supporting_sentence": "December 20 — Uncle's Obsession with Cute Things — 12 — Liden Films — Tomoe Makino — Ojisan wa Kawaii Mono ga Osuki",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 992,
+    "candidatesTokenCount": 1227,
+    "totalTokenCount": 2219,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 992
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

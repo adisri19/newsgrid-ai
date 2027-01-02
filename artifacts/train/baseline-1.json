@@ -1,129 +1,257 @@
 {
   "puzzle_id": "baseline-1",
-  "news_date": "2026-12-14",
+  "news_date": "2026-12-19",
   "grid": [
-    "####J###M",
-    "####O###A",
-    "SOUTH#IPL",
-    "E###A#N#I",
-    "R#WORLD#K",
-    "K#####I##",
-    "I#ENERGY#",
-    "S#####O##",
+    "#P#######",
+    "FOX###M##",
+    "#L##LEAKS",
+    "#I#C##D#M",
+    "#CONNOR#D",
+    "#E#X##I#E",
+    "####WODI#",
+    "#########",
     "#########"
   ],
   "words": [
     {
-      "answer": "JOHAR",
-      "clue": "\u2026 We wanted it all\u2019: Karan ___ on Bollywood blockbuster Kabhi Khushi \u2026",
-      "topic": "entertainment",
+      "answer": "POLICE",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+      "is_disaster": true,
+      "avg_daily_views": 29750.5,
       "source": {
-        "title": "\u2018Glamour, grandeur, glory. We wanted it all\u2019: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
-        "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
-        "published_date": "2026-12-14"
+        "title": "Violent clashes erupt during protests against Israeli government",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Target of rocks and pyrotechnics, with 43 members injured during the Tel Aviv unrest.",
+      "judge": {
+        "answer": "POLICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good, relevant clue."
       },
       "row": 1,
-      "col": 5,
+      "col": 2,
       "direction": "down",
       "id": "1D"
     },
     {
-      "answer": "MALIK",
-      "clue": "\u2026 Midlands Palestine Solidarity Campaign, Naeem ___, said the documentary provided \u201cPalestinian \u2026",
+      "answer": "FOX",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 19 — Magical Explorer — 13 — White Fox — Kazuki Ohashi — Magical Explorer: Eroge no Yūjin Chara ni Tensei Shita kedo, Game Chishiki Tsukatte Jiyū ni Ikiru",
+      "is_disaster": false,
+      "avg_daily_views": 486.6,
       "source": {
-        "title": "Campaigners welcome UK charity\u2019s apology over cancelled screening of Gaza film",
-        "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
-        "published_date": "2026-12-14"
+        "title": "Magical Explorer anime series completes its season",
+        "url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "published_date": "2026-12-19"
       },
-      "row": 1,
-      "col": 9,
-      "direction": "down",
-      "id": "2D"
-    },
-    {
-      "answer": "SOUTH",
-      "clue": "\u2026 happen in dreams.\u201d Right now, ___ Africa are dreaming big.",
-      "topic": "sports",
-      "source": {
-        "title": "\u2018He\u2019s tougher than people think\u2019: what to expect from Stephen Fleming\u2019s England",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/hes-tougher-than-people-think-what-to-expect-from-stephen-fleming-england",
-        "published_date": "2026-12-14"
+      "clue": "White studio that produced the Magical Explorer anime.",
+      "judge": {
+        "answer": "FOX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue."
       },
-      "row": 3,
+      "row": 2,
       "col": 1,
       "direction": "across",
-      "id": "3A"
+      "id": "2A"
     },
     {
-      "answer": "SERKIS",
-      "clue": "\u2026 trailer, released on Monday, sees ___ reprise his role alongside Ian \u2026",
+      "answer": "MADRID",
       "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 19 — 32nd Forqué Awards — EGEDA — Madrid, Spain",
+      "is_disaster": false,
+      "avg_daily_views": 2143.7,
       "source": {
-        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
-        "published_date": "2026-12-14"
+        "title": "Madrid hosts the 32nd annual Forqué Awards",
+        "url": "https://en.wikipedia.org/wiki/Madrid",
+        "published_date": "2026-12-19"
       },
-      "row": 3,
-      "col": 1,
+      "clue": "Spanish capital currently hosting the 32nd annual Forqué Awards.",
+      "judge": {
+        "answer": "MADRID",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue."
+      },
+      "row": 2,
+      "col": 7,
       "direction": "down",
       "id": "3D"
     },
     {
-      "answer": "IPL",
-      "clue": "\u2026 register for this week\u2019s 2027 ___ auction as he is serving \u2026",
-      "topic": "sports",
+      "answer": "LEAKS",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Conservative leader Kemi Badenoch calls for an inquiry into the leaks.",
+      "is_disaster": false,
+      "avg_daily_views": 11753.1,
       "source": {
-        "title": "Harry Brook\u2019s request to pursue \u00a37.75m Pakistan T20 league deal rejected by ECB",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-        "published_date": "2026-12-14"
+        "title": "Burnham demands end to briefings against King Charles",
+        "url": "https://en.wikipedia.org/wiki/Charles_III",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Kemi Badenoch wants an inquiry into these damaging bits of information.",
+      "judge": {
+        "answer": "LEAKS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Direct and accurate."
       },
       "row": 3,
-      "col": 7,
+      "col": 5,
       "direction": "across",
       "id": "4A"
     },
     {
-      "answer": "INDIGO",
-      "clue": "\u2026 restored its Azure services that ___ airline blamed for 287 flight \u2026",
-      "topic": "current_affairs",
+      "answer": "SMDE",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
+      "is_disaster": false,
+      "avg_daily_views": 164.6,
       "source": {
-        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-        "published_date": "2026-12-14"
+        "title": "Vertex Force anime series finishes its run",
+        "url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "published_date": "2026-12-19"
+      },
+      "clue": "The animation studio responsible for the 12-episode run of Vertex Force.",
+      "judge": {
+        "answer": "SMDE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Extremely niche studio name."
       },
       "row": 3,
-      "col": 7,
+      "col": 9,
       "direction": "down",
-      "id": "4D"
+      "id": "5D"
     },
     {
-      "answer": "WORLD",
-      "clue": "\u2026 members took chance to read ___ Cup sell-off documents",
+      "answer": "CNX",
       "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
+      "is_disaster": false,
+      "avg_daily_views": 32.8,
       "source": {
-        "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
-        "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
-        "published_date": "2026-12-14"
+        "title": "Heavy snowfall forces cancellation of ski event",
+        "url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Abbreviated status for the event now pushed to February.",
+      "judge": {
+        "answer": "CNX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard abbreviation clue."
+      },
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "CONNOR",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+      "is_disaster": false,
+      "avg_daily_views": 1626.3,
+      "source": {
+        "title": "Connor McDavid reaches milestone 1,300th NHL career point",
+        "url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Oilers star who recently reached a milestone 1,300th career point.",
+      "judge": {
+        "answer": "CONNOR",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good sports clue."
       },
       "row": 5,
-      "col": 3,
+      "col": 2,
       "direction": "across",
-      "id": "5A"
+      "id": "7A"
     },
     {
-      "answer": "ENERGY",
-      "clue": "\u2026 a smaller British rival, Serica ___, for as much as $3.6bn \u2026",
-      "topic": "current_affairs",
+      "answer": "WODI",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+      "is_disaster": false,
+      "avg_daily_views": 1853.4,
       "source": {
-        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-        "published_date": "2026-12-14"
+        "title": "South Africa secures dominant cricket victory in Cape Town",
+        "url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "published_date": "2026-12-19"
+      },
+      "clue": "Format of the 1579 international match won by South Africa in Newlands.",
+      "judge": {
+        "answer": "WODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue."
       },
       "row": 7,
-      "col": 3,
+      "col": 5,
       "direction": "across",
-      "id": "6A"
+      "id": "8A"
     }
   ],
   "plays": [
@@ -131,110 +259,166 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "JOHAR"
+          "word": "7A",
+          "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "IPL"
+          "word": "6D",
+          "guess": "CNX"
         },
         {
-          "word": "3A",
-          "guess": "SOUTH"
-        },
-        {
-          "word": "5A",
-          "guess": "WORLD"
-        },
-        {
-          "word": "2D",
+          "word": "7A",
           "guess": ""
         },
         {
           "word": "3D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "7A",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "8A",
+          "guess": "WODI"
+        },
+        {
+          "word": "7A",
           "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "LEAKS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "7A",
+          "guess": "CONNOR"
+        },
+        {
+          "word": "2A",
+          "guess": "JOC"
+        },
+        {
+          "word": "5D",
+          "guess": "SUNS"
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "JOHAR"
-        },
-        {
-          "word": "2D",
-          "guess": "MALIK"
+          "word": "2A",
+          "guess": "FOX"
         },
         {
           "word": "3D",
-          "guess": "SERKIS"
+          "guess": "MADRID"
         },
         {
-          "word": "5A",
-          "guess": "WORLD"
-        },
-        {
-          "word": "3A",
+          "word": "7A",
           "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "5D",
+          "guess": "SMDE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
         },
         {
           "word": "4A",
+          "guess": "LEAKS"
+        },
+        {
+          "word": "7A",
           "guess": ""
         },
         {
-          "word": "4D",
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "1D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "6D",
+          "guess": "TBD"
+        },
+        {
+          "word": "7A",
+          "guess": "CONNOR"
+        },
+        {
+          "word": "6D",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "8A",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "JOHAR"
-        },
-        {
-          "word": "6A",
-          "guess": "ENERGY"
-        },
-        {
-          "word": "4D",
-          "guess": "INDIGO"
-        },
-        {
-          "word": "5A",
-          "guess": "WORLD"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
           "word": "3D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "7A",
           "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "7A",
+          "guess": "CONNOR"
         },
         {
           "word": "4A",
+          "guess": "LEAKS"
+        },
+        {
+          "word": "6D",
           "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "STUD"
         }
       ],
       "gave_up": false,

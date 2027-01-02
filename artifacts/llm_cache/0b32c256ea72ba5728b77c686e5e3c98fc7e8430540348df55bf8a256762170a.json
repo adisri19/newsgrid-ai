@@ -1,0 +1,22 @@
+{
+  "key": "0b32c256ea72ba5728b77c686e5e3c98fc7e8430540348df55bf8a256762170a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "KIRTIPU",
+    "reason": "The reading material states that Kirtipur hosts competitive international cricket matches, and the clue mentions a Nepal venue where an ODI match was won by 19 runs on December 20."
+  },
+  "usage": {
+    "promptTokenCount": 1221,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1290,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1221
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

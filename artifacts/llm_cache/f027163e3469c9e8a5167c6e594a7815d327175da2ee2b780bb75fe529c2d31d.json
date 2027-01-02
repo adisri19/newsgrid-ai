@@ -1,0 +1,22 @@
+{
+  "key": "f027163e3469c9e8a5167c6e594a7815d327175da2ee2b780bb75fe529c2d31d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "STADIUM",
+    "reason": "The reading material explicitly mentions the Rangiri Dambulla International Stadium as the location where the women's match ended without a result."
+  },
+  "usage": {
+    "promptTokenCount": 834,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 890,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 834
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

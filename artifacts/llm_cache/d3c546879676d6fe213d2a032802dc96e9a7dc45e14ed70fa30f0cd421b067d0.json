@@ -1,0 +1,175 @@
+{
+  "key": "d3c546879676d6fe213d2a032802dc96e9a7dc45e14ed70fa30f0cd421b067d0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "PARAMOUNT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "ANGRY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "BIRDS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "WITCH",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_World%27s_Strongest_Witch",
+        "supporting_sentence": "The World's Strongest Witch Anime Series Concludes",
+        "level": "open"
+      },
+      {
+        "answer": "CIRCUS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "supporting_sentence": "Man with a Mission Releases The Circus",
+        "level": "open"
+      },
+      {
+        "answer": "MAGIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "supporting_sentence": "A Returner's Magic Should Be Special Season Two Ends",
+        "level": "open"
+      },
+      {
+        "answer": "DISNEY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "supporting_sentence": "Disney Twisted-Wonderland Animation Season Two Airs",
+        "level": "open"
+      },
+      {
+        "answer": "SASAKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "supporting_sentence": "Sasaki and Peeps Season Two Concludes",
+        "level": "open"
+      },
+      {
+        "answer": "PEEPS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "supporting_sentence": "Sasaki and Peeps Season Two Concludes",
+        "level": "open"
+      },
+      {
+        "answer": "ROVIO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Rovio Entertainment The Angry Birds Movie 3 premiered at the Paramount Pictures studio lot in Los Angeles on December 10, 2026, and was released in the United States on December 23, 2026, by Paramount Pictures.",
+        "level": "inside"
+      },
+      {
+        "answer": "TOKYO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_World%27s_Strongest_Witch",
+        "supporting_sentence": "It premiered from October 7 to December 23, 2026, on Tokyo MX and other networks.",
+        "level": "inside"
+      },
+      {
+        "answer": "SONY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+        "level": "inside"
+      },
+      {
+        "answer": "ARVO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "supporting_sentence": "December 23 — A Returner's Magic Should Be Special (season 2) — 12 — Arvo Animation — Taishi Kawaguchi — Kikansha no Mahō wa Tokubetsu Desu",
+        "level": "inside"
+      },
+      {
+        "answer": "HULU",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "supporting_sentence": "The season premiered on Disney+ and Hulu on December 23, 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "SILVER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "supporting_sentence": "December 23 — Sasaki and Peeps (season 2) — 12 — Silver Link — Yūshi Ibe — Sasaki to Pii-chan",
+        "level": "inside"
+      },
+      {
+        "answer": "LINK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "supporting_sentence": "December 23 — Sasaki and Peeps (season 2) — 12 — Silver Link — Yūshi Ibe — Sasaki to Pii-chan",
+        "level": "inside"
+      },
+      {
+        "answer": "DANDI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Dandivine",
+        "supporting_sentence": "December 23 — Dandivine — 12 — Yi Cao — Jyuō Mujin Dandivine",
+        "level": "inside"
+      },
+      {
+        "answer": "VINE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Dandivine",
+        "supporting_sentence": "December 23 — Dandivine — 12 — Yi Cao — Jyuō Mujin Dandivine",
+        "level": "inside"
+      },
+      {
+        "answer": "CENTURY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+        "level": "inside"
+      },
+      {
+        "answer": "MEDIA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+        "level": "inside"
+      },
+      {
+        "answer": "MISSION",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+        "level": "inside"
+      },
+      {
+        "answer": "ANIMATION",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "supporting_sentence": "December 23 — A Returner's Magic Should Be Special (season 2) — 12 — Arvo Animation — Taishi Kawaguchi — Kikansha no Mahō wa Tokubetsu Desu",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1021,
+    "candidatesTokenCount": 1942,
+    "totalTokenCount": 2963,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1021
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "4924b4d0ac1bf66fc0760a51c99598a286fc9c9f740f58defb4460688bb47a56",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MILLERD",
+    "reason": "The headline 'Brandon Miller faces Cooper Flagg in NBA matchup' directly links Brandon Miller to the Hornets guard facing Cooper Flagg, and the pattern fits the name."
+  },
+  "usage": {
+    "promptTokenCount": 713,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 776,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 713
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

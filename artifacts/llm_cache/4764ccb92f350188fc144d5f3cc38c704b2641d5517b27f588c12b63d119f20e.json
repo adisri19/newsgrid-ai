@@ -1,0 +1,161 @@
+{
+  "key": "4764ccb92f350188fc144d5f3cc38c704b2641d5517b27f588c12b63d119f20e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "STRAY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "supporting_sentence": "December 17 — Stray Kids — SKZ-Replay 2026 Pt.2 — JYP, Republic The second part of SKZ-Replay 2026 was issued on December 17.",
+        "level": "open"
+      },
+      {
+        "answer": "KIDS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "supporting_sentence": "December 17 — Stray Kids — SKZ-Replay 2026 Pt.2 — JYP, Republic The second part of SKZ-Replay 2026 was issued on December 17.",
+        "level": "open"
+      },
+      {
+        "answer": "LANCE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+        "supporting_sentence": "December 17: Lance Henriksen, American actor (English dub voice of Andrei Rublev in IGPX), dies at age 86.",
+        "level": "open"
+      },
+      {
+        "answer": "LUCY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+        "supporting_sentence": "December 17, 2026: Entertainment Tonight: I Love Lucy: 75 Years of Laughter — CBS",
+        "level": "open"
+      },
+      {
+        "answer": "TED",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Ted:_The_Animated_Series",
+        "supporting_sentence": "December 17, 2026: Ted: The Animated Series — Peacock",
+        "level": "open"
+      },
+      {
+        "answer": "KURUMI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/FX_Fighter_Kurumi-chan",
+        "supporting_sentence": "December 17 — FX Fighter Kurumi-chan — 12 — Passione — Yuki Ogawa — FX Senshi Kurumi-chan The series aired from October 1 to December 17, 2026 on AT-X and other networks.",
+        "level": "open"
+      },
+      {
+        "answer": "SWORD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Reincarnated_as_a_Sword",
+        "supporting_sentence": "December 17 — Reincarnated as a Sword (season 2) — 12 — C2C — Shinji Ishihira — Tensei Shitara Ken Deshita",
+        "level": "open"
+      },
+      {
+        "answer": "EARTH",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "supporting_sentence": "December 17 — Unaccustomed Earth Based on the 2008 short story collection by Jhumpa Lahiri, it was released on Netflix on December 17, 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "SAINTESS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "supporting_sentence": "December 17 — With Vengeance, Sincerely, Your Broken Saintess (season 2) — 12 — Saya Fukase — Kizu Darake Seijo Yori Hōfuku o Komete",
+        "level": "open"
+      },
+      {
+        "answer": "REPLAY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "supporting_sentence": "December 17 — Stray Kids — SKZ-Replay 2026 Pt.2 — JYP, Republic The second part of SKZ-Replay 2026 was issued on December 17.",
+        "level": "inside"
+      },
+      {
+        "answer": "REPUBLIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stray_Kids",
+        "supporting_sentence": "December 17 — Stray Kids — SKZ-Replay 2026 Pt.2 — JYP, Republic The second part of SKZ-Replay 2026 was issued on December 17.",
+        "level": "inside"
+      },
+      {
+        "answer": "ANDREI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+        "supporting_sentence": "December 17: Lance Henriksen, American actor (English dub voice of Andrei Rublev in IGPX), dies at age 86.",
+        "level": "inside"
+      },
+      {
+        "answer": "RUBLEV",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Lance_Henriksen",
+        "supporting_sentence": "December 17: Lance Henriksen, American actor (English dub voice of Andrei Rublev in IGPX), dies at age 86.",
+        "level": "inside"
+      },
+      {
+        "answer": "CBS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+        "supporting_sentence": "December 17, 2026: Entertainment Tonight: I Love Lucy: 75 Years of Laughter — CBS",
+        "level": "inside"
+      },
+      {
+        "answer": "PEACOCK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Ted:_The_Animated_Series",
+        "supporting_sentence": "December 17, 2026: Ted: The Animated Series — Peacock",
+        "level": "inside"
+      },
+      {
+        "answer": "PASSIONE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/FX_Fighter_Kurumi-chan",
+        "supporting_sentence": "December 17 — FX Fighter Kurumi-chan — 12 — Passione — Yuki Ogawa — FX Senshi Kurumi-chan The series aired from October 1 to December 17, 2026 on AT-X and other networks.",
+        "level": "inside"
+      },
+      {
+        "answer": "YUKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/FX_Fighter_Kurumi-chan",
+        "supporting_sentence": "December 17 — FX Fighter Kurumi-chan — 12 — Passione — Yuki Ogawa — FX Senshi Kurumi-chan The series aired from October 1 to December 17, 2026 on AT-X and other networks.",
+        "level": "inside"
+      },
+      {
+        "answer": "SHINJI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Reincarnated_as_a_Sword",
+        "supporting_sentence": "December 17 — Reincarnated as a Sword (season 2) — 12 — C2C — Shinji Ishihira — Tensei Shitara Ken Deshita",
+        "level": "inside"
+      },
+      {
+        "answer": "NETFLIX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "supporting_sentence": "The series premiered on Netflix on December 17, 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "SAYA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "supporting_sentence": "December 17 — With Vengeance, Sincerely, Your Broken Saintess (season 2) — 12 — Saya Fukase — Kizu Darake Seijo Yori Hōfuku o Komete",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1006,
+    "candidatesTokenCount": 2098,
+    "totalTokenCount": 3104,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1006
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

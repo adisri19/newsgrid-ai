@@ -1,0 +1,22 @@
+{
+  "key": "e3dd0b2fae95f64fc39706bf44f2b63c75bfc3dd4fbfd473f82fc392b7fc0c9c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "DISNEY",
+    "reason": "The programming block 'Weekend Adventure' is a well-known block produced by Disney for ABC stations."
+  },
+  "usage": {
+    "promptTokenCount": 3172,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 3221,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3172
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

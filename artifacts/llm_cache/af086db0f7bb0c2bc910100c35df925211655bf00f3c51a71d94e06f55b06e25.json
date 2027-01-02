@@ -1,0 +1,22 @@
+{
+  "key": "af086db0f7bb0c2bc910100c35df925211655bf00f3c51a71d94e06f55b06e25",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "ROVIO",
+    "reason": "The reading material explicitly states that Rovio Entertainment is the company behind the Angry Birds film released by Paramount."
+  },
+  "usage": {
+    "promptTokenCount": 931,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 981,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 931
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

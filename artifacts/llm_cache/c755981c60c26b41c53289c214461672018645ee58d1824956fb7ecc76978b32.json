@@ -1,0 +1,22 @@
+{
+  "key": "c755981c60c26b41c53289c214461672018645ee58d1824956fb7ecc76978b32",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "GADI",
+    "reason": "Gadi Eisenkot is the Israeli politician and former Chief of General Staff who has been involved in recent political tensions with Netanyahu."
+  },
+  "usage": {
+    "promptTokenCount": 975,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1029,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 975
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

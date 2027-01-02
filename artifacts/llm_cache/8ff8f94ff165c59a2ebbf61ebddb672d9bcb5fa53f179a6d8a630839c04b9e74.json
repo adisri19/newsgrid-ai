@@ -1,0 +1,22 @@
+{
+  "key": "8ff8f94ff165c59a2ebbf61ebddb672d9bcb5fa53f179a6d8a630839c04b9e74",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "ALTA",
+    "reason": "The reading material explicitly mentions 'Lucas Pinheiro Braathen wins Alta Badia ski race', and the pattern A... fits ALTA."
+  },
+  "usage": {
+    "promptTokenCount": 1004,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1061,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1004
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

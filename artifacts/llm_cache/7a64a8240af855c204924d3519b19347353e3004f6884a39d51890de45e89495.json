@@ -1,0 +1,22 @@
+{
+  "key": "7a64a8240af855c204924d3519b19347353e3004f6884a39d51890de45e89495",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "CRICKET",
+    "reason": "The reading material explicitly states that ODI 5096 was a cricket match where Nepal secured a nine-wicket victory."
+  },
+  "usage": {
+    "promptTokenCount": 830,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 884,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 830
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

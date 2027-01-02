@@ -1,0 +1,22 @@
+{
+  "key": "9b13223b16469920c347ea7a01e215333bc1569bd81ac07ecab2d2ce4e2747ce",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "SURAT",
+    "reason": "The reading material explicitly states that a fire at a furniture manufacturing unit in Surat, Gujarat, killed nine workers."
+  },
+  "usage": {
+    "promptTokenCount": 1400,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1451,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1400
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

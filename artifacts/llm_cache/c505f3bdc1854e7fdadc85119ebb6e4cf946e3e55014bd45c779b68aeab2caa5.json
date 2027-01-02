@@ -1,0 +1,22 @@
+{
+  "key": "c505f3bdc1854e7fdadc85119ebb6e4cf946e3e55014bd45c779b68aeab2caa5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "SENATE",
+    "reason": "The upper house of the Canadian parliament is the Senate, and it fits the pattern .E...E (6 letters)."
+  },
+  "usage": {
+    "promptTokenCount": 4440,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 4493,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4440
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

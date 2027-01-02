@@ -1,0 +1,22 @@
+{
+  "key": "002fb455e0528948da8281332a70e73a0d5b9fc4986dbae08bb2c5429b01f11c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The reading material explicitly states that the series released on December 17th is based on the 2008 short story collection by Jhumpa Lahiri."
+  },
+  "usage": {
+    "promptTokenCount": 967,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1030,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 967
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

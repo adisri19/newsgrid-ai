@@ -1,0 +1,105 @@
+{
+  "key": "0708dd067cc044c48bc35965de6fd47399a1589121619c856a326e45fa4d1293",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "VANCOUVER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "open"
+      },
+      {
+        "answer": "SOCCER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "open"
+      },
+      {
+        "answer": "NEW",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "supporting_sentence": "WODI 1578 — 18 December — Basin Reserve, Wellington — by 8 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "VICTORY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "supporting_sentence": "WODI 1578 — 18 December — Basin Reserve, Wellington — by 8 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5095 — 18 December — Tribhuvan University International Cricket Ground, Kirtipur — by 8 runs",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5095 — 18 December — Tribhuvan University International Cricket Ground, Kirtipur — by 8 runs",
+        "level": "open"
+      },
+      {
+        "answer": "SRI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1579 — 18 December — Rangiri Dambulla International Stadium, Dambulla — No result",
+        "level": "open"
+      },
+      {
+        "answer": "DAMBULLA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1579 — 18 December — Rangiri Dambulla International Stadium, Dambulla — No result",
+        "level": "open"
+      },
+      {
+        "answer": "GROUND",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5096 — 18 December — Mulpani International Cricket Ground, Mulpani — by 9 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5096 — 18 December — Mulpani International Cricket Ground, Mulpani — by 9 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "LAUREN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "open"
+      },
+      {
+        "answer": "ALPINE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 538,
+    "candidatesTokenCount": 1146,
+    "totalTokenCount": 1684,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 538
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

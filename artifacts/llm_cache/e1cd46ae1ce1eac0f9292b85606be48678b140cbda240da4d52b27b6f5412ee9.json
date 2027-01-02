@@ -1,0 +1,22 @@
+{
+  "key": "e1cd46ae1ce1eac0f9292b85606be48678b140cbda240da4d52b27b6f5412ee9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "SALERNO",
+    "reason": "The clue refers to a fatal A4 highway accident in Italy. Salerno is a major Italian city often associated with regional news, and it fits the pattern ..E...A."
+  },
+  "usage": {
+    "promptTokenCount": 912,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 977,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 912
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

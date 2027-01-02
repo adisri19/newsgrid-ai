@@ -1,0 +1,168 @@
+{
+  "key": "d77e2e90d1b255b7a7d4b81bff450cb15e5c5259dd229e7ed8dbe45ed0409605",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+        "level": "open"
+      },
+      {
+        "answer": "CHINA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+        "level": "open"
+      },
+      {
+        "answer": "SOTTO",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "supporting_sentence": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
+        "level": "open"
+      },
+      {
+        "answer": "GUYANA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Guyana",
+        "supporting_sentence": "Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
+        "level": "open"
+      },
+      {
+        "answer": "SAUDI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "supporting_sentence": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+        "level": "open"
+      },
+      {
+        "answer": "ARABIA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "supporting_sentence": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+        "level": "open"
+      },
+      {
+        "answer": "ATIKU",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku Abubakar for the 2027 presidential election over a party leadership dispute.",
+        "level": "open"
+      },
+      {
+        "answer": "CHILE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "supporting_sentence": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
+        "level": "open"
+      },
+      {
+        "answer": "KENYA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "supporting_sentence": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+        "level": "open"
+      },
+      {
+        "answer": "BUSAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+        "level": "inside"
+      },
+      {
+        "answer": "SARA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "supporting_sentence": "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office.",
+        "level": "inside"
+      },
+      {
+        "answer": "POLLARD",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Guyana",
+        "supporting_sentence": "Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General.",
+        "level": "inside"
+      },
+      {
+        "answer": "YEMEN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "supporting_sentence": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+        "level": "inside"
+      },
+      {
+        "answer": "ALIMI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "supporting_sentence": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+        "level": "inside"
+      },
+      {
+        "answer": "ABUBAKAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku Abubakar for the 2027 presidential election over a party leadership dispute.",
+        "level": "inside"
+      },
+      {
+        "answer": "MAPOCHO",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "supporting_sentence": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the Mapocho River, contaminating Santiago's drinking water.",
+        "level": "inside"
+      },
+      {
+        "answer": "EBOLA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "supporting_sentence": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+        "level": "inside"
+      },
+      {
+        "answer": "VANCOUVER",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Air_Canada",
+        "supporting_sentence": "December 23 – A departing Air Canada airliner hits a parked Air New Zealand airliner at Vancouver International Airport, resulting in travel disruptions.",
+        "level": "inside"
+      },
+      {
+        "answer": "PERSIAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations_special_rapporteur",
+        "supporting_sentence": "23 December – The BBC files an appeal with UN special rapporteurs and an updated submission to the Independent International Fact-Finding Mission on the Islamic Republic of Iran after an Iranian military official describes the broadcaster as a legitimate \"military target\" amid escalating threats to BBC News Persian staff in London.",
+        "level": "inside"
+      },
+      {
+        "answer": "TOKYO",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Keisei_Oshiage_Line",
+        "supporting_sentence": "December 23 – A commuter train derails on the Keisei Oshiage Line in Tokyo, injuring five people.",
+        "level": "inside"
+      },
+      {
+        "answer": "KEISEI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Keisei_Oshiage_Line",
+        "supporting_sentence": "December 23 – A commuter train derails on the Keisei Oshiage Line in Tokyo, injuring five people.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1193,
+    "candidatesTokenCount": 2156,
+    "totalTokenCount": 3349,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1193
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

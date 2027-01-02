@@ -1,0 +1,22 @@
+{
+  "key": "9995991acf5eb8baacf299a9c23d6298043358d5066a916118450c3d851734a5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "SENATE",
+    "reason": "The clue asks for a proposed replacement for the House of Lords, and the reading material mentions Andy Burnham proposes an elected House of Lords, which is often referred to as a Senate in political contexts."
+  },
+  "usage": {
+    "promptTokenCount": 889,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 957,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 889
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

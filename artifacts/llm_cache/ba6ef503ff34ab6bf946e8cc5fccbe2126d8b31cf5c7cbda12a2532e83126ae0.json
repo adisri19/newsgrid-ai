@@ -1,0 +1,22 @@
+{
+  "key": "ba6ef503ff34ab6bf946e8cc5fccbe2126d8b31cf5c7cbda12a2532e83126ae0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "AXIOS",
+    "reason": "The reading material explicitly states that Rentrak reports box office revenue and cites Axios as the source providing this context."
+  },
+  "usage": {
+    "promptTokenCount": 1013,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1064,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1013
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

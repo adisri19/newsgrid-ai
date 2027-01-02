@@ -1,0 +1,22 @@
+{
+  "key": "c1fa2d6422aa5fc68f334d2e0f4d63bf1f75a0b90328526afdbc11073e367ebe",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MILLERN",
+    "reason": "The reading material explicitly mentions Brandon Miller facing Cooper Flagg in an NBA matchup, and the pattern fits the name Miller."
+  },
+  "usage": {
+    "promptTokenCount": 794,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 847,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 794
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

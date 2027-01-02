@@ -1,0 +1,22 @@
+{
+  "key": "6d53b25f658a0165be57cfc4877da0920046114ad5422ea89d94b4ef2cad05fe",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "FRASER",
+    "reason": "The reading material explicitly mentions 'Jake Fraser-McGurk Stars in Renegades Cricket Victory' and the clue asks for the Renegades batter who smashed a record-setting T20 century, which matches the pattern ..G.R."
+  },
+  "usage": {
+    "promptTokenCount": 1209,
+    "candidatesTokenCount": 76,
+    "totalTokenCount": 1285,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1209
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

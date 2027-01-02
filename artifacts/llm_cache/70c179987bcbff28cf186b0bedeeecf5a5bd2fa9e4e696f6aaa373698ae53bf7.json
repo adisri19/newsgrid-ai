@@ -1,0 +1,22 @@
+{
+  "key": "70c179987bcbff28cf186b0bedeeecf5a5bd2fa9e4e696f6aaa373698ae53bf7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "BASIN",
+    "reason": "The reading material explicitly states 'WODI 1578 — 18 December — Basin Reserve, Wellington — by 8 wickets', which matches the clue for the reserve in Wellington."
+  },
+  "usage": {
+    "promptTokenCount": 934,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1002,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 934
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

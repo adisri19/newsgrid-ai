@@ -1,0 +1,22 @@
+{
+  "key": "4f020e8036f45f0cdf6ecc963f1809286afeb31106895c1c7a2ea27891b222c0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "STADIUM",
+    "reason": "The clue refers to the Rangiri Dambulla facility where the Sri Lanka women's match ended without a result. STADIUM fits the 7-letter pattern .T..... and is the standard term for such a facility."
+  },
+  "usage": {
+    "promptTokenCount": 847,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 922,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 847
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

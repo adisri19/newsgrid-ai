@@ -1,0 +1,22 @@
+{
+  "key": "dc2bc54acbf3160e6d41390f1add3e3229074efc3d68ea228abfabebd3728005",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1A",
+    "guess": "STREAM",
+    "reason": "The reading material states that the series Frisco King started to stream exclusively on Paramount+."
+  },
+  "usage": {
+    "promptTokenCount": 1065,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1111,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1065
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

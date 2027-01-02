@@ -6,9 +6,10 @@ from collections import defaultdict
 from .config import CREATOR_MODEL, TOPICS
 from .judge import judge_clues
 from .llm import generate_json
+from .news import _has_field_value
 
 INITIAL_POLICY = {
-    "version": 1,
+    "version": 0,
     "topics": {"sports": 3, "entertainment": 3, "current_affairs": 2},
     "open_slots": {"sports": 1, "entertainment": 1, "current_affairs": 0},
     "lessons": [],
@@ -75,7 +76,10 @@ def _norm_ws(text: str) -> str:
 
 
 def _select_docs_for_topic(docs: list[dict], topic: str) -> list[dict]:
-    topic_docs = [d for d in docs if d["topic"] == topic]
+    topic_docs = sorted(
+        [d for d in docs if d["topic"] == topic],
+        key=lambda d: (d.get("is_disaster", False), -d.get("avg_daily_views", 0.0)),
+    )
     non_disaster = [d for d in topic_docs if not d.get("is_disaster")]
     if len(non_disaster) >= 4:
         return non_disaster[:12]
@@ -95,9 +99,9 @@ def _verify_candidate(cand: dict, docs_by_url: dict[str, dict]) -> dict | None:
     if cand.get("topic") != doc["topic"]:
         return None
     sentence = str(cand.get("supporting_sentence", "")).strip()
-    if len(sentence) < 15:
+    if len(sentence) < 15 or _has_field_value(sentence):
         return None
-    full_text = "\n".join([doc["title"]] + doc["body"])
+    full_text = "\n".join(doc["body"])
     norm_full = _norm_ws(full_text)
     norm_sent = _norm_ws(sentence)
     if norm_sent not in norm_full:
@@ -107,16 +111,16 @@ def _verify_candidate(cand: dict, docs_by_url: dict[str, dict]) -> dict | None:
     level = cand.get("level", "inside")
     if level not in ("open", "inside"):
         level = "inside"
-    # 'open' clues must be grounded in the headline; if answer/fact isn't in headline, keep as 'inside' unless headline supports it.
-    if level == "open" and not re.search(rf"\b{raw_ans.lower()}\b", _norm_ws(doc["title"])):
-        # Still allow open if headline clearly names the subject/entity, otherwise prefer inside.
-        pass
+    in_headline = bool(re.search(rf"\b{raw_ans.lower()}\b", _norm_ws(doc["title"])))
+    if level == "open" and not in_headline:
+        level = "inside"
     return {
         "answer": raw_ans,
         "topic": doc["topic"],
         "level": level,
         "supporting_sentence": sentence,
         "is_disaster": bool(doc.get("is_disaster")),
+        "avg_daily_views": float(doc.get("avg_daily_views", 0.0)),
         "source": {
             "title": doc["title"],
             "url": doc["url"],
@@ -137,23 +141,24 @@ def propose_candidates(docs: list[dict], repeat: int = 0) -> list[dict]:
             continue
         doc_blocks = []
         for d in chosen_docs:
-            body_preview = " ".join(d["body"][:4])[:1600]
+            body_preview = " ".join(d["body"])[:1800]
             doc_blocks.append(
-                f"URL: {d['url']}\nTOPIC: {d['topic']}\nHEADLINE: {d['title']}\nBODY: {body_preview}"
+                f"URL: {d['url']}\nTOPIC: {d['topic']}\nHEADLINE: {d['title']}\nFULL_DATED_TEXT: {body_preview}"
             )
+        day_str = chosen_docs[0]["published_date"]
         prompt = (
-            f"From the {topic} articles below, propose 22 distinct crossword answer candidates "
-            f"about THAT DAY'S news event (at least 9 'open' where the answer appears in or is directly named by the HEADLINE, "
-            f"and at least 9 'inside' from the article BODY).\n"
+            f"From the {day_str} {topic} entries below, propose 22 distinct crossword answer candidates "
+            f"strictly about {day_str}'s news event:\n"
+            f"- Propose AT LEAST 9 'open' candidates where the exact answer word (3-9 A-Z letters) appears literally in HEADLINE AND in FULL_DATED_TEXT.\n"
+            f"- Propose AT LEAST 11 'inside' candidates where the answer comes from FULL_DATED_TEXT and is NOT in HEADLINE.\n"
             f"Rules:\n"
-            f"- Every candidate and supporting_sentence MUST be about that day's news event (not unrelated historical trivia).\n"
+            f"- Every candidate and supporting_sentence MUST come from FULL_DATED_TEXT and describe an event on {day_str}.\n"
             f"- Spread candidates across DIFFERENT source URLs (at most 3 candidates per URL).\n"
-            f"- answer: single uppercase A-Z word, 3 to 9 letters (prefer 3 to 6 letters — easier to cross in a 9x9 grid), no spaces or hyphens.\n"
-            f"- Avoid dull/generic words (months, weekdays, PLAYERS, AGREEMENT, CONTRACTS, OFFICE, SEASON, etc.); pick specific names, teams, places, titles, or vivid nouns.\n"
+            f"- answer: single uppercase A-Z word, 3 to 9 letters (prefer 3 to 6 letters — easier to cross in a 9x9 grid).\n"
+            f"- Pick recognizable words, well-known places/teams/titles, or familiar public figures; skip obscure names an ordinary reader wouldn't know, and avoid dull generic words (months, weekdays, PLAYERS, AGREEMENT, CONTRACTS, OFFICE, SEASON).\n"
             f"- topic: must be '{topic}'.\n"
             f"- source_url: exact URL from the article.\n"
-            f"- supporting_sentence: exact verbatim sentence/clause copied from that article's HEADLINE or BODY containing the answer.\n"
-            f"- Prefer interesting nouns/names/places/terms; avoid generic stopwords.\n\n"
+            f"- supporting_sentence: exact verbatim sentence/entry copied from FULL_DATED_TEXT containing the answer.\n\n"
             + "\n\n---\n\n".join(doc_blocks)
         )
         res = generate_json(
@@ -163,11 +168,37 @@ def propose_candidates(docs: list[dict], repeat: int = 0) -> list[dict]:
             temperature=0.3,
             repeat=repeat,
         )
+        topic_verified = []
         for cand in res.get("candidates", []):
             v = _verify_candidate(cand, docs_by_url)
             if v and (v["answer"], v["source"]["url"]) not in seen_pairs:
                 seen_pairs.add((v["answer"], v["source"]["url"]))
-                verified.append(v)
+                topic_verified.append(v)
+
+        # If fewer than 6 open candidates across distinct URLs, run one focused open-only extraction pass.
+        open_urls = {v["source"]["url"] for v in topic_verified if v["level"] == "open"}
+        if len(open_urls) < 5:
+            open_prompt = (
+                f"From the {day_str} {topic} entries below, extract 12 'open' crossword candidates.\n"
+                f"CRITICAL: Each answer MUST be a single 3-9 letter A-Z word that appears LITERALLY inside HEADLINE "
+                f"AND inside supporting_sentence (verbatim from FULL_DATED_TEXT). Spread across DIFFERENT URLs.\n\n"
+                + "\n\n---\n\n".join(doc_blocks)
+            )
+            open_res = generate_json(
+                open_prompt,
+                CANDIDATE_SCHEMA,
+                model=CREATOR_MODEL,
+                temperature=0.2,
+                repeat=repeat,
+            )
+            for cand in open_res.get("candidates", []):
+                cand["level"] = "open"
+                v = _verify_candidate(cand, docs_by_url)
+                if v and v["level"] == "open" and (v["answer"], v["source"]["url"]) not in seen_pairs:
+                    seen_pairs.add((v["answer"], v["source"]["url"]))
+                    topic_verified.append(v)
+
+        verified.extend(topic_verified)
 
     return verified
 
@@ -194,8 +225,9 @@ def write_clues(candidates: list[dict], lessons: list[dict], repeat: int = 0) ->
         "Write one original, fun, concise crossword clue (max 18 words) for each candidate below.\n"
         "Rules:\n"
         "1. NEVER include the answer word (even across word boundaries after removing spaces/punctuation) or '___' blanks.\n"
-        "2. 'open' clues should be solvable by someone who read the headline; 'inside' clues should require a detail from the article body.\n"
-        "3. Make clues witty, natural, and unambiguous.\n"
+        "2. Every clue MUST depend on THAT DAY'S news event (who/what/where/outcome). NEVER write pure general-knowledge clues (e.g. 'state of a city') or synonym giveaways (e.g. 'concluding stage' for FINALS).\n"
+        "3. 'open' clues should be solvable by someone who read the HEADLINE; 'inside' clues should require a detail from SUPPORT that is NOT in HEADLINE.\n"
+        "4. Make clues witty, natural, and unambiguous.\n"
         f"Learned editorial lessons to follow:\n{lesson_text}\n\n"
         f"Candidates:\n{items_text}"
     )
@@ -219,7 +251,6 @@ def write_clues(candidates: list[dict], lessons: list[dict], repeat: int = 0) ->
             continue
         item = dict(cand)
         item["clue"] = clue
-        item["level"] = cl.get("level", cand["level"])
         drafted.append(item)
     return drafted
 
@@ -245,14 +276,15 @@ def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) ->
     selected_keys = {(c["answer"], c["source"]["url"]) for c in selected}
     reserve = [c for c in verified if (c["answer"], c["source"]["url"]) not in selected_keys]
 
+    news_date = docs[0]["published_date"]
     drafted = write_clues(selected, lessons, repeat=repeat)
-    approved, rejected = judge_clues(drafted, repeat=repeat)
+    approved, rejected = judge_clues(drafted, news_date=news_date, repeat=repeat)
 
     # Replace rejected clues using reserve candidates.
     replacements_pool = reserve[:16]
     if replacements_pool:
         redrafted = write_clues(replacements_pool, lessons, repeat=repeat + 100)
-        reapproved, rerejected = judge_clues(redrafted, repeat=repeat + 100)
+        reapproved, rerejected = judge_clues(redrafted, news_date=news_date, repeat=repeat + 100)
         approved.extend(reapproved)
         rejected.extend(rerejected)
 
@@ -274,7 +306,15 @@ def candidates(docs: list[dict], policy: dict | None = None, repeat: int = 0) ->
             pool[t, False] = keep_inside
 
     for k in pool:
-        pool[k].sort(key=lambda x: (x.get("is_disaster", False), -x.get("judge", {}).get("fun", 3)))
+        pool[k].sort(
+            key=lambda x: (
+                x.get("is_disaster", False),
+                -int(x.get("judge", {}).get("event_dependent", True)),
+                -int(x.get("judge", {}).get("recognizable", True)),
+                -x.get("judge", {}).get("fun", 3),
+                -x.get("avg_daily_views", 0.0),
+            )
+        )
 
     trace = {
         "verified_candidates": len(verified),

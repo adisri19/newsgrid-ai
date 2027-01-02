@@ -1,0 +1,22 @@
+{
+  "key": "318d1ab0ac550f5642ed560fe0d3a301ffb2162e2208954c43e95b238a1b652d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "COURT",
+    "reason": "The reading material mentions a 'Chilean Court' sentencing firefighters for the Viña del Mar fires, which fits the 5-letter pattern C.... and the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 926,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 990,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 926
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

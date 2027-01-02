@@ -1,0 +1,22 @@
+{
+  "key": "3c03ee6f3678037d96a1d04507be4c01fc7815f32ba6f75181b98ef3d2e8a9a6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "CRICKET",
+    "reason": "The reading material explicitly states 'Nepal Wins Cricket Match at Mulpani International Ground', and the clue asks for the sport played at Mulpani."
+  },
+  "usage": {
+    "promptTokenCount": 1136,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1195,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1136
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

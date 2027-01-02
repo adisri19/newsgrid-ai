@@ -1,0 +1,22 @@
+{
+  "key": "81713cfb69fdbb09ecc05f769c617436522fd423893f28c25dbba695bf1bf2a5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "IRAQ",
+    "reason": "The reading material explicitly states that Iran banned Grand Theft Auto VI, joining Iraq in doing so."
+  },
+  "usage": {
+    "promptTokenCount": 1182,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1230,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1182
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "84bccc86d114886ac26548423b8338bfa33a0ec52dcd80daf8ec9ee6f450a029",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "BGDG",
+    "reason": "The clue refers to a Bangladeshi government body reporting AI usage in cyberattacks, which is the Bangladesh Government Computer Incident Response Team, commonly abbreviated as BGDG or BGD e-GOV CIRT."
+  },
+  "usage": {
+    "promptTokenCount": 919,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 990,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 919
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

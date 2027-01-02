@@ -1,0 +1,22 @@
+{
+  "key": "8b39bfe75d6c63d74fa94e30de1a39e8f31f3dd8f2578127ecb4a25921a8818f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "WORSE",
+    "reason": "The Mike series final episode is titled 'Hang in There, It Gets Worse'."
+  },
+  "usage": {
+    "promptTokenCount": 925,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 970,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 925
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

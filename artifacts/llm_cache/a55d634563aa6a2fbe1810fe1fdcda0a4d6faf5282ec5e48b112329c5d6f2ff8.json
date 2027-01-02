@@ -1,0 +1,22 @@
+{
+  "key": "a55d634563aa6a2fbe1810fe1fdcda0a4d6faf5282ec5e48b112329c5d6f2ff8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "HOULT",
+    "reason": "The reading material explicitly states that English footballer Russell Hoult died on December 23, which matches the clue for 1A."
+  },
+  "usage": {
+    "promptTokenCount": 928,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 984,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 928
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

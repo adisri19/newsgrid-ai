@@ -1,0 +1,22 @@
+{
+  "key": "17092faf17d81b178bdc0482c30d36fa2e029cd05257c6069278b90900d3346f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "SABAH",
+    "reason": "The reading material mentions a Malaysian court sentencing seven Filipinos, and Sabah is a well-known Malaysian state."
+  },
+  "usage": {
+    "promptTokenCount": 850,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 901,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 850
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

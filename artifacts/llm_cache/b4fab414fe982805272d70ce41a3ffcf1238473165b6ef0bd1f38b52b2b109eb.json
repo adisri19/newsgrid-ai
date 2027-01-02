@@ -1,0 +1,22 @@
+{
+  "key": "b4fab414fe982805272d70ce41a3ffcf1238473165b6ef0bd1f38b52b2b109eb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MANWITHA",
+    "reason": "The reading material explicitly states that Man with a Mission released The Circus in late December, and the pattern fits the band name."
+  },
+  "usage": {
+    "promptTokenCount": 654,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 709,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 654
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

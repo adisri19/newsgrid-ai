@@ -1,0 +1,22 @@
+{
+  "key": "0f7d977e9b150eca78d6e647c83f062b2745d10251212bb3779cc2e95d77c065",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "TOUGEN",
+    "reason": "The reading material explicitly states 'Tougen Anki Nikko Kegon Falls Arc Premieres', and the pattern fits the 6-letter requirement."
+  },
+  "usage": {
+    "promptTokenCount": 743,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 803,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 743
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

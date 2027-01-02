@@ -1,0 +1,22 @@
+{
+  "key": "c043a368d8699ef6d2d04d619ddb28af7692619c2d3bec85719bdec36d9574eb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "IDF",
+    "reason": "The clue refers to the military force Lieberman claimed would be endangered by a strike, which in the context of Israeli military actions is commonly referred to as the IDF."
+  },
+  "usage": {
+    "promptTokenCount": 1184,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1244,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1184
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

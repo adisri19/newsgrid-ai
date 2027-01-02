@@ -1,0 +1,22 @@
+{
+  "key": "243be6128a28134cd3aa993f2a3192df01d7d6c3df9a11a3399ffbb7b5b9210a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "LINK",
+    "reason": "The reading material states that Silver Link animated the second season of Sasaki and Peeps."
+  },
+  "usage": {
+    "promptTokenCount": 1017,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 1062,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1017
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

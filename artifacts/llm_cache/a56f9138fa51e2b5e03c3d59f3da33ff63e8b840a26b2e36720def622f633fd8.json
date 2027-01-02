@@ -1,0 +1,22 @@
+{
+  "key": "a56f9138fa51e2b5e03c3d59f3da33ff63e8b840a26b2e36720def622f633fd8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "WORSE",
+    "reason": "The Mike series concludes with the phrase 'Hang in There, It Gets Worse', which fits the 5-letter pattern W..S."
+  },
+  "usage": {
+    "promptTokenCount": 1343,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1400,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1343
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

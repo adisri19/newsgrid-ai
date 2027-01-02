@@ -1,0 +1,22 @@
+{
+  "key": "295b061bc72883798768a52977b1cd311782921ad3c3f2d872d42f20326e95bc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "WARRIOR",
+    "reason": "The De Beers Diamond Oval is a cricket ground in Kimberley, South Africa, which serves as the home venue for the Northern Cape cricket team, often referred to as the Warriors."
+  },
+  "usage": {
+    "promptTokenCount": 4362,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 4427,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4362
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

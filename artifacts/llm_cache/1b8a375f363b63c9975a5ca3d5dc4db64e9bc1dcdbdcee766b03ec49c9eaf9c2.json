@@ -1,0 +1,168 @@
+{
+  "key": "1b8a375f363b63c9975a5ca3d5dc4db64e9bc1dcdbdcee766b03ec49c9eaf9c2",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "VANCOUVER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "open"
+      },
+      {
+        "answer": "SOCCER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "open"
+      },
+      {
+        "answer": "WELLINGTON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "supporting_sentence": "WODI 1578 — 18 December — Basin Reserve, Wellington — by 8 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "KIRTIPUR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5095 — 18 December — Tribhuvan University International Cricket Ground, Kirtipur — by 8 runs",
+        "level": "open"
+      },
+      {
+        "answer": "DAMBULLA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1579 — 18 December — Rangiri Dambulla International Stadium, Dambulla — No result",
+        "level": "open"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5096 — 18 December — Mulpani International Cricket Ground, Mulpani — by 9 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "MACUGA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "open"
+      },
+      {
+        "answer": "MORITZ",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "open"
+      },
+      {
+        "answer": "GOGGIA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "open"
+      },
+      {
+        "answer": "FOOTBALL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "inside"
+      },
+      {
+        "answer": "CANADA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "inside"
+      },
+      {
+        "answer": "BASIN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "supporting_sentence": "WODI 1578 — 18 December — Basin Reserve, Wellington — by 8 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "RESERVE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Wellington",
+        "supporting_sentence": "WODI 1578 — 18 December — Basin Reserve, Wellington — by 8 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5095 — 18 December — Tribhuvan University International Cricket Ground, Kirtipur — by 8 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "RANGIRI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1579 — 18 December — Rangiri Dambulla International Stadium, Dambulla — No result",
+        "level": "inside"
+      },
+      {
+        "answer": "STADIUM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "supporting_sentence": "WODI 1579 — 18 December — Rangiri Dambulla International Stadium, Dambulla — No result",
+        "level": "inside"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5096 — 18 December — Mulpani International Cricket Ground, Mulpani — by 9 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "GROUND",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5096 — 18 December — Mulpani International Cricket Ground, Mulpani — by 9 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "ALPINE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "inside"
+      },
+      {
+        "answer": "HUTTER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lauren_Macuga",
+        "supporting_sentence": "1891 — 9 — 18 December 2026 — St. Moritz (Engiadina) — 289 — Lauren Macuga — Cornelia Hütter — Sofia Goggia",
+        "level": "inside"
+      },
+      {
+        "answer": "REVOLUTION",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 768,
+    "candidatesTokenCount": 2020,
+    "totalTokenCount": 2788,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 768
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

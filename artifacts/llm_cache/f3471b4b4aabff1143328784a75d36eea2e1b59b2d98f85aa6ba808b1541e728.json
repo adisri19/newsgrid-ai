@@ -1,0 +1,22 @@
+{
+  "key": "f3471b4b4aabff1143328784a75d36eea2e1b59b2d98f85aa6ba808b1541e728",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "REINA",
+    "reason": "The reading material mentions Ara and Hiro Iijima competing in a JTO tag match, and Reina is a known wrestler who has appeared in JTO tag team matches alongside Ryuya Takekura (Bomber Tatsuya)."
+  },
+  "usage": {
+    "promptTokenCount": 1149,
+    "candidatesTokenCount": 74,
+    "totalTokenCount": 1223,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1149
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

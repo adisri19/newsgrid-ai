@@ -1,0 +1,309 @@
+{
+  "key": "1b524a04f09e7abe6ade351d5b560204b7ce1a394e1ec7b4ed6d830688816140",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "CHESS",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "open",
+        "clue": "Sindarov recently claimed the world title in this strategic board game."
+      },
+      {
+        "answer": "WIN",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "open",
+        "clue": "What Sindarov managed to do against Gukesh to secure his championship title."
+      },
+      {
+        "answer": "GEORGES",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "open",
+        "clue": "First name of the French footballer who passed away on December 10."
+      },
+      {
+        "answer": "LECH",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "open",
+        "clue": "Surname of the French footballer remembered on December 10."
+      },
+      {
+        "answer": "KIMBERLEY",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "level": "open",
+        "clue": "South African city where a T20I match was decided by seven wickets."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Location of the Tribhuvan University cricket ground that hosted an ODI match."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Cricket ground site that saw a massive 240-run victory on December 10."
+      },
+      {
+        "answer": "WINDSOR",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "level": "open",
+        "clue": "Dominica venue where a WT20I match ended with a three-run margin."
+      },
+      {
+        "answer": "KING",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "The ultimate piece Sindarov aimed to trap to secure his world championship."
+      },
+      {
+        "answer": "QUEEN",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "Powerful piece that, like the king, is one of sixteen controlled by each player."
+      },
+      {
+        "answer": "PAWNS",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "level": "inside",
+        "clue": "Eight of these infantry pieces are deployed by each side in a standard match."
+      },
+      {
+        "answer": "POLISH",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "inside",
+        "clue": "Heritage of the French footballer who died in December 2026."
+      },
+      {
+        "answer": "SOCHAUX",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "level": "inside",
+        "clue": "Town where the French footballer Georges Lech passed away at 81."
+      },
+      {
+        "answer": "KNIGHTS",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "level": "inside",
+        "clue": "Team that calls the De Beers Diamond Oval their home venue."
+      },
+      {
+        "answer": "NEPAL",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Country where the Kirtipur cricket ground is situated."
+      },
+      {
+        "answer": "SHAH",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Surname of the individual for whom the Mulpani cricket ground was renamed."
+      },
+      {
+        "answer": "PEACOCK",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "open",
+        "clue": "Theater in Los Angeles that hosted the recent Game Awards ceremony."
+      },
+      {
+        "answer": "AWARDS",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "open",
+        "clue": "Event where Grand Theft Auto VI dominated with eight wins."
+      },
+      {
+        "answer": "SIDE",
+        "source_url": "https://en.wikipedia.org/wiki/December_10_(group)",
+        "level": "open",
+        "clue": "Final word of the group name featured in the December 10 headline."
+      },
+      {
+        "answer": "WEDDING",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "level": "open",
+        "clue": "Ceremony that Ashe requested to stop in her mid-December track."
+      },
+      {
+        "answer": "ASHE",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "level": "open",
+        "clue": "Singer-songwriter who released a track about stopping a ceremony."
+      },
+      {
+        "answer": "NUMBER",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "level": "open",
+        "clue": "Word preceding 'Ones' in the Cliff Richard album title."
+      },
+      {
+        "answer": "ONES",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "level": "open",
+        "clue": "Suffix of the Cliff Richard collection charting in December."
+      },
+      {
+        "answer": "OVERTIME",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "open",
+        "clue": "Sports network that announced the end of its 24/7 channel."
+      },
+      {
+        "answer": "JURY",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "inside",
+        "clue": "Group of voters responsible for 90% of the decisions at the Game Awards."
+      },
+      {
+        "answer": "SONY",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "level": "inside",
+        "clue": "Gaming giant represented on the committee that oversees the Game Awards."
+      },
+      {
+        "answer": "LONDON",
+        "source_url": "https://en.wikipedia.org/wiki/England",
+        "level": "inside",
+        "clue": "City housing nine million of the UK's 56 million people."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/December_10_(group)",
+        "level": "inside",
+        "clue": "Streaming platform where the group 'On Your Side' was formed."
+      },
+      {
+        "answer": "VINCENT",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "level": "inside",
+        "clue": "Don McLean song written as an elegy for a Dutch painter."
+      },
+      {
+        "answer": "DREAMS",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "level": "inside",
+        "clue": "Final word in the title of Ashe's fourth album."
+      },
+      {
+        "answer": "WARNER",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "level": "inside",
+        "clue": "Record label that released Cliff Richard's covers album."
+      },
+      {
+        "answer": "HEARST",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "level": "inside",
+        "clue": "Media group that produces the 'Weekend Adventure' programming block."
+      },
+      {
+        "answer": "PUNJAB",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "open",
+        "clue": "Indian state represented by MLA Laljit Singh Bhullar."
+      },
+      {
+        "answer": "BHULLAR",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "level": "open",
+        "clue": "Surname of the MLA mentioned in the December 10 news."
+      },
+      {
+        "answer": "JAGUAR",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "level": "open",
+        "clue": "Big cat protected by a new reserve in the Pantanal wetlands."
+      },
+      {
+        "answer": "BRAZIL",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "level": "open",
+        "clue": "South American nation that just established a massive wildlife corridor."
+      },
+      {
+        "answer": "ERITREA",
+        "source_url": "https://en.wikipedia.org/wiki/Eritrea%E2%80%93United_Kingdom_relations",
+        "level": "open",
+        "clue": "Nation whose nationals were recently banned from entering the UK."
+      },
+      {
+        "answer": "BRITISH",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "level": "open",
+        "clue": "Nationality of the Home Secretary who announced the new travel ban."
+      },
+      {
+        "answer": "KNESSET",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "level": "open",
+        "clue": "Israeli legislative body that voted to change the prime minister."
+      },
+      {
+        "answer": "ISRAEL",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "level": "open",
+        "clue": "Country that saw Gadi Eisenkot confirmed as its new leader."
+      },
+      {
+        "answer": "STATES",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "level": "inside",
+        "clue": "Brazil is divided into 26 of these, plus one federal district."
+      },
+      {
+        "answer": "LONDON",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "level": "inside",
+        "clue": "The capital city of the nation that banned Eritrean visitors."
+      },
+      {
+        "answer": "GIVAT",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "level": "inside",
+        "clue": "Part of the Jerusalem neighborhood where the Knesset building is located."
+      },
+      {
+        "answer": "CABINET",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "level": "inside",
+        "clue": "Body of ministers selected by the Canadian Prime Minister."
+      },
+      {
+        "answer": "SENATE",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "level": "inside",
+        "clue": "Upper house of Canadian parliament whose members the PM helps appoint."
+      },
+      {
+        "answer": "BUSAN",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "inside",
+        "clue": "Major South Korean city mentioned alongside Daegu and Incheon."
+      },
+      {
+        "answer": "DAEGU",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "inside",
+        "clue": "One of the major cities in South Korea listed in the country's profile."
+      },
+      {
+        "answer": "SILLA",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "level": "inside",
+        "clue": "Ancient kingdom that consolidated with others to form early Korea."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 6585,
+    "candidatesTokenCount": 3277,
+    "totalTokenCount": 9862,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 6585
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "cca9ba05e9877aecb580f4044a88dc626d7789b173a5e1168dd0bb120fbb5cf9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "ODI",
+    "reason": "The reading material mentions Nepal winning cricket matches, and ODI (One Day International) is the standard format for international cricket matches."
+  },
+  "usage": {
+    "promptTokenCount": 1382,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1435,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1382
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

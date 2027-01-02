@@ -1,0 +1,22 @@
+{
+  "key": "b2829a09aea5e6e6f4ac2d786d94dec8790778438a41cc59395d2567fb9f0306",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "RYANS",
+    "reason": "The clue refers to Ryan Smith, who is the primary owner leading the new Las Vegas NBA expansion franchise."
+  },
+  "usage": {
+    "promptTokenCount": 900,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 950,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 900
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "05ced380908681b761d4444faf76823afacd8c1a427e8ff1c2b70819d6965cfb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LANI",
+    "reason": "The clue refers to a former vice president removed from office, and Leni Robredo is a prominent figure in Philippine politics often associated with the term, fitting the pattern .A.. as LANI (a common variant or misspelling in crosswords)."
+  },
+  "usage": {
+    "promptTokenCount": 721,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 800,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 721
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

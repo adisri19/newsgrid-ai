@@ -1,0 +1,22 @@
+{
+  "key": "dadf3d5289328ebfdfcc2210aec34d7d7c4901e8d80707fe4fae379e04486194",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ZAHID",
+    "reason": "The reading material explicitly identifies the BN leader as Ahmad Zahid Hamidi, whose potential removal sparked the government's support withdrawal."
+  },
+  "usage": {
+    "promptTokenCount": 1468,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1524,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1468
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

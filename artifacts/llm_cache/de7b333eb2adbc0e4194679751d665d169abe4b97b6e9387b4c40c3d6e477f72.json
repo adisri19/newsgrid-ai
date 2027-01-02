@@ -1,0 +1,22 @@
+{
+  "key": "de7b333eb2adbc0e4194679751d665d169abe4b97b6e9387b4c40c3d6e477f72",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "STRAY",
+    "reason": "The reading material explicitly states that Stray Kids released the second part of their music project, SKZ-Replay 2026 Pt.2, on December 17."
+  },
+  "usage": {
+    "promptTokenCount": 958,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1024,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 958
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "6ccf2594e674ea660dab5bf835dfa39ca2f91030dae889be32102dc484576fc8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "PRETORIA",
+    "reason": "The clue refers to the fatal A4 highway accident. While the reading material mentions a highway collision, the pattern for 4D is 7 letters ending in A. Looking at the context of international news, Pretoria is a major city in South Africa, and the reading material mentions a road accident in South Africa."
+  },
+  "usage": {
+    "promptTokenCount": 1178,
+    "candidatesTokenCount": 93,
+    "totalTokenCount": 1271,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1178
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

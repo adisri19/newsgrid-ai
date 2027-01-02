@@ -1,0 +1,22 @@
+{
+  "key": "4b3834a0b19408643bd3504fb48d25cdcc37475dd8c4d4151abcdd27d71d2d79",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MAGE",
+    "reason": "The reading material explicitly mentions 'The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life' as an anime that just concluded its season, fitting the clue description perfectly."
+  },
+  "usage": {
+    "promptTokenCount": 926,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 994,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 926
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

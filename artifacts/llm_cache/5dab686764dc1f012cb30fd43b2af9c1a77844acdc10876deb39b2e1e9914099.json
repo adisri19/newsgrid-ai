@@ -1,0 +1,22 @@
+{
+  "key": "5dab686764dc1f012cb30fd43b2af9c1a77844acdc10876deb39b2e1e9914099",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "IRAN",
+    "reason": "The reading material explicitly states that Iran bans the Grand Theft Auto VI video game."
+  },
+  "usage": {
+    "promptTokenCount": 1259,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 1304,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1259
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

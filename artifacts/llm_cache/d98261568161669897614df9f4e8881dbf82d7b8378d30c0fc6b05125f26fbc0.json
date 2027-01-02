@@ -1,0 +1,22 @@
+{
+  "key": "d98261568161669897614df9f4e8881dbf82d7b8378d30c0fc6b05125f26fbc0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "IRAN",
+    "reason": "The reading material explicitly states 'Iran bans Grand Theft Auto VI video game', which matches the clue and the pattern I... (4 letters)."
+  },
+  "usage": {
+    "promptTokenCount": 1090,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1147,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1090
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "6833738d9e272f31108ff0506ba09297474953c2b2e23573b6c9f50e962a928a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "MADURO",
+    "reason": "The reading material explicitly states that Gannon Ken Van Dyke was convicted of wire fraud for betting on the ousting of former Venezuelan president Nicolás Maduro."
+  },
+  "usage": {
+    "promptTokenCount": 1247,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1305,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1247
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "c1566b82330c4bb00cb3a418982c47fc8784f120e509915f0958a3d29d940bf4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "TRIBHUVAN",
+    "reason": "The reading material explicitly states that Nepal won a cricket match by eight runs at the Tribhuvan University International Cricket Ground."
+  },
+  "usage": {
+    "promptTokenCount": 817,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 873,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 817
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

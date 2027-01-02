@@ -1,0 +1,22 @@
+{
+  "key": "de88a604ece071068f99ac89f2670c3724163f3ebd79aa0d7ab9043f18cec25d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "CASSE",
+    "reason": "The reading material states that Dominik Paris won the Val Gardena ski race, with Marco Odermatt second and Mattia Casse third, fitting the 5-letter pattern ...S. for the racer who rounded out the top three."
+  },
+  "usage": {
+    "promptTokenCount": 847,
+    "candidatesTokenCount": 77,
+    "totalTokenCount": 924,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 847
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "163aa94de1f905c159c436275b5845ba4ccdb74d036b2e1f776825f0995c2bc9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ARMS",
+    "reason": "The reading material mentions the Call the Midwife special episode titled 'Sisters in Arms', which fits the 4-letter length requirement for 8A."
+  },
+  "usage": {
+    "promptTokenCount": 1049,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 1110,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1049
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

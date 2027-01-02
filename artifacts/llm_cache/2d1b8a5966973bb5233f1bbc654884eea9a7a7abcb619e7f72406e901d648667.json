@@ -1,0 +1,22 @@
+{
+  "key": "2d1b8a5966973bb5233f1bbc654884eea9a7a7abcb619e7f72406e901d648667",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MILLERN",
+    "reason": "Brandon Miller is the Hornets player mentioned in the reading material as facing Cooper Flagg in an NBA matchup, and the pattern matches the length and letters."
+  },
+  "usage": {
+    "promptTokenCount": 1341,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1400,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1341
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

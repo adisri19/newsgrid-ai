@@ -1,0 +1,22 @@
+{
+  "key": "39a5bb25621b9461a4647212dd193d1db9b509bfd695dd1595df8b72d30bc06a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "WANDERERS",
+    "reason": "The Wanderers Stadium in Johannesburg is the famous venue where South Africa recently secured a cricket test victory."
+  },
+  "usage": {
+    "promptTokenCount": 843,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 892,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 843
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

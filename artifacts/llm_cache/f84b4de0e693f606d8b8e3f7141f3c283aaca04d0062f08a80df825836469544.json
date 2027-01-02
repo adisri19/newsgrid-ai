@@ -1,0 +1,22 @@
+{
+  "key": "f84b4de0e693f606d8b8e3f7141f3c283aaca04d0062f08a80df825836469544",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The reading material explicitly states that the 2008 short story collection Unaccustomed Earth was written by Jhumpa Lahiri, and the pattern .H...A matches LAHIRI."
+  },
+  "usage": {
+    "promptTokenCount": 815,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 884,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 815
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

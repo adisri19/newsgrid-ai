@@ -1,0 +1,175 @@
+{
+  "key": "90acdff345d53eaceaa11c35526db24a416e54acc85d3df75a3be80c138f46ce",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "BURNHAM",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "open"
+      },
+      {
+        "answer": "CHARLES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "open"
+      },
+      {
+        "answer": "FRANCE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "open"
+      },
+      {
+        "answer": "PROTESTS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "open"
+      },
+      {
+        "answer": "VIOLENT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "CLASHES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "PROTESTS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "AGAINST",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "GOVERNMENT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "open"
+      },
+      {
+        "answer": "PALACE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "inside"
+      },
+      {
+        "answer": "LORDS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "19 December – Burnham calls for unauthorised briefings against King Charles III to stop after anonymous government sources criticise Buckingham Palace's intervention over plans to abolish the House of Lords.",
+        "level": "inside"
+      },
+      {
+        "answer": "KEMI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "Conservative leader Kemi Badenoch calls for an inquiry into the leaks.",
+        "level": "inside"
+      },
+      {
+        "answer": "LYON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "inside"
+      },
+      {
+        "answer": "PARIS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "inside"
+      },
+      {
+        "answer": "RIOTS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "inside"
+      },
+      {
+        "answer": "ISRAEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "inside"
+      },
+      {
+        "answer": "ROCKS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "inside"
+      },
+      {
+        "answer": "POLICE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "inside"
+      },
+      {
+        "answer": "AYALON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "inside"
+      },
+      {
+        "answer": "GADI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway, setting fire to a police vehicle, and throwing rocks and pyrotechnics during protests against the new government of current Prime Minister Gadi Eisenkot.",
+        "level": "inside"
+      },
+      {
+        "answer": "MARSEILLE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "supporting_sentence": "French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris and other cities such as Lyon and Marseille, amid the deployment of 70,000 security personnel.",
+        "level": "inside"
+      },
+      {
+        "answer": "LEAKS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "supporting_sentence": "Conservative leader Kemi Badenoch calls for an inquiry into the leaks.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 653,
+    "candidatesTokenCount": 2672,
+    "totalTokenCount": 3325,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 653
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

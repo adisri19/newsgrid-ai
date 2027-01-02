@@ -1,0 +1,22 @@
+{
+  "key": "36f6dc3197135a0b35164534195bf8a901c85257d884f2dc3a46b51d531f1cb4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "STADIUM",
+    "reason": "The Rangiri Dambulla International Stadium is the facility in Sri Lanka where cricket matches are held, and it fits the 7-letter pattern .T....."
+  },
+  "usage": {
+    "promptTokenCount": 1028,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1090,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1028
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,129 +1,257 @@
 {
   "puzzle_id": "train-4",
-  "news_date": "2026-12-17",
+  "news_date": "2026-12-22",
   "grid": [
-    "########K",
-    "######R#I",
-    "#####SEEM",
-    "###G##V#M",
-    "##DARTS#I",
-    "#D#B####C",
-    "#S#L#RICH",
-    "WATER####",
+    "#IDF#N###",
+    "#S###H###",
+    "#L#MOLE##",
+    "#A#A#####",
+    "#MCGURK##",
+    "#I#E#U###",
+    "#C###T###",
+    "####BOX##",
     "#########"
   ],
   "words": [
     {
-      "answer": "KIMMICH",
-      "clue": "\u2026 wanted to speak to Joshua ___\u201d, and that the midfielder and \u2026",
-      "topic": "sports",
+      "answer": "IDF",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+      "is_disaster": false,
+      "avg_daily_views": 30423.2,
       "source": {
-        "title": "Police called after masked man invades Bayern Munich\u2019s training ground",
-        "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
-        "published_date": "2026-12-17"
+        "title": "Netanyahu Confirms Ordering Strike Against Iran",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Military force whose soldiers Lieberman claimed would be endangered by the strike.",
+      "judge": {
+        "answer": "IDF",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
       },
       "row": 1,
-      "col": 9,
+      "col": 2,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "ISLAMIC",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria",
+      "is_disaster": false,
+      "avg_daily_views": 98.0,
+      "source": {
+        "title": "Niger and Nigeria Address Regional Security Crisis",
+        "url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Type of extremism cited in reports regarding security crises in Northern Nigeria.",
+      "judge": {
+        "answer": "ISLAMIC",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      "row": 1,
+      "col": 2,
       "direction": "down",
       "id": "1D"
     },
     {
-      "answer": "REVS",
-      "clue": "\u2026 events \u2013 Turner and his ___ will seek their first MLS \u2026",
+      "answer": "NHL",
       "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "On December 22, 2026, Winnipeg Jets forward Mark Scheifele played his 1,000th NHL game, becoming the 432nd player to reach the mark.",
+      "is_disaster": false,
+      "avg_daily_views": 240.1,
       "source": {
-        "title": "\u2018Decisions were made\u2019: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
-        "published_date": "2026-12-17"
+        "title": "Mark Scheifele Plays 1,000th NHL Career Game",
+        "url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "published_date": "2026-12-22"
       },
-      "row": 2,
-      "col": 7,
+      "clue": "League where Mark Scheifele reached his 1,000th career game milestone.",
+      "judge": {
+        "answer": "NHL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      "row": 1,
+      "col": 6,
       "direction": "down",
       "id": "2D"
     },
     {
-      "answer": "SEEM",
-      "clue": "\u2026 2 \u2013 Olivia Rodrigo: You ___ Pretty Sad for a Girl \u2026",
+      "answer": "MOLE",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "22 December — The Secret Diary of Adrian Mole, Aged 13¾ — BBC One The series is set to broadcast as part of the BBC One 2026 Christmas schedule with the first two episodes broadcast back-to-back on 22 December 2026.",
+      "is_disaster": false,
+      "avg_daily_views": 136.4,
       "source": {
-        "title": "The 50 best albums of 2026: No 2 \u2013 Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
-        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
-        "published_date": "2026-12-17"
+        "title": "Adrian Mole Diary Adaptation Airs on BBC",
+        "url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Adrian, whose teenage diary entries hit BBC screens this December.",
+      "judge": {
+        "answer": "MOLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
       },
       "row": 3,
-      "col": 6,
+      "col": 4,
       "direction": "across",
       "id": "3A"
     },
     {
-      "answer": "GABLE",
-      "clue": "\u2026 dad would be honoured\u2019: Clark ___\u2019s son defends licensing his father\u2019s \u2026",
+      "answer": "MAGE",
       "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 22 — The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life — 12 — P.A. Works — Shū Honma — Tsuihō Sareta Cheat Fuyo Majutsushi wa Kimamana Second Life o Ōka Suru",
+      "is_disaster": false,
+      "avg_daily_views": 1435.5,
       "source": {
-        "title": "\u2018I think my dad would be honoured\u2019: Clark Gable\u2019s son defends licensing his father\u2019s likeness for an AI-generated \u2018microdrama\u2019",
-        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-        "published_date": "2026-12-17"
+        "title": "Laid-Off Cheat-Granting Mage Anime Season Concludes",
+        "url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "published_date": "2026-12-22"
       },
-      "row": 4,
+      "clue": "Fantasy anime protagonist who just finished his second lease on life.",
+      "judge": {
+        "answer": "MAGE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 3,
       "col": 4,
       "direction": "down",
-      "id": "4D"
+      "id": "3D"
     },
     {
-      "answer": "DARTS",
-      "clue": "\u2026 Price crashes out of World ___ in shock defeat to Raymond \u2026",
+      "answer": "MCGURK",
       "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "On 22 December, 2026, during a BBL match against the Sydney Sixers, McGurk hit his maiden T20 century, scoring 136 runs off 50 balls, including scoring his century off just 32 balls, giving him the record for the fastest century in BBL history.",
+      "is_disaster": false,
+      "avg_daily_views": 334.3,
       "source": {
-        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
-        "published_date": "2026-12-17"
+        "title": "Jake Fraser-McGurk Stars in Renegades Cricket Victory",
+        "url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers.",
+      "judge": {
+        "answer": "MCGURK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 4,
+        "approved": true,
+        "reason": "Good sports clue."
       },
       "row": 5,
-      "col": 3,
-      "direction": "across",
-      "id": "5A"
-    },
-    {
-      "answer": "DSA",
-      "clue": "\u2026 the EU\u2019s Digital Services Act (___), nearly four times higher than \u2026",
-      "topic": "current_affairs",
-      "source": {
-        "title": "TikTok hit with record \u20ac1.9bn EU fine over impact of \u2018slot machine-like\u2019 app",
-        "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-        "published_date": "2026-12-17"
-      },
-      "row": 6,
       "col": 2,
-      "direction": "down",
-      "id": "6D"
-    },
-    {
-      "answer": "RICH",
-      "clue": "\u2026 Hunt. In the humorist Simon ___, he has found a screenwriter \u2026",
-      "topic": "entertainment",
-      "source": {
-        "title": "Best movies of 2026 in the US: No 2 \u2013 Artificial",
-        "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
-        "published_date": "2026-12-17"
-      },
-      "row": 7,
-      "col": 6,
       "direction": "across",
-      "id": "7A"
+      "id": "4A"
     },
     {
-      "answer": "WATER",
-      "clue": "Thames ___ deliberately underinvested for years causing \u2026",
-      "topic": "current_affairs",
+      "answer": "RUTO",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+      "is_disaster": false,
+      "avg_daily_views": 2850.4,
       "source": {
-        "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
-        "url": "https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat",
-        "published_date": "2026-12-17"
+        "title": "Kenya President Ruto Signs Stricter Anti-Doping Law",
+        "url": "https://en.wikipedia.org/wiki/Kenya",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Kenyan leader who recently tightened rules regarding performance-enhancing substances for athletes.",
+      "judge": {
+        "answer": "RUTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 5,
+      "col": 6,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "BOX",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.",
+      "is_disaster": false,
+      "avg_daily_views": 3508.3,
+      "source": {
+        "title": "North American Box Office Revenue Surpasses Milestone",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Office revenue metric that just hit a $10 billion milestone for the first time since 2019.",
+      "judge": {
+        "answer": "BOX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
       },
       "row": 8,
-      "col": 1,
+      "col": 5,
       "direction": "across",
-      "id": "8A"
+      "id": "6A"
     }
   ],
   "plays": [
@@ -131,118 +259,162 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "GABLE"
-        },
-        {
-          "word": "1D",
-          "guess": "KIMMICH"
-        },
-        {
-          "word": "5A",
-          "guess": "DARTS"
-        },
-        {
           "word": "2D",
-          "guess": "REVS"
+          "guess": "NHL"
+        },
+        {
+          "word": "4A",
+          "guess": "MCGURK"
+        },
+        {
+          "word": "5D",
+          "guess": "RUTO"
         },
         {
           "word": "3A",
-          "guess": "SEEM"
+          "guess": "MOLE"
         },
         {
-          "word": "8A",
-          "guess": "WATER"
+          "word": "6A",
+          "guess": "BOO"
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "3D",
+          "guess": "MAGI"
         },
         {
-          "word": "7A",
-          "guess": ""
+          "word": "1A",
+          "guess": "IDF"
+        },
+        {
+          "word": "6A",
+          "guess": "BOO"
+        },
+        {
+          "word": "3D",
+          "guess": "MAGE"
+        },
+        {
+          "word": "6A",
+          "guess": "BOX"
+        },
+        {
+          "word": "1D",
+          "guess": "ISLAMIC"
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 8
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "GABLE"
-        },
-        {
-          "word": "5A",
-          "guess": "DARTS"
-        },
-        {
-          "word": "7A",
-          "guess": "RICH"
+          "word": "2D",
+          "guess": "NHL"
         },
         {
           "word": "3A",
-          "guess": "SEEM"
+          "guess": "MOLE"
         },
         {
-          "word": "8A",
-          "guess": "WATER"
+          "word": "6A",
+          "guess": "BOX"
+        },
+        {
+          "word": "3D",
+          "guess": "MARE"
+        },
+        {
+          "word": "4A",
+          "guess": "FRASER"
+        },
+        {
+          "word": "5D",
+          "guess": "RUTO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "MAGE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "IDF"
+        },
+        {
+          "word": "4A",
+          "guess": ""
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "ISLAMIC"
         },
         {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "6D",
-          "guess": ""
+          "word": "4A",
+          "guess": "MCGURK"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "GABLE"
-        },
-        {
-          "word": "6D",
-          "guess": "DSA"
-        },
-        {
-          "word": "5A",
-          "guess": "DARTS"
-        },
-        {
-          "word": "3A",
-          "guess": "SEEM"
-        },
-        {
-          "word": "8A",
-          "guess": "WATER"
-        },
-        {
-          "word": "1D",
-          "guess": ""
+          "word": "1A",
+          "guess": "IDF"
         },
         {
           "word": "2D",
+          "guess": "NHL"
+        },
+        {
+          "word": "3A",
+          "guess": "MOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "RUTO"
+        },
+        {
+          "word": "4A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "6A",
+          "guess": "BOX"
+        },
+        {
+          "word": "4A",
           "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "MAGE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "ISLAMIC"
+        },
+        {
+          "word": "4A",
+          "guess": "MCGURK"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 8
     }
   ]
 }

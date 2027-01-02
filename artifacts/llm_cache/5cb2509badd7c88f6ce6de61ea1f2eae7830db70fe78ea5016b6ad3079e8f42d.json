@@ -1,0 +1,22 @@
+{
+  "key": "5cb2509badd7c88f6ce6de61ea1f2eae7830db70fe78ea5016b6ad3079e8f42d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "KIRTIPUR",
+    "reason": "The reading material explicitly states that the Nepal cricket match where they won by eight runs took place at the Tribhuvan University International Cricket Ground in Kirtipur."
+  },
+  "usage": {
+    "promptTokenCount": 868,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 931,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 868
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

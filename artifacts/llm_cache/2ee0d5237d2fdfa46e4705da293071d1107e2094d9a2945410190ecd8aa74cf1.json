@@ -1,0 +1,22 @@
+{
+  "key": "2ee0d5237d2fdfa46e4705da293071d1107e2094d9a2945410190ecd8aa74cf1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "8A",
+    "guess": "SAGE",
+    "reason": "The clue refers to the voice actor Fukase, who is known for the character Sage in the anime Broken Saintess."
+  },
+  "usage": {
+    "promptTokenCount": 1302,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1355,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1302
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

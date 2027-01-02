@@ -1,0 +1,22 @@
+{
+  "key": "48fc3d2435605947a307425c2349a35bb8352f237c7b77f3d2fff90d6756b08c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "5A",
+    "guess": "TRIBHUV",
+    "reason": "The reading material explicitly mentions 'Nepal Wins Cricket Match at Tribhuvan University Ground', which fits the 7-letter pattern .U..... starting with T."
+  },
+  "usage": {
+    "promptTokenCount": 884,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 947,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 884
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

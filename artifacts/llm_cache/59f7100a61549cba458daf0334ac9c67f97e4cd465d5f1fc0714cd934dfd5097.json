@@ -1,0 +1,22 @@
+{
+  "key": "59f7100a61549cba458daf0334ac9c67f97e4cd465d5f1fc0714cd934dfd5097",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "BOX",
+    "reason": "The reading material explicitly states that the North American box office revenue surpassed the $10 billion milestone for the first time since 2019."
+  },
+  "usage": {
+    "promptTokenCount": 1053,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1111,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1053
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

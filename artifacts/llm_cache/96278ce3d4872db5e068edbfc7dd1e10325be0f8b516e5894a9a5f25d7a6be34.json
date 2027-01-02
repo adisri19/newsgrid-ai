@@ -1,0 +1,22 @@
+{
+  "key": "96278ce3d4872db5e068edbfc7dd1e10325be0f8b516e5894a9a5f25d7a6be34",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "ODI",
+    "reason": "The Tribhuvan University ground is a well-known cricket venue in Nepal, and the 5093rd match played there refers to an ODI (One Day International) match."
+  },
+  "usage": {
+    "promptTokenCount": 816,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 882,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 816
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

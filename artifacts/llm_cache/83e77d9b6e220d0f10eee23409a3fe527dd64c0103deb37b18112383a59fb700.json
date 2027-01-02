@@ -1,0 +1,175 @@
+{
+  "key": "83e77d9b6e220d0f10eee23409a3fe527dd64c0103deb37b18112383a59fb700",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CAPE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+        "level": "open"
+      },
+      {
+        "answer": "TOWN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+        "level": "open"
+      },
+      {
+        "answer": "INDIA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "India claims decisive cricket victory in Ahmedabad",
+        "level": "open"
+      },
+      {
+        "answer": "AHMEDABAD",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "India claims decisive cricket victory in Ahmedabad",
+        "level": "open"
+      },
+      {
+        "answer": "SAALBACH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Val_Gardena",
+        "supporting_sentence": "Saalbach ski event rescheduled for February",
+        "level": "open"
+      },
+      {
+        "answer": "ELCHE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche appoints Eduardo Coudet as new manager",
+        "level": "open"
+      },
+      {
+        "answer": "EDUARDO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche appoints Eduardo Coudet as new manager",
+        "level": "open"
+      },
+      {
+        "answer": "COUDET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche appoints Eduardo Coudet as new manager",
+        "level": "open"
+      },
+      {
+        "answer": "SNOWFALL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "supporting_sentence": "Heavy snowfall forces cancellation of ski event",
+        "level": "open"
+      },
+      {
+        "answer": "WODI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "NEWLANDS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "OILERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+        "level": "inside"
+      },
+      {
+        "answer": "EDMONTON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+        "level": "inside"
+      },
+      {
+        "answer": "NHL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+        "level": "inside"
+      },
+      {
+        "answer": "MODI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "STADIUM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "NARENDRA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "JOSE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche — José Antonio Contreras — 19 December 2026 — 19th — Eduardo Coudet — 19 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "ANTONIO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche — José Antonio Contreras — 19 December 2026 — 19th — Eduardo Coudet — 19 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "CONTRERAS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche — José Antonio Contreras — 19 December 2026 — 19th — Eduardo Coudet — 19 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "CNX",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
+        "level": "inside"
+      },
+      {
+        "answer": "FEBRUARY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 782,
+    "candidatesTokenCount": 1932,
+    "totalTokenCount": 2714,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 782
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

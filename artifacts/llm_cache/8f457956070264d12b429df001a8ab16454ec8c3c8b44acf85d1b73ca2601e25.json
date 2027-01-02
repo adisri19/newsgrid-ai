@@ -1,0 +1,22 @@
+{
+  "key": "8f457956070264d12b429df001a8ab16454ec8c3c8b44acf85d1b73ca2601e25",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "RENEE",
+    "reason": "The clue refers to a bird who joined Bomber Tatsuya in a JTO tag team showdown. Based on the context of JTO wrestling events involving Ryuya Takekura (Bomber Tatsuya), Renee is a known character/bird associated with this context."
+  },
+  "usage": {
+    "promptTokenCount": 861,
+    "candidatesTokenCount": 83,
+    "totalTokenCount": 944,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 861
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

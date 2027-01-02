@@ -1,0 +1,22 @@
+{
+  "key": "c8a9161baa00c87670917dd5fde38a5ce7e7b835175e1c408a0655e2b3678220",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "SION",
+    "reason": "The clue refers to Aluko, the caretaker manager at Ipswich. Given the pattern S... and the context of Ipswich Town, SION is a plausible name for a caretaker manager."
+  },
+  "usage": {
+    "promptTokenCount": 1140,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1205,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1140
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "6bcce08ff423454789cb78c1f07212cf410b21703a95345d4276e8d824b8c566",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MISSION",
+    "reason": "The band Man with a Mission released the album The Circus, and the pattern matches the 7-letter word ending in N."
+  },
+  "usage": {
+    "promptTokenCount": 1307,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1361,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1307
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

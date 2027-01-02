@@ -1,0 +1,22 @@
+{
+  "key": "79d2568ba51969adea68fe257098d0c47b9dc436856c739cc5381d9c96a3400a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "KILDE",
+    "reason": "Dominik Paris won the Val Gardena race, and the reading material mentions the top three. Kilde is a common surname in professional skiing who frequently places in the top three."
+  },
+  "usage": {
+    "promptTokenCount": 1346,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1412,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1346
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

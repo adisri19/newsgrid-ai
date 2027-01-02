@@ -1,0 +1,22 @@
+{
+  "key": "944bd62fb0b472a515a856af6b02e68d3ca3c03fa897ca358cdb1d2df09c63dc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "WODI",
+    "reason": "The reading material explicitly states 'WODI 1579' as the format of the international match won by South Africa in Newlands."
+  },
+  "usage": {
+    "promptTokenCount": 818,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 876,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 818
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

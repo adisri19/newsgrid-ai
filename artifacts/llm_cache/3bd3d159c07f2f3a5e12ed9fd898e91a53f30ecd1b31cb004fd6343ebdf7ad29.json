@@ -1,0 +1,175 @@
+{
+  "key": "3bd3d159c07f2f3a5e12ed9fd898e91a53f30ecd1b31cb004fd6343ebdf7ad29",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "LUIGI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024.",
+        "level": "open"
+      },
+      {
+        "answer": "MURDER",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024.",
+        "level": "open"
+      },
+      {
+        "answer": "CHINA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "supporting_sentence": "China reports its first cases of MERS in 11 years, including one death.",
+        "level": "open"
+      },
+      {
+        "answer": "MERS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "supporting_sentence": "China reports its first cases of MERS in 11 years, including one death.",
+        "level": "open"
+      },
+      {
+        "answer": "CHILEAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "supporting_sentence": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
+        "level": "open"
+      },
+      {
+        "answer": "ARSON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "supporting_sentence": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
+        "level": "open"
+      },
+      {
+        "answer": "MANIAC",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Neo-Nazism",
+        "supporting_sentence": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+        "level": "open"
+      },
+      {
+        "answer": "CULT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Neo-Nazism",
+        "supporting_sentence": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+        "level": "open"
+      },
+      {
+        "answer": "MOSQUE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "supporting_sentence": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran.",
+        "level": "open"
+      },
+      {
+        "answer": "PRISON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024.",
+        "level": "inside"
+      },
+      {
+        "answer": "DEATH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/China",
+        "supporting_sentence": "China reports its first cases of MERS in 11 years, including one death.",
+        "level": "inside"
+      },
+      {
+        "answer": "COUNCIL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations",
+        "supporting_sentence": "The United Nations Security Council agrees to begin a process to select a caretaker secretary general following continued deadlock.",
+        "level": "inside"
+      },
+      {
+        "answer": "DEADLOCK",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations",
+        "supporting_sentence": "The United Nations Security Council agrees to begin a process to select a caretaker secretary general following continued deadlock.",
+        "level": "inside"
+      },
+      {
+        "answer": "COURT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "supporting_sentence": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
+        "level": "inside"
+      },
+      {
+        "answer": "WILDFIRE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "supporting_sentence": "A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near Viña del Mar in 2024.",
+        "level": "inside"
+      },
+      {
+        "answer": "JURY",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "supporting_sentence": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket.",
+        "level": "inside"
+      },
+      {
+        "answer": "FRAUD",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "supporting_sentence": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket.",
+        "level": "inside"
+      },
+      {
+        "answer": "MADURO",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States_Armed_Forces",
+        "supporting_sentence": "A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win over $400,000 on Polymarket.",
+        "level": "inside"
+      },
+      {
+        "answer": "STATE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Neo-Nazism",
+        "supporting_sentence": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+        "level": "inside"
+      },
+      {
+        "answer": "IRAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "supporting_sentence": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran.",
+        "level": "inside"
+      },
+      {
+        "answer": "ARRESTED",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "supporting_sentence": "The perpetrator is arrested.",
+        "level": "inside"
+      },
+      {
+        "answer": "VICTIMS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "supporting_sentence": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 928,
+    "candidatesTokenCount": 2128,
+    "totalTokenCount": 3056,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 928
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

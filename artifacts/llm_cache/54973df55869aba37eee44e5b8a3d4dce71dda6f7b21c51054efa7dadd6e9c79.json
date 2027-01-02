@@ -1,0 +1,22 @@
+{
+  "key": "54973df55869aba37eee44e5b8a3d4dce71dda6f7b21c51054efa7dadd6e9c79",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "WITCH",
+    "reason": "The reading material explicitly states 'Hello I am a Witch anime series concludes' and the title character is a witch."
+  },
+  "usage": {
+    "promptTokenCount": 962,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1014,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 962
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

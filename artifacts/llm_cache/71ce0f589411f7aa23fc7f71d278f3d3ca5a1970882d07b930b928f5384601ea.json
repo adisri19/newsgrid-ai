@@ -1,0 +1,22 @@
+{
+  "key": "71ce0f589411f7aa23fc7f71d278f3d3ca5a1970882d07b930b928f5384601ea",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "WODI",
+    "reason": "The reading material explicitly states 'WODI 1577' was the match played in Dominica."
+  },
+  "usage": {
+    "promptTokenCount": 927,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 977,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 927
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

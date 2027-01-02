@@ -1,0 +1,22 @@
+{
+  "key": "609f3106430394b59fc6065ebf9f9344fd242ca77e97115671067a8c075e504e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "GUJARAT",
+    "reason": "The reading material explicitly states that nine workers were killed in a warehouse fire in Surat, Gujarat, India."
+  },
+  "usage": {
+    "promptTokenCount": 1112,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1163,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1112
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

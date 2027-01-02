@@ -1,0 +1,22 @@
+{
+  "key": "cd203a3aeceee9ce369cda3dc851e520f1a4f6e95a65b10299967c926decb45a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "MATTIA",
+    "reason": "The reading material states that Mattia Casse finished third in the Val Gardena race."
+  },
+  "usage": {
+    "promptTokenCount": 734,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 782,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 734
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

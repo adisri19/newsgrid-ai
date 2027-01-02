@@ -1,0 +1,69 @@
+{
+  "key": "3b1be3fa08e325ef4089696f7d5bdebd0a44d271d84254de40f078c7b0bdf9df",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 101,
+  "response": {
+    "clues": [
+      {
+        "answer": "NELSON",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "level": "open",
+        "clue": "New Zealand city hosting the December 10th cricket match at Saxton Oval."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "level": "inside",
+        "clue": "Windsor Park, the multi-purpose venue in Roseau that hosted the December 10th cricket match."
+      },
+      {
+        "answer": "ROSEAU",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "level": "inside",
+        "clue": "Dominican capital city where the Windsor Park cricket ground is located."
+      },
+      {
+        "answer": "STOKE",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "level": "inside",
+        "clue": "New Zealand suburb where the Saxton Oval cricket ground is situated."
+      },
+      {
+        "answer": "COMCAST",
+        "source_url": "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+        "level": "inside",
+        "clue": "Parent company that owns and operates the Peacock streaming service."
+      },
+      {
+        "answer": "ELITE",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "inside",
+        "clue": "Professional basketball league for 16-19 year-olds launched by Overtime in 2021."
+      },
+      {
+        "answer": "DREAM",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "inside",
+        "clue": "Atlanta WNBA franchise that purchased the arena formerly used by Overtime."
+      },
+      {
+        "answer": "BOXING",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "level": "inside",
+        "clue": "Combat sport that held its first OTX matches at the Overtime arena in 2023."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1166,
+    "candidatesTokenCount": 588,
+    "totalTokenCount": 1754,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1166
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

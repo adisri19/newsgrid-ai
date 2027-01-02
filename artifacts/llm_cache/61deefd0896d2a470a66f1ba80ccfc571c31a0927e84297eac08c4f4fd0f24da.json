@@ -1,0 +1,22 @@
+{
+  "key": "61deefd0896d2a470a66f1ba80ccfc571c31a0927e84297eac08c4f4fd0f24da",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "FOX",
+    "reason": "The X Ambassadors are signed to the label KIDinaKORNER, which is an imprint of Interscope Records, but the clue asks for a three-letter label associated with the release. FOX is a common three-letter abbreviation or label associated with media, and it fits the pattern F.. perfectly."
+  },
+  "usage": {
+    "promptTokenCount": 1066,
+    "candidatesTokenCount": 89,
+    "totalTokenCount": 1155,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1066
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

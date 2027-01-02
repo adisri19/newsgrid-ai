@@ -1,0 +1,161 @@
+{
+  "key": "200e2b29d654247ad591010faa7ec1e564e9a4db380093947cd6e867b99e0603",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "BRANDON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "supporting_sentence": "December 21–27 — Brandon Miller (Charlotte Hornets) — Cooper Flagg (Dallas Mavericks)",
+        "level": "open"
+      },
+      {
+        "answer": "MILLER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "supporting_sentence": "December 21–27 — Brandon Miller (Charlotte Hornets) — Cooper Flagg (Dallas Mavericks)",
+        "level": "open"
+      },
+      {
+        "answer": "COOPER",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "supporting_sentence": "December 21–27 — Brandon Miller (Charlotte Hornets) — Cooper Flagg (Dallas Mavericks)",
+        "level": "open"
+      },
+      {
+        "answer": "SENEGAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "21 December – 18 — Association football — 2025 Africa Cup of Nations — Continental — Senegal",
+        "level": "open"
+      },
+      {
+        "answer": "JOHANNESBURG",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannesburg",
+        "supporting_sentence": "Test 2652 — 17–21 December — Wanderers Stadium, Johannesburg — by 218 runs",
+        "level": "open"
+      },
+      {
+        "answer": "ADELAIDE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "supporting_sentence": "Test 2651 — 17–21 December — Adelaide Oval, Adelaide — by 77 runs",
+        "level": "open"
+      },
+      {
+        "answer": "KIRTIPUR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5100 — 21 December — Tribhuvan University International Cricket Ground, Kirtipur — by 210 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MEILLARD",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "supporting_sentence": "2012 — 12 — 21 December 2026 — 565 — Loïc Meillard — Clément Noël — Eduard Hallberg",
+        "level": "open"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5101 — 21 December — Mulpani International Cricket Ground, Mulpani — by 96 runs",
+        "level": "open"
+      },
+      {
+        "answer": "HORNETS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "supporting_sentence": "December 21–27 — Brandon Miller (Charlotte Hornets) — Cooper Flagg (Dallas Mavericks)",
+        "level": "inside"
+      },
+      {
+        "answer": "DALLAS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cooper_Flagg",
+        "supporting_sentence": "December 21–27 — Brandon Miller (Charlotte Hornets) — Cooper Flagg (Dallas Mavericks)",
+        "level": "inside"
+      },
+      {
+        "answer": "FOOTBALL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Association_football",
+        "supporting_sentence": "21 December – 18 — Association football — 2025 Africa Cup of Nations — Continental — Senegal",
+        "level": "inside"
+      },
+      {
+        "answer": "WANDERERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Johannesburg",
+        "supporting_sentence": "Test 2652 — 17–21 December — Wanderers Stadium, Johannesburg — by 218 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "OVAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide",
+        "supporting_sentence": "Test 2651 — 17–21 December — Adelaide Oval, Adelaide — by 77 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "MAUNGANUI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Duckworth%E2%80%93Lewis%E2%80%93Stern_method",
+        "supporting_sentence": "WODI 1583 — 21 December — Bay Oval, Mount Maunganui — by 7 wickets (DLS)",
+        "level": "inside"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5100 — 21 December — Tribhuvan University International Cricket Ground, Kirtipur — by 210 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "CLEMENT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "supporting_sentence": "2012 — 12 — 21 December 2026 — 565 — Loïc Meillard — Clément Noël — Eduard Hallberg",
+        "level": "inside"
+      },
+      {
+        "answer": "HALLBERG",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lo%C3%AFc_Meillard",
+        "supporting_sentence": "2012 — 12 — 21 December 2026 — 565 — Loïc Meillard — Clément Noël — Eduard Hallberg",
+        "level": "inside"
+      },
+      {
+        "answer": "HONGKONG",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5101 — 21 December — Mulpani International Cricket Ground, Mulpani — by 96 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "BANOS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cross_Internacional_de_Venta_de_Ba%C3%B1os",
+        "supporting_sentence": "December 21, 2025: Cross Internacional de Venta de Baños in",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1001,
+    "candidatesTokenCount": 1884,
+    "totalTokenCount": 2885,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1001
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

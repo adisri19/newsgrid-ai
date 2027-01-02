@@ -1,0 +1,22 @@
+{
+  "key": "01219667b42e1c17d511b409fe40b2e55be3413fae65086dac63a8827332b77c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "IRAN",
+    "reason": "The reading material explicitly states that a mass shooting in Zirkuh County, which is in Iran, left four people dead."
+  },
+  "usage": {
+    "promptTokenCount": 1283,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1337,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1283
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

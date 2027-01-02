@@ -1,0 +1,22 @@
+{
+  "key": "2c68956509940809bb8cf3f95477335c1adf0af6c2e17baafa2f19e3ec8d6235",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "TRIBHUVAN",
+    "reason": "The reading material explicitly states 'Nepal Wins Cricket Match at Tribhuvan University Ground', which fits the 8-letter pattern ....I..R (TRIBHUVAN)."
+  },
+  "usage": {
+    "promptTokenCount": 1025,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1093,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1025
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

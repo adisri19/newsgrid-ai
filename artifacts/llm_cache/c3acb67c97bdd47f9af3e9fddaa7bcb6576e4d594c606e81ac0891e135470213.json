@@ -1,0 +1,22 @@
+{
+  "key": "c3acb67c97bdd47f9af3e9fddaa7bcb6576e4d594c606e81ac0891e135470213",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "SRI",
+    "reason": "The clue refers to the Lankan embassy in Amman, which is the Sri Lankan embassy."
+  },
+  "usage": {
+    "promptTokenCount": 985,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1031,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 985
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

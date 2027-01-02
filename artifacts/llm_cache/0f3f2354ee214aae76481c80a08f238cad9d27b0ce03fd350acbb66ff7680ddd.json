@@ -1,0 +1,22 @@
+{
+  "key": "0f3f2354ee214aae76481c80a08f238cad9d27b0ce03fd350acbb66ff7680ddd",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The reading material explicitly states that the Netflix series Unaccustomed Earth is based on the 2008 short story collection by Jhumpa Lahiri."
+  },
+  "usage": {
+    "promptTokenCount": 938,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 999,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 938
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

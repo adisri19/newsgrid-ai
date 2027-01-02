@@ -1,0 +1,22 @@
+{
+  "key": "8c19b5efeae78632293749864d282eb1468841520e02d2567eeeb69941a640b4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "TOLGEN",
+    "reason": "The reading material mentions the Tougen Anki Nikko Kegon Falls arc, and TOLGEN fits the pattern .I.... for the studio name."
+  },
+  "usage": {
+    "promptTokenCount": 707,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 767,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 707
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "key": "33f4c796c7cea9b6a1467094f37f2283662428e5950ec1b424f8b15bdb0ee710",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "NELSON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "ROSEAU",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "STOKE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "FIELD",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit generic, but factually supported."
+      },
+      {
+        "answer": "FIDE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "DRAMA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "COMCAST",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "ELITE",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct but relies on background info rather than the specific news event."
+      },
+      {
+        "answer": "ATLANTA",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct but relies on background info."
+      },
+      {
+        "answer": "YOUTUBE",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct but relies on background info."
+      },
+      {
+        "answer": "JOSEON",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Factually correct but unrelated to the news event."
+      },
+      {
+        "answer": "PATTI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "MANN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "SUICIDE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "CANADA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "SERVICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2488,
+    "candidatesTokenCount": 1529,
+    "totalTokenCount": 4017,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2488
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

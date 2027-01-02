@@ -1,0 +1,22 @@
+{
+  "key": "a2a3024f5297162331b79849bbc09c4f8d6a850d96c07150adb43cb53ae0a81e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "ANDREI",
+    "reason": "The character voiced by Lance Henriksen in IGPX is Andrei Rublev."
+  },
+  "usage": {
+    "promptTokenCount": 654,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 699,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 654
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

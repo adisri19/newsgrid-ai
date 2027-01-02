@@ -182,13 +182,13 @@ def learn(policy: dict, puzzle: dict, repeat: int = 0) -> tuple[dict, dict]:
     kept = kept[-MAX_LESSONS:]
 
     new_policy = {
-        "version": policy.get("version", 1) + 1,
+        "version": policy.get("version", 0) + 1,
         "topics": new_topics,
         "open_slots": new_open,
         "lessons": kept,
     }
     diff = {
-        "version_before": policy.get("version", 1),
+        "version_before": policy.get("version", 0),
         "version_after": new_policy["version"],
         "topics_before": policy["topics"],
         "topics_after": new_topics,

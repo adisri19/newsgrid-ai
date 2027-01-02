@@ -1,0 +1,87 @@
+{
+  "key": "c1742879403c53889c8fc49a77b8721868dc78d960bf7236d066fb28a153b781",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "TAKEKURA",
+        "source_url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "level": "open",
+        "clue": "Wrestler who made a surprise appearance at the final JTO event of the year."
+      },
+      {
+        "answer": "BRAATHEN",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "inside",
+        "clue": "Skier who finished behind Paco Rassat at the Canalone Miramonti slalom event."
+      },
+      {
+        "answer": "TANGUY",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "inside",
+        "clue": "Nef, the skier who competed alongside Rassat and Braathen in the December slalom."
+      },
+      {
+        "answer": "ENGLISH",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "level": "inside",
+        "clue": "Nationality of the late goalkeeper Russell Hoult, who passed away on December 23."
+      },
+      {
+        "answer": "SYDNEY",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "open",
+        "clue": "Thunder cricket team that traveled to the Adelaide Oval for a December match."
+      },
+      {
+        "answer": "WODI",
+        "source_url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "level": "open",
+        "clue": "Format of the cricket match at Bay Oval that ended in a five-wicket victory."
+      },
+      {
+        "answer": "EBOLA",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "inside",
+        "clue": "Virus that Kenya was officially cleared of after forty-two days without new infections."
+      },
+      {
+        "answer": "VANCOUVER",
+        "source_url": "https://en.wikipedia.org/wiki/Air_Canada",
+        "level": "inside",
+        "clue": "City where an Air Canada plane struck a parked Air New Zealand jet on the tarmac."
+      },
+      {
+        "answer": "PERSIAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_Nations_special_rapporteur",
+        "level": "inside",
+        "clue": "Language service of the BBC targeted by military threats, prompting a UN appeal."
+      },
+      {
+        "answer": "TOKYO",
+        "source_url": "https://en.wikipedia.org/wiki/Keisei_Oshiage_Line",
+        "level": "inside",
+        "clue": "Capital city where five people were injured in a commuter rail derailment."
+      },
+      {
+        "answer": "KEISEI",
+        "source_url": "https://en.wikipedia.org/wiki/Keisei_Oshiage_Line",
+        "level": "inside",
+        "clue": "Railway operator whose Oshiage line saw a train derailment on December 23."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1126,
+    "candidatesTokenCount": 802,
+    "totalTokenCount": 1928,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1126
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

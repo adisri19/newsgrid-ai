@@ -1,0 +1,117 @@
+{
+  "key": "6b884b23952060ba40becf14348e208c5749e593a741489916ef780fac32a6da",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "DAMBULLA",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "open",
+        "clue": "Sri Lankan city where women's international cricket was played on December 20."
+      },
+      {
+        "answer": "RANGIRI",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "inside",
+        "clue": "First part of the stadium name that hosted the women's international cricket match on December 20."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Location of the international cricket ground that saw a 19-run victory on December 20."
+      },
+      {
+        "answer": "TMS",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "inside",
+        "clue": "Studio behind the second season of the soccer anime Aoashi that finished on December 20."
+      },
+      {
+        "answer": "KAZUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "inside",
+        "clue": "First name of the director of the Aoashi anime season that wrapped up on December 20."
+      },
+      {
+        "answer": "PIERROT",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "level": "inside",
+        "clue": "Animation studio that produced the second part of Magical Sisters LuluttoLilly."
+      },
+      {
+        "answer": "POLYGON",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "level": "inside",
+        "clue": "Pictures studio that animated the 12-episode series featuring a mobile seat."
+      },
+      {
+        "answer": "TOMOE",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "First name of the director for the anime about an uncle's secret hobby."
+      },
+      {
+        "answer": "MAKINO",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "Surname of the director who helmed the anime concluding on December 20."
+      },
+      {
+        "answer": "JUMONDOU",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "inside",
+        "clue": "Studio that animated the series about a timid noble girl's bet."
+      },
+      {
+        "answer": "NOBUAKI",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "inside",
+        "clue": "First name of the director of the anime about a cunning fiancé's bet."
+      },
+      {
+        "answer": "GUJARAT",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "inside",
+        "clue": "Indian state where a deadly warehouse fire occurred in Surat."
+      },
+      {
+        "answer": "CNN",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "inside",
+        "clue": "News outlet cited for the report on Iran banning a popular American video game."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "level": "open",
+        "clue": "First word in the title of the sisters' series that finished its second part."
+      },
+      {
+        "answer": "TANK",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "level": "open",
+        "clue": "First word of the anime series title about a mobile chair that ended its season."
+      },
+      {
+        "answer": "UNCLE",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "open",
+        "clue": "Relative whose obsession with cute things was the subject of a recently concluded anime."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1562,
+    "candidatesTokenCount": 1237,
+    "totalTokenCount": 2799,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1562
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

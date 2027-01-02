@@ -1,0 +1,22 @@
+{
+  "key": "d0e6d5d1378b99b2eca6674cab6000783b0da182f9ece8df434b5aa6a943b087",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "5A",
+    "guess": "MULPANI",
+    "reason": "The reading material explicitly states 'Nepal Wins Cricket Match at Mulpani International Ground', which fits the 7-letter pattern .U....."
+  },
+  "usage": {
+    "promptTokenCount": 842,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 901,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 842
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "6c1339984372fdcbe476a9831e442b37b99f0ab5cf7c20ddf3b48309e2969207",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "MCGURK",
+    "reason": "The reading material explicitly states that Jake Fraser-McGurk of the Melbourne Renegades smashed a record-setting T20 century against the Sixers on December 22, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 1382,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1454,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1382
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

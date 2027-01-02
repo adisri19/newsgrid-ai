@@ -1,0 +1,22 @@
+{
+  "key": "48d15bc54f77e66ae404fd48777ad539e4029c6b69c1409fd7b7a47e58f8896c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "NETFLIX",
+    "reason": "The reading material explicitly states that Living the Dream debuted on Netflix on December 18, 2026, matching the clue."
+  },
+  "usage": {
+    "promptTokenCount": 785,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 843,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 785
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

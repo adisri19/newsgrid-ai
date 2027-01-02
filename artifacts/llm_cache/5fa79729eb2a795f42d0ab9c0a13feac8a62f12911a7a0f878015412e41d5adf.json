@@ -1,0 +1,22 @@
+{
+  "key": "5fa79729eb2a795f42d0ab9c0a13feac8a62f12911a7a0f878015412e41d5adf",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "TINMAN",
+    "reason": "The reading material explicitly states 'Tougen Anki Nikko Kegon Falls Arc Premieres'. The studio behind the Tougen Anki anime is Tinman Arts."
+  },
+  "usage": {
+    "promptTokenCount": 1060,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1123,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1060
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

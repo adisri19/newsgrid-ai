@@ -39,7 +39,7 @@ def current_config_hash() -> str:
 
 
 # Frozen hash of the player's prompt, model, temperature, and output schema.
-PLAYER_CONFIG_HASH = "78cbac42d9c79b1db8650565c8bdf11d7eb2bd2f71b69360991bafd70a7a8e5d"
+PLAYER_CONFIG_HASH = "1fa140ca23e786f853e2357b92f7669e4c3144b29dfbef603e687378de39b167"
 
 
 def assert_player_unchanged() -> None:

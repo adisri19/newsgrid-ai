@@ -1,0 +1,22 @@
+{
+  "key": "eeca642015cba8b73efc1088d30d85aad5b1aa15ab87a4c721273645da5a119a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "SOCCER",
+    "reason": "The reading material explicitly states that the Vancouver Whitecaps won their first Major League Soccer championship."
+  },
+  "usage": {
+    "promptTokenCount": 927,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 975,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 927
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

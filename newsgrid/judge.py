@@ -1,4 +1,4 @@
-"""Clue judge: second LLM call checking single answer, factual support, fairness, and fun."""
+"""Clue judge: second LLM call verifying date grounding, recognizability, fairness, and fun."""
 
 from .config import JUDGE_MODEL
 from .llm import generate_json
@@ -12,6 +12,9 @@ JUDGE_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "answer": {"type": "string"},
+                    "about_news_date": {"type": "boolean"},
+                    "event_dependent": {"type": "boolean"},
+                    "recognizable": {"type": "boolean"},
                     "single_answer": {"type": "boolean"},
                     "factual_support": {"type": "boolean"},
                     "fair": {"type": "boolean"},
@@ -21,6 +24,9 @@ JUDGE_SCHEMA = {
                 },
                 "required": [
                     "answer",
+                    "about_news_date",
+                    "event_dependent",
+                    "recognizable",
                     "single_answer",
                     "factual_support",
                     "fair",
@@ -35,18 +41,21 @@ JUDGE_SCHEMA = {
 }
 
 JUDGE_SYSTEM = (
-    "You are a strict crossword editor judging clues. "
-    "Approve a clue ONLY if: (1) it points to a single clear answer of the given length (reject vague, generic, or multi-answer clues), "
-    "(2) it is factually supported by the provided sentence/article and grounded in that day's event, "
-    "(3) it is fair for its level ('open' should be solvable from headlines; 'inside' must require article body details, not general trivia) "
-    "and never contains or trivially gives away the answer, and (4) it is genuinely engaging/fun (score 1-5; REJECT dull, dry, or textbook-like clues with fun <= 2)."
+    "You are a crossword editor judging and ranking daily news clues. "
+    "Hard-reject (approved=false) ONLY for factual errors, wrong date/year, ambiguity, or answer leaks/giveaways:\n"
+    "1. about_news_date=false: Clue or support is NOT about an event in the NEWS_DATE year on NEWS_DATE (undated background or earlier-year event).\n"
+    "2. single_answer=false or factual_support=false: Ambiguous multi-answer clue or unsupported by SUPPORT.\n"
+    "3. fair=false: Contains/leaks the answer, is a pure synonym giveaway (like 'concluding stage' -> FINALS), or violates level ('open' vs 'inside').\n"
+    "For dull (fun <= 2), niche (recognizable=false), or general-knowledge (event_dependent=false) clues: "
+    "score them lower via fun / recognizable / event_dependent, do NOT hard-reject unless they violate rules 1-3."
 )
 
 
-def judge_clues(items: list[dict], repeat: int = 0) -> tuple[list[dict], list[dict]]:
-    """Judge a batch of drafted clues. Returns (approved_items, rejected_with_reasons)."""
+def judge_clues(items: list[dict], news_date: str = "", repeat: int = 0) -> tuple[list[dict], list[dict]]:
+    """Judge a batch of drafted clues for `news_date`. Hard-rejects errors/wrong date/ambiguity/leaks; ranks by quality."""
     if not items:
         return [], []
+    eff_date = news_date or items[0]["source"]["published_date"]
     lines = []
     for it in items:
         lines.append(
@@ -55,7 +64,7 @@ def judge_clues(items: list[dict], repeat: int = 0) -> tuple[list[dict], list[di
             f"  HEADLINE={it['source']['title']}\n"
             f"  SUPPORT={it['supporting_sentence']}"
         )
-    prompt = "Judge each clue below:\n\n" + "\n".join(lines)
+    prompt = f"NEWS_DATE: {eff_date}\n\nJudge each clue below:\n\n" + "\n".join(lines)
     res = generate_json(
         prompt,
         JUDGE_SCHEMA,
@@ -71,10 +80,10 @@ def judge_clues(items: list[dict], repeat: int = 0) -> tuple[list[dict], list[di
         ok = bool(
             j
             and j.get("approved")
+            and j.get("about_news_date")
             and j.get("single_answer")
             and j.get("factual_support")
             and j.get("fair")
-            and j.get("fun", 0) >= 3
         )
         if ok:
             item = dict(it)

@@ -1,0 +1,22 @@
+{
+  "key": "3f1fbbe5bd967082b0bf06cf75c9e9e84e8f6ab8f62c568b664fd4ec415023c7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "TRIBHUVAN",
+    "reason": "The reading material explicitly states that Nepal won a cricket match at the Tribhuvan University International Cricket Ground."
+  },
+  "usage": {
+    "promptTokenCount": 778,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 831,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 778
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

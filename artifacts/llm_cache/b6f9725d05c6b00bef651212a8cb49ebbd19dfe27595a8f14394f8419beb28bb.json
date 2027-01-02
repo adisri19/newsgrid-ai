@@ -1,0 +1,22 @@
+{
+  "key": "b6f9725d05c6b00bef651212a8cb49ebbd19dfe27595a8f14394f8419beb28bb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "WORSE",
+    "reason": "The phrase 'Hang in There, It Gets Worse' is a common idiom and fits the pattern W.... and the context of the Mike series concluding."
+  },
+  "usage": {
+    "promptTokenCount": 892,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 951,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 892
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

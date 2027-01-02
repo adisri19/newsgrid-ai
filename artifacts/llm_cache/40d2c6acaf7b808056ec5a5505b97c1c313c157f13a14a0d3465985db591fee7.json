@@ -1,0 +1,22 @@
+{
+  "key": "40d2c6acaf7b808056ec5a5505b97c1c313c157f13a14a0d3465985db591fee7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ARCA",
+    "reason": "The anime 'A Returner's Magic Should Be Special' season two is animated by the studio Arca."
+  },
+  "usage": {
+    "promptTokenCount": 1111,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1163,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1111
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

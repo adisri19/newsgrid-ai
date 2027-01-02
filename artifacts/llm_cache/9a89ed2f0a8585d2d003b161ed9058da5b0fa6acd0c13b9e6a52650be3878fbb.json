@@ -1,0 +1,22 @@
+{
+  "key": "9a89ed2f0a8585d2d003b161ed9058da5b0fa6acd0c13b9e6a52650be3878fbb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "EUROPEAN",
+    "reason": "The reading material explicitly mentions the European Women's Handball Championship, which fits the 8-letter pattern ....P.A. (E-U-R-O-P-E-A-N)."
+  },
+  "usage": {
+    "promptTokenCount": 1066,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 1139,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1066
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

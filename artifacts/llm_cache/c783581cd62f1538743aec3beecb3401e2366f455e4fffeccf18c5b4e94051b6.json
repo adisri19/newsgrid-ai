@@ -1,0 +1,22 @@
+{
+  "key": "c783581cd62f1538743aec3beecb3401e2366f455e4fffeccf18c5b4e94051b6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "SABAH",
+    "reason": "The reading material explicitly states that a Sessions Court in Lahad Datu, Sabah, Malaysia, sentenced seven Filipinos for firearm offenses."
+  },
+  "usage": {
+    "promptTokenCount": 1416,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1472,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1416
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

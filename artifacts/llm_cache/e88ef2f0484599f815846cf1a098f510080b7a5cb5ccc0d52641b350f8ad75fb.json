@@ -1,0 +1,105 @@
+{
+  "key": "e88ef2f0484599f815846cf1a098f510080b7a5cb5ccc0d52641b350f8ad75fb",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "BOARD",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Las_Vegas",
+        "supporting_sentence": "On December 22, the NBA announced that its Board of Governors approved an expansion team in Las Vegas to Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+        "level": "open"
+      },
+      {
+        "answer": "KENYAN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "supporting_sentence": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Bloemfontein",
+        "supporting_sentence": "WODI 1583 — 22 December — Maunguang Oval, Bloemfontein — by 154 runs",
+        "level": "open"
+      },
+      {
+        "answer": "LARA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "supporting_sentence": "1892 — 10 — 22 December 2026 — Courchevel (Stade Émile-Allais 58.5%) — 533 — Lara Colturi — Camille Rast — Katharina Truppe",
+        "level": "open"
+      },
+      {
+        "answer": "JAKE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "supporting_sentence": "136 — Jake Fraser-McGurk — Melbourne Renegades — Sydney Sixers — 50 — Sydney Cricket Ground — 22 December 2026 He also holds the record for the fastest century in BBL history, achieved on 22 December 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "MARK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "supporting_sentence": "On December 22, 2026, Winnipeg Jets forward Mark Scheifele played his 1,000th NHL game, becoming the 432nd player to reach the mark.",
+        "level": "open"
+      },
+      {
+        "answer": "SYDNEY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "9/228 (20.0) — Melbourne Renegades — Sydney Sixers — Won — Sydney Cricket Ground — 22 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "MATCH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "supporting_sentence": "T20I 4279 — 22 December — Niranjan Shah Stadium, Rajkot — by 5 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "GAMES",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "supporting_sentence": "On December 22, the NFL announced that two games have been moved into a doubleheader on Saturday, January 2: Washington–Jacksonville at 4:30 p.m. ET on NBC and Kansas City–Los Angeles Chargers at 8:00 p.m. ET on Peacock.",
+        "level": "open"
+      },
+      {
+        "answer": "TEAM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "supporting_sentence": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+        "level": "open"
+      },
+      {
+        "answer": "WIN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "supporting_sentence": "T20I 4279 — 22 December — Niranjan Shah Stadium, Rajkot — by 5 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "NHL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "supporting_sentence": "On December 22, 2026, Winnipeg Jets forward Mark Scheifele played his 1,000th NHL game, becoming the 432nd player to reach the mark.",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1141,
+    "candidatesTokenCount": 1287,
+    "totalTokenCount": 2428,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1141
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

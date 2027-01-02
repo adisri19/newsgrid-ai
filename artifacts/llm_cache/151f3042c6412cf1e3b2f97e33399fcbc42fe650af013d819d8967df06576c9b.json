@@ -1,0 +1,105 @@
+{
+  "key": "151f3042c6412cf1e3b2f97e33399fcbc42fe650af013d819d8967df06576c9b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+        "level": "open"
+      },
+      {
+        "answer": "VICTORY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Cape_Town",
+        "supporting_sentence": "WODI 1579 — 19 December — Newlands Cricket Ground, Cape Town — by 130 runs",
+        "level": "open"
+      },
+      {
+        "answer": "CONNOR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+        "level": "open"
+      },
+      {
+        "answer": "POINT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Connor_McDavid",
+        "supporting_sentence": "On December 19, 2026, Edmonton Oilers forward Connor McDavid recorded his 1,300th NHL point, becoming the 40th player to reach the mark.",
+        "level": "open"
+      },
+      {
+        "answer": "INDIA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmedabad",
+        "supporting_sentence": "ODI 5097 — 19 December — Narendra Modi Stadium, Ahmedabad — by 9 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "SAALBACH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Val_Gardena",
+        "supporting_sentence": "December 19, 2026: 2032 — 32 — 26 February 2027 — Saalbach (Schneekristall 72%) — 556",
+        "level": "open"
+      },
+      {
+        "answer": "FEBRUARY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Val_Gardena",
+        "supporting_sentence": "December 19, 2026: 2032 — 32 — 26 February 2027 — Saalbach (Schneekristall 72%) — 556",
+        "level": "open"
+      },
+      {
+        "answer": "ELCHE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche — José Antonio Contreras — 19 December 2026 — 19th — Eduardo Coudet — 19 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "COUDET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "supporting_sentence": "Elche — José Antonio Contreras — 19 December 2026 — 19th — Eduardo Coudet — 19 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "SNOWFALL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
+        "level": "open"
+      },
+      {
+        "answer": "SAALBACH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "supporting_sentence": "19 December 2026 — cnx — due to heavy snowfall (rescheduled to Saalbach on 26 February)",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 552,
+    "candidatesTokenCount": 1179,
+    "totalTokenCount": 1731,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 552
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

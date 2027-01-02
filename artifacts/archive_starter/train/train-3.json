@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "####WATER",
+    "A###O###A",
+    "SUPER###T",
+    "L###L#I#H",
+    "A#RYDER#I",
+    "N#####A##",
+    "######O##",
+    "###STALIN",
+    "######A##"
+  ],
+  "words": [
+    {
+      "answer": "WATER",
+      "clue": "\u2026 our plan to secure Thames ___\u2019s future, it would pay all \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Under our plan to secure Thames Water\u2019s future, it would pay all of its fines | Letter",
+        "url": "https://www.theguardian.com/business/2026/dec/16/under-our-plan-to-secure-thames-water-future-it-would-pay-all-of-its-fines",
+        "published_date": "2026-12-16"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "WORLD",
+      "clue": "\u2026 Welcome to the Cumbia Keyboardist ___ Cup, the craziest contest in \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
+        "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
+        "published_date": "2026-12-16"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "RATHI",
+      "clue": "\u2026 backing to chief executive Nikhil ___, who is facing pressure to \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FCA chair backs chief executive after shock cancellation of \u00a39.1bn compensation scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
+        "published_date": "2026-12-16"
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "ASLAN",
+      "clue": "\u2026 Woodbines: why does Meryl Streep\u2019s ___ sound like she\u2019s on 60 \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep\u2019s Aslan sound like she\u2019s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "SUPER",
+      "clue": "\u2026 lucrative deals in the Pakistan ___ League, there was plenty of \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+        "published_date": "2026-12-16"
+      },
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "IRAOLA",
+      "clue": "\u2026 for a 21st time. Andoni ___\u2019s former club Bournemouth picked the \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Mu\u00f1oz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+        "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-16"
+      },
+      "row": 4,
+      "col": 7,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "RYDER",
+      "clue": "\u2026 McIlroy to help design 2031 ___ Cup course at Camiral",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Create real drama\u2019: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+        "published_date": "2026-12-16"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "6A"
+    },
+    {
+      "answer": "STALIN",
+      "clue": "\u2026 of the Great Terror, when ___\u2019s regime arrested more than 1.5 \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sergei Loznitsa: \u2018Did Navalny believe dying in prison was his destiny?\u2019",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sergei-loznitsa-did-navalny-believe-dying-in-prison-was-his-destiny",
+        "published_date": "2026-12-16"
+      },
+      "row": 8,
+      "col": 4,
+      "direction": "across",
+      "id": "7A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WATER"
+        },
+        {
+          "word": "3D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "5D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "6A",
+          "guess": "RYDER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WATER"
+        },
+        {
+          "word": "3D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "STALIN"
+        },
+        {
+          "word": "6A",
+          "guess": "RYDER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WATER"
+        },
+        {
+          "word": "3D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "1D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "2D",
+          "guess": "RATHI"
+        },
+        {
+          "word": "6A",
+          "guess": "RYDER"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

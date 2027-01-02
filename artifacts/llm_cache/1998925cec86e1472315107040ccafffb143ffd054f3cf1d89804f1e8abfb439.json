@@ -1,0 +1,22 @@
+{
+  "key": "1998925cec86e1472315107040ccafffb143ffd054f3cf1d89804f1e8abfb439",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "7A",
+    "guess": "KIRTIPUR",
+    "reason": "The reading material explicitly states that Nepal won by eight runs at the Tribhuvan University International Cricket Ground, which is located in Kirtipur."
+  },
+  "usage": {
+    "promptTokenCount": 744,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 804,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 744
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

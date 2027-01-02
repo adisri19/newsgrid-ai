@@ -1,0 +1,22 @@
+{
+  "key": "3edb4d5580f886d80e619da385eb327c62c17d277290a064a2d81cec6d68c972",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MANWITHA",
+    "reason": "The reading material explicitly states that Man with a Mission released the album The Circus under Sony Music and Century Media."
+  },
+  "usage": {
+    "promptTokenCount": 1015,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1067,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1015
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

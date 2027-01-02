@@ -1,0 +1,22 @@
+{
+  "key": "5e68eba489a21abdd8e236def6b3559c36ec39a0443ef818102182a27e0f0e8d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MASAHIRO",
+    "reason": "The director of the anime series 'My Girlfriend's Friend' (Kanojo mo Kanojo) is Masahiro Shiosaki."
+  },
+  "usage": {
+    "promptTokenCount": 1254,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1313,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1254
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

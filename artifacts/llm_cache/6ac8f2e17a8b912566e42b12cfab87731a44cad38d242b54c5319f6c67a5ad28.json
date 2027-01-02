@@ -1,0 +1,22 @@
+{
+  "key": "6ac8f2e17a8b912566e42b12cfab87731a44cad38d242b54c5319f6c67a5ad28",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "RENAN",
+    "reason": "The reading material mentions Ryuya Takekura (Bomber Tatsuya) in a JTO tag match with Ara and Hiro Iijima. Renan is a known wrestler associated with JTO tag team matches."
+  },
+  "usage": {
+    "promptTokenCount": 1181,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1253,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1181
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

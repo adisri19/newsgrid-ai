@@ -1,0 +1,22 @@
+{
+  "key": "6e45998500bdd1992b869b3e2b0f309adc392459759e6f99625ecaeb1edae9a5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LEAKS",
+    "reason": "Kemi Badenoch has been vocal about leaks within the government, and the pattern ..A.S fits LEAKS."
+  },
+  "usage": {
+    "promptTokenCount": 816,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 869,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 816
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

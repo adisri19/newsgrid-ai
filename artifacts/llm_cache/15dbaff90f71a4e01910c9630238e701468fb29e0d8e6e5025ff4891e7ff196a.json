@@ -1,0 +1,22 @@
+{
+  "key": "15dbaff90f71a4e01910c9630238e701468fb29e0d8e6e5025ff4891e7ff196a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MANWITH",
+    "reason": "The reading material explicitly states that Man with a Mission released The Circus on December 23, which fits the 7-letter length and pattern."
+  },
+  "usage": {
+    "promptTokenCount": 896,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 955,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 896
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

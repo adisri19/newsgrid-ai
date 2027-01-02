@@ -1,0 +1,22 @@
+{
+  "key": "1f894e52e5bb0d5caa3a7d3d30f81f8d44cb3def97098308ba95bed3f1a5b029",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "DRONES",
+    "reason": "The reading material explicitly states that Iraqi forces seized 181 drones in a Baghdad warehouse."
+  },
+  "usage": {
+    "promptTokenCount": 1496,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1544,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1496
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

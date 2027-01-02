@@ -1,0 +1,22 @@
+{
+  "key": "138699cb15f4a63c5a8b8a8fdd71627bfbe7401da2b49a62f72aa0206db05a5e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "HELLO",
+    "reason": "The anime title 'Hello I am a Witch' matches the pattern H...O and length 5."
+  },
+  "usage": {
+    "promptTokenCount": 847,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 896,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 847
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

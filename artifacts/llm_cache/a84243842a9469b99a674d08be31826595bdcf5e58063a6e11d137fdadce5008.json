@@ -1,0 +1,22 @@
+{
+  "key": "a84243842a9469b99a674d08be31826595bdcf5e58063a6e11d137fdadce5008",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "TEST",
+    "reason": "The match numbered 1577 in Dominica refers to a cricket match, and the format of such matches is typically a TEST match."
+  },
+  "usage": {
+    "promptTokenCount": 1343,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1399,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1343
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

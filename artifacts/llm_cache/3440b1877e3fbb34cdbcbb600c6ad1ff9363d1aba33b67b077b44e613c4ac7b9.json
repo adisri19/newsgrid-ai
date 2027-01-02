@@ -1,0 +1,117 @@
+{
+  "key": "3440b1877e3fbb34cdbcbb600c6ad1ff9363d1aba33b67b077b44e613c4ac7b9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "RAST",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "level": "inside",
+        "clue": "Camille, who finished behind Colturi in the Courchevel slalom standings."
+      },
+      {
+        "answer": "TRUPPE",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "level": "inside",
+        "clue": "Katharina, the skier who rounded out the podium behind Colturi in Courchevel."
+      },
+      {
+        "answer": "BBL",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "level": "inside",
+        "clue": "League where Fraser-McGurk set the record for the fastest century on December 22."
+      },
+      {
+        "answer": "NHL",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "level": "inside",
+        "clue": "Professional circuit where Scheifele hit his 1,000-game milestone."
+      },
+      {
+        "answer": "SIXERS",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "inside",
+        "clue": "Sydney team that fell to the Renegades at the Cricket Ground."
+      },
+      {
+        "answer": "STADIUM",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "level": "inside",
+        "clue": "Niranjan Shah venue that hosted the T20I match in Rajkot."
+      },
+      {
+        "answer": "PEACOCK",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "inside",
+        "clue": "Streaming service airing the Chiefs-Chargers game on January 2."
+      },
+      {
+        "answer": "CHARGERS",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "inside",
+        "clue": "Los Angeles team moving to a primetime Saturday slot against Kansas City."
+      },
+      {
+        "answer": "NANCY",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "inside",
+        "clue": "Walton Laurie, the primary owner leading the new Las Vegas franchise."
+      },
+      {
+        "answer": "TEAM",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "open",
+        "clue": "New Las Vegas expansion sports franchise approved by the league."
+      },
+      {
+        "answer": "TEZUKA",
+        "source_url": "https://en.wikipedia.org/wiki/The_Salty_Koharu_Has_a_Soft_Spot_for_Me",
+        "level": "inside",
+        "clue": "Studio responsible for animating the Sato-san series finale."
+      },
+      {
+        "answer": "ARVO",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "inside",
+        "clue": "Animation house that produced the Chojo series."
+      },
+      {
+        "answer": "YAMAMOTO",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "inside",
+        "clue": "Junichi, the director behind the psychic policeman anime."
+      },
+      {
+        "answer": "MOLE",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Adrian, the teenage diarist whose story debuted on BBC One."
+      },
+      {
+        "answer": "CHRISTMAS",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Holiday season schedule that features the new Adrian Mole adaptation."
+      },
+      {
+        "answer": "ISLAMIC",
+        "source_url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger",
+        "level": "inside",
+        "clue": "Type of extremism cited in the security crisis affecting Northern Nigeria."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1697,
+    "candidatesTokenCount": 1185,
+    "totalTokenCount": 2882,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1697
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

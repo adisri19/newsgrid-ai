@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#########",
+    "HILLIER##",
+    "######ECB",
+    "T##G##V#O",
+    "R#DARTS#R",
+    "U##B####I",
+    "M##L####S",
+    "PATEL###O",
+    "########V"
+  ],
+  "words": [
+    {
+      "answer": "HILLIER",
+      "clue": "\u2026 committee\u2019s chair, Labour MP Meg ___, has tabled an amendment to \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Veto over FCA boss could protect against \u2018dangerous\u2019 Trump-style appointments, MP argues",
+        "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
+        "published_date": "2026-12-17"
+      },
+      "row": 2,
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
+    },
+    {
+      "answer": "REVS",
+      "clue": "\u2026 events \u2013 Turner and his ___ will seek their first MLS \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018Decisions were made\u2019: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+        "published_date": "2026-12-17"
+      },
+      "row": 2,
+      "col": 7,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "ECB",
+      "clue": "\u2026 and financial penalties, although the ___ has agreed to a phased \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket brings in financial controls to stop counties relying on Lord\u2019s handouts",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
+        "published_date": "2026-12-17"
+      },
+      "row": 3,
+      "col": 7,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "BORISOV",
+      "clue": "\u2026 17-year-old prodigy Ilya Sutskever (Yura ___) is casually exhibiting his brilliance \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 2 \u2013 Artificial",
+        "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
+        "published_date": "2026-12-17"
+      },
+      "row": 3,
+      "col": 9,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "TRUMP",
+      "clue": "\u2026 found issues such as the ___ administration\u2019s inhumane and fatal immigration \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
+      },
+      "row": 4,
+      "col": 1,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "GABLE",
+      "clue": "\u2026 dad would be honoured\u2019: Clark ___\u2019s son defends licensing his father\u2019s \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018I think my dad would be honoured\u2019: Clark Gable\u2019s son defends licensing his father\u2019s likeness for an AI-generated \u2018microdrama\u2019",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "published_date": "2026-12-17"
+      },
+      "row": 4,
+      "col": 4,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "DARTS",
+      "clue": "\u2026 Price crashes out of World ___ in shock defeat to Raymond \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+        "published_date": "2026-12-17"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "7A"
+    },
+    {
+      "answer": "PATEL",
+      "clue": "\u2026 deal. However, it is understood ___ has paid tens of millions \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
+        "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+        "published_date": "2026-12-17"
+      },
+      "row": 8,
+      "col": 1,
+      "direction": "across",
+      "id": "8A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "3A",
+          "guess": "ECB"
+        },
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "REVS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BORISOV"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HILLIER"
+        },
+        {
+          "word": "6D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "8A",
+          "guess": "PATEL"
+        },
+        {
+          "word": "3A",
+          "guess": "MPC"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

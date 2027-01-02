@@ -1,0 +1,22 @@
+{
+  "key": "b2f4b112605c30449859ce6041a5b2c2c285c8fa6d25c99dbe167a3d1aae907a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "BUSAN",
+    "reason": "The reading material explicitly states that the US and China extended their trade truce under the Busan Agreement."
+  },
+  "usage": {
+    "promptTokenCount": 1342,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1390,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1342
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

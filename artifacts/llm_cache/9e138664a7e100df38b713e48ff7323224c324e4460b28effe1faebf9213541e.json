@@ -1,0 +1,22 @@
+{
+  "key": "9e138664a7e100df38b713e48ff7323224c324e4460b28effe1faebf9213541e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "EBOLA",
+    "reason": "The reading material explicitly states that Kenya declared the country Ebola-free after an outbreak."
+  },
+  "usage": {
+    "promptTokenCount": 1091,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1137,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1091
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

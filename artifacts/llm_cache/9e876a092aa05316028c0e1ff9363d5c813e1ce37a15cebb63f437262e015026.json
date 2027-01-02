@@ -1,0 +1,22 @@
+{
+  "key": "9e876a092aa05316028c0e1ff9363d5c813e1ce37a15cebb63f437262e015026",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "TAKEKURA",
+    "reason": "The reading material explicitly mentions Ryuya Takekura appeared at the JTO final show, and the pattern matches TAKEKURA."
+  },
+  "usage": {
+    "promptTokenCount": 974,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1031,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 974
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

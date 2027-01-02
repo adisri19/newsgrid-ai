@@ -1,0 +1,63 @@
+{
+  "key": "651e8dddd1b73ddf288040b42cc25782e8002b64a145e581f05742bc50c65cf4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "GIRL",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "open",
+        "clue": "The Restart anime series has officially concluded its magical protagonist's journey."
+      },
+      {
+        "answer": "HIROYUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "inside",
+        "clue": "First name of the director credited with the Restart series finale."
+      },
+      {
+        "answer": "HASHIMOTO",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "level": "inside",
+        "clue": "Surname of the director who helmed the latest animated project."
+      },
+      {
+        "answer": "YOUNG",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "open",
+        "clue": "Former councillor sentenced to life for a series of horrific sexual crimes."
+      },
+      {
+        "answer": "SAINI",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "inside",
+        "clue": "Judge who condemned the offender for plumbing the depths of online depravity."
+      },
+      {
+        "answer": "JOANNE",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "level": "inside",
+        "clue": "Name of the victim who suffered forty-eight of the fifty-six crimes committed by her husband."
+      },
+      {
+        "answer": "TREATY",
+        "source_url": "https://en.wikipedia.org/wiki/Statewide_Treaty_Act_2025",
+        "level": "inside",
+        "clue": "The 2025 legislative act that thousands gathered to defend against a government repeal."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 806,
+    "candidatesTokenCount": 512,
+    "totalTokenCount": 1318,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 806
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

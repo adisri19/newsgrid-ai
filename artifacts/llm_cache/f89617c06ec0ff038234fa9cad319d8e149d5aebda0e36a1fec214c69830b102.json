@@ -1,0 +1,22 @@
+{
+  "key": "f89617c06ec0ff038234fa9cad319d8e149d5aebda0e36a1fec214c69830b102",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "NHL",
+    "reason": "Mark Scheifele is a well-known hockey player who plays in the National Hockey League (NHL), and the clue asks for the league where he reached his 1,000th career game milestone."
+  },
+  "usage": {
+    "promptTokenCount": 1406,
+    "candidatesTokenCount": 71,
+    "totalTokenCount": 1477,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1406
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

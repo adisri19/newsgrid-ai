@@ -1,0 +1,22 @@
+{
+  "key": "5a0e7fe6c871e6393414a1259a5ee0282ad1920ae0e61e93ab3b82818f37a0df",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "DISNEY",
+    "reason": "The clue asks for the media group that produces the 'Weekend Adventure' programming block. 'Weekend Adventure' is a well-known programming block on ABC stations, which is owned by The Walt Disney Company. 'DISNEY' fits the 6-letter pattern .E.... (D-I-S-N-E-Y)."
+  },
+  "usage": {
+    "promptTokenCount": 5455,
+    "candidatesTokenCount": 97,
+    "totalTokenCount": 5552,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5455
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

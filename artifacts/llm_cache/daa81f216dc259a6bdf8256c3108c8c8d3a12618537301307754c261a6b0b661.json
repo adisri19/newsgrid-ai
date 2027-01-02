@@ -1,0 +1,22 @@
+{
+  "key": "daa81f216dc259a6bdf8256c3108c8c8d3a12618537301307754c261a6b0b661",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "HOME",
+    "reason": "The Call the Midwife special episode is titled 'Call the Midwife: Home for Christmas'."
+  },
+  "usage": {
+    "promptTokenCount": 1164,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1212,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1164
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

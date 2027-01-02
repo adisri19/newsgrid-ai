@@ -1,0 +1,22 @@
+{
+  "key": "53915bfdc1e16a0fec322aee6360125de7b903044d81bedb525e9e31a7ae6d21",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "SRI",
+    "reason": "The clue refers to the Lankan (Sri Lankan) embassy, and the pattern S.. fits SRI."
+  },
+  "usage": {
+    "promptTokenCount": 919,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 968,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 919
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "d83464bcb6d6e1ae8c0c44805897aaecf115bb248c6967971bc0387cd0b2a50e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "MATTIA",
+    "reason": "Mattia Casse finished third in the Val Gardena downhill race behind Dominik Paris and Marco Odermatt."
+  },
+  "usage": {
+    "promptTokenCount": 1343,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1394,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1343
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

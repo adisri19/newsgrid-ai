@@ -1,0 +1,22 @@
+{
+  "key": "ac1d57c2aac08a2682240f7ca398f1bfc430ada2f63cfa015f130ae77d2fedc6",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "SENEGAL",
+    "reason": "The reading material explicitly states that Senegal is preparing for the 2025 Africa Cup of Nations tournament."
+  },
+  "usage": {
+    "promptTokenCount": 967,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1019,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 967
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

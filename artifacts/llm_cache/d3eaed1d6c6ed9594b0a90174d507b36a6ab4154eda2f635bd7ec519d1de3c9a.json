@@ -1,0 +1,22 @@
+{
+  "key": "d3eaed1d6c6ed9594b0a90174d507b36a6ab4154eda2f635bd7ec519d1de3c9a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "SABAH",
+    "reason": "The news article mentions a Malaysian court sentencing seven Filipinos, and Sabah is the Malaysian state where the Lahad Datu incident occurred."
+  },
+  "usage": {
+    "promptTokenCount": 856,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 912,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 856
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

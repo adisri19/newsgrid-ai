@@ -1,0 +1,22 @@
+{
+  "key": "46c1928a686db4dce0d5986f45a0b26d99cc07ba52da7702fdf1cf20a7c25099",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "BASIN",
+    "reason": "The reading material explicitly states 'New Zealand Women Secure Victory at Basin Reserve', which fits the 5-letter pattern for the reserve in Wellington."
+  },
+  "usage": {
+    "promptTokenCount": 1075,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1133,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1075
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

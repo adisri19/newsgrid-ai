@@ -1,0 +1,153 @@
+{
+  "key": "bfa3500cfed6b562fa47806937f9696f2e2ecb54cb69c6168cd00a34f4633753",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "TAKEKURA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue for a sports event on the news date."
+      },
+      {
+        "answer": "BRAATHEN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate sports clue for the specified event."
+      },
+      {
+        "answer": "TANGUY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue, though slightly dry."
+      },
+      {
+        "answer": "ENGLISH",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue regarding a death on the news date."
+      },
+      {
+        "answer": "SYDNEY",
+        "about_news_date": false,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": false,
+        "reason": "The support indicates the event occurred on December 23, 2025, not 2026."
+      },
+      {
+        "answer": "WODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid sports clue."
+      },
+      {
+        "answer": "EBOLA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      {
+        "answer": "VANCOUVER",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      {
+        "answer": "PERSIAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      {
+        "answer": "TOKYO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      {
+        "answer": "KEISEI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1249,
+    "candidatesTokenCount": 1089,
+    "totalTokenCount": 2338,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1249
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

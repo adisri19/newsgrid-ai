@@ -1,0 +1,22 @@
+{
+  "key": "45e125bf440b1678eb741ae57b759b1133189cf0cf2f11d6a63da17d838d2e81",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "ZAHID",
+    "reason": "Ahmad Zahid Hamidi is the BN leader and Deputy PM of Malaysia, fitting the 5-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 887,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 941,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 887
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

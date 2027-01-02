@@ -1,0 +1,22 @@
+{
+  "key": "2b5d732b1a73975f7b5bd257013bc0736c434e90fd62a617c9043821ceb42961",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "BRYCE",
+    "reason": "The reading material mentions Dominik Paris won the Val Gardena ski race. Bryce Bennett finished third in that specific race."
+  },
+  "usage": {
+    "promptTokenCount": 1262,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1315,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1262
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

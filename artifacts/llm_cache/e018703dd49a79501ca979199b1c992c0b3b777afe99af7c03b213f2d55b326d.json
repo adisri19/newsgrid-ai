@@ -1,0 +1,22 @@
+{
+  "key": "e018703dd49a79501ca979199b1c992c0b3b777afe99af7c03b213f2d55b326d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "STRAY",
+    "reason": "The reading material mentions 'Stray Kids releases new music project' and the clue refers to a group that dropped the second part of their Replay project in December."
+  },
+  "usage": {
+    "promptTokenCount": 1419,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1481,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1419
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

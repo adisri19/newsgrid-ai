@@ -1,0 +1,175 @@
+{
+  "key": "57751ac0082f4e53b5dfd481c3bcd239698d75849617d792768749fb73070cfa",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "IRAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike.",
+        "level": "open"
+      },
+      {
+        "answer": "STRIKE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike.",
+        "level": "open"
+      },
+      {
+        "answer": "NIGER",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+        "level": "open"
+      },
+      {
+        "answer": "SENEGAL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Senegal",
+        "supporting_sentence": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+        "level": "open"
+      },
+      {
+        "answer": "TEXAS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "supporting_sentence": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
+        "level": "open"
+      },
+      {
+        "answer": "SPACEX",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "supporting_sentence": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
+        "level": "open"
+      },
+      {
+        "answer": "STEEL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "supporting_sentence": "22 December – Four workers die and two others are hospitalised following a suspected carbon monoxide leak at a steel plant in Durgapur, West Bengal.",
+        "level": "open"
+      },
+      {
+        "answer": "PATTAYA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Thailand",
+        "supporting_sentence": "The provincial court in Pattaya, Thailand, sentences two Thai men to death for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
+        "level": "open"
+      },
+      {
+        "answer": "BELGRADE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "supporting_sentence": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
+        "level": "open"
+      },
+      {
+        "answer": "IDF",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+        "level": "inside"
+      },
+      {
+        "answer": "GADI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "supporting_sentence": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike.",
+        "level": "inside"
+      },
+      {
+        "answer": "AFP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Australia",
+        "supporting_sentence": "The Australian Signals Directorate reports that most cyberattacks affecting Australian organizations in December 2026 were done by overseas criminal groups seeking \"financial gain\" rather than foreign governments.",
+        "level": "inside"
+      },
+      {
+        "answer": "YOBE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+        "level": "inside"
+      },
+      {
+        "answer": "IMF",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Senegal",
+        "supporting_sentence": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+        "level": "inside"
+      },
+      {
+        "answer": "BOCA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "supporting_sentence": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
+        "level": "inside"
+      },
+      {
+        "answer": "CHONBURI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Thailand",
+        "supporting_sentence": "The provincial court in Pattaya, Thailand, sentences two Thai men to death for killing three members of a Thai family and two Russian siblings in Chonburi province in July.",
+        "level": "inside"
+      },
+      {
+        "answer": "DURGAPUR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "supporting_sentence": "22 December – Four workers die and two others are hospitalised following a suspected carbon monoxide leak at a steel plant in Durgapur, West Bengal.",
+        "level": "inside"
+      },
+      {
+        "answer": "BENGAL",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "supporting_sentence": "22 December – Four workers die and two others are hospitalised following a suspected carbon monoxide leak at a steel plant in Durgapur, West Bengal.",
+        "level": "inside"
+      },
+      {
+        "answer": "AP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "supporting_sentence": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after becoming mayor.",
+        "level": "inside"
+      },
+      {
+        "answer": "ISLAMIC",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger",
+        "supporting_sentence": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria",
+        "level": "inside"
+      },
+      {
+        "answer": "NORTHERN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger",
+        "supporting_sentence": "Niger–Nigeria relations, Islamist insurgency in Niger, Islamic extremism in Northern Nigeria",
+        "level": "inside"
+      },
+      {
+        "answer": "NOMADS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1105,
+    "candidatesTokenCount": 2204,
+    "totalTokenCount": 3309,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1105
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

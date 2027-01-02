@@ -1,0 +1,153 @@
+{
+  "key": "832b849d17a006ee7df42f87302851d7089c88fdea71b32ae711212c26d60306",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "NBA Approves New Las Vegas Expansion Team"
+      },
+      {
+        "idx": 1,
+        "headline": "Kenya President Ruto Signs Stricter Anti-Doping Law"
+      },
+      {
+        "idx": 2,
+        "headline": "NBA Board Approves Las Vegas Expansion Franchise"
+      },
+      {
+        "idx": 3,
+        "headline": "WODI Cricket Match Concludes With Large Margin"
+      },
+      {
+        "idx": 4,
+        "headline": "Lara Colturi Wins Courchevel Skiing Event"
+      },
+      {
+        "idx": 5,
+        "headline": "Jake Fraser-McGurk Stars in Renegades Cricket Victory"
+      },
+      {
+        "idx": 6,
+        "headline": "Mark Scheifele Plays 1,000th NHL Career Game"
+      },
+      {
+        "idx": 7,
+        "headline": "Melbourne Renegades Defeat Sydney Sixers in Cricket"
+      },
+      {
+        "idx": 8,
+        "headline": "T20I Cricket Match Ends With Five-Wicket Win"
+      },
+      {
+        "idx": 9,
+        "headline": "NFL Reschedules Two Games for Saturday Doubleheader"
+      },
+      {
+        "idx": 10,
+        "headline": "North American Box Office Revenue Surpasses Milestone"
+      },
+      {
+        "idx": 11,
+        "headline": "Laid-Off Cheat-Granting Mage Anime Season Concludes"
+      },
+      {
+        "idx": 12,
+        "headline": "Call the Midwife Special Airs New Episode"
+      },
+      {
+        "idx": 13,
+        "headline": "A Tale of Two Cities Adaptation Announced"
+      },
+      {
+        "idx": 14,
+        "headline": "Chitose Is in the Ramune Bottle Continues"
+      },
+      {
+        "idx": 15,
+        "headline": "The Cold Sato-san Anime Season Finale Airs"
+      },
+      {
+        "idx": 16,
+        "headline": "Super Psychic Policeman Chojo Anime Season Ends"
+      },
+      {
+        "idx": 17,
+        "headline": "Adrian Mole Diary Adaptation Airs on BBC"
+      },
+      {
+        "idx": 18,
+        "headline": "Netanyahu Confirms Ordering Strike Against Iran"
+      },
+      {
+        "idx": 19,
+        "headline": "Australian Cyberattacks Driven by Financial Criminal Groups"
+      },
+      {
+        "idx": 20,
+        "headline": "Belgrade Mayor Aleksandar Šapić Detained for Corruption"
+      },
+      {
+        "idx": 21,
+        "headline": "Thai Court Sentences Two Men to Death"
+      },
+      {
+        "idx": 22,
+        "headline": "Nigeria Closes Border Crossings Amid Refugee Influx"
+      },
+      {
+        "idx": 23,
+        "headline": "IMF Approves Loan Program for Senegal Economy"
+      },
+      {
+        "idx": 24,
+        "headline": "SpaceX Successfully Recovers Starship Superheavy Rocket"
+      },
+      {
+        "idx": 25,
+        "headline": "Four Workers Die in Durgapur Steel Plant"
+      },
+      {
+        "idx": 26,
+        "headline": "Niger and Nigeria Address Regional Security Crisis"
+      },
+      {
+        "idx": 27,
+        "headline": "Landslide in Peru Kills At Least 23"
+      },
+      {
+        "idx": 28,
+        "headline": "Clashes in South Sudan Kill Twenty People"
+      },
+      {
+        "idx": 29,
+        "headline": "Mali Bus Fire Kills Eighteen Passengers"
+      },
+      {
+        "idx": 30,
+        "headline": "Belgrade Explosives Plant Death Toll Reaches Twenty"
+      },
+      {
+        "idx": 31,
+        "headline": "Israeli Forces Detain Palestinians in West Bank"
+      },
+      {
+        "idx": 32,
+        "headline": "Protesters Attack Residences of Bangladeshi Officials"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1564,
+    "candidatesTokenCount": 1041,
+    "totalTokenCount": 2605,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1564
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

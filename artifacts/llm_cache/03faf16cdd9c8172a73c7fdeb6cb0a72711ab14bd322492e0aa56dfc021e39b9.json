@@ -1,0 +1,93 @@
+{
+  "key": "03faf16cdd9c8172a73c7fdeb6cb0a72711ab14bd322492e0aa56dfc021e39b9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "CRICKET",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Sport played in ODI 5096 where Nepal secured a dominant nine-wicket victory."
+      },
+      {
+        "answer": "DREAM",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "level": "open",
+        "clue": "What viewers are living while watching the new Netflix series that debuted today."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Living_the_Dream_(2026_TV_series)",
+        "level": "inside",
+        "clue": "Streaming giant that scheduled the premiere of the new series for December 18, 2026."
+      },
+      {
+        "answer": "FLG",
+        "source_url": "https://en.wikipedia.org/wiki/X_Ambassadors",
+        "level": "inside",
+        "clue": "Three-letter label associated with the release of the new X Ambassadors single Incomplete."
+      },
+      {
+        "answer": "PBS",
+        "source_url": "https://en.wikipedia.org/wiki/Amanpour_%26_Company",
+        "level": "inside",
+        "clue": "Network that has aired the Amanpour & Company program since its 2018 debut."
+      },
+      {
+        "answer": "STUDIO",
+        "source_url": "https://en.wikipedia.org/wiki/Tougen_Anki",
+        "level": "inside",
+        "clue": "Hibari, the production house behind the new Nikko Kegon Falls arc."
+      },
+      {
+        "answer": "BONES",
+        "source_url": "https://en.wikipedia.org/wiki/Universal_Filmed_Entertainment_Group",
+        "level": "inside",
+        "clue": "Sacred label that co-released the Werwulf soundtrack alongside Back Lot Music."
+      },
+      {
+        "answer": "MOSQUE",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "open",
+        "clue": "Religious site in Zirkuh County where a tragic mass shooting occurred."
+      },
+      {
+        "answer": "CULT",
+        "source_url": "https://en.wikipedia.org/wiki/Neo-Nazism",
+        "level": "inside",
+        "clue": "State Department designation for the neo-Nazi group labeled a foreign terrorist organization."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Country where the Zirkuh County tragedy claimed four lives today."
+      },
+      {
+        "answer": "COUNTY",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Zirkuh administrative division where the recent deadly shooting took place."
+      },
+      {
+        "answer": "ARRESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Mass_shooting",
+        "level": "inside",
+        "clue": "Status of the perpetrator following the violent incident in Zirkuh."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1000,
+    "candidatesTokenCount": 872,
+    "totalTokenCount": 1872,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1000
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

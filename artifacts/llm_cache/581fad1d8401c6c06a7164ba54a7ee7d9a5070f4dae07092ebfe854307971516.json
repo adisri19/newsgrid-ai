@@ -1,0 +1,22 @@
+{
+  "key": "581fad1d8401c6c06a7164ba54a7ee7d9a5070f4dae07092ebfe854307971516",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "HULU",
+    "reason": "The reading material confirms Disney Twisted-Wonderland Animation Season Two airs, and Hulu is the streaming platform that aired the second season."
+  },
+  "usage": {
+    "promptTokenCount": 727,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 782,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 727
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

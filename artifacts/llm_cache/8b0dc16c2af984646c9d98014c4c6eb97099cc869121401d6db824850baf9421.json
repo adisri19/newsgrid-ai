@@ -1,0 +1,22 @@
+{
+  "key": "8b0dc16c2af984646c9d98014c4c6eb97099cc869121401d6db824850baf9421",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "AFP",
+    "reason": "The news outlet AFP is frequently cited in reports regarding international events, including the Iran ban on Grand Theft Auto VI."
+  },
+  "usage": {
+    "promptTokenCount": 1181,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1232,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1181
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

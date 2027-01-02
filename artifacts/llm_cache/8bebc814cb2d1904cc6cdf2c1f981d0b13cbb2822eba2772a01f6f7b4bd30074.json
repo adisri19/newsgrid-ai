@@ -1,0 +1,22 @@
+{
+  "key": "8bebc814cb2d1904cc6cdf2c1f981d0b13cbb2822eba2772a01f6f7b4bd30074",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The short story collection 'Unaccustomed Earth' was written by Jhumpa Lahiri, and it is the basis for a new streaming series."
+  },
+  "usage": {
+    "promptTokenCount": 1304,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1363,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1304
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

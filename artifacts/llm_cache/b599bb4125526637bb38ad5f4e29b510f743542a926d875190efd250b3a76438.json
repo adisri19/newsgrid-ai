@@ -1,0 +1,175 @@
+{
+  "key": "b599bb4125526637bb38ad5f4e29b510f743542a926d875190efd250b3a76438",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "WINDSOR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1577 — 17 December — Windsor Park, Dominica — by 39 runs",
+        "level": "open"
+      },
+      {
+        "answer": "PARK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1577 — 17 December — Windsor Park, Dominica — by 39 runs",
+        "level": "open"
+      },
+      {
+        "answer": "ODISHA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "supporting_sentence": "Odisha — T. G. Purushothaman — Sacked — 17 December 2026 — 11th — Bibiano Fernandes — 17 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "DOMINIK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "open"
+      },
+      {
+        "answer": "PARIS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "open"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "Nepal wins cricket match by fifty-two runs",
+        "level": "open"
+      },
+      {
+        "answer": "KIRTIPUR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5093 — 17 December — Tribhuvan University International Cricket Ground, Kirtipur — by 52 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5094 — 17 December — Mulpani International Cricket Ground, Mulpani — by 47 runs",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "Nepal wins cricket match by forty-seven runs",
+        "level": "open"
+      },
+      {
+        "answer": "WODI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1577 — 17 December — Windsor Park, Dominica — by 39 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "DOMINICA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1577 — 17 December — Windsor Park, Dominica — by 39 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "SACKED",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "supporting_sentence": "Odisha — T. G. Purushothaman — Sacked — 17 December 2026 — 11th — Bibiano Fernandes — 17 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "BIBIANO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "supporting_sentence": "Odisha — T. G. Purushothaman — Sacked — 17 December 2026 — 11th — Bibiano Fernandes — 17 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "FERNANDES",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "supporting_sentence": "Odisha — T. G. Purushothaman — Sacked — 17 December 2026 — 11th — Bibiano Fernandes — 17 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "SASLONG",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "inside"
+      },
+      {
+        "answer": "ODERMATT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "inside"
+      },
+      {
+        "answer": "CASSE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "inside"
+      },
+      {
+        "answer": "TRIBHUVAN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5093 — 17 December — Tribhuvan University International Cricket Ground, Kirtipur — by 52 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "ODI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5093 — 17 December — Tribhuvan University International Cricket Ground, Kirtipur — by 52 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "GROUND",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5094 — 17 December — Mulpani International Cricket Ground, Mulpani — by 47 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "RUNS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5094 — 17 December — Mulpani International Cricket Ground, Mulpani — by 47 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "MATTIA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 805,
+    "candidatesTokenCount": 2247,
+    "totalTokenCount": 3052,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 805
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

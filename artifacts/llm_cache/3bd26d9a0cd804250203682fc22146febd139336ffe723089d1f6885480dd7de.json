@@ -1,0 +1,22 @@
+{
+  "key": "3bd26d9a0cd804250203682fc22146febd139336ffe723089d1f6885480dd7de",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MCDAVID",
+    "reason": "The reading material explicitly states that Connor McDavid reached his 1,300th NHL career point, and the pattern ..N..R fits MCDAVID."
+  },
+  "usage": {
+    "promptTokenCount": 862,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 927,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 862
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

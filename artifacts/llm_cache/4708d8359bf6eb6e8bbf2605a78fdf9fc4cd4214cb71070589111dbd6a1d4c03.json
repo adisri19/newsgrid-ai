@@ -1,0 +1,22 @@
+{
+  "key": "4708d8359bf6eb6e8bbf2605a78fdf9fc4cd4214cb71070589111dbd6a1d4c03",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "BOX",
+    "reason": "The reading material mentions North American Box Office Revenue Surpasses Milestone, and the pattern .O. fits BOX."
+  },
+  "usage": {
+    "promptTokenCount": 1248,
+    "candidatesTokenCount": 50,
+    "totalTokenCount": 1298,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1248
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

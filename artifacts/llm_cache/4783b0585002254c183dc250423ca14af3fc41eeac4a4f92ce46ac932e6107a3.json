@@ -1,0 +1,22 @@
+{
+  "key": "4783b0585002254c183dc250423ca14af3fc41eeac4a4f92ce46ac932e6107a3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "GOBINS",
+    "reason": "The clue refers to the anime 'So What's Wrong with Getting Reborn as a Goblin', which fits the 6-letter pattern .A.... and the context of the anime series mentioned in the reading material."
+  },
+  "usage": {
+    "promptTokenCount": 804,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 877,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 804
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

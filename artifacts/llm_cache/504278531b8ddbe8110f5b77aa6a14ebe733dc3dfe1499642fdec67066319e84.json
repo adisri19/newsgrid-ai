@@ -1,0 +1,22 @@
+{
+  "key": "504278531b8ddbe8110f5b77aa6a14ebe733dc3dfe1499642fdec67066319e84",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1A",
+    "guess": "STREAM",
+    "reason": "The clue refers to how viewers access the new series Frisco King on Paramount+, which is via streaming."
+  },
+  "usage": {
+    "promptTokenCount": 1246,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1295,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1246
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

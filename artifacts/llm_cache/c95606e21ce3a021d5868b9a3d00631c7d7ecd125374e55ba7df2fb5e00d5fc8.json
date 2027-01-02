@@ -1,0 +1,22 @@
+{
+  "key": "c95606e21ce3a021d5868b9a3d00631c7d7ecd125374e55ba7df2fb5e00d5fc8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "HALLBERG",
+    "reason": "The reading material explicitly states that Eduard Hallberg placed behind Loïc Meillard and Clément Noël in the December 21 alpine results."
+  },
+  "usage": {
+    "promptTokenCount": 1010,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1067,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1010
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

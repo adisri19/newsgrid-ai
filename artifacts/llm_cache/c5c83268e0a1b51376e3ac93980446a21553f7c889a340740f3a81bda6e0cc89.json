@@ -1,0 +1,22 @@
+{
+  "key": "c5c83268e0a1b51376e3ac93980446a21553f7c889a340740f3a81bda6e0cc89",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MILLERN",
+    "reason": "The reading material explicitly mentions Brandon Miller (Charlotte Hornets) facing Cooper Flagg in an NBA matchup, and the pattern ends in N."
+  },
+  "usage": {
+    "promptTokenCount": 935,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 991,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 935
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

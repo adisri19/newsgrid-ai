@@ -1,0 +1,22 @@
+{
+  "key": "69bafb58a3271187d0653bfc3d6f6a3411de7868e8fa64358514d02de16e799b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "BETTER",
+    "reason": "The phrase from the Mike series is Hang in There, It Gets Better."
+  },
+  "usage": {
+    "promptTokenCount": 1386,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 1430,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1386
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

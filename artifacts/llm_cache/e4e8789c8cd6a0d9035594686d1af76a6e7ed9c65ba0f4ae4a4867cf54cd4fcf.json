@@ -1,0 +1,22 @@
+{
+  "key": "e4e8789c8cd6a0d9035594686d1af76a6e7ed9c65ba0f4ae4a4867cf54cd4fcf",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "KANO",
+    "reason": "Kano is a prominent Nigerian state frequently mentioned in news regarding regional security and refugee issues, fitting the 4-letter pattern ending in E."
+  },
+  "usage": {
+    "promptTokenCount": 888,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 946,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 888
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

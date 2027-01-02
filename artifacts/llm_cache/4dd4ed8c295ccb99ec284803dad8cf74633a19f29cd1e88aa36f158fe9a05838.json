@@ -1,0 +1,22 @@
+{
+  "key": "4dd4ed8c295ccb99ec284803dad8cf74633a19f29cd1e88aa36f158fe9a05838",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "LUCAS",
+    "reason": "The clue refers to a competitor in the Madonna di Campiglio slalom. Paco Rassat won, but Lucas Pinheiro Braathen is a well-known competitor in that event, fitting the pattern L...S."
+  },
+  "usage": {
+    "promptTokenCount": 1237,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 1310,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1237
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

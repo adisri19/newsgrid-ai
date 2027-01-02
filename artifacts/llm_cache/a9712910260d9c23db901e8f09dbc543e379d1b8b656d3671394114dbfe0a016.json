@@ -1,0 +1,22 @@
+{
+  "key": "a9712910260d9c23db901e8f09dbc543e379d1b8b656d3671394114dbfe0a016",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3D",
+    "guess": "STRAY",
+    "reason": "The reading material explicitly states that Stray Kids released a new music project, and the pattern S.R.. fits STRAY."
+  },
+  "usage": {
+    "promptTokenCount": 1346,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1400,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1346
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

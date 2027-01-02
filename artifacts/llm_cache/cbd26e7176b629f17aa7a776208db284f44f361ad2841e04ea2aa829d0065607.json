@@ -1,0 +1,22 @@
+{
+  "key": "cbd26e7176b629f17aa7a776208db284f44f361ad2841e04ea2aa829d0065607",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LEAKS",
+    "reason": "Kemi Badenoch is calling for an inquiry into the leaks regarding the briefings against King Charles III."
+  },
+  "usage": {
+    "promptTokenCount": 1286,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1335,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1286
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

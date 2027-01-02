@@ -1,0 +1,105 @@
+{
+  "key": "d9e77e8bdc93f943f7670fc4eae1abbfeaaa08c625b99d644099b1915482ccde",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "ANTONIO",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "inside",
+        "clue": "José, the Elche official who shares a name with the new manager's predecessor."
+      },
+      {
+        "answer": "CONTRERAS",
+        "source_url": "https://en.wikipedia.org/wiki/Eduardo_Coudet",
+        "level": "inside",
+        "clue": "The surname of the Elche official mentioned alongside the club's 19th-place standing."
+      },
+      {
+        "answer": "CNX",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "level": "inside",
+        "clue": "Abbreviated status for the event now pushed to February."
+      },
+      {
+        "answer": "SNOWFALL",
+        "source_url": "https://en.wikipedia.org/wiki/Saalbach-Hinterglemm",
+        "level": "open",
+        "clue": "White powder accumulation that ruined the ski competition's schedule."
+      },
+      {
+        "answer": "CHRONICLE",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "level": "open",
+        "clue": "Title of the animated war saga that just wrapped its season one run."
+      },
+      {
+        "answer": "NANBA",
+        "source_url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
+        "level": "inside",
+        "clue": "Hitoshi, the director behind the 24-episode series that concluded this December."
+      },
+      {
+        "answer": "SMDE",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "inside",
+        "clue": "The animation studio responsible for the 12-episode run of Vertex Force."
+      },
+      {
+        "answer": "KAZUHIRO",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "level": "inside",
+        "clue": "Takamura, the director who finished his work on the Vertex Force series."
+      },
+      {
+        "answer": "POLICE",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Target of rocks and pyrotechnics, with 43 members injured during the Tel Aviv unrest."
+      },
+      {
+        "answer": "AYALON",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "The highway blocked by protesters demanding change from the current government."
+      },
+      {
+        "answer": "GADI",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "The Prime Minister whose new administration faces intense street opposition."
+      },
+      {
+        "answer": "MARSEILLE",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "inside",
+        "clue": "Port city where protesters joined the national unrest over the cost of living."
+      },
+      {
+        "answer": "LEAKS",
+        "source_url": "https://en.wikipedia.org/wiki/Charles_III",
+        "level": "inside",
+        "clue": "Kemi Badenoch wants an inquiry into these damaging bits of information."
+      },
+      {
+        "answer": "AMID",
+        "source_url": "https://en.wikipedia.org/wiki/France",
+        "level": "open",
+        "clue": "Surrounded by; used to describe the climate during the French protests."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1396,
+    "candidatesTokenCount": 991,
+    "totalTokenCount": 2387,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1396
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

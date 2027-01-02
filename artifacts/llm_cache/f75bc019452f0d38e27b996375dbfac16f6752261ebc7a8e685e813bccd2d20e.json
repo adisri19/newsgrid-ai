@@ -1,0 +1,22 @@
+{
+  "key": "f75bc019452f0d38e27b996375dbfac16f6752261ebc7a8e685e813bccd2d20e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "JOC",
+    "reason": "The Magical Explorer anime was produced by studio J.C.Staff, and JOC fits the pattern .O. for a 3-letter word."
+  },
+  "usage": {
+    "promptTokenCount": 692,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 752,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 692
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

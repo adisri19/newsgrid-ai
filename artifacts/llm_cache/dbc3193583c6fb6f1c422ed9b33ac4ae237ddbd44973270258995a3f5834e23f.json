@@ -1,0 +1,309 @@
+{
+  "key": "dbc3193583c6fb6f1c422ed9b33ac4ae237ddbd44973270258995a3f5834e23f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "RUTO",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "open",
+        "clue": "Kenyan leader who recently approved harsher penalties for those supplying performance-enhancing substances to athletes."
+      },
+      {
+        "answer": "LARA",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "level": "open",
+        "clue": "Skiing sensation who topped the podium at the recent Courchevel event."
+      },
+      {
+        "answer": "MCGURK",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "level": "open",
+        "clue": "Renegades batter who smashed a record-breaking T20 century against the Sixers."
+      },
+      {
+        "answer": "BOARD",
+        "source_url": "https://en.wikipedia.org/wiki/Las_Vegas",
+        "level": "open",
+        "clue": "Group that officially greenlit a new professional basketball franchise for the desert city."
+      },
+      {
+        "answer": "JAKE",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "level": "open",
+        "clue": "Renegades star who reached triple digits in just 32 balls during his record-setting innings."
+      },
+      {
+        "answer": "MARK",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "level": "open",
+        "clue": "Winnipeg forward who reached a career-long milestone of one thousand professional hockey games."
+      },
+      {
+        "answer": "SYDNEY",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "open",
+        "clue": "Cricket team that suffered a defeat against the Melbourne Renegades at their home ground."
+      },
+      {
+        "answer": "GAMES",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "open",
+        "clue": "NFL matchups shifted to a Saturday doubleheader to fill the television schedule."
+      },
+      {
+        "answer": "NEVADA",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "inside",
+        "clue": "State where the new expansion basketball team will call home starting in 2029."
+      },
+      {
+        "answer": "ARENA",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "inside",
+        "clue": "New facility where the recently approved Las Vegas expansion team will play their home matches."
+      },
+      {
+        "answer": "JETS",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "level": "inside",
+        "clue": "Winnipeg hockey club for which the player reached his 1,000th game milestone."
+      },
+      {
+        "answer": "RAJKOT",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "level": "inside",
+        "clue": "City hosting the Niranjan Shah Stadium where a recent T20I match ended in a five-wicket result."
+      },
+      {
+        "answer": "NBC",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "inside",
+        "clue": "Network broadcasting the Washington versus Jacksonville matchup during the newly scheduled doubleheader."
+      },
+      {
+        "answer": "BILL",
+        "source_url": "https://en.wikipedia.org/wiki/Las_Vegas",
+        "level": "inside",
+        "clue": "Husband of Nancy Walton Laurie who shares ownership of the new Las Vegas basketball team."
+      },
+      {
+        "answer": "KSH",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "inside",
+        "clue": "Currency unit used for the new five million minimum fine in Kenyan anti-doping law."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Bloemfontein",
+        "level": "inside",
+        "clue": "Maunguang venue where a WODI cricket match was decided by a 154-run margin."
+      },
+      {
+        "answer": "BOX",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "level": "open",
+        "clue": "Office revenue milestone for North American films that finally recovered to pre-pandemic levels."
+      },
+      {
+        "answer": "MAGE",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "level": "open",
+        "clue": "Title character of an anime series that just wrapped up its latest season."
+      },
+      {
+        "answer": "RAMUNE",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "open",
+        "clue": "Soda bottle mentioned in the title of a continuing anime series."
+      },
+      {
+        "answer": "CHITOSE",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "open",
+        "clue": "Name of the protagonist whose bottle-related anime series is currently airing."
+      },
+      {
+        "answer": "CHOJO",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "open",
+        "clue": "Psychic character whose police-themed anime season recently concluded."
+      },
+      {
+        "answer": "PSYCHIC",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "open",
+        "clue": "Supernatural ability possessed by the titular law enforcement officer in a recently ended anime."
+      },
+      {
+        "answer": "POLICEMAN",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "open",
+        "clue": "Occupation of the main character in the anime series that just finished its season."
+      },
+      {
+        "answer": "ADRIAN",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "level": "open",
+        "clue": "Mole whose secret diary was adapted for a Christmas BBC broadcast."
+      },
+      {
+        "answer": "RENTRAK",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "level": "inside",
+        "clue": "Data firm that reported the North American film industry's return to ten billion in revenue."
+      },
+      {
+        "answer": "AXIOS",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "level": "inside",
+        "clue": "News outlet that provided additional context on the box office revenue recovery."
+      },
+      {
+        "answer": "WORKS",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "level": "inside",
+        "clue": "Animation studio responsible for the series about the laid-off cheat-granting mage."
+      },
+      {
+        "answer": "HONMA",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "level": "inside",
+        "clue": "Director Shū who oversaw the recently concluded mage-themed anime."
+      },
+      {
+        "answer": "SISTERS",
+        "source_url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "level": "inside",
+        "clue": "Word following \"in Arms\" in the title of the special episode aired on December 22."
+      },
+      {
+        "answer": "ARMS",
+        "source_url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "level": "inside",
+        "clue": "Final word in the title of the Call the Midwife special episode."
+      },
+      {
+        "answer": "FEEL",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "inside",
+        "clue": "Studio that produced the anime about the bottle-dwelling character."
+      },
+      {
+        "answer": "TOKUNO",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "inside",
+        "clue": "Yūji who is credited as the creator or writer for the Ramune anime."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Nation targeted by a military strike ordered by a former Israeli prime minister."
+      },
+      {
+        "answer": "STRIKE",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Military action that Netanyahu confirmed he ordered against a regional rival."
+      },
+      {
+        "answer": "SENEGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Senegal",
+        "level": "open",
+        "clue": "African nation recently granted a multi-billion dollar loan program by the IMF."
+      },
+      {
+        "answer": "SPACEX",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "level": "open",
+        "clue": "Company that achieved the first successful propulsive catch of a superheavy rocket."
+      },
+      {
+        "answer": "STEEL",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "level": "open",
+        "clue": "Industrial plant where a tragic gas leak claimed the lives of four workers."
+      },
+      {
+        "answer": "BELGRADE",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "level": "open",
+        "clue": "Capital city whose mayor was recently detained over corruption allegations."
+      },
+      {
+        "answer": "NIGER",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "inside",
+        "clue": "Neighboring country whose border was partially closed by Nigeria following a refugee influx."
+      },
+      {
+        "answer": "TEXAS",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "level": "inside",
+        "clue": "State where the Boca Chica facility is located, hosting the recent Starship flight."
+      },
+      {
+        "answer": "PATTAYA",
+        "source_url": "https://en.wikipedia.org/wiki/Thailand",
+        "level": "inside",
+        "clue": "City where the provincial court handed down death sentences to two men."
+      },
+      {
+        "answer": "IDF",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Military force whose soldiers would have been endangered by the proposed strike, according to Lieberman."
+      },
+      {
+        "answer": "GADI",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Eisenkot, the successor accused by Netanyahu of cancelling a military operation."
+      },
+      {
+        "answer": "YOBE",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "inside",
+        "clue": "Nigerian state that received thousands of nomads fleeing religious extremism."
+      },
+      {
+        "answer": "BOCA",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "level": "inside",
+        "clue": "Chica, the location of the spaceport where the Starship rocket was recovered."
+      },
+      {
+        "answer": "CHONBURI",
+        "source_url": "https://en.wikipedia.org/wiki/Thailand",
+        "level": "inside",
+        "clue": "Thai province where the killings occurred that led to the recent death sentences."
+      },
+      {
+        "answer": "DURGAPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "level": "inside",
+        "clue": "West Bengal city where a deadly gas leak occurred at a manufacturing facility."
+      },
+      {
+        "answer": "BENGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "level": "inside",
+        "clue": "West state where the industrial accident involving carbon monoxide took place."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4534,
+    "candidatesTokenCount": 3493,
+    "totalTokenCount": 8027,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4534
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

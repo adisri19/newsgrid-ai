@@ -1,0 +1,165 @@
+{
+  "key": "b82de1353e2cdbf816fff77d634bff36a6322bb6d9572041176fcaf478e5f229",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "European Women's Handball Championship concludes across four nations"
+      },
+      {
+        "idx": 1,
+        "headline": "Dominica secures victory in women's cricket match"
+      },
+      {
+        "idx": 2,
+        "headline": "Lucas Pinheiro Braathen wins Alta Badia ski race"
+      },
+      {
+        "idx": 3,
+        "headline": "Perth Scorchers defeat Hobart Hurricanes in cricket"
+      },
+      {
+        "idx": 4,
+        "headline": "Lecce manager Eusebio Di Francesco leaves by consent"
+      },
+      {
+        "idx": 5,
+        "headline": "Kirtipur hosts competitive international cricket match"
+      },
+      {
+        "idx": 6,
+        "headline": "Ipswich Town parts ways with manager Gary O'Neil"
+      },
+      {
+        "idx": 7,
+        "headline": "Loïc Meillard triumphs in alpine skiing competition"
+      },
+      {
+        "idx": 8,
+        "headline": "Dambulla hosts women's international cricket match"
+      },
+      {
+        "idx": 9,
+        "headline": "Mulpani hosts international cricket match victory"
+      },
+      {
+        "idx": 10,
+        "headline": "Nine killed in Surat warehouse fire"
+      },
+      {
+        "idx": 11,
+        "headline": "Iran bans Grand Theft Auto VI video game"
+      },
+      {
+        "idx": 12,
+        "headline": "I'm Dating a Dark Summoner anime season concludes"
+      },
+      {
+        "idx": 13,
+        "headline": "Three killed in Italian highway car collision"
+      },
+      {
+        "idx": 14,
+        "headline": "Ranma ½ season three concludes production"
+      },
+      {
+        "idx": 15,
+        "headline": "Nine killed in South African road accident"
+      },
+      {
+        "idx": 16,
+        "headline": "Timid Noble Girl anime series finishes season"
+      },
+      {
+        "idx": 17,
+        "headline": "Aoashi soccer anime completes second season"
+      },
+      {
+        "idx": 18,
+        "headline": "Magical Sisters LuluttoLilly concludes second part"
+      },
+      {
+        "idx": 19,
+        "headline": "Tank Chair anime series finishes season"
+      },
+      {
+        "idx": 20,
+        "headline": "Uncle's Obsession with Cute Things anime concludes"
+      },
+      {
+        "idx": 21,
+        "headline": "Jordan executes nine convicted terrorism offenders"
+      },
+      {
+        "idx": 22,
+        "headline": "Surat furniture factory fire kills nine workers"
+      },
+      {
+        "idx": 23,
+        "headline": "Bangladeshi banks suspend services amid cyberattack fears"
+      },
+      {
+        "idx": 24,
+        "headline": "US Senate fails to pass defense policy bill"
+      },
+      {
+        "idx": 25,
+        "headline": "Saga gubernatorial election held in Japan"
+      },
+      {
+        "idx": 26,
+        "headline": "Department of Home Affairs suffers cyberattack"
+      },
+      {
+        "idx": 27,
+        "headline": "Israeli shelling kills five Palestinians in Gaza"
+      },
+      {
+        "idx": 28,
+        "headline": "Bangladesh deploys troops amid Sheikh Hasina protests"
+      },
+      {
+        "idx": 29,
+        "headline": "Houthis attack Saudi Arabian gas company"
+      },
+      {
+        "idx": 30,
+        "headline": "Mass abduction at Mozambique church leaves dozens dead"
+      },
+      {
+        "idx": 31,
+        "headline": "Fatal shooting follows Hezbollah protest in Beirut"
+      },
+      {
+        "idx": 32,
+        "headline": "Russian drone attacks kill five in Zaporizhzhia"
+      },
+      {
+        "idx": 33,
+        "headline": "Saudi airstrikes kill five in Yemen"
+      },
+      {
+        "idx": 34,
+        "headline": "Rebel forces seize town in Democratic Republic Congo"
+      },
+      {
+        "idx": 35,
+        "headline": "Two killed in Tehran car bombing assassination"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1558,
+    "candidatesTokenCount": 1100,
+    "totalTokenCount": 2658,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1558
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

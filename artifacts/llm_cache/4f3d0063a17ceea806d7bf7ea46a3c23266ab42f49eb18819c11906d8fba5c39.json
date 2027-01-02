@@ -1,0 +1,22 @@
+{
+  "key": "4f3d0063a17ceea806d7bf7ea46a3c23266ab42f49eb18819c11906d8fba5c39",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "TAKASHI",
+    "reason": "The reading material explicitly states that Takashi Andō is the director of the anime series 'My Girlfriend's Friend'."
+  },
+  "usage": {
+    "promptTokenCount": 884,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 936,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 884
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

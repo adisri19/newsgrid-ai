@@ -1,0 +1,105 @@
+{
+  "key": "939232e5a94cdf4251a1111f19a094d575dcab4af0625ae03c91910ded8c4972",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "GIRL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": false,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "The clue is a bit broad but acceptable given the specific context of the anime title."
+      },
+      {
+        "answer": "HIROYUKI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard inside-clue for a director's name."
+      },
+      {
+        "answer": "HASHIMOTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard inside-clue for a director's name."
+      },
+      {
+        "answer": "YOUNG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate reference to the news event."
+      },
+      {
+        "answer": "SAINI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Appropriate inside-clue for a judge mentioned in the report."
+      },
+      {
+        "answer": "JOANNE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Appropriate inside-clue for a victim mentioned in the report."
+      },
+      {
+        "answer": "TREATY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good clue referencing the specific legislation being protested."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 926,
+    "candidatesTokenCount": 721,
+    "totalTokenCount": 1647,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 926
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

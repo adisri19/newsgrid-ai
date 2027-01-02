@@ -1,0 +1,22 @@
+{
+  "key": "fb9beced7d1e07aae135e70fdf60c5c17040e60254fecff3d1031793db02e9da",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "RUTO",
+    "reason": "The reading material explicitly mentions 'Kenya President Ruto Signs Stricter Anti-Doping Law', which aligns with the clue about the Kenyan leader tightening rules for athletes."
+  },
+  "usage": {
+    "promptTokenCount": 1328,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1390,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1328
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

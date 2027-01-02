@@ -1,0 +1,22 @@
+{
+  "key": "709b5d5247494710e859718bee2f65950e2e4d8ce6f00abcd79238cb2345ffd4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MAGE",
+    "reason": "The reading material mentions 'Laid-Off Cheat-Granting Mage Anime Season Concludes', which fits the 4-letter pattern M... and the clue description of a fantasy anime protagonist."
+  },
+  "usage": {
+    "promptTokenCount": 1201,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 1269,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1201
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

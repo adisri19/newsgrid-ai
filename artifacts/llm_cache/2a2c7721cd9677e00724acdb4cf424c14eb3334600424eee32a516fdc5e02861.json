@@ -1,0 +1,22 @@
+{
+  "key": "2a2c7721cd9677e00724acdb4cf424c14eb3334600424eee32a516fdc5e02861",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "FOX",
+    "reason": "The reading material explicitly states that the Magical Explorer anime was produced by White Fox."
+  },
+  "usage": {
+    "promptTokenCount": 999,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 1043,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 999
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

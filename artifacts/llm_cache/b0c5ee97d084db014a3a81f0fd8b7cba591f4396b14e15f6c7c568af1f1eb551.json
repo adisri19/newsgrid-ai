@@ -1,0 +1,22 @@
+{
+  "key": "b0c5ee97d084db014a3a81f0fd8b7cba591f4396b14e15f6c7c568af1f1eb551",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "DRONES",
+    "reason": "The reading material explicitly states that Iraqi forces seized drones in a Baghdad warehouse raid."
+  },
+  "usage": {
+    "promptTokenCount": 924,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 969,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 924
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

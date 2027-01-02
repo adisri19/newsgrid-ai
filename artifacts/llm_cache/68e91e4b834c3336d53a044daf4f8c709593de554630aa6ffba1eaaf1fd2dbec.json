@@ -1,0 +1,105 @@
+{
+  "key": "68e91e4b834c3336d53a044daf4f8c709593de554630aa6ffba1eaaf1fd2dbec",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "DOMINICA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1577 — 17 December — Windsor Park, Dominica — by 39 runs",
+        "level": "open"
+      },
+      {
+        "answer": "RUNS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "supporting_sentence": "WODI 1577 — 17 December — Windsor Park, Dominica — by 39 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MOHUN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant",
+        "supporting_sentence": "Mohun Bagan — Panagiotis Dilmperis — 29 December 2026 — 2nd — Petr Krátký — 29 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "BAGAN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant",
+        "supporting_sentence": "Mohun Bagan — Panagiotis Dilmperis — 29 December 2026 — 2nd — Petr Krátký — 29 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "ODISHA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "supporting_sentence": "Odisha — T. G. Purushothaman — Sacked — 17 December 2026 — 11th — Bibiano Fernandes — 17 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "COACH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Odisha_FC",
+        "supporting_sentence": "Odisha — T. G. Purushothaman — Sacked — 17 December 2026 — 11th — Bibiano Fernandes — 17 December 2026",
+        "level": "open"
+      },
+      {
+        "answer": "DOMINIK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "open"
+      },
+      {
+        "answer": "PARIS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "supporting_sentence": "2010 — 10 — 17 December 2026 — Val Gardena/Gröden (Saslong 56.9%) — 551 — Dominik Paris — Marco Odermatt — Mattia Casse",
+        "level": "open"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5093 — 17 December — Tribhuvan University International Cricket Ground, Kirtipur — by 52 runs",
+        "level": "open"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5093 — 17 December — Tribhuvan University International Cricket Ground, Kirtipur — by 52 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MATCH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5094 — 17 December — Mulpani International Cricket Ground, Mulpani — by 47 runs",
+        "level": "open"
+      },
+      {
+        "answer": "RUNS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "ODI 5094 — 17 December — Mulpani International Cricket Ground, Mulpani — by 47 runs",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 575,
+    "candidatesTokenCount": 1243,
+    "totalTokenCount": 1818,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 575
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

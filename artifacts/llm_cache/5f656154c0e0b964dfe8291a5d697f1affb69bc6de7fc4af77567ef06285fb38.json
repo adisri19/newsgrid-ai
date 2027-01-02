@@ -1,0 +1,22 @@
+{
+  "key": "5f656154c0e0b964dfe8291a5d697f1affb69bc6de7fc4af77567ef06285fb38",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "CHESS",
+    "reason": "The clue states that Sindarov recently claimed the world title in a strategic board game, and the reading material confirms he won the World Chess Championship."
+  },
+  "usage": {
+    "promptTokenCount": 4477,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 4535,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4477
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "10c7699de563b0acd59aecf1a5399c719367b9013af4a6bf0e9d5fe6e2c4ce4a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "MATTIA",
+    "reason": "Dominik Paris won the Val Gardena ski race, and Mattia Casse finished third in that specific race."
+  },
+  "usage": {
+    "promptTokenCount": 774,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 826,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 774
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

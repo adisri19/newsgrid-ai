@@ -1,0 +1,133 @@
+{
+  "key": "58f7443dad1728d86ae6ca14d55540cdd46e362be8d432e3730b3ee47670b84f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "headlines": [
+      {
+        "idx": 0,
+        "headline": "Ara and Hiro Iijima Compete in JTO Tag Match"
+      },
+      {
+        "idx": 1,
+        "headline": "Sydney Thunder Faces Adelaide Strikers in Cricket Match"
+      },
+      {
+        "idx": 2,
+        "headline": "WODI Match Concludes with Five Wicket Victory"
+      },
+      {
+        "idx": 3,
+        "headline": "Paco Rassat Wins Madonna di Campiglio Slalom Event"
+      },
+      {
+        "idx": 4,
+        "headline": "English Footballer Russell Hoult Dies"
+      },
+      {
+        "idx": 5,
+        "headline": "Ryuya Takekura Appears at JTO Final Show"
+      },
+      {
+        "idx": 6,
+        "headline": "Paramount Pictures Announces New Angry Birds Film"
+      },
+      {
+        "idx": 7,
+        "headline": "The World's Strongest Witch Anime Series Concludes"
+      },
+      {
+        "idx": 8,
+        "headline": "Man with a Mission Releases The Circus"
+      },
+      {
+        "idx": 9,
+        "headline": "A Returner's Magic Should Be Special Season Two Ends"
+      },
+      {
+        "idx": 10,
+        "headline": "Disney Twisted-Wonderland Animation Season Two Airs"
+      },
+      {
+        "idx": 11,
+        "headline": "Sasaki and Peeps Season Two Concludes"
+      },
+      {
+        "idx": 12,
+        "headline": "Dandivine Anime Series Finishes Season Run"
+      },
+      {
+        "idx": 13,
+        "headline": "Trump Announces Extension of China Trade Truce"
+      },
+      {
+        "idx": 14,
+        "headline": "Philippine Congress Confirms Tito Sotto as Vice President"
+      },
+      {
+        "idx": 15,
+        "headline": "Catherine Pollard Sworn In as UN Secretary-General"
+      },
+      {
+        "idx": 16,
+        "headline": "Saudi Arabia Provides Funding to Yemeni Government"
+      },
+      {
+        "idx": 17,
+        "headline": "Court Upholds Ruling Against Atiku Abubakar Nomination"
+      },
+      {
+        "idx": 18,
+        "headline": "Chile Orders Los Bronces Mine to Remain Closed"
+      },
+      {
+        "idx": 19,
+        "headline": "Kenya Declares Country Ebola-Free After Outbreak"
+      },
+      {
+        "idx": 20,
+        "headline": "Air Canada Airliner Collides at Vancouver Airport"
+      },
+      {
+        "idx": 21,
+        "headline": "BBC Appeals to UN Over Iranian Military Threats"
+      },
+      {
+        "idx": 22,
+        "headline": "Commuter Train Derails on Tokyo Oshiage Line"
+      },
+      {
+        "idx": 23,
+        "headline": "Israeli Strikes Kill Palestinians in Gaza Strip"
+      },
+      {
+        "idx": 24,
+        "headline": "Pakistani Airstrike Kills Civilians in Afghanistan"
+      },
+      {
+        "idx": 25,
+        "headline": "Helicopter Crash Kills Three in Congo"
+      },
+      {
+        "idx": 26,
+        "headline": "Oil Tankers Attacked Near Basra Terminal"
+      },
+      {
+        "idx": 27,
+        "headline": "Yemeni Government Reports Houthi Casualties in Operations"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1214,
+    "candidatesTokenCount": 889,
+    "totalTokenCount": 2103,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1214
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

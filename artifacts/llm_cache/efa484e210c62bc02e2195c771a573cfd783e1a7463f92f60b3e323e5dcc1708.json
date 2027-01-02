@@ -1,0 +1,22 @@
+{
+  "key": "efa484e210c62bc02e2195c771a573cfd783e1a7463f92f60b3e323e5dcc1708",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "CIRT",
+    "reason": "The reading material explicitly states that BGD e-Gov CIRT reported that AI agents had been used in cyberattacks on Bangladeshi systems."
+  },
+  "usage": {
+    "promptTokenCount": 1358,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1414,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1358
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

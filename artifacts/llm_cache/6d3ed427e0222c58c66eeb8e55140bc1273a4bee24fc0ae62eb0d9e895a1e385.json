@@ -1,0 +1,168 @@
+{
+  "key": "6d3ed427e0222c58c66eeb8e55140bc1273a4bee24fc0ae62eb0d9e895a1e385",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "MARCOS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "supporting_sentence": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+        "level": "open"
+      },
+      {
+        "answer": "SOTTO",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "supporting_sentence": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+        "level": "open"
+      },
+      {
+        "answer": "ANWAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "supporting_sentence": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign.",
+        "level": "open"
+      },
+      {
+        "answer": "IBRAHIM",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "supporting_sentence": "The Malaysian political coalition Barisan Nasional (BN) withdraws support for the unity government led by Anwar Ibrahim, and announces that all BN ministers and deputy ministers in the Cabinet of Malaysia will resign.",
+        "level": "open"
+      },
+      {
+        "answer": "ICELAND",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "supporting_sentence": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard.",
+        "level": "open"
+      },
+      {
+        "answer": "STARSHIP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "supporting_sentence": "SpaceX Starship launches Flight 16 from the Boca Chica spaceport in Texas, United States, and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
+        "level": "open"
+      },
+      {
+        "answer": "GENDRON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "supporting_sentence": "Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
+        "level": "open"
+      },
+      {
+        "answer": "HAFTAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "supporting_sentence": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+        "level": "open"
+      },
+      {
+        "answer": "YOUNG",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "supporting_sentence": "21 December – Former Conservative councillor Philip Young is sentenced to life in prison, with a minimum term of 24 years, after pleading guilty to 56 sexual offences – including 48 against his wife Joanne, who he drugged and advertised to other men to rape.",
+        "level": "open"
+      },
+      {
+        "answer": "SARA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "supporting_sentence": "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+        "level": "inside"
+      },
+      {
+        "answer": "ZAHID",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Malaysia",
+        "supporting_sentence": "BN says that its withdrawal of support is due to an alleged plan by Anwar to remove BN leader Ahmad Zahid Hamidi from the post of Deputy Prime Minister.",
+        "level": "inside"
+      },
+      {
+        "answer": "BEARS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "supporting_sentence": "Two polar bears are shot dead in Iceland following an hours-long search by police and the coast guard.",
+        "level": "inside"
+      },
+      {
+        "answer": "SKAGI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iceland",
+        "supporting_sentence": "The bears, which are not native to Iceland, were first spotted on the Skagi peninsula and are believed to have reached the country on an ice floe that broke off from Greenland.",
+        "level": "inside"
+      },
+      {
+        "answer": "TEXAS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/SpaceX_Starship",
+        "supporting_sentence": "SpaceX Starship launches Flight 16 from the Boca Chica spaceport in Texas, United States, and successfully recovers the booster by propulsive landing tower catch, with a planned Starship catch the following day.",
+        "level": "inside"
+      },
+      {
+        "answer": "BUFFALO",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Far-right_politics",
+        "supporting_sentence": "Far-right white supremacist and neo-Nazi Payton Gendron, the perpetrator of the 2022 shooting in Buffalo, New York, United States, is convicted of federal hate crimes.",
+        "level": "inside"
+      },
+      {
+        "answer": "LIBYAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "supporting_sentence": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+        "level": "inside"
+      },
+      {
+        "answer": "SADDAM",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Khalifa_Haftar",
+        "supporting_sentence": "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar.",
+        "level": "inside"
+      },
+      {
+        "answer": "SAINI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "supporting_sentence": "Judge Saini describes Young as a \"serial sex offender\" who \"plumbed the depths of online depravity\".",
+        "level": "inside"
+      },
+      {
+        "answer": "JOANNE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Joanne_Young",
+        "supporting_sentence": "21 December – Former Conservative councillor Philip Young is sentenced to life in prison, with a minimum term of 24 years, after pleading guilty to 56 sexual offences – including 48 against his wife Joanne, who he drugged and advertised to other men to rape.",
+        "level": "inside"
+      },
+      {
+        "answer": "VICTOR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Statewide_Treaty_Act_2025",
+        "supporting_sentence": "21 December — About 17,500 protesters gather outside the Victorian State Parliament House to protest against the Liberal-National Coalition government's plan to repeal the previous Labor government's Statewide Treaty Act 2025.",
+        "level": "inside"
+      },
+      {
+        "answer": "TREATY",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Statewide_Treaty_Act_2025",
+        "supporting_sentence": "21 December — About 17,500 protesters gather outside the Victorian State Parliament House to protest against the Liberal-National Coalition government's plan to repeal the previous Labor government's Statewide Treaty Act 2025.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1196,
+    "candidatesTokenCount": 2147,
+    "totalTokenCount": 3343,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1196
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

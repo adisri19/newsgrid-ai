@@ -1,0 +1,22 @@
+{
+  "key": "bb927575387a7e1c5abc4b70c5461e3fb28442828c0a00b98476dd5e08ce3e46",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The reading material explicitly states that the 2008 short story collection Unaccustomed Earth, which inspired the new streaming series, was written by Jhumpa Lahiri."
+  },
+  "usage": {
+    "promptTokenCount": 897,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 962,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 897
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

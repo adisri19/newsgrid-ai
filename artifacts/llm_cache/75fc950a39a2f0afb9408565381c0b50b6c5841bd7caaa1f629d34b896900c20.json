@@ -1,0 +1,22 @@
+{
+  "key": "75fc950a39a2f0afb9408565381c0b50b6c5841bd7caaa1f629d34b896900c20",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "HOULT",
+    "reason": "The reading material explicitly states that English footballer Russell Hoult died on December 23, matching the 5-letter pattern for 1A."
+  },
+  "usage": {
+    "promptTokenCount": 1130,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1189,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1130
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

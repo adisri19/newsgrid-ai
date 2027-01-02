@@ -1,0 +1,22 @@
+{
+  "key": "513ee6d50faa677937de2707f50ec161efe506d6794f87491d406d4a48d23088",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "HENINCA",
+    "reason": "Georges Lech was a French footballer who passed away in the town of Henin-Beaumont, which fits the pattern ..C.A.. (H-E-N-I-N-C-A)."
+  },
+  "usage": {
+    "promptTokenCount": 5423,
+    "candidatesTokenCount": 73,
+    "totalTokenCount": 5496,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5423
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

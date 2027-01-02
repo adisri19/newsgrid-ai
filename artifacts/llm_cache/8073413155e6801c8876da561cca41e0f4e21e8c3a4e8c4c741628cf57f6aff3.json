@@ -1,0 +1,22 @@
+{
+  "key": "8073413155e6801c8876da561cca41e0f4e21e8c3a4e8c4c741628cf57f6aff3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "LEAKS",
+    "reason": "The headline 'Burnham demands end to briefings against King Charles' refers to damaging information being leaked, and 'LEAKS' fits the 5-letter pattern ..A.."
+  },
+  "usage": {
+    "promptTokenCount": 775,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 839,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

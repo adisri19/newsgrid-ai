@@ -1,0 +1,22 @@
+{
+  "key": "26cc2850a077de6276abfa7aafb22f43791246fac5cce05531ea4ee9ae92f8fd",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "HULU",
+    "reason": "The reading material explicitly states that the second season of Disney Twisted-Wonderland premiered on Disney+ and Hulu on December 23, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 1126,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1188,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1126
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

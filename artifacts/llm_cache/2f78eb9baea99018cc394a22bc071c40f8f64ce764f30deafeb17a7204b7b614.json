@@ -1,0 +1,22 @@
+{
+  "key": "2f78eb9baea99018cc394a22bc071c40f8f64ce764f30deafeb17a7204b7b614",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "LUCAS",
+    "reason": "Paco Rassat won the Madonna di Campiglio slalom, and Lucas Pinheiro Braathen is a well-known competitor in that event, fitting the 5-letter pattern L.... starting with L."
+  },
+  "usage": {
+    "promptTokenCount": 979,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1051,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 979
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

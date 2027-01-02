@@ -1,127 +1,255 @@
 {
   "puzzle_id": "baseline-5",
-  "news_date": "2026-12-18",
+  "news_date": "2026-12-23",
   "grid": [
-    "#########",
-    "###HUANG#",
-    "#####N###",
-    "###B#N###",
-    "##BAKER##",
-    "#I#V###H#",
-    "#CLUB##A#",
-    "#O#M###L#",
-    "##MARVEL#"
+    "HOULT##B#",
+    "###U###U#",
+    "#B#C#A#S#",
+    "#O#A#L#A#",
+    "#MISSION#",
+    "#B###M###",
+    "#E##LINK#",
+    "ARVO#####",
+    "#########"
   ],
   "words": [
     {
-      "answer": "HUANG",
-      "clue": "\u2026 20 hours a week, Jeffrey ___ steps away from caring for \u2026",
-      "topic": "current_affairs",
+      "answer": "HOULT",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "23 December – Russell Hoult, English footballer",
+      "is_disaster": false,
+      "avg_daily_views": 40.4,
       "source": {
-        "title": "Doctors fear AI could hurt patients, but they\u2019re still training it",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-        "published_date": "2026-12-18"
+        "title": "English Footballer Russell Hoult Dies",
+        "url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "published_date": "2026-12-23"
       },
-      "row": 2,
-      "col": 4,
+      "clue": "Surname of the English footballer whose death was reported on December 23.",
+      "judge": {
+        "answer": "HOULT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue for a death notice."
+      },
+      "row": 1,
+      "col": 1,
       "direction": "across",
       "id": "1A"
     },
     {
-      "answer": "ANNE",
-      "clue": "Genevi\u00e8ve Bujold, star of ___ of the Thousand Days and \u2026",
-      "topic": "entertainment",
+      "answer": "LUCAS",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "2013 — 13 — 23 December 2026 — Madonna di Campiglio (Canalone Miramonti 60%) — 566 — Paco Rassat — Lucas Pinheiro Braathen — Tanguy Nef",
+      "is_disaster": false,
+      "avg_daily_views": 52.1,
       "source": {
-        "title": "Genevi\u00e8ve Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-        "published_date": "2026-12-18"
+        "title": "Paco Rassat Wins Madonna di Campiglio Slalom Event",
+        "url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "published_date": "2026-12-23"
       },
-      "row": 2,
-      "col": 6,
+      "clue": "Pinheiro Braathen, a competitor in the Madonna di Campiglio slalom.",
+      "judge": {
+        "answer": "LUCAS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue for a sports event."
+      },
+      "row": 1,
+      "col": 4,
       "direction": "down",
       "id": "2D"
     },
     {
-      "answer": "BAVUMA",
-      "clue": "\u2026 abject performance produced by Temba ___\u2019s Proteas across the opening two \u2026",
-      "topic": "sports",
+      "answer": "BUSAN",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+      "is_disaster": false,
+      "avg_daily_views": 27586.9,
       "source": {
-        "title": "A chocolate box of wickets: is this really the world\u2019s No 1 Test team? | Daniel Gallan",
-        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
-        "published_date": "2026-12-18"
+        "title": "Trump Announces Extension of China Trade Truce",
+        "url": "https://en.wikipedia.org/wiki/United_States",
+        "published_date": "2026-12-23"
       },
-      "row": 4,
-      "col": 4,
+      "clue": "Agreement under which the US and China extended their trade truce.",
+      "judge": {
+        "answer": "BUSAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid clue for current affairs."
+      },
+      "row": 1,
+      "col": 8,
       "direction": "down",
       "id": "3D"
     },
     {
-      "answer": "BAKER",
-      "clue": "\u2026 \u2018well and truly outplayed\u2019 by ___ and England",
+      "answer": "BOMBER",
       "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+      "is_disaster": false,
+      "avg_daily_views": 425.7,
       "source": {
-        "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
-        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
-        "published_date": "2026-12-18"
+        "title": "Ara and Hiro Iijima Compete in JTO Tag Match",
+        "url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "published_date": "2026-12-23"
       },
-      "row": 5,
-      "col": 3,
-      "direction": "across",
-      "id": "4A"
+      "clue": "Tatsuya who joined the three-way tag team action at the JTO finale.",
+      "judge": {
+        "answer": "BOMBER",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue for a niche sports event."
+      },
+      "row": 3,
+      "col": 2,
+      "direction": "down",
+      "id": "4D"
     },
     {
-      "answer": "ICO",
-      "clue": "\u2026 hackers, the Information Commissioner\u2019s Office (___) said the number of reported \u2026",
+      "answer": "ALIMI",
       "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+      "is_disaster": false,
+      "avg_daily_views": 4858.0,
       "source": {
-        "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-        "published_date": "2026-12-18"
+        "title": "Saudi Arabia Provides Funding to Yemeni Government",
+        "url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "published_date": "2026-12-23"
       },
-      "row": 6,
-      "col": 2,
+      "clue": "Rashad, the president who confirmed Saudi funding for his government.",
+      "judge": {
+        "answer": "ALIMI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Valid clue for current affairs."
+      },
+      "row": 3,
+      "col": 6,
       "direction": "down",
       "id": "5D"
     },
     {
-      "answer": "HALL",
-      "clue": "\u2026 Sunday 20 December at Barbican ___, London",
+      "answer": "MISSION",
       "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+      "is_disaster": false,
+      "avg_daily_views": 462.2,
       "source": {
-        "title": "LSO/Gimeno/Wang review \u2013 Yuja Wang\u2019s virtuosity seems plugged into the mains",
-        "url": "https://www.theguardian.com/music/2026/dec/18/yuja-wang-gustavo-gimeno-lso-barbican-review",
-        "published_date": "2026-12-18"
+        "title": "Man with a Mission Releases The Circus",
+        "url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "published_date": "2026-12-23"
       },
-      "row": 6,
-      "col": 8,
-      "direction": "down",
-      "id": "6D"
+      "clue": "Band that released The Circus under Sony Music and Century Media.",
+      "judge": {
+        "answer": "MISSION",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue for entertainment news."
+      },
+      "row": 5,
+      "col": 2,
+      "direction": "across",
+      "id": "6A"
     },
     {
-      "answer": "CLUB",
-      "clue": "\u2026 to the much-loved Hillyfielders Football ___. Hillyfielders have 24 girls\u2019 and \u2026",
-      "topic": "sports",
+      "answer": "LINK",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 23 — Sasaki and Peeps (season 2) — 12 — Silver Link — Yūshi Ibe — Sasaki to Pii-chan",
+      "is_disaster": false,
+      "avg_daily_views": 272.7,
       "source": {
-        "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-        "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
-        "published_date": "2026-12-18"
+        "title": "Sasaki and Peeps Season Two Concludes",
+        "url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Studio paired with Silver to animate the second season of Sasaki and Peeps.",
+      "judge": {
+        "answer": "LINK",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue for entertainment news."
       },
       "row": 7,
-      "col": 2,
+      "col": 5,
       "direction": "across",
       "id": "7A"
     },
     {
-      "answer": "MARVEL",
-      "clue": "\u2026 demands a postgraduate degree in ___ studies. That audiences are so \u2026",
+      "answer": "ARVO",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 23 — A Returner's Magic Should Be Special (season 2) — 12 — Arvo Animation — Taishi Kawaguchi — Kikansha no Mahō wa Tokubetsu Desu",
+      "is_disaster": false,
+      "avg_daily_views": 390.8,
       "source": {
-        "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-        "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
-        "published_date": "2026-12-18"
+        "title": "A Returner's Magic Should Be Special Season Two Ends",
+        "url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "published_date": "2026-12-23"
       },
-      "row": 9,
-      "col": 3,
+      "clue": "Animation studio behind the second season of a special returner's magic show.",
+      "judge": {
+        "answer": "ARVO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid clue for entertainment news."
+      },
+      "row": 8,
+      "col": 1,
       "direction": "across",
       "id": "8A"
     }
@@ -131,114 +259,142 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "BAVUMA"
+          "word": "1A",
+          "guess": "HOULT"
         },
         {
           "word": "2D",
-          "guess": "ANNE"
+          "guess": "LUCAS"
         },
         {
-          "word": "7A",
-          "guess": "CLUB"
+          "word": "6A",
+          "guess": "MISSION"
         },
         {
-          "word": "4A",
-          "guess": "BAKER"
+          "word": "4D",
+          "guess": "BOMBER"
         },
         {
-          "word": "1A",
+          "word": "3D",
           "guess": ""
         },
         {
           "word": "5D",
+          "guess": "ALIMI"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "6D",
-          "guess": ""
+          "word": "8A",
+          "guess": "ORCA"
+        },
+        {
+          "word": "7A",
+          "guess": "SILV"
         }
       ],
       "gave_up": true,
-      "words_solved": 4
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "ANNE"
+          "word": "1A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "6A",
+          "guess": "MANWITH"
         },
         {
           "word": "8A",
-          "guess": "MARVEL"
+          "guess": "ARVO"
         },
         {
-          "word": "4A",
-          "guess": "BAKER"
-        },
-        {
-          "word": "6D",
-          "guess": "HALL"
-        },
-        {
-          "word": "1A",
+          "word": "6A",
           "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "LINK"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "LUCAS"
+        },
+        {
+          "word": "6A",
+          "guess": "MISSION"
         },
         {
           "word": "3D",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "5D",
+          "guess": "ALIMI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "ICO"
-        },
-        {
-          "word": "2D",
-          "guess": "ANNE"
-        },
-        {
           "word": "1A",
-          "guess": "HUANG"
-        },
-        {
-          "word": "4A",
-          "guess": "BAKER"
+          "guess": "HOULT"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "BUSAN"
         },
         {
-          "word": "6D",
+          "word": "6A",
+          "guess": "MISSION"
+        },
+        {
+          "word": "5D",
+          "guess": "ALIMI"
+        },
+        {
+          "word": "2D",
+          "guess": "LUCAS"
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "SILV"
         },
         {
           "word": "8A",
-          "guess": ""
+          "guess": "ARCA"
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
     }
   ]
 }

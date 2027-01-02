@@ -1,0 +1,161 @@
+{
+  "key": "e135118070d5778bd05fba70f2df5af0276bbb1782c66ab7f4a492a5cf53f48c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CHESS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+        "level": "open"
+      },
+      {
+        "answer": "LECH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "10 December – Georges Lech, French footballer.",
+        "level": "open"
+      },
+      {
+        "answer": "KIMBERLEY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "supporting_sentence": "10 December — De Beers Diamond Oval, Kimberley — by 7 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "KIRTIPUR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "10 December — — — Tribhuvan University International Cricket Ground, Kirtipur — by 64 runs",
+        "level": "open"
+      },
+      {
+        "answer": "MULPANI",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "supporting_sentence": "10 December — — — Mulpani International Cricket Ground, Mulpani — by 240 runs",
+        "level": "open"
+      },
+      {
+        "answer": "WINDSOR",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "supporting_sentence": "10 December — Windsor Park, Dominica — by 3 runs",
+        "level": "open"
+      },
+      {
+        "answer": "DOMINICA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "supporting_sentence": "10 December — Windsor Park, Dominica — by 3 runs",
+        "level": "open"
+      },
+      {
+        "answer": "SAXTON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "supporting_sentence": "10 December — Saxton Oval, Nelson — by 64 runs (DLS)",
+        "level": "open"
+      },
+      {
+        "answer": "NELSON",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "supporting_sentence": "10 December — Saxton Oval, Nelson — by 64 runs (DLS)",
+        "level": "open"
+      },
+      {
+        "answer": "KING",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "The players, referred to as \"White\" and \"Black\", each control sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns, with each piece type having a different pattern of movement.",
+        "level": "inside"
+      },
+      {
+        "answer": "QUEEN",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "The players, referred to as \"White\" and \"Black\", each control sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns, with each piece type having a different pattern of movement.",
+        "level": "inside"
+      },
+      {
+        "answer": "PAWNS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Chess",
+        "supporting_sentence": "The players, referred to as \"White\" and \"Black\", each control sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns, with each piece type having a different pattern of movement.",
+        "level": "inside"
+      },
+      {
+        "answer": "FRENCH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "Georges Lech (2 June 1945 – 10 December 2026) was a French professional footballer who played as a forward.",
+        "level": "inside"
+      },
+      {
+        "answer": "SOCHAUX",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Georges_Lech",
+        "supporting_sentence": "Lech died in his sleep in Sochaux, during the night of 10 December 2026, aged 81.",
+        "level": "inside"
+      },
+      {
+        "answer": "CRICKET",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "supporting_sentence": "The De Beers Diamond Oval is a cricket stadium in Kimberley, Northern Cape, South Africa.",
+        "level": "inside"
+      },
+      {
+        "answer": "KNIGHTS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/De_Beers_Diamond_Oval",
+        "supporting_sentence": "It is currently used mostly for cricket matches and is the home venue of both the VKB Knights, in the Sunfoil Series, and Northern Cape (formerly Griqualand West), in the CSA Provincial Competitions.",
+        "level": "inside"
+      },
+      {
+        "answer": "NEPAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "supporting_sentence": "The Tribhuvan University International Cricket Ground, also known as TU International Cricket Ground or TU Cricket Ground, is an international cricket ground in Kirtipur, Kathmandu, Nepal, within the premises of Tribhuvan University.",
+        "level": "inside"
+      },
+      {
+        "answer": "STADIUM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "supporting_sentence": "Windsor Park is a multi-purpose stadium in Roseau in Dominica.",
+        "level": "inside"
+      },
+      {
+        "answer": "ROSEAU",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Windsor_Park_(Dominica)",
+        "supporting_sentence": "Windsor Park is a multi-purpose stadium in Roseau in Dominica.",
+        "level": "inside"
+      },
+      {
+        "answer": "STOKE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Saxton_Oval",
+        "supporting_sentence": "Saxton Oval, also known as Saxton Field, is a cricket ground in Saxton, Stoke, Nelson Region, New Zealand.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2250,
+    "candidatesTokenCount": 1850,
+    "totalTokenCount": 4100,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2250
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

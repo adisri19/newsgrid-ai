@@ -1,0 +1,22 @@
+{
+  "key": "686727c29da4db0c47cf53d1e2d6ac75a6046a6f5e726fc6cb890c46945a61b4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "TINMAN",
+    "reason": "The reading material mentions the Tougen Anki Nikko Kegon Falls arc, and the studio responsible for the Tougen Anki anime is Studio Tinman."
+  },
+  "usage": {
+    "promptTokenCount": 1100,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1162,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1100
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "key": "ec99c4d2f244ce4d73a0f94bc7d38859b73e95e7243c4e4960c63932f5261d77",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "DAMBULLA",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "open",
+        "clue": "Sri Lankan city where women's international cricket was recently held."
+      },
+      {
+        "answer": "RANGIRI",
+        "source_url": "https://en.wikipedia.org/wiki/Dambulla",
+        "level": "inside",
+        "clue": "First part of the stadium name hosting the December 20 women's international cricket match."
+      },
+      {
+        "answer": "MULPANI",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Nepal venue where an ODI match was won by 19 runs on December 20."
+      },
+      {
+        "answer": "TMS",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "inside",
+        "clue": "Entertainment studio behind the second season of the soccer anime Aoashi."
+      },
+      {
+        "answer": "KAZUKI",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "inside",
+        "clue": "First name of the director for the second season of Aoashi."
+      },
+      {
+        "answer": "PIERROT",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "level": "inside",
+        "clue": "Studio responsible for the second part of Magical Sisters LuluttoLilly."
+      },
+      {
+        "answer": "POLYGON",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "level": "inside",
+        "clue": "Pictures studio that animated the Tank Chair series."
+      },
+      {
+        "answer": "TOMOE",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "Makino, the director who oversaw the conclusion of the cute things anime."
+      },
+      {
+        "answer": "MAKINO",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "Surname of the director for the anime about an uncle's obsession."
+      },
+      {
+        "answer": "JUMONDOU",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "inside",
+        "clue": "Production studio for the anime about a timid noble girl's bet."
+      },
+      {
+        "answer": "NOBUAKI",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "inside",
+        "clue": "Nakanishi, the director of the timid noble girl's anime series."
+      },
+      {
+        "answer": "GUJARAT",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "inside",
+        "clue": "Indian state where a deadly warehouse fire occurred in Surat."
+      },
+      {
+        "answer": "CNN",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "inside",
+        "clue": "News outlet cited for reporting on Iran's ban of a popular American video game."
+      },
+      {
+        "answer": "MAGICAL",
+        "source_url": "https://en.wikipedia.org/wiki/Studio_Pierrot",
+        "level": "open",
+        "clue": "Adjective describing the sisters in the anime series that finished its second part."
+      },
+      {
+        "answer": "TANK",
+        "source_url": "https://en.wikipedia.org/wiki/Tank_Chair",
+        "level": "open",
+        "clue": "Armored vehicle type featured in the title of the anime that just concluded."
+      },
+      {
+        "answer": "UNCLE",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "open",
+        "clue": "Relative whose obsession with cute things was the subject of a recently finished anime."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1552,
+    "candidatesTokenCount": 1205,
+    "totalTokenCount": 2757,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1552
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

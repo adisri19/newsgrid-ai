@@ -1,0 +1,22 @@
+{
+  "key": "5e7277b18d1b80115a6ead4f66f36ddff38f3fde17d2e77ec114830e8f0092f4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "STRAY",
+    "reason": "The reading material mentions 'Stray Kids releases new music project', and the clue asks for a kids group that dropped the second part of their Replay project, which fits the 5-letter pattern S.... and the context."
+  },
+  "usage": {
+    "promptTokenCount": 1457,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 1532,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1457
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

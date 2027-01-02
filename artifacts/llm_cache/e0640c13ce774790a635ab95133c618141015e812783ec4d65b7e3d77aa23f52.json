@@ -1,0 +1,105 @@
+{
+  "key": "e0640c13ce774790a635ab95133c618141015e812783ec4d65b7e3d77aa23f52",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "PARAMOUNT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "PICTURES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "ANGRY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "BIRDS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "supporting_sentence": "Paramount Pictures Announces New Angry Birds Film",
+        "level": "open"
+      },
+      {
+        "answer": "WORLD",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_World%27s_Strongest_Witch",
+        "supporting_sentence": "The World's Strongest Witch Anime Series Concludes",
+        "level": "open"
+      },
+      {
+        "answer": "WITCH",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_World%27s_Strongest_Witch",
+        "supporting_sentence": "The World's Strongest Witch Anime Series Concludes",
+        "level": "open"
+      },
+      {
+        "answer": "CIRCUS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "supporting_sentence": "Man with a Mission Releases The Circus",
+        "level": "open"
+      },
+      {
+        "answer": "MAGIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "supporting_sentence": "A Returner's Magic Should Be Special Season Two Ends",
+        "level": "open"
+      },
+      {
+        "answer": "SPECIAL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "supporting_sentence": "A Returner's Magic Should Be Special Season Two Ends",
+        "level": "open"
+      },
+      {
+        "answer": "DISNEY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "supporting_sentence": "Disney Twisted-Wonderland Animation Season Two Airs",
+        "level": "open"
+      },
+      {
+        "answer": "SASAKI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "supporting_sentence": "Sasaki and Peeps Season Two Concludes",
+        "level": "open"
+      },
+      {
+        "answer": "PEEPS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "supporting_sentence": "Sasaki and Peeps Season Two Concludes",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 791,
+    "candidatesTokenCount": 951,
+    "totalTokenCount": 1742,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 791
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

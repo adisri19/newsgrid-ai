@@ -1,0 +1,22 @@
+{
+  "key": "54d5ea40f4928bc98911fb212a71d1224f1bb604bb9c67c9e5874c73a1fb6361",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The short story collection 'Unaccustomed Earth' was written by Jhumpa Lahiri, and the pattern .H...A fits the name."
+  },
+  "usage": {
+    "promptTokenCount": 656,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 715,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 656
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

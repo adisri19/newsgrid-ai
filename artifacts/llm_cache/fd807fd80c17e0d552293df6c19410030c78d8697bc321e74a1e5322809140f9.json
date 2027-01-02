@@ -1,0 +1,22 @@
+{
+  "key": "fd807fd80c17e0d552293df6c19410030c78d8697bc321e74a1e5322809140f9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "CHOLERA",
+    "reason": "The reading material explicitly states that a cholera outbreak in Mozambique hospitalized around 150 people."
+  },
+  "usage": {
+    "promptTokenCount": 1539,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1588,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1539
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

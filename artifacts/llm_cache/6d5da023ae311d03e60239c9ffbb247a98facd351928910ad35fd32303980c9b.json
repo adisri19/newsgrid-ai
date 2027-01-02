@@ -1,0 +1,168 @@
+{
+  "key": "6d5da023ae311d03e60239c9ffbb247a98facd351928910ad35fd32303980c9b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "RENTRAK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "supporting_sentence": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.",
+        "level": "open"
+      },
+      {
+        "answer": "BOX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "supporting_sentence": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.",
+        "level": "open"
+      },
+      {
+        "answer": "MAGE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "supporting_sentence": "December 22 — The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life — 12 — P.A. Works — Shū Honma — Tsuihō Sareta Cheat Fuyo Majutsushi wa Kimamana Second Life o Ōka Suru",
+        "level": "open"
+      },
+      {
+        "answer": "RAMUNE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "supporting_sentence": "December 22 — Chitose Is in the Ramune Bottle (part 2) — 11 — Feel — Yūji Tokuno — Chitose-kun wa Ramune Bin no Naka",
+        "level": "open"
+      },
+      {
+        "answer": "CHITOSE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "supporting_sentence": "December 22 — Chitose Is in the Ramune Bottle (part 2) — 11 — Feel — Yūji Tokuno — Chitose-kun wa Ramune Bin no Naka",
+        "level": "open"
+      },
+      {
+        "answer": "CHOJO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "supporting_sentence": "December 22 — Super Psychic Policeman Chojo — 12 — Arvo Animation — Junichi Yamamoto — Chōjun! Chōjō Senpai",
+        "level": "open"
+      },
+      {
+        "answer": "PSYCHIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "supporting_sentence": "December 22 — Super Psychic Policeman Chojo — 12 — Arvo Animation — Junichi Yamamoto — Chōjun! Chōjō Senpai",
+        "level": "open"
+      },
+      {
+        "answer": "POLICEMAN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "supporting_sentence": "December 22 — Super Psychic Policeman Chojo — 12 — Arvo Animation — Junichi Yamamoto — Chōjun! Chōjō Senpai",
+        "level": "open"
+      },
+      {
+        "answer": "ADRIAN",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "supporting_sentence": "22 December — The Secret Diary of Adrian Mole, Aged 13¾ — BBC One The series is set to broadcast as part of the BBC One 2026 Christmas schedule with the first two episodes broadcast back-to-back on 22 December 2026.",
+        "level": "open"
+      },
+      {
+        "answer": "AXIOS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "supporting_sentence": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic. (Axios)",
+        "level": "inside"
+      },
+      {
+        "answer": "WORKS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "supporting_sentence": "December 22 — The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life — 12 — P.A. Works — Shū Honma — Tsuihō Sareta Cheat Fuyo Majutsushi wa Kimamana Second Life o Ōka Suru",
+        "level": "inside"
+      },
+      {
+        "answer": "HONMA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "supporting_sentence": "December 22 — The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life — 12 — P.A. Works — Shū Honma — Tsuihō Sareta Cheat Fuyo Majutsushi wa Kimamana Second Life o Ōka Suru",
+        "level": "inside"
+      },
+      {
+        "answer": "SISTERS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "supporting_sentence": "December 22, 2026: Call the Midwife: Sisters in Arms",
+        "level": "inside"
+      },
+      {
+        "answer": "ARMS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "supporting_sentence": "December 22, 2026: Call the Midwife: Sisters in Arms",
+        "level": "inside"
+      },
+      {
+        "answer": "FEEL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "supporting_sentence": "December 22 — Chitose Is in the Ramune Bottle (part 2) — 11 — Feel — Yūji Tokuno — Chitose-kun wa Ramune Bin no Naka",
+        "level": "inside"
+      },
+      {
+        "answer": "TOKUNO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "supporting_sentence": "December 22 — Chitose Is in the Ramune Bottle (part 2) — 11 — Feel — Yūji Tokuno — Chitose-kun wa Ramune Bin no Naka",
+        "level": "inside"
+      },
+      {
+        "answer": "TEZUKA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Salty_Koharu_Has_a_Soft_Spot_for_Me",
+        "supporting_sentence": "December 22 — The Cold Sato-san Is Only Sweet to Me — 12 — Tezuka Productions — Fumihiro Yoshimura — Shiotaiō no Satō-san ga Ore ni Dake Amai",
+        "level": "inside"
+      },
+      {
+        "answer": "ARVO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "supporting_sentence": "December 22 — Super Psychic Policeman Chojo — 12 — Arvo Animation — Junichi Yamamoto — Chōjun! Chōjō Senpai",
+        "level": "inside"
+      },
+      {
+        "answer": "YAMAMOTO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "supporting_sentence": "December 22 — Super Psychic Policeman Chojo — 12 — Arvo Animation — Junichi Yamamoto — Chōjun! Chōjō Senpai",
+        "level": "inside"
+      },
+      {
+        "answer": "MOLE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "supporting_sentence": "22 December — The Secret Diary of Adrian Mole, Aged 13¾ — BBC One The series is set to broadcast as part of the BBC One 2026 Christmas schedule with the first two episodes broadcast back-to-back on 22 December 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "CHRISTMAS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "supporting_sentence": "22 December — The Secret Diary of Adrian Mole, Aged 13¾ — BBC One The series is set to broadcast as part of the BBC One 2026 Christmas schedule with the first two episodes broadcast back-to-back on 22 December 2026.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1090,
+    "candidatesTokenCount": 2501,
+    "totalTokenCount": 3591,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1090
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

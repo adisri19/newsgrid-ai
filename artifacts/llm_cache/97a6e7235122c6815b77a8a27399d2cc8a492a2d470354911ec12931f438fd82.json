@@ -1,0 +1,22 @@
+{
+  "key": "97a6e7235122c6815b77a8a27399d2cc8a492a2d470354911ec12931f438fd82",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MAPPA",
+    "reason": "The reading material explicitly states that the third season of Ranma ½ was produced by MAPPA."
+  },
+  "usage": {
+    "promptTokenCount": 1173,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1221,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1173
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

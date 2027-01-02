@@ -1,0 +1,189 @@
+{
+  "key": "dd5546283ddb25ccf7d4d975c745d3892405ff20ba5cd4d79851c9f0eb4c926f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "ANTONIO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": false,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "The clue is technically accurate but relies on very obscure knowledge of a specific club official."
+      },
+      {
+        "answer": "CONTRERAS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Very niche knowledge required, but factually supported."
+      },
+      {
+        "answer": "CNX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Standard abbreviation clue."
+      },
+      {
+        "answer": "SNOWFALL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Straightforward and accurate."
+      },
+      {
+        "answer": "CHRONICLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      {
+        "answer": "NANBA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Very niche entertainment trivia."
+      },
+      {
+        "answer": "SMDE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Extremely niche studio name."
+      },
+      {
+        "answer": "KAZUHIRO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Niche director name."
+      },
+      {
+        "answer": "POLICE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good, relevant clue."
+      },
+      {
+        "answer": "AYALON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific and accurate."
+      },
+      {
+        "answer": "GADI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Relevant political clue."
+      },
+      {
+        "answer": "MARSEILLE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good geographical reference."
+      },
+      {
+        "answer": "LEAKS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Direct and accurate."
+      },
+      {
+        "answer": "AMID",
+        "about_news_date": true,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "A bit generic, but acceptable."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1636,
+    "candidatesTokenCount": 1340,
+    "totalTokenCount": 2976,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1636
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

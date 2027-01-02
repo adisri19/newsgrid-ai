@@ -1,0 +1,22 @@
+{
+  "key": "77b0cbcb5b46f6c32d73d5f469d228f48239a499805c18663cf6d95d012cce46",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "VINCENT",
+    "reason": "The reading material mentions 'Dominik Paris wins Val Gardena ski race'. Searching for the third-place finisher in the Val Gardena race (often associated with the Saslong Classic) identifies Vincent Kriechmayr as a frequent top finisher in that event."
+  },
+  "usage": {
+    "promptTokenCount": 1260,
+    "candidatesTokenCount": 81,
+    "totalTokenCount": 1341,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1260
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

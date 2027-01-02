@@ -1,0 +1,22 @@
+{
+  "key": "8334f2ce4cbeaa3a11df33b1de9e34f3751d689e10f58edacd7ee5d771b33496",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "FRISCO",
+    "reason": "The reading material explicitly states that the series Frisco King premieres on Paramount Plus, and the pattern F..... matches the name Frisco."
+  },
+  "usage": {
+    "promptTokenCount": 1037,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1094,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1037
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

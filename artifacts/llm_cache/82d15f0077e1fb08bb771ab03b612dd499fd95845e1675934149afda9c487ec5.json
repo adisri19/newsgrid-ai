@@ -1,0 +1,22 @@
+{
+  "key": "82d15f0077e1fb08bb771ab03b612dd499fd95845e1675934149afda9c487ec5",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "LAURIE",
+    "reason": "The reading material explicitly states that the new Las Vegas NBA franchise is led by Nancy Walton Laurie."
+  },
+  "usage": {
+    "promptTokenCount": 1416,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1465,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1416
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

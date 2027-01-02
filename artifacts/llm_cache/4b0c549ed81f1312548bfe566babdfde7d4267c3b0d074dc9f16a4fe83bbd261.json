@@ -1,0 +1,22 @@
+{
+  "key": "4b0c549ed81f1312548bfe566babdfde7d4267c3b0d074dc9f16a4fe83bbd261",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "SOUTH",
+    "reason": "The band 'South Arcade' released the album 'Welcome 2 the Real World', matching the 5-letter pattern S.... and the provided reading material."
+  },
+  "usage": {
+    "promptTokenCount": 1186,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1246,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1186
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "cc66996549e040bc5ffe28edba5f33624ecb42f373b093fff5878855d2eb70a1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "FRASER",
+    "reason": "The reading material explicitly mentions Jake Fraser-McGurk as the star of the Renegades cricket victory against the Sixers, and the pattern ..G.R. fits FRASER."
+  },
+  "usage": {
+    "promptTokenCount": 934,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 999,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 934
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

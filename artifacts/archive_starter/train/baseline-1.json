@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-14",
+  "grid": [
+    "####J###M",
+    "####O###A",
+    "SOUTH#IPL",
+    "E###A#N#I",
+    "R#WORLD#K",
+    "K#####I##",
+    "I#ENERGY#",
+    "S#####O##",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "JOHAR",
+      "clue": "\u2026 We wanted it all\u2019: Karan ___ on Bollywood blockbuster Kabhi Khushi \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "\u2018Glamour, grandeur, glory. We wanted it all\u2019: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+        "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
+        "published_date": "2026-12-14"
+      },
+      "row": 1,
+      "col": 5,
+      "direction": "down",
+      "id": "1D"
+    },
+    {
+      "answer": "MALIK",
+      "clue": "\u2026 Midlands Palestine Solidarity Campaign, Naeem ___, said the documentary provided \u201cPalestinian \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Campaigners welcome UK charity\u2019s apology over cancelled screening of Gaza film",
+        "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+        "published_date": "2026-12-14"
+      },
+      "row": 1,
+      "col": 9,
+      "direction": "down",
+      "id": "2D"
+    },
+    {
+      "answer": "SOUTH",
+      "clue": "\u2026 happen in dreams.\u201d Right now, ___ Africa are dreaming big.",
+      "topic": "sports",
+      "source": {
+        "title": "\u2018He\u2019s tougher than people think\u2019: what to expect from Stephen Fleming\u2019s England",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/hes-tougher-than-people-think-what-to-expect-from-stephen-fleming-england",
+        "published_date": "2026-12-14"
+      },
+      "row": 3,
+      "col": 1,
+      "direction": "across",
+      "id": "3A"
+    },
+    {
+      "answer": "SERKIS",
+      "clue": "\u2026 trailer, released on Monday, sees ___ reprise his role alongside Ian \u2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "published_date": "2026-12-14"
+      },
+      "row": 3,
+      "col": 1,
+      "direction": "down",
+      "id": "3D"
+    },
+    {
+      "answer": "IPL",
+      "clue": "\u2026 register for this week\u2019s 2027 ___ auction as he is serving \u2026",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Brook\u2019s request to pursue \u00a37.75m Pakistan T20 league deal rejected by ECB",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+        "published_date": "2026-12-14"
+      },
+      "row": 3,
+      "col": 7,
+      "direction": "across",
+      "id": "4A"
+    },
+    {
+      "answer": "INDIGO",
+      "clue": "\u2026 restored its Azure services that ___ airline blamed for 287 flight \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "published_date": "2026-12-14"
+      },
+      "row": 3,
+      "col": 7,
+      "direction": "down",
+      "id": "4D"
+    },
+    {
+      "answer": "WORLD",
+      "clue": "\u2026 members took chance to read ___ Cup sell-off documents",
+      "topic": "sports",
+      "source": {
+        "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
+        "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+        "published_date": "2026-12-14"
+      },
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "ENERGY",
+      "clue": "\u2026 a smaller British rival, Serica ___, for as much as $3.6bn \u2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "published_date": "2026-12-14"
+      },
+      "row": 7,
+      "col": 3,
+      "direction": "across",
+      "id": "6A"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "4A",
+          "guess": "IPL"
+        },
+        {
+          "word": "3A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "5A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "2D",
+          "guess": "MALIK"
+        },
+        {
+          "word": "3D",
+          "guess": "SERKIS"
+        },
+        {
+          "word": "5A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHAR"
+        },
+        {
+          "word": "6A",
+          "guess": "ENERGY"
+        },
+        {
+          "word": "4D",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "5A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

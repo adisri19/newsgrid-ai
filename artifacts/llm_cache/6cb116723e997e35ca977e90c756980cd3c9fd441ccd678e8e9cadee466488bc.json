@@ -1,0 +1,22 @@
+{
+  "key": "6cb116723e997e35ca977e90c756980cd3c9fd441ccd678e8e9cadee466488bc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "KNIGHTS",
+    "reason": "The reading material explicitly states that the De Beers Diamond Oval is the home venue of the VKB Knights."
+  },
+  "usage": {
+    "promptTokenCount": 3358,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 3409,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3358
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

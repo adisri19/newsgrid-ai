@@ -1,0 +1,22 @@
+{
+  "key": "791cd20883b2aae1c5e60e7643a75d6fe384b555c6c146660a9d25421b73180d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "CBS",
+    "reason": "The reading material explicitly states that CBS aired the I Love Lucy 75th-anniversary special."
+  },
+  "usage": {
+    "promptTokenCount": 1047,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1096,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1047
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

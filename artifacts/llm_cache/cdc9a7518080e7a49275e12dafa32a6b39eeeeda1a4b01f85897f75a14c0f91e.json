@@ -1,0 +1,22 @@
+{
+  "key": "cdc9a7518080e7a49275e12dafa32a6b39eeeeda1a4b01f85897f75a14c0f91e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "MMC",
+    "reason": "The reading material states that the neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State. MMC is the common abbreviation for this group."
+  },
+  "usage": {
+    "promptTokenCount": 1258,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1325,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1258
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

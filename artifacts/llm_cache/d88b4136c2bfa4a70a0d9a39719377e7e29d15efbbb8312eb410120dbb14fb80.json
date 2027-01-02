@@ -1,0 +1,22 @@
+{
+  "key": "d88b4136c2bfa4a70a0d9a39719377e7e29d15efbbb8312eb410120dbb14fb80",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "DEATH",
+    "reason": "The clue refers to the tragic outcome of MERS cases, and 'DEATH' fits the pattern .E.T. and the context of a death toll."
+  },
+  "usage": {
+    "promptTokenCount": 844,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 906,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 844
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

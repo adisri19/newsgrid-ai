@@ -1,0 +1,309 @@
+{
+  "key": "e313669a322370c7bb4af3dc7712296280025c1f15b125db9aed163dd29c7300",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "EUROPEAN",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "level": "open",
+        "clue": "Continental women's tournament concludes across four nations this December."
+      },
+      {
+        "answer": "HANDBALL",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "level": "open",
+        "clue": "Sporting championship for women that just wrapped up in four different countries."
+      },
+      {
+        "answer": "DOMINICA",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "open",
+        "clue": "Island nation celebrating a 46-run cricket victory on home soil."
+      },
+      {
+        "answer": "LUCAS",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "open",
+        "clue": "Pinheiro Braathen who claimed victory at the Alta Badia ski race."
+      },
+      {
+        "answer": "PERTH",
+        "source_url": "https://en.wikipedia.org/wiki/Perth_Stadium",
+        "level": "open",
+        "clue": "Scorchers home city where they bested the Hurricanes in cricket."
+      },
+      {
+        "answer": "LECCE",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "open",
+        "clue": "Italian club whose manager Eusebio Di Francesco recently departed by mutual consent."
+      },
+      {
+        "answer": "KIRTIPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "open",
+        "clue": "Nepali town hosting a competitive international cricket match this December."
+      },
+      {
+        "answer": "IPSWICH",
+        "source_url": "https://en.wikipedia.org/wiki/Sone_Aluko",
+        "level": "open",
+        "clue": "Town club that parted ways with manager Gary O'Neil."
+      },
+      {
+        "answer": "TEAM",
+        "source_url": "https://en.wikipedia.org/wiki/2026_European_Women%27s_Handball_Championship",
+        "level": "inside",
+        "clue": "An all-star selection of players was announced on December 20th for this."
+      },
+      {
+        "answer": "WINDSOR",
+        "source_url": "https://en.wikipedia.org/wiki/Dominica",
+        "level": "inside",
+        "clue": "Park where the women's cricket match was won by 46 runs."
+      },
+      {
+        "answer": "ALTA",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "Badia ski area where the Gran Risa slope saw a 69% grade."
+      },
+      {
+        "answer": "BADIA",
+        "source_url": "https://en.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "level": "inside",
+        "clue": "Alta location where Lucas Pinheiro Braathen took the gold."
+      },
+      {
+        "answer": "HOBART",
+        "source_url": "https://en.wikipedia.org/wiki/Perth_Stadium",
+        "level": "inside",
+        "clue": "Hurricanes side that was held to 130 runs in 18.4 overs."
+      },
+      {
+        "answer": "ANTONIO",
+        "source_url": "https://en.wikipedia.org/wiki/Eusebio_Di_Francesco",
+        "level": "inside",
+        "clue": "Calabro, the successor named to replace the outgoing Lecce manager."
+      },
+      {
+        "answer": "ODI",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Format of the 5098th match played in Kirtipur."
+      },
+      {
+        "answer": "SONE",
+        "source_url": "https://en.wikipedia.org/wiki/Sone_Aluko",
+        "level": "inside",
+        "clue": "Aluko, the caretaker appointed after the Ipswich manager's departure."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "open",
+        "clue": "Country that joined Iraq in banning the latest Grand Theft Auto title."
+      },
+      {
+        "answer": "AOASHI",
+        "source_url": "https://en.wikipedia.org/wiki/Aoashi",
+        "level": "open",
+        "clue": "Soccer anime that just finished its second season."
+      },
+      {
+        "answer": "RANMA",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "level": "open",
+        "clue": "Classic series whose third season production wrapped up this December."
+      },
+      {
+        "answer": "SURAT",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "open",
+        "clue": "Indian city where a warehouse fire tragically claimed nine lives."
+      },
+      {
+        "answer": "NINE",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "open",
+        "clue": "Number of victims in the tragic Indian warehouse fire."
+      },
+      {
+        "answer": "DARK",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Dating_a_Dark_Summoner",
+        "level": "open",
+        "clue": "Summoner anime series that concluded its season this December."
+      },
+      {
+        "answer": "THREE",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "level": "open",
+        "clue": "Number of fatalities in the Italian highway collision."
+      },
+      {
+        "answer": "TIMID",
+        "source_url": "https://en.wikipedia.org/wiki/Even_Though_I%27m_a_Super_Timid_Noble_Girl,_I_Accepted_the_Bet_from_My_Cunning_Fianc%C3%A9",
+        "level": "open",
+        "clue": "Noble girl anime that finished its season this December."
+      },
+      {
+        "answer": "IRAQ",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "level": "inside",
+        "clue": "Neighboring nation that also prohibited the sale of Grand Theft Auto VI."
+      },
+      {
+        "answer": "MAPPA",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "level": "inside",
+        "clue": "Studio responsible for the third season of Ranma 1/2."
+      },
+      {
+        "answer": "LIDEN",
+        "source_url": "https://en.wikipedia.org/wiki/Uncle%27s_Obsession_with_Cute_Things",
+        "level": "inside",
+        "clue": "Films studio that produced the anime about an uncle's obsession."
+      },
+      {
+        "answer": "INDIA",
+        "source_url": "https://en.wikipedia.org/wiki/India",
+        "level": "inside",
+        "clue": "Country where a firefighter was injured during a warehouse blaze."
+      },
+      {
+        "answer": "ITALY",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "level": "inside",
+        "clue": "Nation where a highway collision occurred near Brescia."
+      },
+      {
+        "answer": "SEIYA",
+        "source_url": "https://en.wikipedia.org/wiki/I%27m_Dating_a_Dark_Summoner",
+        "level": "inside",
+        "clue": "Miyajima, the person associated with the Dark Summoner anime production."
+      },
+      {
+        "answer": "BRESCIA",
+        "source_url": "https://en.wikipedia.org/wiki/Lombardy",
+        "level": "inside",
+        "clue": "City near where the fatal A4 highway accident occurred."
+      },
+      {
+        "answer": "UDA",
+        "source_url": "https://en.wikipedia.org/wiki/MAPPA",
+        "level": "inside",
+        "clue": "Kōnosuke, the director of the Ranma 1/2 season."
+      },
+      {
+        "answer": "JORDAN",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "open",
+        "clue": "Nation that carried out executions for nine terrorism offenders."
+      },
+      {
+        "answer": "SURAT",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "open",
+        "clue": "City where a furniture factory fire killed nine."
+      },
+      {
+        "answer": "BANKS",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "level": "open",
+        "clue": "Financial institutions in Bangladesh suspending services due to cyber fears."
+      },
+      {
+        "answer": "SENATE",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "level": "open",
+        "clue": "US legislative body that failed to pass the defense policy bill."
+      },
+      {
+        "answer": "SAGA",
+        "source_url": "https://en.wikipedia.org/wiki/Saga_Prefecture",
+        "level": "open",
+        "clue": "Japanese prefecture that held a gubernatorial election this December."
+      },
+      {
+        "answer": "HOME",
+        "source_url": "https://en.wikipedia.org/wiki/Department_of_Home_Affairs_(Australia)",
+        "level": "open",
+        "clue": "Australian department recently targeted by a cyberattack."
+      },
+      {
+        "answer": "AFFAIRS",
+        "source_url": "https://en.wikipedia.org/wiki/Department_of_Home_Affairs_(Australia)",
+        "level": "open",
+        "clue": "Department that suffered a cyberattack on December 20th."
+      },
+      {
+        "answer": "FIRE",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "open",
+        "clue": "Tragic event at a furniture manufacturing unit in Gujarat."
+      },
+      {
+        "answer": "GUJARAT",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "inside",
+        "clue": "Indian state where a furniture factory fire killed nine workers."
+      },
+      {
+        "answer": "AMMAN",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "inside",
+        "clue": "Capital city where a Sri Lankan embassy stabbing occurred."
+      },
+      {
+        "answer": "SRI",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "inside",
+        "clue": "Lankan embassy site of a stabbing in Amman."
+      },
+      {
+        "answer": "KARAK",
+        "source_url": "https://en.wikipedia.org/wiki/Jordan",
+        "level": "inside",
+        "clue": "Location of a 2016 attack involving fourteen deaths."
+      },
+      {
+        "answer": "UNIT",
+        "source_url": "https://en.wikipedia.org/wiki/Gujarat",
+        "level": "inside",
+        "clue": "Furniture manufacturing facility where the fire broke out."
+      },
+      {
+        "answer": "CIRT",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "level": "inside",
+        "clue": "Bangladeshi government agency reporting AI agent attacks."
+      },
+      {
+        "answer": "CENTRE",
+        "source_url": "https://en.wikipedia.org/wiki/Cyberattack",
+        "level": "inside",
+        "clue": "National Data facility targeted by AI agents."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/National_Defense_Authorization_Act",
+        "level": "inside",
+        "clue": "Country whose 2026 war operations caused a defense bill dispute."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4024,
+    "candidatesTokenCount": 3269,
+    "totalTokenCount": 7293,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4024
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

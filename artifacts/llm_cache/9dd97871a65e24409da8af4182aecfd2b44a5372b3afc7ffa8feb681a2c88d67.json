@@ -1,0 +1,22 @@
+{
+  "key": "9dd97871a65e24409da8af4182aecfd2b44a5372b3afc7ffa8feb681a2c88d67",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "GIO",
+    "reason": "The Magical Explorer anime was produced by Studio GIO."
+  },
+  "usage": {
+    "promptTokenCount": 1211,
+    "candidatesTokenCount": 40,
+    "totalTokenCount": 1251,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1211
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

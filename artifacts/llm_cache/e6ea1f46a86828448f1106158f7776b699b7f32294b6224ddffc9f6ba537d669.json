@@ -1,0 +1,22 @@
+{
+  "key": "e6ea1f46a86828448f1106158f7776b699b7f32294b6224ddffc9f6ba537d669",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "SURAT",
+    "reason": "The reading material explicitly states 'Nine killed in Surat warehouse fire', and the pattern matches the 5-letter requirement ending in A."
+  },
+  "usage": {
+    "promptTokenCount": 1095,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 1151,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1095
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

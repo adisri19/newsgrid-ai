@@ -1,0 +1,22 @@
+{
+  "key": "80421a45abaead02a673afeb7e8f4f0656ba457431b5b2dca73b828381253223",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "MISSION",
+    "reason": "The reading material explicitly states that the band Man with a Mission released the album The Circus."
+  },
+  "usage": {
+    "promptTokenCount": 976,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 1022,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 976
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

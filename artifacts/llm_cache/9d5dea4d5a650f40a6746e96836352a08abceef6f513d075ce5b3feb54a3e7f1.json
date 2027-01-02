@@ -1,0 +1,22 @@
+{
+  "key": "9d5dea4d5a650f40a6746e96836352a08abceef6f513d075ce5b3feb54a3e7f1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "GUJARAT",
+    "reason": "The reading material explicitly states that a furniture factory fire in Surat killed nine workers, and Surat is located in the Indian state of Gujarat."
+  },
+  "usage": {
+    "promptTokenCount": 1051,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1108,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1051
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

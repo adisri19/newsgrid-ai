@@ -1,0 +1,22 @@
+{
+  "key": "f3f330b49110749278a5451a111ec621d9a8977288464595f73045bef8409486",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "KIRTIPUR",
+    "reason": "The Tribhuvan University Ground is located in Kirtipur, Nepal, which fits the 8-letter pattern ..R....."
+  },
+  "usage": {
+    "promptTokenCount": 1024,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1082,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1024
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "5601eabb3cb2e62a8e77ae876f56c01c0b75e6a09418b4ad83851def3507121e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "IRELAND",
+    "reason": "The clue asks for a country alongside the UK where retail stores were saved from closure. Poundland, a major UK retailer, also operates in Ireland, and the pattern ..E...D fits IRELAND."
+  },
+  "usage": {
+    "promptTokenCount": 774,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 844,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 774
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

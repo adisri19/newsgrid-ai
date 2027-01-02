@@ -1,0 +1,22 @@
+{
+  "key": "a819f9e274d227d06e55b4256685e0c34a9df36d2c5f4d0a3983dd2c99fb2c98",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "NHL",
+    "reason": "The reading material explicitly states that Mark Scheifele played his 1,000th NHL career game."
+  },
+  "usage": {
+    "promptTokenCount": 1131,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1182,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1131
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "490a39415f75ba838ce1def1519e0070203aaaf965765fc90a9b3e7058fc0dba",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "KILDE",
+    "reason": "The Val Gardena ski race results show Dominik Paris won, and the top three included Aleksander Aamodt Kilde."
+  },
+  "usage": {
+    "promptTokenCount": 774,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 829,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 774
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "c971900073d0326141a53ee935569bc02f7a8913ecc627fdb210e9d28722ae7c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "LUCAS",
+    "reason": "The reading material explicitly states 'Lucas Pinheiro Braathen wins Alta Badia ski race', and the pattern .U..S matches LUCAS."
+  },
+  "usage": {
+    "promptTokenCount": 1060,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1120,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1060
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

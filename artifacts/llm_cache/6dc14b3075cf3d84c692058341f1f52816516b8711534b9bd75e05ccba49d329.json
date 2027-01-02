@@ -1,0 +1,22 @@
+{
+  "key": "6dc14b3075cf3d84c692058341f1f52816516b8711534b9bd75e05ccba49d329",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "2D",
+    "guess": "PARIS",
+    "reason": "The reading material explicitly states that Dominik Paris won the Val Gardena ski race, and the pattern .A.S. fits PARIS."
+  },
+  "usage": {
+    "promptTokenCount": 815,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 871,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 815
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "113c1346d3d7a8b690030e449fb92d26945bde4e36cca273a18a15db05855b33",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "FRISCO",
+    "reason": "The reading material explicitly states that Frisco King premieres on Paramount Plus, and the clue asks for the title character of the new series streaming on Paramount Plus, which fits the 6-letter pattern F......"
+  },
+  "usage": {
+    "promptTokenCount": 1133,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 1205,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1133
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

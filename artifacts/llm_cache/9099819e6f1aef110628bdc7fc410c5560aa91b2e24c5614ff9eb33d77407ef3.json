@@ -1,0 +1,168 @@
+{
+  "key": "9099819e6f1aef110628bdc7fc410c5560aa91b2e24c5614ff9eb33d77407ef3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "MADRID",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Madrid",
+        "supporting_sentence": "December 19 — 32nd Forqué Awards — EGEDA — Madrid, Spain",
+        "level": "open"
+      },
+      {
+        "answer": "ROMELIA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "supporting_sentence": "December 19 — Romelia War Chronicle (part 1) — 12 — Atra — Kōji Saitō — Romelia Senki",
+        "level": "open"
+      },
+      {
+        "answer": "MAGIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "supporting_sentence": "December 19 — Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! — 12 — SynergySP — Takahiro Tamano — Kashita Maryoku wa \"Ribo-barai\" de Kyōsei Chōshū",
+        "level": "open"
+      },
+      {
+        "answer": "MAGICAL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "supporting_sentence": "December 19 — Magical Explorer — 13 — White Fox — Kazuki Ohashi — Magical Explorer: Eroge no Yūjin Chara ni Tensei Shita kedo, Game Chishiki Tsukatte Jiyū ni Ikiru",
+        "level": "open"
+      },
+      {
+        "answer": "EXPLORER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "supporting_sentence": "December 19 — Magical Explorer — 13 — White Fox — Kazuki Ohashi — Magical Explorer: Eroge no Yūjin Chara ni Tensei Shita kedo, Game Chishiki Tsukatte Jiyū ni Ikiru",
+        "level": "open"
+      },
+      {
+        "answer": "SAINT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "supporting_sentence": "December 19 — A Tale of the Secret Saint — 13 — Felix Film — Tomoe Makino — Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu",
+        "level": "open"
+      },
+      {
+        "answer": "VERTEX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
+        "level": "open"
+      },
+      {
+        "answer": "FORCE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
+        "level": "open"
+      },
+      {
+        "answer": "CHRONICLE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "supporting_sentence": "December 19 — Romelia War Chronicle (part 1) — 12 — Atra — Kōji Saitō — Romelia Senki",
+        "level": "open"
+      },
+      {
+        "answer": "EGEDA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Madrid",
+        "supporting_sentence": "December 19 — 32nd Forqué Awards — EGEDA — Madrid, Spain",
+        "level": "inside"
+      },
+      {
+        "answer": "ATRA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Romelia_War_Chronicle",
+        "supporting_sentence": "December 19 — Romelia War Chronicle (part 1) — 12 — Atra — Kōji Saitō — Romelia Senki",
+        "level": "inside"
+      },
+      {
+        "answer": "FAIRY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "supporting_sentence": "December 19 — Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! — 12 — SynergySP — Takahiro Tamano — Kashita Maryoku wa \"Ribo-barai\" de Kyōsei Chōshū",
+        "level": "inside"
+      },
+      {
+        "answer": "SYNERGY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magic_Repo_Man",
+        "supporting_sentence": "December 19 — Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! — 12 — SynergySP — Takahiro Tamano — Kashita Maryoku wa \"Ribo-barai\" de Kyōsei Chōshū",
+        "level": "inside"
+      },
+      {
+        "answer": "FOX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Explorer",
+        "supporting_sentence": "December 19 — Magical Explorer — 13 — White Fox — Kazuki Ohashi — Magical Explorer: Eroge no Yūjin Chara ni Tensei Shita kedo, Game Chishiki Tsukatte Jiyū ni Ikiru",
+        "level": "inside"
+      },
+      {
+        "answer": "FELIX",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "supporting_sentence": "December 19 — A Tale of the Secret Saint — 13 — Felix Film — Tomoe Makino — Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu",
+        "level": "inside"
+      },
+      {
+        "answer": "FILM",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "supporting_sentence": "December 19 — A Tale of the Secret Saint — 13 — Felix Film — Tomoe Makino — Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu",
+        "level": "inside"
+      },
+      {
+        "answer": "TOMOE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/A_Tale_of_the_Secret_Saint",
+        "supporting_sentence": "December 19 — A Tale of the Secret Saint — 13 — Felix Film — Tomoe Makino — Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu",
+        "level": "inside"
+      },
+      {
+        "answer": "HITOSHI",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
+        "supporting_sentence": "December 19 — Please Excuse My Younger Brothers — 24 — Lay-duce — Hitoshi Nanba — Uchi no Otōto-domo ga Sumimasen",
+        "level": "inside"
+      },
+      {
+        "answer": "NANBA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Please_Excuse_My_Younger_Brothers",
+        "supporting_sentence": "December 19 — Please Excuse My Younger Brothers — 24 — Lay-duce — Hitoshi Nanba — Uchi no Otōto-domo ga Sumimasen",
+        "level": "inside"
+      },
+      {
+        "answer": "SMDE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
+        "level": "inside"
+      },
+      {
+        "answer": "KAZUHIRO",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Vertex_Force",
+        "supporting_sentence": "December 19 — Vertex Force — 12 — SMDE — Kazuhiro Takamura",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 899,
+    "candidatesTokenCount": 2208,
+    "totalTokenCount": 3107,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 899
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

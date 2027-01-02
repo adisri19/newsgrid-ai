@@ -1,0 +1,22 @@
+{
+  "key": "490cafb2c6b683a9072b4a863bf62c123ec16cc4f12d8b4e38b60bdba261bc6c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "WANDERERS",
+    "reason": "The reading material explicitly states that the South Africa cricket test victory occurred at Wanderers Stadium in Johannesburg."
+  },
+  "usage": {
+    "promptTokenCount": 978,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1027,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 978
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

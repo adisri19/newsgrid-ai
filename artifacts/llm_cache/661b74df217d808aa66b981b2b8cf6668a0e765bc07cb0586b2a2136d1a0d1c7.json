@@ -1,0 +1,22 @@
+{
+  "key": "661b74df217d808aa66b981b2b8cf6668a0e765bc07cb0586b2a2136d1a0d1c7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "STRAY",
+    "reason": "The reading material explicitly mentions 'Stray Kids' and their 'SKZ-Replay' project, which fits the 5-letter pattern for the kids group."
+  },
+  "usage": {
+    "promptTokenCount": 967,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1030,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 967
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

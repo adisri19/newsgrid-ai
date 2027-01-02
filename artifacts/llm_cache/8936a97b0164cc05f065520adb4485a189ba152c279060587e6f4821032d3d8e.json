@@ -1,0 +1,22 @@
+{
+  "key": "8936a97b0164cc05f065520adb4485a189ba152c279060587e6f4821032d3d8e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VANCOUVER",
+    "reason": "The headline states Vancouver Whitecaps won their first major league soccer championship, and VANCOUVER fits the 9-letter pattern .A.C....R."
+  },
+  "usage": {
+    "promptTokenCount": 1064,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1124,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1064
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

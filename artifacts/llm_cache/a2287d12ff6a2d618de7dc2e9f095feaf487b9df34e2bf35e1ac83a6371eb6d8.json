@@ -1,0 +1,22 @@
+{
+  "key": "a2287d12ff6a2d618de7dc2e9f095feaf487b9df34e2bf35e1ac83a6371eb6d8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "KANO",
+    "reason": "The clue refers to a Nigerian state receiving nomads, and Kano is a prominent Nigerian state often mentioned in regional security and migration contexts."
+  },
+  "usage": {
+    "promptTokenCount": 936,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 991,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 936
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

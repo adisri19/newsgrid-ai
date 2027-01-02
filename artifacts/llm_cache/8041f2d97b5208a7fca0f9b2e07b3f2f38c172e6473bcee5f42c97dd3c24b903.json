@@ -1,0 +1,22 @@
+{
+  "key": "8041f2d97b5208a7fca0f9b2e07b3f2f38c172e6473bcee5f42c97dd3c24b903",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "HBO",
+    "reason": "The reading material explicitly states that the Gary Gulman Grandiloquent special debuts on HBO."
+  },
+  "usage": {
+    "promptTokenCount": 866,
+    "candidatesTokenCount": 46,
+    "totalTokenCount": 912,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 866
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

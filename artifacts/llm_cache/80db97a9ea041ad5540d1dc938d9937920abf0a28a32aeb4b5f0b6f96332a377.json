@@ -1,0 +1,168 @@
+{
+  "key": "80db97a9ea041ad5540d1dc938d9937920abf0a28a32aeb4b5f0b6f96332a377",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "NEVADA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "supporting_sentence": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+        "level": "open"
+      },
+      {
+        "answer": "ARENA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "supporting_sentence": "On December 22, 2026, the NBA announced that the NBA Board of Governors voted unanimously to award an expansion team to Las Vegas, led by Nancy and Bill Laurie, and will begin play at a brand new arena in the 2029-30 NBA season.",
+        "level": "open"
+      },
+      {
+        "answer": "RUTO",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "supporting_sentence": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+        "level": "open"
+      },
+      {
+        "answer": "BLOEM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Bloemfontein",
+        "supporting_sentence": "WODI 1583 — 22 December — Maunguang Oval, Bloemfontein — by 154 runs",
+        "level": "open"
+      },
+      {
+        "answer": "LARA",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "supporting_sentence": "1892 — 10 — 22 December 2026 — Courchevel (Stade Émile-Allais 58.5%) — 533 — Lara Colturi — Camille Rast — Katharina Truppe",
+        "level": "open"
+      },
+      {
+        "answer": "MCGURK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "supporting_sentence": "On 22 December, 2026, during a BBL match against the Sydney Sixers, McGurk hit his maiden T20 century, scoring 136 runs off 50 balls, including scoring his century off just 32 balls, giving him the record for the fastest century in BBL history.",
+        "level": "open"
+      },
+      {
+        "answer": "JETS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "supporting_sentence": "On December 22, 2026, Winnipeg Jets forward Mark Scheifele played his 1,000th NHL game, becoming the 432nd player to reach the mark.",
+        "level": "open"
+      },
+      {
+        "answer": "RAJKOT",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "supporting_sentence": "T20I 4279 — 22 December — Niranjan Shah Stadium, Rajkot — by 5 wickets",
+        "level": "open"
+      },
+      {
+        "answer": "NBC",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "supporting_sentence": "On December 22, the NFL announced that two games have been moved into a doubleheader on Saturday, January 2: Washington–Jacksonville at 4:30 p.m. ET on NBC and Kansas City–Los Angeles Chargers at 8:00 p.m. ET on Peacock.",
+        "level": "open"
+      },
+      {
+        "answer": "BILL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Las_Vegas",
+        "supporting_sentence": "On December 22, the NBA announced that its Board of Governors approved an expansion team in Las Vegas to Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+        "level": "inside"
+      },
+      {
+        "answer": "KSH",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "supporting_sentence": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+        "level": "inside"
+      },
+      {
+        "answer": "OVAL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Bloemfontein",
+        "supporting_sentence": "WODI 1583 — 22 December — Maunguang Oval, Bloemfontein — by 154 runs",
+        "level": "inside"
+      },
+      {
+        "answer": "RAST",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "supporting_sentence": "1892 — 10 — 22 December 2026 — Courchevel (Stade Émile-Allais 58.5%) — 533 — Lara Colturi — Camille Rast — Katharina Truppe",
+        "level": "inside"
+      },
+      {
+        "answer": "TRUPPE",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "supporting_sentence": "1892 — 10 — 22 December 2026 — Courchevel (Stade Émile-Allais 58.5%) — 533 — Lara Colturi — Camille Rast — Katharina Truppe",
+        "level": "inside"
+      },
+      {
+        "answer": "BBL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "supporting_sentence": "He also holds the record for the fastest century in BBL history, achieved on 22 December 2026.",
+        "level": "inside"
+      },
+      {
+        "answer": "NHL",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "supporting_sentence": "On December 22, 2026, Winnipeg Jets forward Mark Scheifele played his 1,000th NHL game, becoming the 432nd player to reach the mark.",
+        "level": "inside"
+      },
+      {
+        "answer": "SIXERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "supporting_sentence": "9/228 (20.0) — Melbourne Renegades — Sydney Sixers — Won — Sydney Cricket Ground — 22 December 2026",
+        "level": "inside"
+      },
+      {
+        "answer": "STADIUM",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "supporting_sentence": "T20I 4279 — 22 December — Niranjan Shah Stadium, Rajkot — by 5 wickets",
+        "level": "inside"
+      },
+      {
+        "answer": "PEACOCK",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "supporting_sentence": "On December 22, the NFL announced that two games have been moved into a doubleheader on Saturday, January 2: Washington–Jacksonville at 4:30 p.m. ET on NBC and Kansas City–Los Angeles Chargers at 8:00 p.m. ET on Peacock.",
+        "level": "inside"
+      },
+      {
+        "answer": "CHARGERS",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "supporting_sentence": "On December 22, the NFL announced that two games have been moved into a doubleheader on Saturday, January 2: Washington–Jacksonville at 4:30 p.m. ET on NBC and Kansas City–Los Angeles Chargers at 8:00 p.m. ET on Peacock.",
+        "level": "inside"
+      },
+      {
+        "answer": "NANCY",
+        "topic": "sports",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "supporting_sentence": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1371,
+    "candidatesTokenCount": 2321,
+    "totalTokenCount": 3692,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1371
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

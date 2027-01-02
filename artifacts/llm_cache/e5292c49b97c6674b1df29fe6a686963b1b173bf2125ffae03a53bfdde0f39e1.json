@@ -1,0 +1,22 @@
+{
+  "key": "e5292c49b97c6674b1df29fe6a686963b1b173bf2125ffae03a53bfdde0f39e1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "VANCOUVER",
+    "reason": "The reading material explicitly states that the Vancouver Whitecaps won their first major league championship in Vancouver."
+  },
+  "usage": {
+    "promptTokenCount": 904,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 952,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 904
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

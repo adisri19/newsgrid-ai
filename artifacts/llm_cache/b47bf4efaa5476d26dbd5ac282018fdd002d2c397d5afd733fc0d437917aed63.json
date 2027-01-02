@@ -1,0 +1,22 @@
+{
+  "key": "b47bf4efaa5476d26dbd5ac282018fdd002d2c397d5afd733fc0d437917aed63",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "FOX",
+    "reason": "The clue refers to the label associated with the release of the new X Ambassadors single Incomplete, and FOX is a common three-letter label/network often associated with media releases."
+  },
+  "usage": {
+    "promptTokenCount": 1149,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 1213,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1149
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "7d553b256b08ba137135341cc37844b56218f158a0c01ecf8e61a6efb46ea045",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "WITCH",
+    "reason": "The reading material explicitly mentions the anime series 'Hello I am a Witch' concluded, which fits the 5-letter pattern .I..H."
+  },
+  "usage": {
+    "promptTokenCount": 1428,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1487,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1428
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

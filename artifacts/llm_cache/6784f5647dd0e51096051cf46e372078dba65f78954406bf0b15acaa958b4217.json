@@ -1,0 +1,279 @@
+{
+  "key": "6784f5647dd0e51096051cf46e372078dba65f78954406bf0b15acaa958b4217",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "ARA",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "open",
+        "clue": "Wrestler sharing a ring with Hiro Iijima in the final JTO show of the year."
+      },
+      {
+        "answer": "HIRO",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "open",
+        "clue": "Iijima who teamed up for a three-way match at the year-end JTO event."
+      },
+      {
+        "answer": "JTO",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "open",
+        "clue": "Wrestling promotion that held its final show of the year featuring a three-way tag match."
+      },
+      {
+        "answer": "PACO",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "open",
+        "clue": "Slalom skier who conquered the Canalone Miramonti course in Madonna di Campiglio."
+      },
+      {
+        "answer": "RASSAT",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "open",
+        "clue": "Winner of the slalom event held at Madonna di Campiglio."
+      },
+      {
+        "answer": "RUSSELL",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "level": "open",
+        "clue": "English footballer who passed away on December 23."
+      },
+      {
+        "answer": "HOULT",
+        "source_url": "https://en.wikipedia.org/wiki/Russell_Hoult",
+        "level": "open",
+        "clue": "Surname of the English footballer whose death was reported on December 23."
+      },
+      {
+        "answer": "RYUYA",
+        "source_url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "level": "open",
+        "clue": "Takekura who made an appearance at the JTO final show."
+      },
+      {
+        "answer": "BOMBER",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "inside",
+        "clue": "Tatsuya who joined the three-way tag team action at the JTO finale."
+      },
+      {
+        "answer": "TATSUYA",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "inside",
+        "clue": "Wrestler whose first name is Bomber, competing in the JTO year-end three-way tag."
+      },
+      {
+        "answer": "JEWEL",
+        "source_url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "level": "inside",
+        "clue": "Bird who was one of the participants in the JTO year-end three-way tag match."
+      },
+      {
+        "answer": "THUNDER",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "inside",
+        "clue": "Cricket team that put up 9/133 at the Adelaide Oval."
+      },
+      {
+        "answer": "STRIKERS",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "inside",
+        "clue": "Adelaide-based team that faced a Sydney side in a 20-over cricket match."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Adelaide_Oval",
+        "level": "inside",
+        "clue": "Venue where the Sydney side scored 9/133 in a December 2025 cricket match."
+      },
+      {
+        "answer": "BAY",
+        "source_url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "level": "inside",
+        "clue": "Oval in Mount Maunganui that hosted a WODI match ending in a five-wicket result."
+      },
+      {
+        "answer": "LUCAS",
+        "source_url": "https://en.wikipedia.org/wiki/Madonna_di_Campiglio",
+        "level": "inside",
+        "clue": "Pinheiro Braathen, a competitor in the Madonna di Campiglio slalom."
+      },
+      {
+        "answer": "ROVIO",
+        "source_url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "level": "inside",
+        "clue": "Entertainment company behind the Angry Birds film released in the US this December."
+      },
+      {
+        "answer": "TOKYO",
+        "source_url": "https://en.wikipedia.org/wiki/The_World%27s_Strongest_Witch",
+        "level": "inside",
+        "clue": "City whose MX network aired the anime series about the world's strongest witch."
+      },
+      {
+        "answer": "SONY",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Music giant that released the album The Circus by Man with a Mission."
+      },
+      {
+        "answer": "ARVO",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "level": "inside",
+        "clue": "Animation studio behind the second season of a special returner's magic show."
+      },
+      {
+        "answer": "HULU",
+        "source_url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "level": "inside",
+        "clue": "Streaming platform that premiered the second season of Twisted-Wonderland."
+      },
+      {
+        "answer": "SILVER",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "level": "inside",
+        "clue": "Link studio that produced the second season of Sasaki and Peeps."
+      },
+      {
+        "answer": "LINK",
+        "source_url": "https://en.wikipedia.org/wiki/Sasaki_and_Peeps",
+        "level": "inside",
+        "clue": "Studio paired with Silver to animate the second season of Sasaki and Peeps."
+      },
+      {
+        "answer": "CENTURY",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Media label that partnered for the release of The Circus."
+      },
+      {
+        "answer": "MEDIA",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Century partner in the distribution of the latest Man with a Mission album."
+      },
+      {
+        "answer": "MISSION",
+        "source_url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "level": "inside",
+        "clue": "Band that released The Circus under Sony Music and Century Media."
+      },
+      {
+        "answer": "ANIMATION",
+        "source_url": "https://en.wikipedia.org/wiki/A_Returner%27s_Magic_Should_Be_Special",
+        "level": "inside",
+        "clue": "Arvo studio type that produced the second season of the magic-themed series."
+      },
+      {
+        "answer": "TRUMP",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "President who extended a trade truce with China."
+      },
+      {
+        "answer": "CHINA",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "open",
+        "clue": "Nation that agreed to a six-month trade truce extension with the US."
+      },
+      {
+        "answer": "SOTTO",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "open",
+        "clue": "Tito who was confirmed as the new Philippine Vice President."
+      },
+      {
+        "answer": "SAUDI",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "open",
+        "clue": "Arabian kingdom providing millions in funding to the Yemeni government."
+      },
+      {
+        "answer": "ARABIA",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "open",
+        "clue": "Country that sent 224 million SAR to Yemen for economic stability."
+      },
+      {
+        "answer": "ATIKU",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "open",
+        "clue": "Abubakar whose presidential nomination was invalidated by a court ruling."
+      },
+      {
+        "answer": "CHILE",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "open",
+        "clue": "Country that ordered the Los Bronces mine to remain closed."
+      },
+      {
+        "answer": "KENYA",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "open",
+        "clue": "Nation declared free of Ebola after forty-two infection-free days."
+      },
+      {
+        "answer": "GUYANA",
+        "source_url": "https://en.wikipedia.org/wiki/Guyana",
+        "level": "inside",
+        "clue": "Home country of the new UN Secretary-General Catherine Pollard."
+      },
+      {
+        "answer": "BUSAN",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "level": "inside",
+        "clue": "Agreement under which the US and China extended their trade truce."
+      },
+      {
+        "answer": "SARA",
+        "source_url": "https://en.wikipedia.org/wiki/Philippines",
+        "level": "inside",
+        "clue": "Duterte who was removed from the vice presidency via impeachment."
+      },
+      {
+        "answer": "POLLARD",
+        "source_url": "https://en.wikipedia.org/wiki/Guyana",
+        "level": "inside",
+        "clue": "Catherine who began a two-month caretaker term at the UN."
+      },
+      {
+        "answer": "YEMEN",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "inside",
+        "clue": "Nation receiving 224 million SAR in aid from Saudi Arabia."
+      },
+      {
+        "answer": "ALIMI",
+        "source_url": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+        "level": "inside",
+        "clue": "Rashad, the president who confirmed Saudi funding for his government."
+      },
+      {
+        "answer": "ABUBAKAR",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "inside",
+        "clue": "Atiku, the former vice president whose 2027 nomination was struck down."
+      },
+      {
+        "answer": "MAPOCHO",
+        "source_url": "https://en.wikipedia.org/wiki/Chile",
+        "level": "inside",
+        "clue": "River tributary contaminated by acidic discharges from the Los Bronces mine."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3624,
+    "candidatesTokenCount": 2999,
+    "totalTokenCount": 6623,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3624
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

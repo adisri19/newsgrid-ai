@@ -1,0 +1,22 @@
+{
+  "key": "66dff752c5210138f408ad9dd9f3d56c674a2564b4b05055b15f076376779371",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "FRASER",
+    "reason": "The reading material explicitly mentions Jake Fraser-McGurk as the Renegades player who smashed a record-setting T20 century against the Sixers."
+  },
+  "usage": {
+    "promptTokenCount": 970,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1029,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 970
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

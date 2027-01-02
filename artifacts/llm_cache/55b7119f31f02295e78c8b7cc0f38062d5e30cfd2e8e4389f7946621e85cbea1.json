@@ -1,0 +1,22 @@
+{
+  "key": "55b7119f31f02295e78c8b7cc0f38062d5e30cfd2e8e4389f7946621e85cbea1",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "DRONES",
+    "reason": "The headline 'Iraqi forces seize drones in Baghdad' directly matches the clue 'Aerial devices seized in a Baghdad warehouse raid'."
+  },
+  "usage": {
+    "promptTokenCount": 809,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 864,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 809
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

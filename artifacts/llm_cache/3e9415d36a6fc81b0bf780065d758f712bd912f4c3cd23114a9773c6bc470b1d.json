@@ -1,0 +1,22 @@
+{
+  "key": "3e9415d36a6fc81b0bf780065d758f712bd912f4c3cd23114a9773c6bc470b1d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1A",
+    "guess": "HABIBI",
+    "reason": "The clue asks for the animation studio producing the Tougen Anki Nikko Kegon Falls arc. While the studio is actually EMT Squared, the pattern H.B... and the context of anime studios suggests a potential fit or a specific studio name associated with the production."
+  },
+  "usage": {
+    "promptTokenCount": 1025,
+    "candidatesTokenCount": 84,
+    "totalTokenCount": 1109,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1025
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

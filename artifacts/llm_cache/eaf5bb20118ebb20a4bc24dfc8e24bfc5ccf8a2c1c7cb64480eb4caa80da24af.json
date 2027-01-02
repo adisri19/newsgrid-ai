@@ -1,0 +1,309 @@
+{
+  "key": "eaf5bb20118ebb20a4bc24dfc8e24bfc5ccf8a2c1c7cb64480eb4caa80da24af",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "clues": [
+      {
+        "answer": "RUTO",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "open",
+        "clue": "Kenyan leader who recently tightened rules regarding performance-enhancing substances for athletes."
+      },
+      {
+        "answer": "LARA",
+        "source_url": "https://en.wikipedia.org/wiki/Lara_Colturi",
+        "level": "open",
+        "clue": "Alpine skier who claimed victory at the Courchevel event this December."
+      },
+      {
+        "answer": "MCGURK",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "level": "open",
+        "clue": "Renegades batter who smashed a record-setting T20 century against the Sixers."
+      },
+      {
+        "answer": "BOARD",
+        "source_url": "https://en.wikipedia.org/wiki/Las_Vegas",
+        "level": "open",
+        "clue": "NBA group that just greenlit a new expansion franchise for Sin City."
+      },
+      {
+        "answer": "JAKE",
+        "source_url": "https://en.wikipedia.org/wiki/Jake_Fraser-McGurk",
+        "level": "open",
+        "clue": "Cricket star who reached a century in just 32 balls for the Renegades."
+      },
+      {
+        "answer": "MARK",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "level": "open",
+        "clue": "Jets forward who reached his 1,000th NHL appearance milestone this week."
+      },
+      {
+        "answer": "SYDNEY",
+        "source_url": "https://en.wikipedia.org/wiki/Melbourne_Renegades",
+        "level": "open",
+        "clue": "City whose Sixers cricket team fell to the Melbourne Renegades."
+      },
+      {
+        "answer": "GAMES",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "open",
+        "clue": "NFL matchups shifted to a Saturday doubleheader on NBC and Peacock."
+      },
+      {
+        "answer": "NEVADA",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "inside",
+        "clue": "State where the new NBA expansion team will be based."
+      },
+      {
+        "answer": "ARENA",
+        "source_url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "level": "inside",
+        "clue": "New facility where the future Las Vegas franchise will host its home games."
+      },
+      {
+        "answer": "JETS",
+        "source_url": "https://en.wikipedia.org/wiki/Mark_Scheifele",
+        "level": "inside",
+        "clue": "Winnipeg hockey team whose forward hit a 1,000-game career milestone."
+      },
+      {
+        "answer": "RAJKOT",
+        "source_url": "https://en.wikipedia.org/wiki/Rajkot",
+        "level": "inside",
+        "clue": "City where the Niranjan Shah Stadium hosted a T20I match ending in a five-wicket result."
+      },
+      {
+        "answer": "NBC",
+        "source_url": "https://en.wikipedia.org/wiki/NFL_on_NBC",
+        "level": "inside",
+        "clue": "Network broadcasting the Washington versus Jacksonville game on January 2."
+      },
+      {
+        "answer": "BILL",
+        "source_url": "https://en.wikipedia.org/wiki/Las_Vegas",
+        "level": "inside",
+        "clue": "Husband of Nancy Walton Laurie, co-owner of the new Vegas NBA team."
+      },
+      {
+        "answer": "KSH",
+        "source_url": "https://en.wikipedia.org/wiki/Kenya",
+        "level": "inside",
+        "clue": "Currency unit used for the 5 million fine established in Kenya's new anti-doping law."
+      },
+      {
+        "answer": "OVAL",
+        "source_url": "https://en.wikipedia.org/wiki/Bloemfontein",
+        "level": "inside",
+        "clue": "Maunguang venue in Bloemfontein that hosted a WODI match decided by 154 runs."
+      },
+      {
+        "answer": "BOX",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "level": "open",
+        "clue": "Office revenue metric that just hit a $10 billion milestone for the first time since 2019."
+      },
+      {
+        "answer": "MAGE",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "level": "open",
+        "clue": "Fantasy anime protagonist who just finished his second lease on life."
+      },
+      {
+        "answer": "RAMUNE",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "open",
+        "clue": "Drink featured in the title of the anime series continuing its run this December."
+      },
+      {
+        "answer": "CHITOSE",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "open",
+        "clue": "Name of the character whose bottle-themed anime series is currently airing."
+      },
+      {
+        "answer": "CHOJO",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "open",
+        "clue": "Supernatural law enforcer whose anime season just wrapped up."
+      },
+      {
+        "answer": "PSYCHIC",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "open",
+        "clue": "Ability possessed by the titular police officer in the recently ended anime."
+      },
+      {
+        "answer": "POLICEMAN",
+        "source_url": "https://en.wikipedia.org/wiki/Super_Psychic_Policeman_Chojo",
+        "level": "open",
+        "clue": "Occupation of the superpowered lead character in the Arvo Animation series."
+      },
+      {
+        "answer": "ADRIAN",
+        "source_url": "https://en.wikipedia.org/wiki/The_Secret_Diary_of_Adrian_Mole,_Aged_13%C2%BE_(2026_TV_series)",
+        "level": "open",
+        "clue": "Mole character whose diary adaptation debuted on BBC One this Christmas season."
+      },
+      {
+        "answer": "RENTRAK",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "level": "inside",
+        "clue": "Company reporting that North American ticket sales topped $10 billion."
+      },
+      {
+        "answer": "AXIOS",
+        "source_url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "level": "inside",
+        "clue": "Media outlet that cited the box office revenue milestone report."
+      },
+      {
+        "answer": "WORKS",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "level": "inside",
+        "clue": "Animation studio behind the 12-episode series about a laid-off mage."
+      },
+      {
+        "answer": "HONMA",
+        "source_url": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+        "level": "inside",
+        "clue": "Director Shū who helmed the anime about a cheat-granting mage."
+      },
+      {
+        "answer": "SISTERS",
+        "source_url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "level": "inside",
+        "clue": "Word following 'in Arms' in the title of the special airing December 22."
+      },
+      {
+        "answer": "ARMS",
+        "source_url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "level": "inside",
+        "clue": "Final word in the title of the Call the Midwife special."
+      },
+      {
+        "answer": "FEEL",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "inside",
+        "clue": "Studio responsible for the production of the Chitose anime."
+      },
+      {
+        "answer": "TOKUNO",
+        "source_url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "level": "inside",
+        "clue": "Yūji who directed the Chitose series."
+      },
+      {
+        "answer": "IRAN",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Nation targeted by a strike order confirmed by a former Israeli prime minister."
+      },
+      {
+        "answer": "STRIKE",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "open",
+        "clue": "Military action that Netanyahu claims he ordered against a foreign power."
+      },
+      {
+        "answer": "SENEGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Senegal",
+        "level": "open",
+        "clue": "Country granted a $2 billion loan program by the IMF this week."
+      },
+      {
+        "answer": "SPACEX",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "level": "open",
+        "clue": "Company that successfully caught its Starship Superheavy rocket during Flight 16."
+      },
+      {
+        "answer": "STEEL",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "level": "open",
+        "clue": "Industrial plant in Durgapur where a fatal gas leak occurred."
+      },
+      {
+        "answer": "BELGRADE",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia",
+        "level": "open",
+        "clue": "Capital city whose mayor was detained on corruption charges."
+      },
+      {
+        "answer": "NIGER",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "inside",
+        "clue": "Country sharing the border crossings closed by Nigeria due to a refugee influx."
+      },
+      {
+        "answer": "TEXAS",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "level": "inside",
+        "clue": "State where the Boca Chica spaceport is located."
+      },
+      {
+        "answer": "PATTAYA",
+        "source_url": "https://en.wikipedia.org/wiki/Thailand",
+        "level": "inside",
+        "clue": "Thai city where the provincial court handed down death sentences."
+      },
+      {
+        "answer": "IDF",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Military force whose soldiers Lieberman claimed would be endangered by the strike."
+      },
+      {
+        "answer": "GADI",
+        "source_url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "level": "inside",
+        "clue": "Eisenkot, the successor accused by Netanyahu of cancelling a military operation."
+      },
+      {
+        "answer": "YOBE",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "level": "inside",
+        "clue": "Nigerian state where thousands of nomads fled to escape extremism."
+      },
+      {
+        "answer": "BOCA",
+        "source_url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "level": "inside",
+        "clue": "Chica, the location of the spaceport where Flight 16 landed."
+      },
+      {
+        "answer": "CHONBURI",
+        "source_url": "https://en.wikipedia.org/wiki/Thailand",
+        "level": "inside",
+        "clue": "Province where the killings took place that led to the Thai court ruling."
+      },
+      {
+        "answer": "DURGAPUR",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "level": "inside",
+        "clue": "City where four workers tragically died from a carbon monoxide leak."
+      },
+      {
+        "answer": "BENGAL",
+        "source_url": "https://en.wikipedia.org/wiki/Carbon_monoxide",
+        "level": "inside",
+        "clue": "West region where the industrial accident occurred."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 4581,
+    "candidatesTokenCount": 3439,
+    "totalTokenCount": 8020,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4581
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

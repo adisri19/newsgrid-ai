@@ -1,0 +1,22 @@
+{
+  "key": "9fdf76e4c7b2097121b24b270f37b3b241fb4421f6209e4b634d107f523406e4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "DEATH",
+    "reason": "The reading material states that China reported its first MERS cases in eleven years, including one death."
+  },
+  "usage": {
+    "promptTokenCount": 1219,
+    "candidatesTokenCount": 49,
+    "totalTokenCount": 1268,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1219
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

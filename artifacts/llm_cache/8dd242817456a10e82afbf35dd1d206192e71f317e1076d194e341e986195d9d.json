@@ -1,0 +1,165 @@
+{
+  "key": "8dd242817456a10e82afbf35dd1d206192e71f317e1076d194e341e986195d9d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "judgments": [
+      {
+        "answer": "CRICKET",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue."
+      },
+      {
+        "answer": "DREAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "A bit generic but factually supported."
+      },
+      {
+        "answer": "NETFLIX",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Straightforward clue."
+      },
+      {
+        "answer": "FLG",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": false,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 1,
+        "approved": true,
+        "reason": "Very niche, but factually correct."
+      },
+      {
+        "answer": "PBS",
+        "about_news_date": false,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "General knowledge, not specific to the news date."
+      },
+      {
+        "answer": "STUDIO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good clue for anime fans."
+      },
+      {
+        "answer": "BONES",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good clue for music fans."
+      },
+      {
+        "answer": "MOSQUE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate to the news event."
+      },
+      {
+        "answer": "CULT",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Strong clue based on the headline."
+      },
+      {
+        "answer": "IRAN",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple and accurate."
+      },
+      {
+        "answer": "COUNTY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple and accurate."
+      },
+      {
+        "answer": "ARRESTED",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Simple and accurate."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1199,
+    "candidatesTokenCount": 1143,
+    "totalTokenCount": 2342,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1199
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

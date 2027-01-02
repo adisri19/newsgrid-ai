@@ -1,0 +1,22 @@
+{
+  "key": "b1025b2ab31ce83a79d7f552a14179730df102fec6bc44fcd1b7519c0c14c92b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "1D",
+    "guess": "SOCCER",
+    "reason": "The Vancouver Whitecaps won the Major League Soccer championship, and the pattern SO.... fits the word SOCCER."
+  },
+  "usage": {
+    "promptTokenCount": 1211,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1264,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1211
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

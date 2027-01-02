@@ -1,0 +1,22 @@
+{
+  "key": "f61fe001df4aaa361bb1c2b0a748fd63f753047b0f8ad4a178c4c2ae53731307",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "TAKEKU",
+    "reason": "The reading material mentions Ryuya Takekura appearing at the JTO final show, which fits the pattern ..M..R if the name is spelled Takekura."
+  },
+  "usage": {
+    "promptTokenCount": 906,
+    "candidatesTokenCount": 64,
+    "totalTokenCount": 970,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 906
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

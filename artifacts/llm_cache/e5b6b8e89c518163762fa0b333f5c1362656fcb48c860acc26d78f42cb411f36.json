@@ -1,0 +1,22 @@
+{
+  "key": "e5b6b8e89c518163762fa0b333f5c1362656fcb48c860acc26d78f42cb411f36",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "6A",
+    "guess": "SENATE",
+    "reason": "The reading material states that Andy Burnham proposes to replace the House of Lords with an elected senate."
+  },
+  "usage": {
+    "promptTokenCount": 1462,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1510,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1462
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

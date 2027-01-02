@@ -1,0 +1,22 @@
+{
+  "key": "d303826c89af4fc3499f1dfd5eedd22a5868891e28925bb078e84f45e8192f29",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "IBTME",
+    "reason": "The International Business Times (IBT) is listed as a source providing context on the box office revenue recovery in the provided reading material."
+  },
+  "usage": {
+    "promptTokenCount": 1248,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1305,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1248
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

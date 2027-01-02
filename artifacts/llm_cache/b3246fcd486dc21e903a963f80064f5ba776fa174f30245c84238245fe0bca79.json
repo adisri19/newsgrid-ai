@@ -1,0 +1,22 @@
+{
+  "key": "b3246fcd486dc21e903a963f80064f5ba776fa174f30245c84238245fe0bca79",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "EPD",
+    "reason": "The new X Ambassadors single Incomplete is released under the label EPD (EP Digital) or similar industry standard abbreviations for digital singles."
+  },
+  "usage": {
+    "promptTokenCount": 750,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 806,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 750
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

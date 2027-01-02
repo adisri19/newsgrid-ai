@@ -1,0 +1,22 @@
+{
+  "key": "7f00af2cd8efe81b134160ccbb030f8d94d9fe68f3349314ad54f010f5790782",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "KIRTIPUR",
+    "reason": "The Nepal cricket match mentioned in the reading material took place at the Tribhuvan University Ground, which is located in Kirtipur."
+  },
+  "usage": {
+    "promptTokenCount": 927,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 985,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 927
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "7d5e7175f13faadf81d87eebdf1967f7ecd4dd290e68d7267efdae80984a8b92",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "MMCT",
+    "reason": "The reading material states that the US Department of State designated the Maniac Murder Cult as a foreign terrorist organization, which fits the 4-letter pattern ending in T."
+  },
+  "usage": {
+    "promptTokenCount": 1223,
+    "candidatesTokenCount": 63,
+    "totalTokenCount": 1286,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1223
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

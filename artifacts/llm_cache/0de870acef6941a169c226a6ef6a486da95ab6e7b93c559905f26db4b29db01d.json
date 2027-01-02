@@ -1,0 +1,22 @@
+{
+  "key": "0de870acef6941a169c226a6ef6a486da95ab6e7b93c559905f26db4b29db01d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "PHASE",
+    "reason": "The headline 'Trump Announces Extension of China Trade Truce' refers to the trade truce as a phase one agreement."
+  },
+  "usage": {
+    "promptTokenCount": 737,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 789,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 737
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

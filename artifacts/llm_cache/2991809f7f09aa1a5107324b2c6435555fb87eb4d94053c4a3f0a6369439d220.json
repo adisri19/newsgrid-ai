@@ -1,0 +1,22 @@
+{
+  "key": "2991809f7f09aa1a5107324b2c6435555fb87eb4d94053c4a3f0a6369439d220",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "HELLO",
+    "reason": "The reading material explicitly lists 'Hello, I am a Witch, and My Crush Wants Me to Make a Love Potion!' as an anime series that concluded in December, and 'Hello' fits the 5-letter pattern."
+  },
+  "usage": {
+    "promptTokenCount": 953,
+    "candidatesTokenCount": 74,
+    "totalTokenCount": 1027,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 953
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

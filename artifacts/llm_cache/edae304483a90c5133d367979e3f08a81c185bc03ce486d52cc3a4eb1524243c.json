@@ -1,0 +1,22 @@
+{
+  "key": "edae304483a90c5133d367979e3f08a81c185bc03ce486d52cc3a4eb1524243c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "OVAL",
+    "reason": "The reading material explicitly mentions the Maunguang Oval as the venue for the WODI cricket match decided by a 154-run margin."
+  },
+  "usage": {
+    "promptTokenCount": 1306,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 1365,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1306
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

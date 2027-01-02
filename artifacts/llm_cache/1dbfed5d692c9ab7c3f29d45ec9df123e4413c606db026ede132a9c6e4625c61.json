@@ -1,0 +1,22 @@
+{
+  "key": "1dbfed5d692c9ab7c3f29d45ec9df123e4413c606db026ede132a9c6e4625c61",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4A",
+    "guess": "COUNCIL",
+    "reason": "The UN Security Council is the body currently working to select a caretaker secretary general as mentioned in the reading material."
+  },
+  "usage": {
+    "promptTokenCount": 1222,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 1273,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1222
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

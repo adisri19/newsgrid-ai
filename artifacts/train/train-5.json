@@ -1,54 +1,102 @@
 {
   "puzzle_id": "train-5",
-  "news_date": "2026-12-18",
+  "news_date": "2026-12-23",
   "grid": [
-    "########D",
-    "A####A##I",
-    "M##VINTED",
-    "E####N###",
-    "R#BAKER##",
-    "I##L#####",
-    "CLUB#####",
-    "A##U#####",
-    "##SMART##"
+    "JEWEL####",
+    "#B###H###",
+    "WODI#U###",
+    "#L###L###",
+    "TAKEKURA#",
+    "O#####O##",
+    "K#####V##",
+    "Y#MISSION",
+    "O#####O##"
   ],
   "words": [
     {
-      "answer": "DID",
-      "clue": "\u2026 side ever implode like this? ___ Clive Lloyd\u2019s bowlers ever miss \u2026",
+      "answer": "JEWEL",
       "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "December 23 — Ara and Hiro Iijima — JTO Final Show of the Year — was a three-way tag team match also involving Bomber Tatsuya and Jewel Bird.",
+      "is_disaster": false,
+      "avg_daily_views": 425.7,
       "source": {
-        "title": "A chocolate box of wickets: is this really the world\u2019s No 1 Test team? | Daniel Gallan",
-        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
-        "published_date": "2026-12-18"
+        "title": "Ara and Hiro Iijima Compete in JTO Tag Match",
+        "url": "https://en.wikipedia.org/wiki/Professional_wrestling_match_types",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Bird who joined Bomber Tatsuya in a JTO tag team showdown.",
+      "judge": {
+        "answer": "JEWEL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid sports clue."
       },
       "row": 1,
-      "col": 9,
-      "direction": "down",
-      "id": "1D"
+      "col": 1,
+      "direction": "across",
+      "id": "1A"
     },
     {
-      "answer": "AMERICA",
-      "clue": "\u2026 of Chris Evans (playing ex-Captain ___ Steve Rogers) and Robert Downey \u2026",
-      "topic": "entertainment",
+      "answer": "EBOLA",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections.",
+      "is_disaster": false,
+      "avg_daily_views": 2854.6,
       "source": {
-        "title": "Fans react to new Avengers and Dune films on Dunesday: \u2018I made a Letterboxd account to give it the lowest score\u2019",
-        "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
-        "published_date": "2026-12-18"
+        "title": "Kenya Declares Country Ebola-Free After Outbreak",
+        "url": "https://en.wikipedia.org/wiki/Kenya",
+        "published_date": "2026-12-23"
       },
-      "row": 2,
-      "col": 1,
+      "clue": "Virus that Kenya was officially cleared of after forty-two days without new infections.",
+      "judge": {
+        "answer": "EBOLA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
+      },
+      "row": 1,
+      "col": 2,
       "direction": "down",
       "id": "2D"
     },
     {
-      "answer": "ANNE",
-      "clue": "Genevi\u00e8ve Bujold, star of ___ of the Thousand Days and \u2026",
+      "answer": "HULU",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "The season premiered on Disney+ and Hulu on December 23, 2026.",
+      "is_disaster": false,
+      "avg_daily_views": 346.8,
       "source": {
-        "title": "Genevi\u00e8ve Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-        "published_date": "2026-12-18"
+        "title": "Disney Twisted-Wonderland Animation Season Two Airs",
+        "url": "https://en.wikipedia.org/wiki/Disney_Twisted-Wonderland",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Streaming platform that aired the second season of Twisted-Wonderland.",
+      "judge": {
+        "answer": "HULU",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid entertainment clue."
       },
       "row": 2,
       "col": 6,
@@ -56,74 +104,154 @@
       "id": "3D"
     },
     {
-      "answer": "VINTED",
-      "clue": "___ investigates fraudulent ad that directed \u2026",
-      "topic": "current_affairs",
+      "answer": "WODI",
+      "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "WODI 1585 — 23 December — Bay Oval, Mount Maunganui — by 5 wickets",
+      "is_disaster": false,
+      "avg_daily_views": 86.1,
       "source": {
-        "title": "Vinted investigates fraudulent ad that directed app users to scam website",
-        "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
-        "published_date": "2026-12-18"
+        "title": "WODI Match Concludes with Five Wicket Victory",
+        "url": "https://en.wikipedia.org/wiki/Mount_Maunganui",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Format of the cricket match at Bay Oval that ended in a five-wicket victory.",
+      "judge": {
+        "answer": "WODI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid sports clue."
       },
       "row": 3,
-      "col": 4,
+      "col": 1,
       "direction": "across",
       "id": "4A"
     },
     {
-      "answer": "BAKER",
-      "clue": "\u2026 \u2018well and truly outplayed\u2019 by ___ and England",
+      "answer": "TAKEKURA",
       "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "December 23 — Ryuya Takekura — JTO Final Show of the Year",
+      "is_disaster": false,
+      "avg_daily_views": 1.4,
       "source": {
-        "title": "South Africa admit they were \u2018well and truly outplayed\u2019 by Baker and England",
-        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
-        "published_date": "2026-12-18"
+        "title": "Ryuya Takekura Appears at JTO Final Show",
+        "url": "https://en.wikipedia.org/wiki/Ryuya_Takekura",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Wrestler who made a surprise appearance at the final JTO event of the year.",
+      "judge": {
+        "answer": "TAKEKURA",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue for a sports event on the news date."
       },
       "row": 5,
-      "col": 3,
+      "col": 1,
       "direction": "across",
       "id": "5A"
     },
     {
-      "answer": "ALBUM",
-      "clue": "Tinashe on making the ___ of the year: \u2018Pop is \u2026",
-      "topic": "entertainment",
+      "answer": "TOKYO",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "December 23 – A commuter train derails on the Keisei Oshiage Line in Tokyo, injuring five people.",
+      "is_disaster": false,
+      "avg_daily_views": 18.6,
       "source": {
-        "title": "Tinashe on making the album of the year: \u2018Pop is about sticky, fun songs, not this dumbed-down thing\u2019",
-        "url": "https://www.theguardian.com/music/2026/dec/18/tinashe-popstar-guardian-no1-album-of-the-year-interview",
-        "published_date": "2026-12-18"
+        "title": "Commuter Train Derails on Tokyo Oshiage Line",
+        "url": "https://en.wikipedia.org/wiki/Keisei_Oshiage_Line",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Capital city where five people were injured in a commuter rail derailment.",
+      "judge": {
+        "answer": "TOKYO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and relevant current affairs clue."
       },
       "row": 5,
-      "col": 4,
+      "col": 1,
+      "direction": "down",
+      "id": "5D"
+    },
+    {
+      "answer": "ROVIO",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "Rovio Entertainment The Angry Birds Movie 3 premiered at the Paramount Pictures studio lot in Los Angeles on December 10, 2026, and was released in the United States on December 23, 2026, by Paramount Pictures.",
+      "is_disaster": false,
+      "avg_daily_views": 5689.3,
+      "source": {
+        "title": "Paramount Pictures Announces New Angry Birds Film",
+        "url": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3",
+        "published_date": "2026-12-23"
+      },
+      "clue": "Entertainment company behind the third Angry Birds film released by Paramount.",
+      "judge": {
+        "answer": "ROVIO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid entertainment clue."
+      },
+      "row": 5,
+      "col": 7,
       "direction": "down",
       "id": "6D"
     },
     {
-      "answer": "CLUB",
-      "clue": "\u2026 to the much-loved Hillyfielders Football ___. Hillyfielders have 24 girls\u2019 and \u2026",
-      "topic": "sports",
+      "answer": "MISSION",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 23 — Man with a Mission — The Circus — Sony Music, Century Media",
+      "is_disaster": false,
+      "avg_daily_views": 462.2,
       "source": {
-        "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-        "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
-        "published_date": "2026-12-18"
+        "title": "Man with a Mission Releases The Circus",
+        "url": "https://en.wikipedia.org/wiki/Sony_Music",
+        "published_date": "2026-12-23"
       },
-      "row": 7,
-      "col": 1,
-      "direction": "across",
-      "id": "7A"
-    },
-    {
-      "answer": "SMART",
-      "clue": "\u2026 the Guangdong logistics group Super ___ Service. It packs products in \u2026",
-      "topic": "current_affairs",
-      "source": {
-        "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
-        "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
-        "published_date": "2026-12-18"
+      "clue": "Band that released The Circus in late December.",
+      "judge": {
+        "answer": "MISSION",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Valid entertainment clue."
       },
-      "row": 9,
+      "row": 8,
       "col": 3,
       "direction": "across",
-      "id": "8A"
+      "id": "7A"
     }
   ],
   "plays": [
@@ -131,118 +259,134 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "DID"
-        },
-        {
-          "word": "3D",
-          "guess": "ANNE"
-        },
-        {
-          "word": "7A",
-          "guess": "CLUB"
-        },
-        {
-          "word": "6D",
-          "guess": "ALBUM"
-        },
-        {
-          "word": "5A",
-          "guess": "BAKER"
-        },
-        {
-          "word": "4A",
-          "guess": "VINTED"
+          "word": "1A",
+          "guess": "JEWEL"
         },
         {
           "word": "2D",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "WODI"
+        },
+        {
+          "word": "5D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "5A",
+          "guess": "TAKEKURA"
+        },
+        {
+          "word": "3D",
+          "guess": "HULU"
+        },
+        {
+          "word": "7A",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "6D",
+          "guess": "ROVIO"
+        },
+        {
+          "word": "7A",
           "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "HULU"
+        },
+        {
+          "word": "2D",
+          "guess": "EBOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "WODI"
+        },
+        {
+          "word": "7A",
+          "guess": "MANWITH"
+        },
+        {
+          "word": "5D",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "5A",
+          "guess": "TAKEKURA"
+        },
+        {
+          "word": "6D",
+          "guess": "ROVIO"
+        },
+        {
+          "word": "7A",
+          "guess": "MANWITH"
+        },
+        {
+          "word": "1A",
+          "guess": "RENEE"
         }
       ],
       "gave_up": false,
       "words_solved": 6
     },
     {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "2D",
-          "guess": "AMERICA"
-        },
-        {
-          "word": "3D",
-          "guess": "ANNE"
-        },
-        {
-          "word": "6D",
-          "guess": "ALBUM"
-        },
-        {
-          "word": "5A",
-          "guess": "BAKER"
-        },
-        {
-          "word": "4A",
-          "guess": "VINTED"
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 5
-    },
-    {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "3D",
-          "guess": "ANNE"
+          "word": "2D",
+          "guess": "EBOLA"
         },
         {
-          "word": "8A",
-          "guess": "SMART"
-        },
-        {
-          "word": "6D",
-          "guess": "ALBUM"
+          "word": "5D",
+          "guess": "TOKYO"
         },
         {
           "word": "5A",
-          "guess": "BAKER"
+          "guess": "TAKEKURA"
         },
         {
           "word": "4A",
-          "guess": "VINTED"
+          "guess": "WODI"
         },
         {
-          "word": "1D",
-          "guess": ""
+          "word": "3D",
+          "guess": "HULU"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "1A",
+          "guess": "RENAN"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "MISSION"
+        },
+        {
+          "word": "1A",
+          "guess": "REINA"
+        },
+        {
+          "word": "6D",
+          "guess": "ROVIO"
+        },
+        {
+          "word": "1A",
+          "guess": "RENNA"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 7
     }
   ]
 }

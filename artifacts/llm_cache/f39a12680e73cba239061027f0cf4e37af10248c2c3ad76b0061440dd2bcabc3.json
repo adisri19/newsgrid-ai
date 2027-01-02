@@ -1,0 +1,22 @@
+{
+  "key": "f39a12680e73cba239061027f0cf4e37af10248c2c3ad76b0061440dd2bcabc3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "CERT",
+    "reason": "The Bangladeshi government body responsible for cybersecurity and reporting cyberattacks is the Computer Emergency Response Team, commonly abbreviated as CERT."
+  },
+  "usage": {
+    "promptTokenCount": 908,
+    "candidatesTokenCount": 51,
+    "totalTokenCount": 959,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 908
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

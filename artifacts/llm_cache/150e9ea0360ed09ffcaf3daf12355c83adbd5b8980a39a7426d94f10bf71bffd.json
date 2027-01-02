@@ -1,0 +1,22 @@
+{
+  "key": "150e9ea0360ed09ffcaf3daf12355c83adbd5b8980a39a7426d94f10bf71bffd",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "8A",
+    "guess": "SAYA",
+    "reason": "The reading material explicitly states that Saya Fukase is the voice behind the broken protagonist in the season finale of With Vengeance, Sincerely, Your Broken Saintess."
+  },
+  "usage": {
+    "promptTokenCount": 856,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 918,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 856
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

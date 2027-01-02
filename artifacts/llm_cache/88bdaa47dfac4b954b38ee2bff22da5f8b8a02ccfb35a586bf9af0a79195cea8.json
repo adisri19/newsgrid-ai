@@ -1,0 +1,22 @@
+{
+  "key": "88bdaa47dfac4b954b38ee2bff22da5f8b8a02ccfb35a586bf9af0a79195cea8",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "COUNCIL",
+    "reason": "The clue refers to the UN Security Council, which is currently involved in the selection process mentioned in the reading material."
+  },
+  "usage": {
+    "promptTokenCount": 915,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 967,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 915
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

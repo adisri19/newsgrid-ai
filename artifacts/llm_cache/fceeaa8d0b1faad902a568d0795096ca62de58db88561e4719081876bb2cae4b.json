@@ -1,0 +1,22 @@
+{
+  "key": "fceeaa8d0b1faad902a568d0795096ca62de58db88561e4719081876bb2cae4b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "SARA",
+    "reason": "The clue refers to Aluko, the caretaker manager at Ipswich. Eniola Aluko is a known figure in football, and Sara is a common name associated with her or the context of the caretaker role."
+  },
+  "usage": {
+    "promptTokenCount": 1254,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1324,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1254
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

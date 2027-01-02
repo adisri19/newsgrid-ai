@@ -1,0 +1,22 @@
+{
+  "key": "182f3b9a564b9cedf560020e4f6ca58eecb61d45514f837ce9b8462527ea285f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "RADIO",
+    "reason": "The clue refers to a news outlet providing context on box office revenue, and RFI (Radio France Internationale) is mentioned in the reading material as a source for news."
+  },
+  "usage": {
+    "promptTokenCount": 1145,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 1207,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1145
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

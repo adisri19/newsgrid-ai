@@ -1,0 +1,22 @@
+{
+  "key": "54c65b009676be744ddca419b05d3fcb8b72d097b9c14aa828ecb11f254b8c2b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "CBS",
+    "reason": "The reading material explicitly states that CBS aired the I Love Lucy anniversary special, which matches the 3-letter pattern for 7A."
+  },
+  "usage": {
+    "promptTokenCount": 855,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 911,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 855
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

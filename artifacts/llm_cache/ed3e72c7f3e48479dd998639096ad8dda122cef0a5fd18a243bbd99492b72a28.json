@@ -1,0 +1,105 @@
+{
+  "key": "ed3e72c7f3e48479dd998639096ad8dda122cef0a5fd18a243bbd99492b72a28",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "Hello",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "supporting_sentence": "December 21 — Hello, I am a Witch, and My Crush Wants Me to Make a Love Potion! — 12 — Diomedéa — Keizō Kusakawa — Dōmo, Suki na Hito ni Horegusuri o Iraisareta Majo desu",
+        "level": "open"
+      },
+      {
+        "answer": "Witch",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Hello,_I_am_a_Witch,_and_My_Crush_Wants_Me_to_Make_a_Love_Potion!",
+        "supporting_sentence": "December 21 — Hello, I am a Witch, and My Crush Wants Me to Make a Love Potion! — 12 — Diomedéa — Keizō Kusakawa — Dōmo, Suki na Hito ni Horegusuri o Iraisareta Majo desu",
+        "level": "open"
+      },
+      {
+        "answer": "Girlfriend",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "supporting_sentence": "December 21 — My Girlfriend's Friend — 12 — Quad — Takashi Andō — Kanojo no Tomodachi",
+        "level": "open"
+      },
+      {
+        "answer": "Friend",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/My_Girlfriend%27s_Friend",
+        "supporting_sentence": "December 21 — My Girlfriend's Friend — 12 — Quad — Takashi Andō — Kanojo no Tomodachi",
+        "level": "open"
+      },
+      {
+        "answer": "Goblin",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "supporting_sentence": "December 21 — So What's Wrong with Getting Reborn as a Goblin? — 12 — Bakkka — Ryūta Kawahara — Tensei Goblin dakedo Shitsumon Aru?",
+        "level": "open"
+      },
+      {
+        "answer": "Reborn",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/So_What%27s_Wrong_with_Getting_Reborn_as_a_Goblin%3F",
+        "supporting_sentence": "December 21 — So What's Wrong with Getting Reborn as a Goblin? — 12 — Bakkka — Ryūta Kawahara — Tensei Goblin dakedo Shitsumon Aru?",
+        "level": "open"
+      },
+      {
+        "answer": "Mike",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "supporting_sentence": "December 21 — Mike — Hang in There, It Gets Worse — 10k Global",
+        "level": "open"
+      },
+      {
+        "answer": "series",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Mike_(musician)",
+        "supporting_sentence": "December 21 — Mike — Hang in There, It Gets Worse — 10k Global",
+        "level": "open"
+      },
+      {
+        "answer": "Magical",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "supporting_sentence": "December 21 — Magical Girl Raising Project: Restart — 12 — SynergySP — Hiroyuki Hashimoto — Mahō Shōjo Ikusei Keikaku: Restart",
+        "level": "open"
+      },
+      {
+        "answer": "Project",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "supporting_sentence": "December 21 — Magical Girl Raising Project: Restart — 12 — SynergySP — Hiroyuki Hashimoto — Mahō Shōjo Ikusei Keikaku: Restart",
+        "level": "open"
+      },
+      {
+        "answer": "Restart",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "supporting_sentence": "December 21 — Magical Girl Raising Project: Restart — 12 — SynergySP — Hiroyuki Hashimoto — Mahō Shōjo Ikusei Keikaku: Restart",
+        "level": "open"
+      },
+      {
+        "answer": "anime",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+        "supporting_sentence": "December 21 — Magical Girl Raising Project: Restart — 12 — SynergySP — Hiroyuki Hashimoto — Mahō Shōjo Ikusei Keikaku: Restart",
+        "level": "open"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 553,
+    "candidatesTokenCount": 1347,
+    "totalTokenCount": 1900,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 553
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

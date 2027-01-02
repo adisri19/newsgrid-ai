@@ -1,0 +1,175 @@
+{
+  "key": "6d9fba9ab45db7b3fcc956043ce83a1abb572496827ca7c1e4c4d1e9285466e3",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "PEACOCK",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+        "level": "open"
+      },
+      {
+        "answer": "AWARDS",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine nominations.",
+        "level": "open"
+      },
+      {
+        "answer": "DECEMBER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/December_10_(group)",
+        "supporting_sentence": "December 10 — On Your Side",
+        "level": "open"
+      },
+      {
+        "answer": "WEDDING",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "supporting_sentence": "10 December — \"Stop the Wedding!\" — Ashe — 36,795",
+        "level": "open"
+      },
+      {
+        "answer": "NUMBER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "supporting_sentence": "10 December — Only Number Ones — Cliff Richard — 19,439",
+        "level": "open"
+      },
+      {
+        "answer": "ONES",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "supporting_sentence": "10 December — Only Number Ones — Cliff Richard — 19,439",
+        "level": "open"
+      },
+      {
+        "answer": "WEEKEND",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "supporting_sentence": "December 10, 2026: January 3 — Donkey King — Weekend Adventure (ABC stations)",
+        "level": "open"
+      },
+      {
+        "answer": "ADVENTURE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "supporting_sentence": "December 10, 2026: January 3 — Donkey King — Weekend Adventure (ABC stations)",
+        "level": "open"
+      },
+      {
+        "answer": "MURDER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+        "supporting_sentence": "December 10 — The Murder of JonBenét Ramsey",
+        "level": "open"
+      },
+      {
+        "answer": "GEOM",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "Established in 2014, the show is produced and hosted by game journalist Geoff Keighley.",
+        "level": "inside"
+      },
+      {
+        "answer": "SPIKE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Game_Awards",
+        "supporting_sentence": "After working on its predecessor, the Spike Video Game Awards, for over ten years, Keighley worked with several video game companies to create the show.",
+        "level": "inside"
+      },
+      {
+        "answer": "TAPESTRY",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "supporting_sentence": "He released 22 albums and several hit singles, including his debut studio album Tapestry (1970) which contained the single, \"And I Love You So\", which later became a success for Perry Como.",
+        "level": "inside"
+      },
+      {
+        "answer": "VINCENT",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "supporting_sentence": "The album's next single, \"Vincent\", was written as an elegy for Vincent van Gogh; it became a number-one hit in the UK.",
+        "level": "inside"
+      },
+      {
+        "answer": "DREIDEL",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Don_McLean",
+        "supporting_sentence": "His other songs included \"Dreidel\", \"Castles in the Air\", and \"Wonderful Baby\", as well as covers of Roy Orbison's \"Crying\" and the Skyliners' \"Since I Don't Have You\".",
+        "level": "inside"
+      },
+      {
+        "answer": "ATLANTIC",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Stop_the_Wedding!",
+        "supporting_sentence": "It was released on August 7, 2026 by Atlantic Records.",
+        "level": "inside"
+      },
+      {
+        "answer": "WARNER",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+        "supporting_sentence": "A covers album, it was released on 27 November 2026 by Warner Records derivatives East West Records and Parlophone Records, the album topped the UK Albums Chart and broke several tenure-related records.",
+        "level": "inside"
+      },
+      {
+        "answer": "HEARST",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Weekend_Adventure",
+        "supporting_sentence": "Weekend Adventure (originally known as ABC Weekend Adventure and Litton's Weekend Adventure) is an American syndicated programming block that is produced by Hearst Media Production Group, and airs weekend mornings on the owned-and-operated stations and affiliates of ABC.",
+        "level": "inside"
+      },
+      {
+        "answer": "DRAMA",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey",
+        "supporting_sentence": "The Murder of JonBenét Ramsey is an American true crime drama miniseries created by Harrison Query, Tommy Wallach, and Richard LaGravenese.",
+        "level": "inside"
+      },
+      {
+        "answer": "COMCAST",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+        "supporting_sentence": "Peacock (also known as Peacock TV) is an American subscription video on-demand over-the-top streaming television service owned and operated by Comcast through its entertainment division NBCUniversal.",
+        "level": "inside"
+      },
+      {
+        "answer": "ELITE",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "In 2021, Overtime launched Overtime Elite, a professional basketball league for 16-19 year-olds.",
+        "level": "inside"
+      },
+      {
+        "answer": "DREAM",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "The discontinuation coincides with the sale of the Overtime Elite arena to the Atlanta Dream the same month.",
+        "level": "inside"
+      },
+      {
+        "answer": "BOXING",
+        "topic": "entertainment",
+        "source_url": "https://en.wikipedia.org/wiki/Overtime_(sports_network)",
+        "supporting_sentence": "In August 2023, Overtime held its first Overtime Boxing (OTX) matches at Overtime Elite Arena in Atlanta.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 3451,
+    "candidatesTokenCount": 2072,
+    "totalTokenCount": 5523,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3451
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

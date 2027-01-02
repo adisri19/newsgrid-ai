@@ -1,0 +1,22 @@
+{
+  "key": "96bd46b807e805f6ced4320253deb625b356871ff45e10c3b52021115dcd6ae0",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6A",
+    "guess": "VANCOUVER",
+    "reason": "The headline 'Vancouver Whitecaps Win First Major League Soccer Championship' directly confirms the city name fits the 9-letter pattern ...C....R."
+  },
+  "usage": {
+    "promptTokenCount": 918,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 977,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 918
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "b2f218fa480451882c1c145d04f3d6e89b99f8ceb970bcddbe17bf5d38dec7c9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1D",
+    "guess": "WARRIOR",
+    "reason": "The De Beers Diamond Oval is the home venue for the Northern Cape cricket team, often referred to as the Warriors in South African domestic cricket."
+  },
+  "usage": {
+    "promptTokenCount": 5381,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 5439,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5381
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

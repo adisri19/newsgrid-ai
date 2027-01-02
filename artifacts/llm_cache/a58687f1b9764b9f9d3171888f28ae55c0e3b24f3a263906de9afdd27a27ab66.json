@@ -1,0 +1,175 @@
+{
+  "key": "a58687f1b9764b9f9d3171888f28ae55c0e3b24f3a263906de9afdd27a27ab66",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "candidates": [
+      {
+        "answer": "CUBAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
+        "level": "open"
+      },
+      {
+        "answer": "POUNDLAND",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "supporting_sentence": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs.",
+        "level": "open"
+      },
+      {
+        "answer": "BURNHAM",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Andy_Burnham",
+        "supporting_sentence": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
+        "level": "open"
+      },
+      {
+        "answer": "CONGRESS",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/President_of_the_United_States",
+        "supporting_sentence": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
+        "level": "open"
+      },
+      {
+        "answer": "IRANIAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "supporting_sentence": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
+        "level": "open"
+      },
+      {
+        "answer": "ASIANA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+        "level": "open"
+      },
+      {
+        "answer": "NIGERIA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
+        "level": "open"
+      },
+      {
+        "answer": "BAGHDAD",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iraq",
+        "supporting_sentence": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
+        "level": "open"
+      },
+      {
+        "answer": "GIBRALTAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "supporting_sentence": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
+        "level": "open"
+      },
+      {
+        "answer": "BLOCKADE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_States",
+        "supporting_sentence": "A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the threat by the U.S. government of a military invasion.",
+        "level": "inside"
+      },
+      {
+        "answer": "IRELAND",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "supporting_sentence": "British variety store Poundland is rescued from closure in a last-minute deal preventing the closure of all its stores in the United Kingdom and Ireland and the loss of around 10,500 jobs.",
+        "level": "inside"
+      },
+      {
+        "answer": "SENATE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Andy_Burnham",
+        "supporting_sentence": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
+        "level": "inside"
+      },
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/President_of_the_United_States",
+        "supporting_sentence": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
+        "level": "inside"
+      },
+      {
+        "answer": "LONDON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iran",
+        "supporting_sentence": "The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to assist the Islamic Revolutionary Guard Corps.",
+        "level": "inside"
+      },
+      {
+        "answer": "KOREAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+        "level": "inside"
+      },
+      {
+        "answer": "OUTAGE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Nigeria",
+        "supporting_sentence": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid.",
+        "level": "inside"
+      },
+      {
+        "answer": "DRONES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Iraq",
+        "supporting_sentence": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias.",
+        "level": "inside"
+      },
+      {
+        "answer": "FABIAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "supporting_sentence": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
+        "level": "inside"
+      },
+      {
+        "answer": "CHOLERA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Mozambique",
+        "supporting_sentence": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
+        "level": "inside"
+      },
+      {
+        "answer": "IMPEACH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Sara_Duterte",
+        "supporting_sentence": "On December 17, 2026, Duterte was impeached and convicted by the Senate on charges of betraying public trust due to unexplained wealth and conflicts of interest, making her the first Philippine vice president and first Philippine woman to receive such a verdict.",
+        "level": "inside"
+      },
+      {
+        "answer": "SABAH",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "supporting_sentence": "A Sessions Court in Lahad Datu, Sabah, Malaysia, sentences seven Filipinos, including two policemen, to 15 years in prison each after pleading guilty to firearms, ammunition, and immigration offenses.",
+        "level": "inside"
+      },
+      {
+        "answer": "PRISON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "supporting_sentence": "A Sessions Court in Lahad Datu, Sabah, Malaysia, sentences seven Filipinos, including two policemen, to 15 years in prison each after pleading guilty to firearms, ammunition, and immigration offenses.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1540,
+    "candidatesTokenCount": 2144,
+    "totalTokenCount": 3684,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1540
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

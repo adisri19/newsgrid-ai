@@ -1,0 +1,22 @@
+{
+  "key": "11b55dc6004850245648462ec6eda53d2c2f7dcb5f51dfcf70dabc530682017a",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "EUROPEAN",
+    "reason": "The clue refers to the European Women's Handball Championship, which matches the pattern ..R.P.A. (E-U-R-O-P-E-A-N) and the context provided in the reading material."
+  },
+  "usage": {
+    "promptTokenCount": 915,
+    "candidatesTokenCount": 79,
+    "totalTokenCount": 994,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 915
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

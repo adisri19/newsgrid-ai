@@ -1,0 +1,22 @@
+{
+  "key": "a8e1fd42ecd3a66bfc6e4f226ab01e30a68b2adf41129da04c3505e46bb5c6be",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "TOKYO",
+    "reason": "The reading material states that a commuter train derailed on the Keisei Oshiage Line in Tokyo, injuring five people, which matches the clue for a capital city where five people were injured."
+  },
+  "usage": {
+    "promptTokenCount": 1339,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1406,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1339
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

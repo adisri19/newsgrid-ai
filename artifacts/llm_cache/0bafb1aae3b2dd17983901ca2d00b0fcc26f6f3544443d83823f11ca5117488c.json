@@ -1,0 +1,22 @@
+{
+  "key": "0bafb1aae3b2dd17983901ca2d00b0fcc26f6f3544443d83823f11ca5117488c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "PHASE",
+    "reason": "The headline 'Trump Announces Extension of China Trade Truce' refers to the trade truce, and 'PHASE' is a common term used for the trade agreement stages between the US and China."
+  },
+  "usage": {
+    "promptTokenCount": 775,
+    "candidatesTokenCount": 68,
+    "totalTokenCount": 843,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 775
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

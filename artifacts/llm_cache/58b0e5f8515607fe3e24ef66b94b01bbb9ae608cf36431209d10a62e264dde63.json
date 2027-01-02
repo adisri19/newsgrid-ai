@@ -1,0 +1,22 @@
+{
+  "key": "58b0e5f8515607fe3e24ef66b94b01bbb9ae608cf36431209d10a62e264dde63",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4D",
+    "guess": "ZAHID",
+    "reason": "Ahmad Zahid Hamidi is the BN leader whose potential removal or actions are frequently discussed in the context of the Malaysian government's stability."
+  },
+  "usage": {
+    "promptTokenCount": 714,
+    "candidatesTokenCount": 59,
+    "totalTokenCount": 773,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 714
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

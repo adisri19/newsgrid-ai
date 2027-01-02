@@ -1,0 +1,117 @@
+{
+  "key": "d0933c6c57139f9fba92f75465e6426cdcbe7aa594edc6f0d462bb63f2fbfa5b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 101,
+  "response": {
+    "judgments": [
+      {
+        "answer": "NELSON",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Accurate and well-supported by the provided news event."
+      },
+      {
+        "answer": "STADIUM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "Accurate, though slightly generic."
+      },
+      {
+        "answer": "ROSEAU",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Good geographical clue tied to the event location."
+      },
+      {
+        "answer": "STOKE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Specific and accurate location detail."
+      },
+      {
+        "answer": "COMCAST",
+        "about_news_date": true,
+        "event_dependent": false,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 2,
+        "approved": true,
+        "reason": "General knowledge, but relevant to the news context."
+      },
+      {
+        "answer": "ELITE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Relevant to the news about the league's arena sale."
+      },
+      {
+        "answer": "DREAM",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Directly tied to the news event."
+      },
+      {
+        "answer": "BOXING",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Relevant context regarding the arena's history."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1310,
+    "candidatesTokenCount": 791,
+    "totalTokenCount": 2101,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1310
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

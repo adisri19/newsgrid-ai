@@ -1,68 +1,132 @@
 {
   "puzzle_id": "baseline-4",
-  "news_date": "2026-12-17",
+  "news_date": "2026-12-22",
   "grid": [
     "#########",
-    "HILLIER##",
-    "######ECB",
-    "T##G##V#O",
-    "R#DARTS#R",
-    "U##B####I",
-    "M##L####S",
-    "PATEL###O",
-    "########V"
+    "###R#####",
+    "N#GADI##A",
+    "A##M####X",
+    "N#RUTO##I",
+    "C##N#V##O",
+    "YOBE#ARMS",
+    "#####L###",
+    "#########"
   ],
   "words": [
     {
-      "answer": "HILLIER",
-      "clue": "\u2026 committee\u2019s chair, Labour MP Meg ___, has tabled an amendment to \u2026",
-      "topic": "current_affairs",
+      "answer": "RAMUNE",
+      "topic": "entertainment",
+      "level": "open",
+      "supporting_sentence": "December 22 — Chitose Is in the Ramune Bottle (part 2) — 11 — Feel — Yūji Tokuno — Chitose-kun wa Ramune Bin no Naka",
+      "is_disaster": false,
+      "avg_daily_views": 320.0,
       "source": {
-        "title": "Veto over FCA boss could protect against \u2018dangerous\u2019 Trump-style appointments, MP argues",
-        "url": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
-        "published_date": "2026-12-17"
+        "title": "Chitose Is in the Ramune Bottle Continues",
+        "url": "https://en.wikipedia.org/wiki/Chitose_Is_in_the_Ramune_Bottle",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Soda bottle mentioned in the title of a continuing anime series.",
+      "judge": {
+        "answer": "RAMUNE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
       },
       "row": 2,
-      "col": 1,
-      "direction": "across",
-      "id": "1A"
+      "col": 4,
+      "direction": "down",
+      "id": "1D"
     },
     {
-      "answer": "REVS",
-      "clue": "\u2026 events \u2013 Turner and his ___ will seek their first MLS \u2026",
+      "answer": "NANCY",
       "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season.",
+      "is_disaster": false,
+      "avg_daily_views": 3500.9,
       "source": {
-        "title": "\u2018Decisions were made\u2019: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
-        "published_date": "2026-12-17"
+        "title": "NBA Approves New Las Vegas Expansion Team",
+        "url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+        "published_date": "2026-12-22"
       },
-      "row": 2,
-      "col": 7,
+      "clue": "Walton Laurie, the primary owner leading the new Las Vegas franchise.",
+      "judge": {
+        "answer": "NANCY",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate clue based on the provided support."
+      },
+      "row": 3,
+      "col": 1,
       "direction": "down",
       "id": "2D"
     },
     {
-      "answer": "ECB",
-      "clue": "\u2026 and financial penalties, although the ___ has agreed to a phased \u2026",
-      "topic": "sports",
+      "answer": "GADI",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike.",
+      "is_disaster": false,
+      "avg_daily_views": 30423.2,
       "source": {
-        "title": "English cricket brings in financial controls to stop counties relying on Lord\u2019s handouts",
-        "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
-        "published_date": "2026-12-17"
+        "title": "Netanyahu Confirms Ordering Strike Against Iran",
+        "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Eisenkot, the successor accused by Netanyahu of cancelling a military operation.",
+      "judge": {
+        "answer": "GADI",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
       },
       "row": 3,
-      "col": 7,
+      "col": 3,
       "direction": "across",
       "id": "3A"
     },
     {
-      "answer": "BORISOV",
-      "clue": "\u2026 17-year-old prodigy Ilya Sutskever (Yura ___) is casually exhibiting his brilliance \u2026",
+      "answer": "AXIOS",
       "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic. (Axios)",
+      "is_disaster": false,
+      "avg_daily_views": 3508.3,
       "source": {
-        "title": "Best movies of 2026 in the US: No 2 \u2013 Artificial",
-        "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino",
-        "published_date": "2026-12-17"
+        "title": "North American Box Office Revenue Surpasses Milestone",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+        "published_date": "2026-12-22"
+      },
+      "clue": "News outlet that provided additional context on the box office revenue recovery.",
+      "judge": {
+        "answer": "AXIOS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
       },
       "row": 3,
       "col": 9,
@@ -70,58 +134,122 @@
       "id": "4D"
     },
     {
-      "answer": "TRUMP",
-      "clue": "\u2026 found issues such as the ___ administration\u2019s inhumane and fatal immigration \u2026",
-      "topic": "entertainment",
-      "source": {
-        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
-        "published_date": "2026-12-17"
-      },
-      "row": 4,
-      "col": 1,
-      "direction": "down",
-      "id": "5D"
-    },
-    {
-      "answer": "GABLE",
-      "clue": "\u2026 dad would be honoured\u2019: Clark ___\u2019s son defends licensing his father\u2019s \u2026",
-      "topic": "entertainment",
-      "source": {
-        "title": "\u2018I think my dad would be honoured\u2019: Clark Gable\u2019s son defends licensing his father\u2019s likeness for an AI-generated \u2018microdrama\u2019",
-        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-        "published_date": "2026-12-17"
-      },
-      "row": 4,
-      "col": 4,
-      "direction": "down",
-      "id": "6D"
-    },
-    {
-      "answer": "DARTS",
-      "clue": "\u2026 Price crashes out of World ___ in shock defeat to Raymond \u2026",
+      "answer": "RUTO",
       "topic": "sports",
+      "level": "open",
+      "supporting_sentence": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both.",
+      "is_disaster": false,
+      "avg_daily_views": 2850.4,
       "source": {
-        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
-        "published_date": "2026-12-17"
+        "title": "Kenya President Ruto Signs Stricter Anti-Doping Law",
+        "url": "https://en.wikipedia.org/wiki/Kenya",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Kenyan leader who recently approved harsher penalties for those supplying performance-enhancing substances to athletes.",
+      "judge": {
+        "answer": "RUTO",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
       },
       "row": 5,
       "col": 3,
       "direction": "across",
+      "id": "5A"
+    },
+    {
+      "answer": "OVAL",
+      "topic": "sports",
+      "level": "inside",
+      "supporting_sentence": "WODI 1583 — 22 December — Maunguang Oval, Bloemfontein — by 154 runs",
+      "is_disaster": false,
+      "avg_daily_views": 848.2,
+      "source": {
+        "title": "WODI Cricket Match Concludes With Large Margin",
+        "url": "https://en.wikipedia.org/wiki/Bloemfontein",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Maunguang venue where a WODI cricket match was decided by a 154-run margin.",
+      "judge": {
+        "answer": "OVAL",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 5,
+      "col": 6,
+      "direction": "down",
+      "id": "6D"
+    },
+    {
+      "answer": "YOBE",
+      "topic": "current_affairs",
+      "level": "inside",
+      "supporting_sentence": "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+      "is_disaster": false,
+      "avg_daily_views": 4816.4,
+      "source": {
+        "title": "Nigeria Closes Border Crossings Amid Refugee Influx",
+        "url": "https://en.wikipedia.org/wiki/Nigeria",
+        "published_date": "2026-12-22"
+      },
+      "clue": "Nigerian state that received thousands of nomads fleeing religious extremism.",
+      "judge": {
+        "answer": "YOBE",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 7,
+      "col": 1,
+      "direction": "across",
       "id": "7A"
     },
     {
-      "answer": "PATEL",
-      "clue": "\u2026 deal. However, it is understood ___ has paid tens of millions \u2026",
-      "topic": "current_affairs",
+      "answer": "ARMS",
+      "topic": "entertainment",
+      "level": "inside",
+      "supporting_sentence": "December 22, 2026: Call the Midwife: Sisters in Arms",
+      "is_disaster": false,
+      "avg_daily_views": 810.8,
       "source": {
-        "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-        "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-        "published_date": "2026-12-17"
+        "title": "Call the Midwife Special Airs New Episode",
+        "url": "https://en.wikipedia.org/wiki/Call_the_Midwife:_Sisters_in_Arms",
+        "published_date": "2026-12-22"
       },
-      "row": 8,
-      "col": 1,
+      "clue": "Final word in the title of the Call the Midwife special episode.",
+      "judge": {
+        "answer": "ARMS",
+        "about_news_date": true,
+        "event_dependent": true,
+        "recognizable": true,
+        "single_answer": true,
+        "factual_support": true,
+        "fair": true,
+        "fun": 3,
+        "approved": true,
+        "reason": "Clear and accurate."
+      },
+      "row": 7,
+      "col": 6,
       "direction": "across",
       "id": "8A"
     }
@@ -131,110 +259,130 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "GABLE"
+          "word": "2D",
+          "guess": ""
         },
         {
-          "word": "3A",
-          "guess": "ECB"
-        },
-        {
-          "word": "7A",
-          "guess": "DARTS"
+          "word": "5A",
+          "guess": "RUTO"
         },
         {
           "word": "2D",
-          "guess": "REVS"
+          "guess": ""
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "1D",
+          "guess": "RAMUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "NANCY"
+        },
+        {
+          "word": "6D",
+          "guess": "OVAL"
+        },
+        {
+          "word": "7A",
+          "guess": "YOBE"
+        },
+        {
+          "word": "3A",
+          "guess": "GADI"
+        },
+        {
+          "word": "8A",
+          "guess": "ABED"
         },
         {
           "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "guess": "RADIO"
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "RAMUNE"
+        },
+        {
+          "word": "5A",
+          "guess": "RUTO"
+        },
+        {
+          "word": "8A",
+          "guess": "ARMS"
+        },
+        {
           "word": "4D",
-          "guess": "BORISOV"
+          "guess": "AXIOS"
         },
         {
-          "word": "5D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "6D",
-          "guess": "GABLE"
+          "word": "3A",
+          "guess": "GADI"
         },
         {
           "word": "7A",
-          "guess": "DARTS"
-        },
-        {
-          "word": "1A",
           "guess": ""
         },
         {
           "word": "2D",
+          "guess": "RYANS"
+        },
+        {
+          "word": "6D",
+          "guess": "OVAL"
+        },
+        {
+          "word": "7A",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
+          "word": "2D",
+          "guess": "RYANN"
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "HILLIER"
+          "word": "5A",
+          "guess": "RUTO"
         },
         {
-          "word": "6D",
-          "guess": "GABLE"
-        },
-        {
-          "word": "7A",
-          "guess": "DARTS"
-        },
-        {
-          "word": "8A",
-          "guess": "PATEL"
+          "word": "1D",
+          "guess": "RAMUNE"
         },
         {
           "word": "3A",
-          "guess": "MPC"
+          "guess": "GADI"
+        },
+        {
+          "word": "7A",
+          "guess": "YOBE"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "LARRY"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "IBTME"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "6D",
+          "guess": "OMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "HOME"
         }
       ],
       "gave_up": false,

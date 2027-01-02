@@ -1,0 +1,22 @@
+{
+  "key": "01ffa9172b4eccd87e7822fc86ba7d8776582b81f9bfe2eeddd04f91438cf3c7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3D",
+    "guess": "STRAY",
+    "reason": "The clue refers to the K-pop group Stray Kids, which is mentioned in the reading material as having released a new music project."
+  },
+  "usage": {
+    "promptTokenCount": 695,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 751,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 695
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

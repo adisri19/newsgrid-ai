@@ -1,0 +1,117 @@
+{
+  "key": "6b29862d9ce1db587dbf7b1fdbc805f858c1e79d3b627b0fa77f89076327f444",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 100,
+  "response": {
+    "clues": [
+      {
+        "answer": "SASLONG",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "Slope where Dominik Paris conquered the December 17th Val Gardena course."
+      },
+      {
+        "answer": "ODERMATT",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "Swiss skier who finished just behind Dominik Paris in the December 17th race."
+      },
+      {
+        "answer": "CASSE",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "Italian skier who rounded out the podium behind Paris and Odermatt on December 17th."
+      },
+      {
+        "answer": "TRIBHUVAN",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Kirtipur venue hosting the ODI match where Nepal secured a fifty-two run victory."
+      },
+      {
+        "answer": "ODI",
+        "source_url": "https://en.wikipedia.org/wiki/Tribhuvan_University_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Format of the 5093rd match played at Kirtipur on December 17th."
+      },
+      {
+        "answer": "RUNS",
+        "source_url": "https://en.wikipedia.org/wiki/Mulpani_International_Cricket_Ground",
+        "level": "inside",
+        "clue": "Margin of victory recorded at the Mulpani ground on December 17th."
+      },
+      {
+        "answer": "MATTIA",
+        "source_url": "https://en.wikipedia.org/wiki/Beaver_Creek_Resort",
+        "level": "inside",
+        "clue": "First name of the third-place finisher in the Val Gardena race."
+      },
+      {
+        "answer": "SAINTESS",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "open",
+        "clue": "Title character whose animated series concluded its second season on December 17th."
+      },
+      {
+        "answer": "NETFLIX",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "inside",
+        "clue": "Streaming platform that premiered the adaptation of the short story collection on December 17th."
+      },
+      {
+        "answer": "JHUMPA",
+        "source_url": "https://en.wikipedia.org/wiki/Unaccustomed_Earth_(TV_series)",
+        "level": "inside",
+        "clue": "Author whose 2008 collection inspired the series released on December 17th."
+      },
+      {
+        "answer": "SAYA",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "inside",
+        "clue": "Fukase, the performer who voiced the lead in the season two finale."
+      },
+      {
+        "answer": "FUKASE",
+        "source_url": "https://en.wikipedia.org/wiki/With_Vengeance,_Sincerely,_Your_Broken_Saintess",
+        "level": "inside",
+        "clue": "Surname of the voice actress behind the lead character in the December 17th finale."
+      },
+      {
+        "answer": "GIBRALTAR",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "open",
+        "clue": "British territory that just swore in its first female chief minister."
+      },
+      {
+        "answer": "SABAH",
+        "source_url": "https://en.wikipedia.org/wiki/Sabah",
+        "level": "inside",
+        "clue": "Malaysian state where a court sentenced seven Filipinos for firearm offenses."
+      },
+      {
+        "answer": "DRONES",
+        "source_url": "https://en.wikipedia.org/wiki/Iraq",
+        "level": "inside",
+        "clue": "Aerial devices seized in a Baghdad warehouse raid targeting Iran-backed militias."
+      },
+      {
+        "answer": "FABIAN",
+        "source_url": "https://en.wikipedia.org/wiki/Gibraltar",
+        "level": "inside",
+        "clue": "Picardo, the predecessor who resigned to make way for the new chief minister."
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 1563,
+    "candidatesTokenCount": 1206,
+    "totalTokenCount": 2769,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1563
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

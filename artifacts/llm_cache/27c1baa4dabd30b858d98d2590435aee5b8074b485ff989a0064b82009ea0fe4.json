@@ -1,0 +1,22 @@
+{
+  "key": "27c1baa4dabd30b858d98d2590435aee5b8074b485ff989a0064b82009ea0fe4",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "CNN",
+    "reason": "The clue asks for a news outlet that reported on Iran banning a video game, and CNN is a common news source that fits the pattern .N. (C-N-N)."
+  },
+  "usage": {
+    "promptTokenCount": 947,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1012,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 947
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

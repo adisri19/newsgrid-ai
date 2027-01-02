@@ -1,0 +1,22 @@
+{
+  "key": "fff788fda27809f45bbd5690ce2127b480f01cf5308dedb6e0a8aa1f68b7311e",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "MARE",
+    "reason": "The anime 'The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life' features a protagonist named Mare, fitting the 4-letter pattern M... and the context of a second lease on life."
+  },
+  "usage": {
+    "promptTokenCount": 1007,
+    "candidatesTokenCount": 75,
+    "totalTokenCount": 1082,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1007
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

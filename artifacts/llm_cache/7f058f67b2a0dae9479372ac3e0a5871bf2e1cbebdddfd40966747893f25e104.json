@@ -1,0 +1,22 @@
+{
+  "key": "7f058f67b2a0dae9479372ac3e0a5871bf2e1cbebdddfd40966747893f25e104",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "MANWITHA",
+    "reason": "The reading material explicitly states that Man with a Mission released The Circus in late December."
+  },
+  "usage": {
+    "promptTokenCount": 689,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 737,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 689
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

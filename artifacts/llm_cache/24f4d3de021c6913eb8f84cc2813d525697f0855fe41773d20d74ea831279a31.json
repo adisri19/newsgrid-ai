@@ -1,0 +1,22 @@
+{
+  "key": "24f4d3de021c6913eb8f84cc2813d525697f0855fe41773d20d74ea831279a31",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "CBS",
+    "reason": "The reading material explicitly states that CBS aired the I Love Lucy 75th-anniversary special on December 17, 2026."
+  },
+  "usage": {
+    "promptTokenCount": 1036,
+    "candidatesTokenCount": 60,
+    "totalTokenCount": 1096,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1036
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

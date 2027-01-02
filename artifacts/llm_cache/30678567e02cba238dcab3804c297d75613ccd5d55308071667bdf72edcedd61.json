@@ -1,0 +1,22 @@
+{
+  "key": "30678567e02cba238dcab3804c297d75613ccd5d55308071667bdf72edcedd61",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "SAU",
+    "reason": "The clue refers to the embassy name targeted in Amman, and Saudi Arabia is a common target in regional news contexts, fitting the S.. pattern."
+  },
+  "usage": {
+    "promptTokenCount": 943,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1001,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 943
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

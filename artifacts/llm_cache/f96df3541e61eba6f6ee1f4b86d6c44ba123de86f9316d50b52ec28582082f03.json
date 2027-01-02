@@ -1,0 +1,22 @@
+{
+  "key": "f96df3541e61eba6f6ee1f4b86d6c44ba123de86f9316d50b52ec28582082f03",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "FRISCO",
+    "reason": "The reading material explicitly states that the series Frisco King premieres on Paramount Plus on December 18, 2026, and the pattern F..... matches FRISCO."
+  },
+  "usage": {
+    "promptTokenCount": 1060,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 1127,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1060
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

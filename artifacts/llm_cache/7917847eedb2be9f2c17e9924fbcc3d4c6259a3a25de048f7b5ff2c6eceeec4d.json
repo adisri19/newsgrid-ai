@@ -1,0 +1,22 @@
+{
+  "key": "7917847eedb2be9f2c17e9924fbcc3d4c6259a3a25de048f7b5ff2c6eceeec4d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "DISNEY",
+    "reason": "The clue refers to the 'Weekend Adventure' programming block, which is famously associated with the Litton's Weekend Adventure block on ABC stations, often featuring content licensed from or related to Disney-owned properties or similar family-oriented media."
+  },
+  "usage": {
+    "promptTokenCount": 5461,
+    "candidatesTokenCount": 77,
+    "totalTokenCount": 5538,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5461
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

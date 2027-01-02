@@ -1,0 +1,22 @@
+{
+  "key": "748a6459112fd9c912941a4f29e3135cb5f76944473f4bca178d673c006282b7",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "4A",
+    "guess": "WODI",
+    "reason": "The reading material explicitly mentions a WODI match that concluded with a five-wicket victory."
+  },
+  "usage": {
+    "promptTokenCount": 1054,
+    "candidatesTokenCount": 48,
+    "totalTokenCount": 1102,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1054
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

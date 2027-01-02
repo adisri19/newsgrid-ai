@@ -1,0 +1,22 @@
+{
+  "key": "214b3b9df01e5e46bd6dbf7ded299875c8d773ba449626bb84a6987659b1a4df",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3A",
+    "guess": "MOLE",
+    "reason": "The reading material mentions 'Adrian Mole Diary Adaptation Airs on BBC', and the pattern ..L. fits MOLE."
+  },
+  "usage": {
+    "promptTokenCount": 1364,
+    "candidatesTokenCount": 53,
+    "totalTokenCount": 1417,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1364
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

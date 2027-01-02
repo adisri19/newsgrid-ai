@@ -1,0 +1,22 @@
+{
+  "key": "31ed5189f6e1dc2e3d52ecb05e9c4ea0199a8efaac2e170a12dacab000695b2f",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "FLG",
+    "reason": "The reading material explicitly states 'X Ambassadors — Incomplete — FLG' regarding the release of the new single."
+  },
+  "usage": {
+    "promptTokenCount": 1077,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 1129,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1077
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

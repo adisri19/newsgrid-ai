@@ -1,0 +1,22 @@
+{
+  "key": "ffebcea57a818bd7171d372d966f879de51636c32be4a6245d5d0567d4292aa9",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "4D",
+    "guess": "ANDREI",
+    "reason": "The reading material explicitly states that Lance Henriksen was the English dub voice of Andrei Rublev in IGPX."
+  },
+  "usage": {
+    "promptTokenCount": 937,
+    "candidatesTokenCount": 52,
+    "totalTokenCount": 989,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 937
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "014dd1f34d6b3773e2017dbca49a9e316e230b1b22c97e644ef4f3ac62af3a97",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "3D",
+    "guess": "SURAT",
+    "reason": "The reading material explicitly states 'Nine killed in Surat warehouse fire', and the word fits the 5-letter pattern for the Indian city."
+  },
+  "usage": {
+    "promptTokenCount": 1057,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1114,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1057
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

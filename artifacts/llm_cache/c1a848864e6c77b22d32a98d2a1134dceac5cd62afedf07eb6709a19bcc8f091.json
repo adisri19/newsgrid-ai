@@ -1,0 +1,22 @@
+{
+  "key": "c1a848864e6c77b22d32a98d2a1134dceac5cd62afedf07eb6709a19bcc8f091",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2A",
+    "guess": "ZAHID",
+    "reason": "Ahmad Zahid Hamidi is the BN leader whose political status has been a subject of recent news regarding the Malaysian government."
+  },
+  "usage": {
+    "promptTokenCount": 751,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 806,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 751
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

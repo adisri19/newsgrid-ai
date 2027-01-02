@@ -1,0 +1,22 @@
+{
+  "key": "897aa1346210c587465870418b88836e7d7649299ea429547d8447638a20194c",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "1A",
+    "guess": "IDF",
+    "reason": "The clue refers to the military force Lieberman claimed would be endangered by a strike against Iran, which is the Israel Defense Forces (IDF)."
+  },
+  "usage": {
+    "promptTokenCount": 889,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 944,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 889
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

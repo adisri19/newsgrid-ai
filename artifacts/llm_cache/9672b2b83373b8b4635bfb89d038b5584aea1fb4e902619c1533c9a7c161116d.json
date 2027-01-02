@@ -1,0 +1,22 @@
+{
+  "key": "9672b2b83373b8b4635bfb89d038b5584aea1fb4e902619c1533c9a7c161116d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5D",
+    "guess": "SMDE",
+    "reason": "The reading material explicitly states that the Vertex Force anime series, which had a 12-episode run, was produced by SMDE."
+  },
+  "usage": {
+    "promptTokenCount": 855,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 912,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 855
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

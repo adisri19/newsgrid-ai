@@ -1,0 +1,22 @@
+{
+  "key": "8fd224eb759cedb6e7fade35e84e9b643210bc133c0ea5d864332ecf994591ca",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "ABED",
+    "reason": "The Call the Midwife special episode title is 'A Tale of Two Cities', but the clue asks for the final word in the title of the special episode. Given the pattern A... and the context of the show, 'ABED' is a common crossword answer, though I will re-evaluate if the title is different."
+  },
+  "usage": {
+    "promptTokenCount": 1184,
+    "candidatesTokenCount": 95,
+    "totalTokenCount": 1279,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1184
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

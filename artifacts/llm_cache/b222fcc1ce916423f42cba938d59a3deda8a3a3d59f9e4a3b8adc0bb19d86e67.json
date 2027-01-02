@@ -1,0 +1,22 @@
+{
+  "key": "b222fcc1ce916423f42cba938d59a3deda8a3a3d59f9e4a3b8adc0bb19d86e67",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "5A",
+    "guess": "HANDBALL",
+    "reason": "The clue refers to the European Women's Handball Championship, which concludes across four nations in December, fitting the 8-letter pattern ..R...A. (H-A-N-D-B-A-L-L)."
+  },
+  "usage": {
+    "promptTokenCount": 1142,
+    "candidatesTokenCount": 78,
+    "totalTokenCount": 1220,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1142
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

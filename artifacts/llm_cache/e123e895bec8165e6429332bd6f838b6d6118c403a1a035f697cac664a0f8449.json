@@ -1,0 +1,22 @@
+{
+  "key": "e123e895bec8165e6429332bd6f838b6d6118c403a1a035f697cac664a0f8449",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 1,
+  "response": {
+    "word_id": "3A",
+    "guess": "MATTIA",
+    "reason": "The Italian skier Mattia Casse finished behind Dominik Paris and Marco Odermatt in the Val Gardena Saslong race."
+  },
+  "usage": {
+    "promptTokenCount": 776,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 830,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 776
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "key": "d2ef03b32ce1bc5b6cd9a0e522b37e5275d63d97245fd33c2e2cb6a0eda9ac3d",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "8A",
+    "guess": "LAHIRI",
+    "reason": "The series released on December 17th is 'Unaccustomed Earth', which is a collection of short stories by Jhumpa Lahiri published in 2008."
+  },
+  "usage": {
+    "promptTokenCount": 1343,
+    "candidatesTokenCount": 66,
+    "totalTokenCount": 1409,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1343
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

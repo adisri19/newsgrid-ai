@@ -1,0 +1,22 @@
+{
+  "key": "b946f1517a44c17b42bff0fc62a100975de6c4c8dfe25754d966fc344fa732cc",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "6D",
+    "guess": "CMCT",
+    "reason": "The reading material states that the neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State. The pattern C..T fits the acronym CMCT."
+  },
+  "usage": {
+    "promptTokenCount": 1190,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 1260,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1190
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

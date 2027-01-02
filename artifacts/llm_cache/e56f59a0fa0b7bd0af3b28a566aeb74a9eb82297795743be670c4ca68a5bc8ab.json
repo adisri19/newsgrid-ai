@@ -1,0 +1,22 @@
+{
+  "key": "e56f59a0fa0b7bd0af3b28a566aeb74a9eb82297795743be670c4ca68a5bc8ab",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "MULPANI",
+    "reason": "The reading material states that Mulpani International Cricket Ground hosted an ODI match on December 20 where the victory was by 19 runs, matching the clue description."
+  },
+  "usage": {
+    "promptTokenCount": 1171,
+    "candidatesTokenCount": 65,
+    "totalTokenCount": 1236,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1171
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

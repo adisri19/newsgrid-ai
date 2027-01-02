@@ -1,0 +1,22 @@
+{
+  "key": "f29b9b215ee9de8b6941ad8ff67682dd72d57407f818cca666058ebc0e825e3b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "7A",
+    "guess": "BASIN",
+    "reason": "The reading material explicitly states that the New Zealand women secured victory at the Basin Reserve, which fits the 5-letter pattern ending in N."
+  },
+  "usage": {
+    "promptTokenCount": 1212,
+    "candidatesTokenCount": 58,
+    "totalTokenCount": 1270,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1212
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

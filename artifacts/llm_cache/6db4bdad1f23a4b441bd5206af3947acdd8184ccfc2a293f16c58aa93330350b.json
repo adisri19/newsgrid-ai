@@ -1,0 +1,168 @@
+{
+  "key": "6db4bdad1f23a4b441bd5206af3947acdd8184ccfc2a293f16c58aa93330350b",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "candidates": [
+      {
+        "answer": "JAGUAR",
+        "topic": "current_affairs",
+        "source_url": "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/",
+        "supporting_sentence": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+        "level": "open"
+      },
+      {
+        "answer": "BOLIVIA",
+        "topic": "current_affairs",
+        "source_url": "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/",
+        "supporting_sentence": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+        "level": "open"
+      },
+      {
+        "answer": "BRAZIL",
+        "topic": "current_affairs",
+        "source_url": "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/",
+        "supporting_sentence": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+        "level": "open"
+      },
+      {
+        "answer": "KNESSET",
+        "topic": "current_affairs",
+        "source_url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/",
+        "supporting_sentence": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+        "level": "open"
+      },
+      {
+        "answer": "ISRAEL",
+        "topic": "current_affairs",
+        "source_url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/",
+        "supporting_sentence": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+        "level": "open"
+      },
+      {
+        "answer": "CANADA",
+        "topic": "current_affairs",
+        "source_url": "https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says",
+        "supporting_sentence": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+        "level": "open"
+      },
+      {
+        "answer": "CARNEY",
+        "topic": "current_affairs",
+        "source_url": "https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says",
+        "supporting_sentence": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+        "level": "open"
+      },
+      {
+        "answer": "PUNJAB",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "10 December – Laljit Singh Bhullar, Punjab MLA (since 2022).",
+        "level": "open"
+      },
+      {
+        "answer": "BHULLAR",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "10 December – Laljit Singh Bhullar, Punjab MLA (since 2022).",
+        "level": "open"
+      },
+      {
+        "answer": "STATES",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Federative_units_of_Brazil",
+        "supporting_sentence": "There are 26 states (estados) and one federal district (distrito federal).",
+        "level": "inside"
+      },
+      {
+        "answer": "LONDON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/United_Kingdom",
+        "supporting_sentence": "The capital and largest city of the UK is London.",
+        "level": "inside"
+      },
+      {
+        "answer": "GIVAT",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Knesset",
+        "supporting_sentence": "The Knesset meets in its building in Givat Ram, Jerusalem.",
+        "level": "inside"
+      },
+      {
+        "answer": "CABINET",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "supporting_sentence": "As first minister, the prime minister selects ministers to form the Cabinet.",
+        "level": "inside"
+      },
+      {
+        "answer": "SENATE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
+        "supporting_sentence": "The prime minister also selects individuals for appointment as governor general, provincial lieutenant governors, territorial commissioners, as well as to the Senate of Canada, Supreme Court of Canada, other federal courts, and senior members of the military and public service.",
+        "level": "inside"
+      },
+      {
+        "answer": "BUSAN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "It has a population of about 52 million, of which half live in the Seoul metropolitan area, the world's ninth most populous metropolitan area; its other major cities are Busan, Daegu, and Incheon.",
+        "level": "inside"
+      },
+      {
+        "answer": "DAEGU",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "It has a population of about 52 million, of which half live in the Seoul metropolitan area, the world's ninth most populous metropolitan area; its other major cities are Busan, Daegu, and Incheon.",
+        "level": "inside"
+      },
+      {
+        "answer": "SILLA",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "From the mid first century BC, various polities consolidated into the rival kingdoms of Goguryeo, Baekje, and Silla.",
+        "level": "inside"
+      },
+      {
+        "answer": "JOSEON",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/South_Korea",
+        "supporting_sentence": "The subsequent Joseon dynasty (1392–1897) generated cultural, economic, and scientific achievements but maintained an isolationist policy from the mid-17th century.",
+        "level": "inside"
+      },
+      {
+        "answer": "PATTI",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "Laljit Singh Bhullar (1 September 1981 – 10 December 2026) was an Indian politician who was a member of the Punjab Legislative Assembly from 2022 until his death, representing Patti.",
+        "level": "inside"
+      },
+      {
+        "answer": "MANN",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "During his time in the legislative assembly, Bhullar served in the ministry of Bhagwant Mann as Cabinet Minister for Hospitality and Cabinet Minister for Transport.",
+        "level": "inside"
+      },
+      {
+        "answer": "SUICIDE",
+        "topic": "current_affairs",
+        "source_url": "https://en.wikipedia.org/wiki/Laljit_Singh_Bhullar",
+        "supporting_sentence": "Eight months later, he died by suicide while incarcerated.",
+        "level": "inside"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2976,
+    "candidatesTokenCount": 2259,
+    "totalTokenCount": 5235,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2976
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}

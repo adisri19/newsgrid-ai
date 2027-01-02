@@ -1,0 +1,22 @@
+{
+  "key": "2bbbf2f3cd25553162e093c1f1b097644974ba1ac9e8b32c7cfabb12a1ca3936",
+  "model": "gemini-3.1-flash-lite",
+  "repeat": 0,
+  "response": {
+    "word_id": "2D",
+    "guess": "LAURIE",
+    "reason": "The reading material explicitly states that the new Las Vegas NBA franchise is led by Nancy Walton Laurie and her husband Bill Laurie."
+  },
+  "usage": {
+    "promptTokenCount": 1378,
+    "candidatesTokenCount": 54,
+    "totalTokenCount": 1432,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1378
+      }
+    ],
+    "serviceTier": "standard"
+  }
+}
